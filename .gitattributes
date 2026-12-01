@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Markdown 的行尾双空格可用作显式换行。
+*.md whitespace=-blank-at-eol

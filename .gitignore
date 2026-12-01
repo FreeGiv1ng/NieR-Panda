@@ -1,0 +1,36 @@
+# Godot 缓存、导出凭据与 MCP 本机会话
+/.godot/
+bridge.json
+bridge.json.tmp
+/.codex/
+
+# 自行从上游取得的本机编辑器插件（含 UID）、未脱敏的历史证据与私有备份
+/addons/godot_mcp/
+/docs/evidence/P0-安装与验收记录.md
+/backups/
+*.bundle
+
+# 构建、导出和临时文件
+/build/
+/dist/
+/exports/
+*.pck
+*.exe
+*.tmp
+*~
+
+# 私密环境与密钥文件
+.env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx
+*.pem
+
+# 编辑器和操作系统的本机文件
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
