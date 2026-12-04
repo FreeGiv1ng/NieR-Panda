@@ -95,3 +95,13 @@ GDD 从 v0.6 更新至 v0.7，仍在策划中、尚未冻结。新增[美术专�
 A～C 本地归档后，用户补充授权推送。Codex 完成公开范围审查，将归档提交快进推送至 FreeGiv1ng/NieR-Panda 的 main，并核验远程 SHA 与本地 HEAD 一致。[受审提交 c6102a2fc860fba4a6dfce7ae77b4aa64d4a7c36](https://github.com/FreeGiv1ng/NieR-Panda/commit/c6102a2fc860fba4a6dfce7ae77b4aa64d4a7c36)
 
 用户确认 ChatGPT 已通过 GitHub 完成独立复审。结论为通过，无阻塞性设计问题，主体设计无需返工。P1.6 美术策划归档完成。本次仅更新路线图与两份日志。GDD 仍为 v0.7，策划中、尚未冻结。P1.7、P1.8 与 P2 均待开展。[复审结果与证据边界](TEST_LOG.md)
+
+## 2026-12-04 · P1.7.13-B UI 与音频正式文档归档
+
+归档起点为正式 main 的 `b7b2e313d8c590176920c13f65191c9896bf2800`，与本地 origin/main 一致，领先／落后均为 0。GDD v0.7，最后一条 DEC-079。暂存区为空，工作树只有 project.godot 的编辑器插件启用差异。该差异留在工作树。原型保持隔离。
+
+按用户与 ChatGPT 的 P1.7.1～12 确认稿、13-A 审查和音乐 Git 管理补充修订，建立 [UI 与音频专册](UI_AUDIO_DESIGN.md)，将 [GDD](GDD.md) 更新至 v0.8。DEC-080～091 逐项记录取舍；31 个原 IDEA 编号保留，更新其中 13 项。关卡专册同步房间目标、E 键、单窗口跳过、重试与终局报告，美术专册同步三维与 HUD 的边界、音频状态及有条件的资源入库。路线图标明独立复审及后续授权状态。[决策记录](DECISIONS.md) · [创意池](IDEA_POOL.md) · [关卡设计](LEVEL_DESIGN.md) · [美术规范](ART_DIRECTION.md) · [开发路线](ROADMAP.md)
+
+本版确定三首目标音乐的职责，并将逐曲授权、成对加载、静默回退和历史版本恢复列为正式制作与交付要求。实际音源、使用依据和试听均待核验。专册分别登记 80 个只具组级覆盖的编号、110 条本轮逐号摘要，保留旧风险和来源缺口。ARC-01～20 的静态检查见[测试日志](TEST_LOG.md)。本轮未制作资产、运行游戏或改动独立原型。
+
+本次归档仅本地，独立提交题名为 `docs: finalize P1.7 UI and audio design for GDD v0.8`，按新增专册可用 `git log --diff-filter=A --format=%H -- docs/UI_AUDIO_DESIGN.md` 定位。未推送 GitHub。P1.7.13-D 待独立复审，P1.8 及 P2～P7 待单独授权。
