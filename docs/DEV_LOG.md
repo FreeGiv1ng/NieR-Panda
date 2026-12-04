@@ -111,3 +111,19 @@ A～C 本地归档后，用户补充授权推送。Codex 完成公开范围审�
 C 阶段已将九份 Markdown 的归档提交从 `b7b2e313d8c590176920c13f65191c9896bf2800` 快进推送至正式 GitHub main。D 阶段，ChatGPT 通过 GitHub 连接器复审了固定提交 `fc0851d8af68d61cc5456904b8294582f1fb35eb`。用户确认复审通过，无阻塞性设计问题，P1.7 主体设计无需返工。本阶段策划归档完成，GDD 维持 v0.8，策划中，尚未冻结。[受审提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/fc0851d8af68d61cc5456904b8294582f1fb35eb) · [复审记录](TEST_LOG.md)
 
 本次在路线图与两份日志登记结果，同步订正 GDD、UI 与音频专册、美术规范各一处交接状态。ChatGPT 的远程只读复审无法观察本地未提交文件。Codex 在补记前实查本地 HEAD、origin/main 和 GitHub main 均为受审提交，暂存区为空，工作树仅有原先的 project.godot 插件启用差异，文件哈希见测试日志。P1.8 待用户单独启动。
+
+## 2026-12-05 · P1.8.7-B GDD v1.0 本地正式归档
+
+北京时间 12 月 4 日开始核对，5 日完成归档。用户与 ChatGPT 已确认 P1.8.1～6 及 P1.8.7-A，授权范围为本地定稿、FZ-01～24 静态检查与独立本地文档提交。正式仓库为 [FreeGiv1ng/NieR-Panda](https://github.com/FreeGiv1ng/NieR-Panda)，分支 `main`。开始时本地 HEAD、origin/main、实际远程 main 均为 `e4cb12fdbe8850acf1972636b63ae9b2b4638b7e`，分歧 0/0。索引为空，非忽略未跟踪文件为空，十二份授权文档均无未提交改动。
+
+| 改动文档 | 本次归档内容 |
+| --- | --- |
+| [GDD](GDD.md)、[决策记录](DECISIONS.md)、[创意池](IDEA_POOL.md) | v1.0 冻结十二需求域、Must、16 项 Should、11 项 Could 和 Won't。新增 DEC-092～102 共 11 条，保留此前 91 条定义。保留 31 个 IDEA 与原变更历史，修改 13 条现行状态或关联，补记取舍。D01～D09 留给相应责任阶段。 |
+| [关卡设计](LEVEL_DESIGN.md)、[美术规范](ART_DIRECTION.md) | 保留四区九房卡、坐标、时序及正式阵容。F 支线纳入，最终根直接关联 F。未领 F 的 5 HP 路线仍须验收。S-V03 和额外组合延期。美术分别核算 15 类核心造型和 16 个功能实体实例，列明死亡解体、逐级净化与条件细化。 |
+| [UI 与音频](UI_AUDIO_DESIGN.md) | 三首原音各一条运行音轨，Esc 连续、逐曲授权与加载回退。部分替代 DEC-090、091，修订 MUS/ATV 和 UAW 的现行覆盖，保留数字合成音效、环境音和动态混音。实际许可待核。 |
+| [开发路线](ROADMAP.md)、[协作规范](../AGENTS.md)、[Git 工作流程](GIT_WORKFLOW.md) | P2～P7 六阶段 36 主批，P4-G 六项内部任务，十二域逐项映射。明确分批授权、批次／阶段验收、G0～G3、范围变更、候选及最终交付的干净 Clone 与历史恢复。 |
+| [原型报告](PROTOTYPE_REPORT.md)、[测试日志](TEST_LOG.md)、本日志 | 追加 21 项未结风险的复验阶段及延期子项，保留历史实验原文。记录本次 FZ 对象、方法、观察及证据边界。未制作资产或运行 Godot、Blender、独立原型。 |
+
+本地归档提交题名为 `docs: finalize GDD v1.0 and freeze development scope`。在正式仓可用 `git log -1 --format="%H %P" --fixed-strings --grep="docs: finalize GDD v1.0 and freeze development scope" main` 取得本次记录与父提交的完整 SHA，再按该 SHA 检查文件树。此版本仅本地，未推送。原有 `project.godot` 插件差异留在工作树，直接核验的原型 HEAD、状态及配置哈希见[隔离记录](TEST_LOG.md)。
+
+P1.8.7-C 的 GitHub 同步待用户单独授权。P1.8.7-D 独立复审及 P1.8.7-E 最终状态补记尚未开展，P1 最终归档待 C～E。P2～P7 仍待单独授权。独立复审应以本次固定提交为对象，先读 GDD、ROADMAP、DECISIONS、IDEA_POOL，再按 FZ 表核对三份专册、原型风险交接、日志及协作规范。
