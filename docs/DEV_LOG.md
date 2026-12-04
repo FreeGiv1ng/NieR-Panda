@@ -89,3 +89,9 @@ GDD 从 v0.6 更新至 v0.7，仍在策划中、尚未冻结。新增[美术专�
 更新 GDD、LEVEL_DESIGN、DECISIONS、IDEA_POOL、ROADMAP、两份日志和 PROTOTYPE_REPORT，连同新增专册共九份 Markdown。DEC-068～079 记录本次取舍，既有 DEC、IDEA、PF 与历史证据按原编号追溯。对照旧规则、核验房间和感染格几何、资产统计、文档引用及隔离状态，方法与逐项结果见[本轮文档验收](TEST_LOG.md)。
 
 本条随九份文档在本地 main 单独归档，提交题名为 `docs: finalize P1.6 art direction and update GDD v0.7`，可用 `git log -1 --format=%H -- docs/ART_DIRECTION.md` 在此归档版本读取完整提交号。仅本地，未推送。未执行工具安装、模型制作、工程实现或游戏运行测试。P1.6.11-D 待 ChatGPT 独立复审，GitHub 同步与后续阶段另候授权。
+
+## 2026-12-04 · P1.6.11-D 远程同步与独立复审
+
+A～C 本地归档后，用户补充授权推送。Codex 完成公开范围审查，将归档提交快进推送至 FreeGiv1ng/NieR-Panda 的 main，并核验远程 SHA 与本地 HEAD 一致。[受审提交 c6102a2fc860fba4a6dfce7ae77b4aa64d4a7c36](https://github.com/FreeGiv1ng/NieR-Panda/commit/c6102a2fc860fba4a6dfce7ae77b4aa64d4a7c36)
+
+用户确认 ChatGPT 已通过 GitHub 完成独立复审。结论为通过，无阻塞性设计问题，主体设计无需返工。P1.6 美术策划归档完成。本次仅更新路线图与两份日志。GDD 仍为 v0.7，策划中、尚未冻结。P1.7、P1.8 与 P2 均待开展。[复审结果与证据边界](TEST_LOG.md)
