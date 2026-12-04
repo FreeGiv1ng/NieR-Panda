@@ -127,3 +127,11 @@ C 阶段已将九份 Markdown 的归档提交从 `b7b2e313d8c590176920c13f65191c
 本地归档提交题名为 `docs: finalize GDD v1.0 and freeze development scope`。在正式仓可用 `git log -1 --format="%H %P" --fixed-strings --grep="docs: finalize GDD v1.0 and freeze development scope" main` 取得本次记录与父提交的完整 SHA，再按该 SHA 检查文件树。此版本仅本地，未推送。原有 `project.godot` 插件差异留在工作树，直接核验的原型 HEAD、状态及配置哈希见[隔离记录](TEST_LOG.md)。
 
 P1.8.7-C 的 GitHub 同步待用户单独授权。P1.8.7-D 独立复审及 P1.8.7-E 最终状态补记尚未开展，P1 最终归档待 C～E。P2～P7 仍待单独授权。独立复审应以本次固定提交为对象，先读 GDD、ROADMAP、DECISIONS、IDEA_POOL，再按 FZ 表核对三份专册、原型风险交接、日志及协作规范。
+
+## 2026-12-05 · P1.8.7-C～E 同步、独立复审与 P1 结项
+
+P1.8.7-A 完成最终策划确认。B 完成本地归档，FZ-01～24 静态验收通过。C 经授权将正式 GitHub `main` 从 `e4cb12fdbe8850acf1972636b63ae9b2b4638b7e` 正常快进至 `a480868cecab6f15eaa448f7fbfaebae8f5366b6`。同步后远程、本地 HEAD 和 origin/main 一致，领先 0、落后 0。[C 同步的受审提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/a480868cecab6f15eaa448f7fbfaebae8f5366b6)
+
+D 阶段，ChatGPT 通过 GitHub 连接器复核该提交及其相对父版本的文档差异。用户确认独立复审通过，未发现阻塞性设计问题，GDD v1.0 主体策划无需返工。[复审范围、证据边界及 E 静态检查](TEST_LOG.md)
+
+E 阶段在路线图和两份日志登记最终结果，订正 GDD、美术、UI 与音频三份文档的现行交接状态。P1 游戏策划与 GDD 阶段正式完成，版本保持 v1.0，首版制作范围正式冻结。P2 三维视觉原型及其首批 P2-A 待用户单独授权，P3～P7 各阶段亦待授权。[开发路线](ROADMAP.md)

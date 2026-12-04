@@ -551,3 +551,27 @@ PV-RISK-001～021 全部 Open，014 只延期 S-V03，019 只延期固有惯性�
 **隔离证据。** 归档前后正式 `project.godot` 工作树文件的 SHA-256 均为 `17180ab531497dec1b10326be26c1c7481099f698c713cfdd85a6599353cc089`，工作树 Git blob 为 `c49d3490aaf3afc71c3bb14793c9c820c984919e`，父版本及索引为 `1fe3a512a0ded063acbd449355788bd702625c32`。直接对 `D:\myCode\NieR-Panda-Prototype` 执行 `git --no-optional-locks` 的 rev-parse 与 status（含全部非忽略未跟踪文件），两次均为 main、`6bd2361a9757a13745848a8b0cc341e8ef0e304b`、无变更条目。此检查覆盖 Git 可见的已跟踪、暂存和非忽略未跟踪状态，未逐字节审计被忽略的本地缓存。两处均未运行游戏。
 
 可用 `rg '^\| P[2-7]-[A-H] \|' docs/ROADMAP.md` 复点主批次，用 `rg '^\| (DEC-[0-9]{3}|IDEA-[0-9]{3}) \|' docs/DECISIONS.md docs/IDEA_POOL.md` 复点定义行。复核本次本地提交时可用 `git show --format=fuller --stat <归档提交>` 核父版本与文件清单，`git diff <父提交> <归档提交> -- docs/LEVEL_DESIGN.md` 查房卡周边修订，`git diff --check <父提交> <归档提交>` 查空白差异。B 的实际 Git 基线及提交定位见[开发日志](DEV_LOG.md)。
+
+## 2026-12-05 · P1.8.7-D 远程独立复审
+
+用户确认 ChatGPT 通过 GitHub 连接器核对了正式 `main`、受审文档及提交差异。C 已从 `e4cb12fdbe8850acf1972636b63ae9b2b4638b7e` 正常快进至受审提交 `a480868cecab6f15eaa448f7fbfaebae8f5366b6`。差异共一笔提交、十二份授权 Markdown，新增 501 行、删除 170 行，均为文档变更。[固定受审版本](https://github.com/FreeGiv1ng/NieR-Panda/commit/a480868cecab6f15eaa448f7fbfaebae8f5366b6) · [D 复审采用的差异](https://github.com/FreeGiv1ng/NieR-Panda/compare/e4cb12fdbe8850acf1972636b63ae9b2b4638b7e...a480868cecab6f15eaa448f7fbfaebae8f5366b6)
+
+| ChatGPT 复审对象 | 固定版本中的核对结果 |
+| --- | --- |
+| 决策、创意与需求 | DEC-001～091 定义逐行保留，新增 DEC-092～102。IDEA-001～031 原名与构想保留。M01～18、EM01～18、S01～09、ES01～06 的定义与父版本一致。 |
+| 首版范围与关卡 | Should 纳入 3 项、条件纳入 6 项、延期 7 项。Could 保留 11 项，Won't 按冻结范围执行。F 纳入首版，全部 Must 仍需按未领 F 的 5 HP 基线验收。九张战斗房卡配置未见越范围变更。 |
+| 音乐 | 三首原音各一条运行音轨，Esc 连续播放。旧双轨及数字化背景音乐要求已由现行设计替代。 |
+| 路线与验收 | P2～P7 六阶段共 36 个唯一主批次，P4-G 下设六项内部任务。D01～D09、PV-RISK-001～021、G0～G3 与正式验收边界保留。FZ-01～24 的静态记录齐全，既有来源缺口按实保留。 |
+
+**独立复审通过，未发现阻塞性设计问题，GDD v1.0 主体策划无需返工。** D 的观察对象仅限 GitHub 提交及文档差异。ChatGPT 未直接访问本地工作树、运行游戏或重新执行全套本地 FZ 检查。
+
+## 2026-12-05 · P1.8.7-E 状态补记静态验收
+
+Codex 在正式工程 `main` 核对本地 HEAD、origin/main 和直接查询的 GitHub main，补记开始前三者均为 D 的受审提交，领先 0、落后 0。暂存区为空，工作树只有既有 `project.godot` 插件启用差异。以下为 E 实际执行的检查。
+
+- **补记范围与历史。** 与受审提交逐行比对，路线图仅替换总览、阶段入口及 A～E 状态共九行。GDD、美术、UI 与音频三份文档分别只替换一行、一行、两行交接文字。原玩法、规格、九张房卡与制作门禁均保留。两份日志逐字节保留受审版本全文，只在末尾追加本轮记录。可用 `git diff --unified=0 a480868cecab6f15eaa448f7fbfaebae8f5366b6 <E提交> -- docs` 复核。
+- **编号与路线。** 按定义表首列复点，DEC 102、IDEA 31、M/EM 各 18、S 9、ES 6、D 留项 9、未结原型风险 21。FZ-01～24 的原验收行完整。P2～P7 依次有 6、7、8、7、5、3 个唯一主批次，P4-G 内部六项单列。正式开发与验收路线全文与受审版本相同。
+- **Markdown。** 对 Git 管理的 15 份 Markdown 做严格 UTF-8 解码，逐一解析相对文件链接，检查各表列数与代码围栏，并执行 `git diff --check`，均通过。
+- **工程与原型隔离。** 工作树配置的原始 SHA-256 为 `17180ab531497dec1b10326be26c1c7481099f698c713cfdd85a6599353cc089`，索引和受审提交的配置 blob 同为 `1fe3a512a0ded063acbd449355788bd702625c32`。对冻结原型只读执行 `git --no-optional-locks rev-parse HEAD` 及 `git --no-optional-locks status --short --branch --untracked-files=all`，结果为 `main`、`6bd2361a9757a13745848a8b0cc341e8ef0e304b`、无变更条目。证据覆盖 Git 可见状态，忽略的缓存未逐文件核验。
+
+**E 的文档静态验收通过，P1 游戏策划与 GDD 阶段完成。** 正式机制与运行、目标设备性能仍待测，正式美术、UI 与音频资产仍为 Planned。D01～D09 待决，PV-RISK-001～021 维持 Open，既有延期和 N/A 按原条目保留。三首音乐的实际使用及公开再分发许可须逐首核实。干净 Clone、稳定版本恢复和 Windows x64 正式构建交付均待实施。P2-A 及后续批次待单独授权。
