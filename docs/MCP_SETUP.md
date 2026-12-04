@@ -1,8 +1,12 @@
-# 可选的本地 Godot MCP 开发环境
+# 可选的本地 MCP 开发环境
 
 公开工程可直接用 Godot 4.7.2 Standard 打开 `project.godot`，运行入口为 `res://main.tscn`。MCP 用于开发时让 Codex 访问编辑器或测试游戏。需要这些工具的开发者可自行从上游取得对应版本。
 
-## 服务端与编辑器插件
+## Blender MCP 与 Godot MCP 共存
+
+P2-A-R1 在一次性 Codex App Server 原生会话中同时枚举两套开发工具，完成 Blender 场景读取、材质编辑、导出和停服重连，并复查 Godot 场景。Blender 使用专门的本机隔离会话及短时回环监听；当前桌面聊天没有持久加载此次 Blender 配置。正式操作说明记录了固定依赖、启动、核对监听、重连与收尾步骤。[Blender 工具链操作说明](ART_PIPELINE.md)
+
+## Godot 服务端与编辑器插件
 
 上游仓库为 [OREBRON/godot-mcp](https://github.com/OREBRON/godot-mcp)。本项目的 P0 验收基于[固定提交](https://github.com/OREBRON/godot-mcp/tree/20ca9bd083ad752d81fdcd7913cf217712512597)。该提交的文件树和 README 中尚未找到明确的再分发许可证，公开仓库仅记录安装方法。
 

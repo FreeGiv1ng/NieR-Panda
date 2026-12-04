@@ -10,6 +10,28 @@ bridge.json.tmp
 /backups/
 *.bundle
 
+# P2-A 已结项。原始会话、未脱敏截图和逐机记录留在本地。
+/docs/evidence/p2-a/*
+!/docs/evidence/p2-a/.gdignore
+!/docs/evidence/p2-a/ARCHIVE.md
+!/docs/evidence/p2-a/backup.json
+!/docs/evidence/p2-a/reopen_export.json
+!/docs/evidence/p2-a/resources.md
+!/docs/evidence/p2-a/godot-standalone.log
+!/docs/evidence/p2-a/godot.png
+!/docs/evidence/p2-a/public/
+!/docs/evidence/p2-a/r1/
+/docs/evidence/p2-a/r1/*
+!/docs/evidence/p2-a/r1/reopen-modified.json
+!/docs/evidence/p2-a/r1/deps/
+/docs/evidence/p2-a/r1/deps/*
+!/docs/evidence/p2-a/r1/deps/windows-cp314.lock.txt
+!/docs/evidence/p2-a/r1/modified-godot/
+/docs/evidence/p2-a/r1/modified-godot/import.log
+/docs/evidence/p2-a/r1/modified-godot/.godot/
+/docs/evidence/p2-a/r1/modified-godot/*.import
+/docs/evidence/p2-a/r1/modified-godot/*.uid
+
 # 构建、导出和临时文件
 /build/
 /dist/

@@ -1,0 +1,56 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/visual_tests/p2_a/cube.glb" id="1_cube"]
+[ext_resource type="PackedScene" path="res://assets/models/visual_tests/p2_a/assembly.glb" id="2_assembly"]
+[ext_resource type="PackedScene" path="res://assets/models/visual_tests/p2_a/cylinder.glb" id="3_cylinder"]
+
+[sub_resource type="Environment" id="Environment_Studio"]
+background_mode = 1
+background_color = Color(0.23, 0.27, 0.31, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.88, 0.92, 1, 1)
+ambient_light_energy = 0.31
+reflected_light_source = 1
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="Material_Floor"]
+albedo_color = Color(0.46, 0.48, 0.49, 1)
+roughness = 0.93
+
+[sub_resource type="PlaneMesh" id="Mesh_Floor"]
+material = SubResource("Material_Floor")
+size = Vector2(90, 90)
+
+[node name="P2AInspection" type="Node3D"]
+
+[node name="Studio" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_Studio")
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("Mesh_Floor")
+
+[node name="Key" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-47, -142, 0)
+light_color = Color(1, 0.95, 0.88, 1)
+light_energy = 1.15
+shadow_enabled = true
+directional_shadow_max_distance = 15.0
+
+[node name="Rim" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-32, -38, 0)
+light_color = Color(0.83, 0.90, 1, 1)
+light_energy = 0.38
+
+[node name="InspectionCamera" type="Camera3D" parent="."]
+position = Vector3(4.5, 3.6, -5.7)
+rotation_degrees = Vector3(-24.0, 141.8, 0.0)
+current = true
+fov = 26.0
+
+[node name="Cube" parent="." instance=ExtResource("1_cube")]
+position = Vector3(1.34, 0, 1.06)
+
+[node name="Assembly" parent="." instance=ExtResource("2_assembly")]
+
+[node name="Cylinder" parent="." instance=ExtResource("3_cylinder")]
+position = Vector3(-1.34, 0, -1.06)

@@ -1,0 +1,43 @@
+{
+  "archive": "backups/p2-a-first-pass.zip",
+  "archive_sha256": "55bf4be5be85fb5669c3cf438d86ec6daf08f7ce570d22d28426717a23149bd1",
+  "restored_verified": [
+    {
+      "file": "source/assembly.blend",
+      "sha256": "d76263a7936903087e8cda09378a43ad6cab7ce302f36a659a52d6451ff932f1"
+    },
+    {
+      "file": "source/cube.blend",
+      "sha256": "c6e24bade9cd9c179b6e14eb9e20f398b03e366e408da665168d8b5e61db620f"
+    },
+    {
+      "file": "source/cylinder.blend",
+      "sha256": "246559fae4d70a7e3080b3640140cd1ee6c951200b0bc73172663951f422f6ca"
+    },
+    {
+      "file": "scripts/specimens.py",
+      "sha256": "dd6c8f25be8f3158429e03885cf545b839c93b0fad2b83810d1e49b7579b544a"
+    },
+    {
+      "file": "exports/assembly.glb",
+      "sha256": "8659ebf109543f651d5747a64df65073639e636de2fa1ea9df6531e5d6e7247e"
+    },
+    {
+      "file": "exports/cube.glb",
+      "sha256": "d63e8f4b0b9dd430b50dc03c05aef15cfd266b14a68cc29f0790e4a83c8c5f54"
+    },
+    {
+      "file": "exports/cylinder.glb",
+      "sha256": "94ca65add86f87d6b97b1d6dd3b3dac15a7f1d5a9a40d440bc16fdf18c5c19ff"
+    },
+    {
+      "file": "previews/blender_front.png",
+      "sha256": "9318c41beabd5dba43617bbcda2ff071e5ef6467c055eb6f3f9bea7a60b76a12"
+    },
+    {
+      "file": "previews/blender_reverse.png",
+      "sha256": "3f3d337da523aa07c564b4326839b47283dcde951dec720d8d0b28137319cf10"
+    }
+  ],
+  "restore_copy_cleaned": true
+}

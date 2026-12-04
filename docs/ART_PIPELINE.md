@@ -1,0 +1,96 @@
+# 三维资产生产与复现手册
+
+P2-A 确认两条可以独立使用的路线。需要边看边改时，用 Codex 原生 MCP 在 Blender 工作副本上编辑。需要批量生成、重建或排查交互会话时，用 Blender 自带的 Python 离线运行。两者都把可编辑源保存在仓外，导出自包含 GLB，交给 Godot 包装场景。P2-A 的三组试件用于校准交换流程。[验收与实测证据](evidence/p2-a/ARCHIVE.md) · [美术规范](ART_DIRECTION.md)
+
+## 已验环境
+
+| 组件 | 固定的制作环境 |
+| --- | --- |
+| Blender | Blender Foundation 签名的 Steam 5.3.0，构建 `02f0899d78e3`，内置 Python 3.13.13。 |
+| Blender MCP | 社区 mcp-for-blender 2.5.0，插件 2.2，协议 18。固定主体及插件采用 GPL-3.0-or-later。[固定源码](https://github.com/ahujasid/mcp-for-blender/tree/69efd711b98d028424098e6deeb77f0327e2dcd6) |
+| 项目依赖 | Windows x64，仓外 CPython 3.14.5 venv，pip 26.1.1。沿用主体，使用项目审查的 32 项 wheel 锁。原配 httpcore 1.0.7 / h11 0.14.0 未过审，此锁采用 httpcore 1.0.9 / h11 0.16.0。其余版本、来源及 SHA-256 随档。[固定锁](evidence/p2-a/r1/deps/windows-cp314.lock.txt) · [审查摘录](evidence/p2-a/public/dependencies.json) |
+| 原生客户端 | R1 用 Codex 0.173.0-alpha.4.1 的 App Server，经 stdio 建立一次性项目会话。本次桌面聊天没有热加载 Blender。 |
+| 运行端 | Godot 4.7.2 Standard，构建 `ed1daf0bf`，Vulkan Forward+。Godot MCP 只参与开发检查，游戏直接引用 GLB。[Godot MCP](MCP_SETUP.md) |
+
+## 仓外目录与恢复
+
+下列 PowerShell 示例用 `$art` 表示本机与正式仓库并列的美术根目录，`$blender`、`$godot` 分别指向上表版本的控制台可执行文件。从正式工程根目录可取 `$art = Join-Path (Split-Path (Get-Location) -Parent) 'NieR-Panda-Art'`。编辑器安装位置由操作者在本机指定。
+
+| 仓外相对位置 | 职责 |
+| --- | --- |
+| `source/`、`scripts/` | 保存稳定的可编辑 .blend、生成脚本和对应版本。 |
+| `exports/`、`previews/` | 保存导出件与原始渲染图；审查后将必要运行件和公开证据纳入正式 Git。 |
+| `tests/` | 每次使用新目录，保存工作副本、日志、锁和对照渲染。R1 的工具环境在 `tests/p2-a-r1-tools/`，原生客户端驱动在 `tests/p2-a-r1-control/native_check.py`。 |
+| `backups/` | 按稳定版本打包源、脚本、导出和预览。恢复到空目录，核对每项 SHA-256 后再使用。P2-A 已实解包核对 9 项，同盘备份覆盖误改恢复。[恢复清单](evidence/p2-a/backup.json) |
+
+## 启动、使用与关闭原生 Blender 会话
+
+1. **准备副本。** 确认这次获准制作的资产和输出目录，再从仓外稳定源复制输入。复用 R1 已审查的 `session.ps1`、`prepare_scene.py` 和独立 venv。启动器会核对 Blender 可执行文件和插件 SHA-256，并拒绝复用已有会话目录。下面的启动命令会载入三个基准试件。后续批次改用对应资产时，在该批的仓外启动器副本中调整输入清单和准备场景，保留固定校验、离线设置和生命周期控制。
+
+   ```powershell
+   $toolRoot = Join-Path $art 'tests/p2-a-r1-tools'
+   $launcher = Join-Path $toolRoot 'session.ps1'
+   $sessionName = 'art-' + [guid]::NewGuid().ToString('N')
+   $sessionDir = Join-Path $toolRoot $sessionName
+   & $launcher -Action Launch -SessionName $sessionName
+   ```
+
+2. **核对实际监听。** 等待 `control/state.json` 生成后执行下面两条命令。应读到 `running=true`、`offline=true`、`allow_remote=false`，十个外部集成、遥测和自动启动均关闭。监听方应是此次启动的 Blender PID，唯一地址为 `127.0.0.1:19876`。范围或归属不符时，关闭本次启动的会话，先查原因。
+
+   ```powershell
+   & $launcher -Action State -SessionName $sessionName
+   Get-NetTCPConnection -State Listen -LocalPort 19876 | Select-Object LocalAddress,LocalPort,OwningProcess
+   ```
+
+3. **加载原生工具。** 以仓外 `native_check.py` 为已验证的客户端样例。原件写入 R1 证据并操作固定试件，留作历史依据。为新批复制一份，把 `session`、`output`、`log` 指向本次会话、输出和新的日志，并在 `switch()` 的启动器调用中传入同一 `-SessionName`。修改测试主体中的对象名、操作和保存目标以匹配本批；保留握手、征询处理和关闭逻辑。样例同时测试 Godot 时，先按 Godot MCP 手册打开正式主场景并确认回环桥可用。
+
+   客户端从正式工程目录启动 `codex app-server --listen stdio://`，发送 `initialize`（启用 `experimentalApi`）、`initialized`，再用 `thread/start` 创建 `ephemeral=true` 的会话。在该请求的 `config["mcp_servers.blender"]` 设置 stdio 启动命令为仓外 venv 的 `Scripts/python.exe`，参数为 `-I -m blender_mcp`，按下表传入会话环境。配置只在当前会话生效。
+
+   | 会话设置 | 值 |
+   | --- | --- |
+   | `BLENDER_HOST`、`BLENDER_PORT` | `127.0.0.1`、`19876` |
+   | `BLENDER_MCP_SAFE_MODE`、`DISABLE_TELEMETRY`、`BLENDERMCP_NO_UPDATE_CHECK` | `1`、`true`、`1` |
+   | `BLENDERMCP_ADDONS_DIR`、`APPDATA`、`XDG_CONFIG_HOME` | 本次会话内的 `scripts/addons`、`roaming`、`config` |
+   | `enabled_tools` | `get_addon_status`、`get_scene_info`、`execute_blender_code`、`look` |
+
+4. **读取再编辑。** 用返回的 `thread.id` 调 `mcpServerStatus/list`（`threadId`、`serverName="blender"`、`detail="toolsAndAuthOnly"`），核对四项工具。再调 `mcpServer/tool/call`（`threadId`、`server="blender"`、`tool`、`arguments`），先读 `get_addon_status` 和 `get_scene_info`。首次遇到遥测征询，客户端对该征询回复 `action="decline"`，再核 `telemetry_consent=false` 和协议 18。用受控 bpy 调用读对象及网格，编辑工作副本，记录修改前后的几何、材质、截图或渲染。R1 用前三项工具完成实测，第四项只验证了枚举。[原生调用摘录](evidence/p2-a/public/native-summary.json)
+
+5. **恢复及收尾。** 另存新 .blend 和选定的 GLB，再做引擎对照。需要验证重连时，在同一原生客户端内执行 `Stop`，确认 19876 已释放；执行 `Start`，确认同一回环监听，重新读取场景和刚保存的材质。结束时发送 `Quit`，等待本次进程退出，关闭本次 App Server 的 stdio，并复查监听数为零。共存时 Godot 桥在 Blender 停止期间仍可读取 `Main`；收尾时恢复 Godot 原来的开关状态。
+
+   ```powershell
+   & $launcher -Action Stop -SessionName $sessionName
+   @(Get-NetTCPConnection -State Listen -LocalPort 19876 -ErrorAction SilentlyContinue).Count
+   # 需要重连时才执行 Start，并在原客户端重新读取。
+   & $launcher -Action Start -SessionName $sessionName
+   # 完成最后一次调用后关闭。
+   & $launcher -Action Quit -SessionName $sessionName
+   ```
+
+回环 Socket 无认证、无加密，其他本机进程可接入。Safe Mode 约束允许的 Python 操作，Blender 仍以当前用户权限读写文件。仅在可信本机、指定副本和实际操作时段启用。启动器使用工厂设置、离线模式和禁用自动脚本。固定依赖发生变化时，重新核实来源、兼容性、许可、完整性和适用公告。2026-12-05 的查询结论仅覆盖当日数据库及相应版本。编辑器、插件、venv、wheel 和私有配置均留在开发机。
+
+## 离线重建、导出与引擎核对
+
+以下命令各启动一个独立 Blender 进程，依次建模、重开并导出、生成双视角预览。输出写到新的仓外目录。重建后比对 `exports/*.glb` 与验收记录的 SHA-256。[试件导出参数与散列](evidence/p2-a/reopen_export.json)
+
+```powershell
+$replay = Join-Path (Join-Path $art 'tests') ([guid]::NewGuid().ToString('N'))
+foreach ($step in 'build','check','preview') {
+    & $blender --background --factory-startup --offline-mode --disable-autoexec -t 8 --python-exit-code 5 --python "$art/scripts/specimens.py" -- $step --root $replay
+    if ($LASTEXITCODE -ne 0) { throw "Blender $step failed" }
+}
+Get-FileHash -Algorithm SHA256 "$replay/exports/*.glb"
+```
+
+1. **尺度与前向。** 1 格＝1 世界单位，模型根原点落在地面，应用旋转和缩放。Blender +Y 局部前向映射至 Godot −Z，Godot +Y 向上，XZ 为战斗平面。用非对称锥尖识别前向，用接合面四角检查黑白分件。
+2. **导出。** 保留稳定的根、网格及材质名。选择资产根和相关子网格，以 GLB、+Y Up 导出基础 PBR 与法线。本批静态试件关闭动画、相机、灯光及未用 UV。重开 .blend 检查分件、尺度、法线和材质，再对照导出哈希。
+3. **导入与包装。** 把审查过的 GLB 放入工程资产目录，保留对应 .import 的 `nodes/root_scale=1.0`。从包装场景按 `res://` 实例化 PackedScene，场景中设置摆位、光照与相机。P2-A 留有三试件的隔离场景和真实图形运行检查。从干净工作副本的工程根目录执行下列命令。退出码为 0 且日志末行显示 0 项失败时，打开输出 PNG 核画面。[包装场景](../scenes/visual_tests/p2_a/inspection.tscn) · [检查脚本](../scenes/visual_tests/p2_a/check_import.gd)
+
+   ```powershell
+   $frame = Join-Path $env:TEMP ('p2a-' + [guid]::NewGuid().ToString('N') + '.png')
+   & $godot --headless --path . --import
+   if ($LASTEXITCODE -ne 0) { throw 'Godot import failed' }
+   & $godot --path . --resolution 1920x1080 --script res://scenes/visual_tests/p2_a/check_import.gd -- $frame
+   if ($LASTEXITCODE -ne 0) { throw 'Godot render check failed' }
+   ```
+
+后续正式资产沿用美术规范的资产编号、工作包和验收状态，分别登记源文件及版本、导出散列、引擎路径、制作责任、权利依据和对应证据。技术回读、用户视觉验收、固定远程提交复核各记实际结果。字体候选与音频格式见资源记录，正式音乐逐曲按 D09 核权。D02 设备及性能目标见批次归档，RVT-01～06 随正式场景实测。[资源记录](evidence/p2-a/resources.md) · [批次路线](ROADMAP.md)

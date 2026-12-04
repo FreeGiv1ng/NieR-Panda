@@ -1,0 +1,34 @@
+{
+  "blender": "5.3.0",
+  "background": true,
+  "offline": true,
+  "blender_mcp_addon_enabled": false,
+  "blend_sha256": "829e6e957080a8e01184af1f0faecdf4c456430f204d9b175409e235ae8d63e8",
+  "selected": [
+    "Sample_cube",
+    "Cube_Bevel"
+  ],
+  "vertices": 96,
+  "triangles": 188,
+  "material": "R1_Teal",
+  "linear_base_color": [
+    0.03999999910593033,
+    0.5299999713897705,
+    0.2800000011920929,
+    1.0
+  ],
+  "roughness": 0.3199999928474426,
+  "settings": {
+    "export_format": "GLB",
+    "use_selection": true,
+    "export_yup": true,
+    "export_animations": false,
+    "export_cameras": false,
+    "export_lights": false,
+    "export_texcoords": false
+  },
+  "native_glb_sha256": "fa8d4d2c31a52fa7dad85bf80445fa4cc6b1977b0302617a37f6f19cd97aeb2c",
+  "reopened_glb_sha256": "fa8d4d2c31a52fa7dad85bf80445fa4cc6b1977b0302617a37f6f19cd97aeb2c",
+  "identical": true,
+  "bytes": 11392
+}

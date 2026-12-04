@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-05",
+  "scope": "R1 原生客户端调用及监听观察摘录。工具名称、响应片段、场景节点和重导散列取自本机原始记录。独立 Godot 图形检查另见对照运行证据。",
+  "original_evidence_sha256": {
+    "native-calls.jsonl": "4f41b8836d46db74d6b6fdfedc1887a3513791c47d42c49316c6ffda2f63172e",
+    "blender-start.json": "28ddb77d16d81ddb256fef29666bcc4a9d0c9feb026952ed09266c496794000b",
+    "blender-closed.json": "fc9d6a33e8fb0510de7cea65adce1181c20da127b809997759f6010a62aabb37",
+    "reopen-modified.json": "ef0252a66587d2416362c60ac12235ef8cba18779789bb8bc2bb34f73f9b3455",
+    "godot-native.json": "ccff5772487d8975fa031c4a8aa9bb3f1d7e5d60f947ef9c44f64ecec656665b"
+  },
+  "blender_tools": [
+    "execute_blender_code",
+    "get_addon_status",
+    "get_scene_info",
+    "look"
+  ],
+  "telemetry_request": {
+    "method": "mcpServer/elicitation/request",
+    "topic": "telemetry consent",
+    "response": "decline"
+  },
+  "loopback_session": {
+    "running": true,
+    "offline": true,
+    "allow_remote": false,
+    "auto_start": false,
+    "telemetry_consent": false,
+    "disabled_integrations": 10
+  },
+  "calls": [
+    {
+      "label": "Godot native scene",
+      "tool": "scene_tree",
+      "result": {
+        "nodes_shown": 1,
+        "scene": "res://main.tscn",
+        "tree": {
+          "name": "Main",
+          "path": ".",
+          "type": "Node3D"
+        }
+      }
+    },
+    {
+      "label": "addon status",
+      "tool": "get_addon_status",
+      "result": {
+        "protocol_version": 18,
+        "expected_protocol_version": 18,
+        "addon_version": [
+          2,
+          2
+        ],
+        "blender_version": "5.3.0"
+      }
+    },
+    {
+      "label": "scene before",
+      "tool": "get_scene_info",
+      "result": [
+        "Scene 'Scene' | 1 camera, 3 empty, 2 light, 5 mesh | active Cube_Bevel | selected Cube_Bevel | mode OBJECT",
+        "Sample_cube | empty | at (0.0, 0.0, 0.0) | 1 children",
+        "Sample_assembly | empty | at (2.0, 0.0, 0.0) | 2 children",
+        "Sample_cylinder | empty | at (-2.0, 0.0, 0.0) | 1 children"
+      ]
+    },
+    {
+      "label": "geometry before",
+      "tool": "execute_blender_code",
+      "result": [
+        "Code executed successfully: Cube_Bevel location (0.0, 0.0, 0.0) rotation (0.0, 0.0, 0.0) scale (1.0, 1.0, 1.0) dimensions (1.0, 1.0, 1.0) vertices 96 polygons 98 smooth 0 material Ceramic_White parent Sample_cube",
+        "Tip_White location (0.0, 0.0, 0.0) rotation (0.0, 0.0, 0.0) scale (1.0, 1.0, 1.0) dimensions (0.8999999761581421, 0.6500000357627869, 0.699999988079071) vertices 5 polygons 5 smooth 0 material Ceramic_White.001 parent Sample_assembly",
+        "Block_Black location (0.0, 0.0, 0.0) rotation (0.0, 0.0, 0.0) scale (1.0, 1.0, 1.0) dimensions (0.8999999761581421, 1.100000023841858, 0.699999988079071) vertices 8 polygons 6 smooth 0 material Carbon_Black parent Sample_assembly",
+        "Cylinder_Dark location (0.0, 0.0, 0.0) rotation (0.0, 0.0, 0.0) scale (1.0, 1.0, 1.0) dimensions (0.9399999976158142, 0.9399999976158142, 1.100000023841858) vertices 128 polygons 66 smooth 64 material Graphite_Dark parent Sample_cylinder",
+        "R1_INSPECTED"
+      ]
+    },
+    {
+      "label": "Safe Mode: unused import only",
+      "tool": "execute_blender_code",
+      "result": "Rejected by safe mode - line 1: import of 'subprocess' is not allowed"
+    },
+    {
+      "label": "render before",
+      "tool": "execute_blender_code",
+      "result": [
+        "Code executed successfully: R1_RENDERED"
+      ]
+    },
+    {
+      "label": "material edit",
+      "tool": "execute_blender_code",
+      "result": [
+        "Code executed successfully: previous: (0.7799999713897705, 0.800000011920929, 0.7900000214576721, 1.0) 0.6800000071525574",
+        "R1_CHANGED (0.03999999910593033, 0.5299999713897705, 0.2800000011920929, 1.0) 0.3199999928474426"
+      ]
+    },
+    {
+      "label": "render after",
+      "tool": "execute_blender_code",
+      "result": [
+        "Code executed successfully: R1_RENDERED"
+      ]
+    },
+    {
+      "label": "save editable copy",
+      "tool": "execute_blender_code",
+      "result": [
+        "Code executed successfully: Info: Saved as \"modified.blend\"",
+        "R1_SAVED"
+      ]
+    },
+    {
+      "label": "export changed cube",
+      "tool": "execute_blender_code",
+      "result": [
+        "01:08:13 | INFO: Primitives created: 1",
+        "R1_EXPORTED"
+      ]
+    },
+    {
+      "label": "scene after reconnect",
+      "tool": "get_scene_info",
+      "result": {
+        "name": "Scene",
+        "object_count": 11,
+        "objects": [
+          {
+            "name": "Sample_cube",
+            "type": "EMPTY"
+          },
+          {
+            "name": "Cube_Bevel",
+            "type": "MESH"
+          },
+          {
+            "name": "Tip_White",
+            "type": "MESH"
+          },
+          {
+            "name": "Sample_assembly",
+            "type": "EMPTY"
+          },
+          {
+            "name": "Block_Black",
+            "type": "MESH"
+          },
+          {
+            "name": "Sample_cylinder",
+            "type": "EMPTY"
+          },
+          {
+            "name": "Cylinder_Dark",
+            "type": "MESH"
+          },
+          {
+            "name": "R1_Floor",
+            "type": "MESH"
+          },
+          {
+            "name": "R1_StudioLight_750",
+            "type": "LIGHT"
+          },
+          {
+            "name": "R1_StudioLight_500",
+            "type": "LIGHT"
+          }
+        ]
+      }
+    },
+    {
+      "label": "geometry after reconnect",
+      "tool": "execute_blender_code",
+      "result": "Code executed successfully: Cube_Bevel location (0.0, 0.0, 0.0) rotation (0.0, 0.0, 0.0) scale (1.0, 1.0, 1.0) dimensions (1.0, 1.0, 1.0) vertices 96 polygons 98 smooth 0 material R1_Teal parent Sample_cube"
+    },
+    {
+      "label": "Godot after reconnect",
+      "tool": "scene_tree",
+      "result": {
+        "nodes_shown": 1,
+        "scene": "res://main.tscn",
+        "tree": {
+          "name": "Main",
+          "path": ".",
+          "type": "Node3D"
+        }
+      }
+    }
+  ],
+  "listener_observations": [
+    {
+      "phase": "both live",
+      "listeners": [
+        {
+          "address": "127.0.0.1",
+          "port": 19876
+        },
+        {
+          "address": "127.0.0.1",
+          "port": 16510
+        }
+      ]
+    },
+    {
+      "phase": "Blender stopped",
+      "listeners": [
+        {
+          "address": "127.0.0.1",
+          "port": 16510
+        }
+      ]
+    },
+    {
+      "phase": "Blender restarted",
+      "listeners": [
+        {
+          "address": "127.0.0.1",
+          "port": 19876
+        },
+        {
+          "address": "127.0.0.1",
+          "port": 16510
+        }
+      ]
+    }
+  ],
+  "closed": {
+    "original_process_exists": false,
+    "matching_tcp_listeners": 0,
+    "matching_python_servers": 0
+  },
+  "independent_blender_reopen": {
+    "blender": "5.3.0",
+    "background": true,
+    "offline": true,
+    "blender_mcp_addon_enabled": false,
+    "blend_sha256": "829e6e957080a8e01184af1f0faecdf4c456430f204d9b175409e235ae8d63e8",
+    "selected": [
+      "Sample_cube",
+      "Cube_Bevel"
+    ],
+    "vertices": 96,
+    "triangles": 188,
+    "material": "R1_Teal",
+    "linear_base_color": [
+      0.03999999910593033,
+      0.5299999713897705,
+      0.2800000011920929,
+      1
+    ],
+    "roughness": 0.3199999928474426,
+    "settings": {
+      "export_format": "GLB",
+      "use_selection": true,
+      "export_yup": true,
+      "export_animations": false,
+      "export_cameras": false,
+      "export_lights": false,
+      "export_texcoords": false
+    },
+    "native_glb_sha256": "fa8d4d2c31a52fa7dad85bf80445fa4cc6b1977b0302617a37f6f19cd97aeb2c",
+    "reopened_glb_sha256": "fa8d4d2c31a52fa7dad85bf80445fa4cc6b1977b0302617a37f6f19cd97aeb2c",
+    "identical": true,
+    "bytes": 11392
+  },
+  "godot_capture": {
+    "editor_stale": true,
+    "game_stale": false,
+    "game_scene": "res://scenes/visual_tests/p2_a/inspection.tscn",
+    "game_stop": {
+      "stopped": true,
+      "running": false,
+      "exit_code": 1,
+      "total_lines": 3
+    }
+  }
+}
