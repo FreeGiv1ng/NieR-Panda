@@ -105,3 +105,9 @@ A～C 本地归档后，用户补充授权推送。Codex 完成公开范围审�
 本版确定三首目标音乐的职责，并将逐曲授权、成对加载、静默回退和历史版本恢复列为正式制作与交付要求。实际音源、使用依据和试听均待核验。专册分别登记 80 个只具组级覆盖的编号、110 条本轮逐号摘要，保留旧风险和来源缺口。ARC-01～20 的静态检查见[测试日志](TEST_LOG.md)。本轮未制作资产、运行游戏或改动独立原型。
 
 本次归档仅本地，独立提交题名为 `docs: finalize P1.7 UI and audio design for GDD v0.8`，按新增专册可用 `git log --diff-filter=A --format=%H -- docs/UI_AUDIO_DESIGN.md` 定位。未推送 GitHub。P1.7.13-D 待独立复审，P1.8 及 P2～P7 待单独授权。
+
+## 2026-12-04 · P1.7.13-C 同步与 P1.7.13-D 独立复审
+
+C 阶段已将九份 Markdown 的归档提交从 `b7b2e313d8c590176920c13f65191c9896bf2800` 快进推送至正式 GitHub main。D 阶段，ChatGPT 通过 GitHub 连接器复审了固定提交 `fc0851d8af68d61cc5456904b8294582f1fb35eb`。用户确认复审通过，无阻塞性设计问题，P1.7 主体设计无需返工。本阶段策划归档完成，GDD 维持 v0.8，策划中，尚未冻结。[受审提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/fc0851d8af68d61cc5456904b8294582f1fb35eb) · [复审记录](TEST_LOG.md)
+
+本次在路线图与两份日志登记结果，同步订正 GDD、UI 与音频专册、美术规范各一处交接状态。ChatGPT 的远程只读复审无法观察本地未提交文件。Codex 在补记前实查本地 HEAD、origin/main 和 GitHub main 均为受审提交，暂存区为空，工作树仅有原先的 project.godot 插件启用差异，文件哈希见测试日志。P1.8 待用户单独启动。
