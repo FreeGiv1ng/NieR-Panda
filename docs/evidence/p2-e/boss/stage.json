@@ -1,0 +1,277 @@
+{
+  "assertions": 69,
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "manual_states": [
+    {
+      "grid": false,
+      "source": false,
+      "state": "I / CORE ACTIVE",
+      "transfer_chips_at_0.31s": 0
+    },
+    {
+      "grid": true,
+      "source": false,
+      "state": "II / Awaiting source",
+      "transfer_chips_at_0.31s": 0
+    },
+    {
+      "grid": true,
+      "source": true,
+      "state": "II / Source online",
+      "transfer_chips_at_0.31s": 12
+    },
+    {
+      "grid": false,
+      "source": false,
+      "state": "II / Released",
+      "transfer_chips_at_0.31s": 0
+    },
+    {
+      "grid": false,
+      "source": false,
+      "state": "III / CRITICAL ERROR",
+      "transfer_chips_at_0.31s": 0
+    }
+  ],
+  "projectile_passes": [
+    {
+      "asset": "res://assets/projectiles/p2_c/player.tscn",
+      "at_x_zero": [
+        0.0,
+        0.579999983310699,
+        -3.25
+      ],
+      "pass_t": 0.72,
+      "speed": 15.9999996423721
+    },
+    {
+      "asset": "res://assets/projectiles/p2_c/y.tscn",
+      "at_x_zero": [
+        0.0,
+        0.579999983310699,
+        -3.79999995231628
+      ],
+      "pass_t": 1.0,
+      "speed": 5.00000007450581
+    },
+    {
+      "asset": "res://assets/projectiles/p2_c/n.tscn",
+      "at_x_zero": [
+        0.0,
+        0.579999983310699,
+        -4.44999980926514
+      ],
+      "pass_t": 1.48,
+      "speed": 5.00000007450581
+    }
+  ],
+  "reference_only": "2.0 grid movement disk compared with actual CLEANER triangle footprint in XZ. No gameplay collision shape or damage.",
+  "samples": [
+    {
+      "cleaner_xyz": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "disk_relation": "outside",
+      "footprint_clearance": 9.51000022888184,
+      "position": "Start",
+      "white_y_n_positions": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "cleaner_xyz": [
+        0.0,
+        0.0,
+        1.29999995231628
+      ],
+      "disk_relation": "outside",
+      "footprint_clearance": 0.809999942779541,
+      "position": "Front",
+      "white_y_n_positions": [
+        [
+          -1.66825997829437,
+          0.579999983310699,
+          0.847263336181641
+        ],
+        [
+          1.66825997829437,
+          0.579999983310699,
+          0.847263336181641
+        ],
+        [
+          2.8624963760376,
+          0.579999983310699,
+          -0.358015418052673
+        ]
+      ]
+    },
+    {
+      "cleaner_xyz": [
+        -3.29999995231628,
+        0.0,
+        -2.0
+      ],
+      "disk_relation": "outside",
+      "footprint_clearance": 0.857710361480713,
+      "position": "Left",
+      "white_y_n_positions": [
+        [
+          -2.84726333618164,
+          0.579999983310699,
+          -3.66826009750366
+        ],
+        [
+          -2.84726333618164,
+          0.579999983310699,
+          -0.331740021705627
+        ],
+        [
+          -1.64198458194733,
+          0.579999983310699,
+          0.862496376037598
+        ]
+      ]
+    },
+    {
+      "cleaner_xyz": [
+        3.29999995231628,
+        0.0,
+        -2.0
+      ],
+      "disk_relation": "outside",
+      "footprint_clearance": 0.857710361480713,
+      "position": "Right",
+      "white_y_n_positions": [
+        [
+          2.84726333618164,
+          0.579999983310699,
+          -0.331740021705627
+        ],
+        [
+          2.84726333618164,
+          0.579999983310699,
+          -3.66826009750366
+        ],
+        [
+          1.64198458194733,
+          0.579999983310699,
+          -4.8624963760376
+        ]
+      ]
+    },
+    {
+      "cleaner_xyz": [
+        0.0,
+        0.0,
+        -5.30000019073486
+      ],
+      "disk_relation": "outside",
+      "footprint_clearance": 0.810000419616699,
+      "position": "Behind",
+      "white_y_n_positions": [
+        [
+          1.66825997829437,
+          0.579999983310699,
+          -4.84726333618164
+        ],
+        [
+          -1.66825997829437,
+          0.579999983310699,
+          -4.84726333618164
+        ],
+        [
+          -2.8624963760376,
+          0.579999983310699,
+          -3.64198446273804
+        ]
+      ]
+    },
+    {
+      "cleaner_xyz": [
+        0.0,
+        0.0,
+        -4.48999977111816
+      ],
+      "disk_relation": "tangent",
+      "footprint_clearance": -0.000000238418579101563,
+      "position": "Rear tangent",
+      "white_y_n_positions": [
+        [
+          1.25877797603607,
+          0.579999983310699,
+          -4.14838981628418
+        ],
+        [
+          -1.25877797603607,
+          0.579999983310699,
+          -4.14838981628418
+        ],
+        [
+          -2.15988373756409,
+          0.579999983310699,
+          -3.23895215988159
+        ]
+      ]
+    },
+    {
+      "cleaner_xyz": [
+        0.0,
+        0.0,
+        -3.04999995231628
+      ],
+      "disk_relation": "overlap",
+      "footprint_clearance": -1.44000005722046,
+      "position": "Inside / diagnostic",
+      "white_y_n_positions": [
+        [
+          0.530809998512268,
+          0.579999983310699,
+          -2.90594744682312
+        ],
+        [
+          -0.530809998512268,
+          0.579999983310699,
+          -2.90594744682312
+        ],
+        [
+          -0.910794317722321,
+          0.579999983310699,
+          -2.5224494934082
+        ]
+      ]
+    },
+    {
+      "cleaner_xyz": [
+        0.0,
+        0.0,
+        -6.80000019073486
+      ],
+      "disk_relation": "outside",
+      "footprint_clearance": 2.3100004196167,
+      "position": "Rear / 4.8",
+      "white_y_n_positions": [
+        [
+          2.42656016349792,
+          0.579999983310699,
+          -6.14147424697876
+        ],
+        [
+          -2.42656016349792,
+          0.579999983310699,
+          -6.14147424697876
+        ],
+        [
+          -4.16363143920898,
+          0.579999983310699,
+          -4.38834095001221
+        ]
+      ]
+    }
+  ],
+  "stage": "P2-E.2 first look"
+}

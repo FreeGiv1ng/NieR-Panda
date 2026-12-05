@@ -1,0 +1,140 @@
+{
+	"boss_resource": "res://assets/boss/panda_core.tscn",
+	"cancel_replay_cycles": 30,
+	"driver": "vulkan",
+	"engine": "4.7.2-stable (official)",
+	"failures": [],
+	"local_charge_lock_seconds": [
+		0.0,
+		0.3
+	],
+	"local_volley_seconds": [
+		1.5,
+		1.66,
+		1.82
+	],
+	"measurements": {
+		"(-7.0, 0.0, -10.8)": {
+			"max_trajectory_error_units": 0.000000715255737304688,
+			"observed_at_seconds": [
+				1.499,
+				1.5,
+				1.659,
+				1.66,
+				1.819,
+				1.82,
+				1.89,
+				5.5
+			],
+			"tangent_travel_units": [
+				9.21955721257496,
+				10.6513752195662,
+				12.0831932265574
+			],
+			"visible_shots": [
+				0,
+				3,
+				3,
+				6,
+				6,
+				9,
+				9,
+				0
+			],
+			"warning_world_widths": [
+				0.885001659393311,
+				0.885001420974731,
+				0.885002136230469
+			]
+		},
+		"(0.0, 0.0, 10.0)": {
+			"max_trajectory_error_units": 0.000000476837158203125,
+			"observed_at_seconds": [
+				1.499,
+				1.5,
+				1.659,
+				1.66,
+				1.819,
+				1.82,
+				1.89,
+				5.5
+			],
+			"tangent_travel_units": [
+				11.8574998378754,
+				11.8574998378754,
+				11.8574998378754
+			],
+			"visible_shots": [
+				0,
+				3,
+				3,
+				6,
+				6,
+				9,
+				9,
+				0
+			],
+			"warning_world_widths": [
+				0.884999871253967,
+				0.884999990463257,
+				0.884999871253967
+			]
+		},
+		"(13.0, 0.0, 10.6)": {
+			"max_trajectory_error_units": 0.000000674349564633303,
+			"observed_at_seconds": [
+				1.499,
+				1.5,
+				1.659,
+				1.66,
+				1.819,
+				1.82,
+				1.89,
+				5.5
+			],
+			"tangent_travel_units": [
+				16.1411882589767,
+				17.3768445503872,
+				15.6322291936111
+			],
+			"visible_shots": [
+				0,
+				3,
+				3,
+				6,
+				6,
+				9,
+				9,
+				0
+			],
+			"warning_world_widths": [
+				0.885001659393311,
+				0.885002136230469,
+				0.885002136230469
+			]
+		}
+	},
+	"pool_nodes_before_after": [
+		73,
+		73
+	],
+	"scope": "Visual B05 excerpt. The display retires a sphere at the near face of the wall.",
+	"time_origin_phase_III_seconds": 5.5,
+	"tip_emission_energy_at_seconds": {
+		"0.0": [
+			0.875,
+			0.875,
+			0.875
+		],
+		"0.299": [
+			3.49125003814697,
+			3.49125003814697,
+			3.49125003814697
+		],
+		"0.3": [
+			0.0,
+			0.0,
+			0.0
+		]
+	}
+}

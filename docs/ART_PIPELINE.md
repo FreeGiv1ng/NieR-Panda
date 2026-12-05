@@ -108,3 +108,30 @@ AS-S01 由空间 Shader 和实例遮罩脚本实现。运动模型以局部坐�
 黑球直径取 [sphere.tscn](../assets/models/p2_c/sphere.tscn) 中主体实例的世界顶点包络。将 Y/N 共用的 [SphereMesh](../assets/projectiles/p2_c/shot_sphere.tres) 同时设为半径 0.4425、高度 0.885，保留节点的单位缩放及原有细分。每种弹的 Body 与 Halo 复用同一网格，外晕相对尺度由 Y/N 包装控制。以主体世界顶点核对 0.75D；在空间、色差及遮挡测量中单独计算实体与外晕。P2-D 抵消展示的球面接触偏移由主体网格半径取得。
 
 旧版为 P2-C R2 资源及 E.1 首轮取证，R1 的新旧比较使用相同观察条件、视口、轨迹和显示时间。真实接触样位随半径更新，历史中心距另标诊断条件。保留首轮图像与检测原件，R1 结果置于独立目录。相机、资源测量、运行与复审入口见[本批归档](evidence/p2-e/ARCHIVE.md)。
+
+## P2-E.2 · PANDA CORE 首轮本地试制
+
+AS-C05 使用 Blender 5.3 的离线 Python 路线。仓外美术根下保存 `scripts/panda_core_v1.py`（SHA-256 `4b4ce8ad5c9108d57d0b993bb8eba542738e8d8d1ac64fb83bd89f97da44829d`）、`source/p2-e2-first/panda_core.blend`（`56302ec51116e33d998831d4c58ced92b41ff634c76fcc9cea6a19488b22c31c`）及 `exports/p2-e2-first/panda_core.glb`。用下例在新的美术工作根重建。建模与重新打开源文件导出各用一个进程；两步前将同版生成脚本置于工作根的 scripts 目录。GLB 导出启用 +Y 向上、法线及材质，不带外部纹理、灯光、相机或动画。
+
+```powershell
+foreach ($step in 'build','export') {
+    & $blender --background --factory-startup --offline-mode --disable-autoexec --python (Join-Path $art 'scripts/panda_core_v1.py') -- $step $art
+    if ($LASTEXITCODE -ne 0) { throw "Blender $step failed" }
+}
+```
+
+首轮四格运行件（历史版本）与首轮仓外导出 SHA-256 一致，均为 `0216ed58c45fe4c0a689913747780731eedb06aba838eb7be63701aa37e69986`。Godot 包装在地面原点应用分层材质、独立香尖、遮罩及非物理参考标记。独立战场查看器加载既有 XL、CLEANER、普通球敌、三弹与 P2-D 的 Transfer，通过外部参数取样各姿态。正式机位、近景和诊断样片分别留证；3.6 格诊断仅缩放采集副本的 Model 节点。引擎、绘制尺寸、脚本与重采步骤见[首轮送验](evidence/p2-e/boss/FIRST_LOOK.md)。
+
+## P2-E.2-R1 · AS-C05 三格版本
+
+仓外 `scripts/panda_core_r1.py` 校验并打开首轮 `source/p2-e2-first/panda_core.blend`，绕同一地面原点将五个顶层分组设为 0.75；另存至 `source/p2-e2-r1/panda_core.blend`，由另一个 Blender 进程重开并导出到 `exports/p2-e2-r1/panda_core.glb`。沿用上节 Blender 离线命令、build／export 两步及 GLB 导出选项，脚本名改为 panda_core_r1.py；工作根中须有首轮源。可编辑版本与脚本保存在仓外。
+
+| 文件 | SHA-256 |
+| --- | --- |
+| R1 生成脚本 | `8cf1adeea18bb9401760ee19a1dfd6cbcbadf3798a7e4a5ba0d4d2c39836f7a8` |
+| R1 .blend | `bea75449138feec890c3f23a0a98846c69f2762fd028f81f23ce4d8fdb75abf5` |
+| R1 仓外导出及工程 `assets/boss/panda_core.glb` | `d1a8ddf6bbf57acfa0d8ad285ab6dbcbdc2de6ebce0acfc01210eb11a3b9838f` |
+
+Godot 包装同步设置保护罩中心与半径、受击参考点和独立飞行平面上的试件前伸。III 的两处静态顶点错位和裂纹在球核专用材质中完成。首轮技术记录及启动副本保留原版。R1 在相同 XL 下实拍新旧尺寸、旧材质 3 格控制、增强失稳、三香和后方遮挡。[运行与重采](evidence/p2-e/boss/r1/REVIEW.md)
+
+2026-12-05 最终归档采用上表 R1 GLB 及 Godot 包装。可编辑模型和建模脚本按既有美术工作根保存，仓内保留运行资产、导出参数、文件散列、场景与检测脚本。首轮四格和 3.6 格对照仍可按首轮记录查看。[AS-C05 正式归档](evidence/p2-e/boss/ARCHIVE.md)

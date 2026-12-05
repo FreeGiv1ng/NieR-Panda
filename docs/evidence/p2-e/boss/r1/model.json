@@ -1,0 +1,375 @@
+{
+  "asset": "AS-C05",
+  "comparison_size_xyz": {
+    "models/p2_c/cleaner": [
+      0.939999997615814,
+      0.239999994635582,
+      0.980000019073486
+    ],
+    "models/p2_c/sphere": [
+      1.18000030517578,
+      1.17999994754791,
+      1.18000030517578
+    ],
+    "projectiles/p2_c/n": [
+      0.884999990463257,
+      0.884999990463257,
+      0.884999990463257
+    ],
+    "projectiles/p2_c/player": [
+      0.220000013709068,
+      0.220000013709068,
+      0.519999980926514
+    ],
+    "projectiles/p2_c/y": [
+      0.884999990463257,
+      0.884999990463257,
+      0.884999990463257
+    ]
+  },
+  "core_center": [
+    0.0000000894069671630859,
+    1.5,
+    -0.000000178813934326172
+  ],
+  "errors": [],
+  "geometry_groups": {
+    "ClawParts": {
+      "max_xyz": [
+        1.19167220592499,
+        1.50894892215729,
+        1.98005604743958
+      ],
+      "max_xz_distance_from_root": 1.98581397533417,
+      "meshes": [
+        "KnuckleLeft1",
+        "KnuckleLeft2",
+        "KnuckleLeft3",
+        "KnuckleRight1",
+        "KnuckleRight2",
+        "KnuckleRight3",
+        "PalmLeft",
+        "PalmRight"
+      ],
+      "min_xyz": [
+        -1.19167220592499,
+        0.816775798797607,
+        0.887209296226501
+      ],
+      "size_xyz": [
+        2.38334441184998,
+        0.69217312335968,
+        1.09284675121307
+      ],
+      "triangles": 384,
+      "vertices": 894
+    },
+    "CoreParts": {
+      "max_xyz": [
+        1.49999976158142,
+        3.0,
+        1.49999964237213
+      ],
+      "max_xz_distance_from_root": 1.50004982948303,
+      "meshes": [
+        "Core"
+      ],
+      "min_xyz": [
+        -1.49999952316284,
+        0.0,
+        -1.5
+      ],
+      "size_xyz": [
+        2.99999928474426,
+        3.0,
+        2.99999952316284
+      ],
+      "triangles": 3968,
+      "vertices": 1986
+    },
+    "EarParts": {
+      "max_xyz": [
+        1.39499998092651,
+        2.85435223579407,
+        -0.125981658697128
+      ],
+      "max_xz_distance_from_root": 1.51264929771423,
+      "meshes": [
+        "EarLeft",
+        "EarLeftInset",
+        "EarRight",
+        "EarRightInset"
+      ],
+      "min_xyz": [
+        -1.39499998092651,
+        2.1668529510498,
+        -0.843471944332123
+      ],
+      "size_xyz": [
+        2.78999996185303,
+        0.687499284744263,
+        0.717490315437317
+      ],
+      "triangles": 264,
+      "vertices": 480
+    },
+    "IncenseParts": {
+      "max_xyz": [
+        0.456977009773254,
+        2.76007103919983,
+        1.93679559230804
+      ],
+      "max_xz_distance_from_root": 1.94036984443665,
+      "meshes": [
+        "Ferrule0",
+        "Ferrule1",
+        "Ferrule2",
+        "Shaft0",
+        "Shaft1",
+        "Shaft2",
+        "Tip0",
+        "Tip1",
+        "Tip2"
+      ],
+      "min_xyz": [
+        -0.456977009773254,
+        0.903161466121674,
+        1.36915338039398
+      ],
+      "size_xyz": [
+        0.913954019546509,
+        1.85690951347351,
+        0.567642211914063
+      ],
+      "triangles": 540,
+      "vertices": 1091
+    },
+    "MaskParts": {
+      "max_xyz": [
+        1.17337501049042,
+        3.13496541976929,
+        1.46723580360413
+      ],
+      "max_xz_distance_from_root": 1.46723580360413,
+      "meshes": [
+        "EyeLeft",
+        "EyeRight",
+        "MaskUnderlay",
+        "Nose",
+        "OrbitalLeft",
+        "OrbitalRight",
+        "Visor"
+      ],
+      "min_xyz": [
+        -1.17337501049042,
+        2.03351402282715,
+        -0.141905665397644
+      ],
+      "size_xyz": [
+        2.34675002098084,
+        1.10145139694214,
+        1.60914146900177
+      ],
+      "triangles": 662,
+      "vertices": 1850
+    }
+  },
+  "godot": "4.7.2-stable (official)",
+  "hit_reference": [
+    0.0,
+    1.5,
+    0.0
+  ],
+  "independent_dissolve_meshes_tested": {
+    "claws": 8,
+    "core": 1,
+    "ears": 4,
+    "incense": 9,
+    "mask": 7
+  },
+  "launch_reference": [
+    0.0,
+    0.579999983310699,
+    0.0
+  ],
+  "method": "Godot imported LOD0 vertices transformed to world X/Y/Z; grounded identity wrapper",
+  "motion_block_xz_origin": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "overall_model": {
+    "max_xyz": [
+      1.49999976158142,
+      3.13496541976929,
+      1.98005604743958
+    ],
+    "max_xz_distance_from_root": 1.98581397533417,
+    "meshes": [
+      "KnuckleLeft1",
+      "KnuckleLeft2",
+      "KnuckleLeft3",
+      "KnuckleRight1",
+      "KnuckleRight2",
+      "KnuckleRight3",
+      "PalmLeft",
+      "PalmRight",
+      "Core",
+      "EarLeft",
+      "EarLeftInset",
+      "EarRight",
+      "EarRightInset",
+      "Ferrule0",
+      "Ferrule1",
+      "Ferrule2",
+      "Shaft0",
+      "Shaft1",
+      "Shaft2",
+      "Tip0",
+      "Tip1",
+      "Tip2",
+      "EyeLeft",
+      "EyeRight",
+      "MaskUnderlay",
+      "Nose",
+      "OrbitalLeft",
+      "OrbitalRight",
+      "Visor"
+    ],
+    "min_xyz": [
+      -1.49999952316284,
+      0.0,
+      -1.5
+    ],
+    "size_xyz": [
+      2.99999928474426,
+      3.13496541976929,
+      3.48005604743958
+    ],
+    "triangles": 5818,
+    "vertices": 6301
+  },
+  "preview_muzzle_lead": 1.65,
+  "reference_radius": 1.5,
+  "sha256_glb": "d1a8ddf6bbf57acfa0d8ad285ab6dbcbdc2de6ebce0acfc01210eb11a3b9838f",
+  "shell_center": [
+    0.0,
+    1.5,
+    0.0
+  ],
+  "shell_radius": 1.54124999046326,
+  "states": [
+    {
+      "core_material_class": "StandardMaterial3D",
+      "grid": false,
+      "state": 0
+    },
+    {
+      "core_material_class": "StandardMaterial3D",
+      "grid": true,
+      "state": 1
+    },
+    {
+      "core_material_class": "StandardMaterial3D",
+      "grid": true,
+      "state": 2
+    },
+    {
+      "core_material_class": "StandardMaterial3D",
+      "grid": false,
+      "state": 3
+    },
+    {
+      "core_material_class": "ShaderMaterial",
+      "grid": false,
+      "state": 4
+    }
+  ],
+  "tips": [
+    {
+      "center": [
+        -0.389528393745422,
+        2.59508943557739,
+        1.44118905067444
+      ],
+      "max_xyz": [
+        -0.32207977771759,
+        2.67006683349609,
+        1.51322460174561
+      ],
+      "max_xz_distance_from_root": 1.56108486652374,
+      "meshes": [
+        "Tip0"
+      ],
+      "min_xyz": [
+        -0.456977009773254,
+        2.52011227607727,
+        1.36915338039398
+      ],
+      "size_xyz": [
+        0.134897232055664,
+        0.149954557418823,
+        0.144071221351624
+      ],
+      "triangles": 60,
+      "vertices": 127
+    },
+    {
+      "center": [
+        0.0,
+        2.68614172935486,
+        1.44182109832764
+      ],
+      "max_xyz": [
+        0.0622499920427799,
+        2.76007103919983,
+        1.51350808143616
+      ],
+      "max_xz_distance_from_root": 1.51350808143616,
+      "meshes": [
+        "Tip1"
+      ],
+      "min_xyz": [
+        -0.0622499920427799,
+        2.61221218109131,
+        1.37013411521912
+      ],
+      "size_xyz": [
+        0.12449998408556,
+        0.147858858108521,
+        0.143373966217041
+      ],
+      "triangles": 60,
+      "vertices": 124
+    },
+    {
+      "center": [
+        0.389528393745422,
+        2.59508943557739,
+        1.44118905067444
+      ],
+      "max_xyz": [
+        0.456977009773254,
+        2.67006683349609,
+        1.51322460174561
+      ],
+      "max_xz_distance_from_root": 1.56108438968658,
+      "meshes": [
+        "Tip2"
+      ],
+      "min_xyz": [
+        0.32207977771759,
+        2.52011227607727,
+        1.36915338039398
+      ],
+      "size_xyz": [
+        0.134897232055664,
+        0.149954557418823,
+        0.144071221351624
+      ],
+      "triangles": 60,
+      "vertices": 120
+    }
+  ],
+  "version": "P2-E.2-R1"
+}

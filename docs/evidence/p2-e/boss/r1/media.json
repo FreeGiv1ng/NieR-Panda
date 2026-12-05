@@ -1,0 +1,332 @@
+{
+  "source": "Godot SubViewport readback, 1920x1080; calibrated native crops.",
+  "colour_difference_metric": "count of pixels with max absolute RGB8 change >= 24 in paired frames",
+  "transfer_pixels_t045": 144,
+  "critical_pixels_vs_active": 285,
+  "b05": {
+    "frames_decoded": 204,
+    "fps": 60,
+    "seconds": 3.4,
+    "width_height": [
+      1920,
+      1080
+    ]
+  },
+  "transfer": {
+    "frames_decoded": 96,
+    "fps": 60,
+    "seconds": 1.6,
+    "width_height": [
+      440,
+      224
+    ]
+  },
+  "r1_comparison": {
+    "first_look_control": {
+      "failures": [],
+      "first_look": {
+        "boss_glb": "0216ed58c45fe4c0a689913747780731eedb06aba838eb7be63701aa37e69986",
+        "camera_xyz": [
+          0.0,
+          46.0942840576172,
+          21.247106552124
+        ],
+        "critical_shader": "e3cafd57020bef560bc70375259d137d4d0f1ca7f9cb7fd45d3c8071958f603c",
+        "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "pitch_yaw_roll_deg": [
+          -67.9999923706055,
+          0.0,
+          0.0
+        ],
+        "renderer": "forward_plus",
+        "vertical_fov_deg": 34.5,
+        "viewport_wh": [
+          1920,
+          1080
+        ]
+      },
+      "projected_at_percent": {
+        "100": {
+          "core_xywh_px": [
+            889.86,
+            292.59,
+            140.27,
+            140.99
+          ],
+          "envelope_xywh_px": [
+            889.86,
+            292.59,
+            140.27,
+            164.4
+          ]
+        },
+        "75": {
+          "core_xywh_px": [
+            907.89,
+            319.01,
+            104.23,
+            104.71
+          ],
+          "envelope_xywh_px": [
+            907.89,
+            319.01,
+            104.23,
+            122.02
+          ]
+        },
+        "90": {
+          "core_xywh_px": [
+            897.11,
+            303.22,
+            125.77,
+            126.39
+          ],
+          "envelope_xywh_px": [
+            897.11,
+            303.22,
+            125.77,
+            147.34
+          ]
+        }
+      },
+      "same_world_positions": [
+        {
+          "boss_clear_px": 0,
+          "projected_px": 428,
+          "rear_offset": 1.99000000953674,
+          "x_offset": 0.0,
+          "xywh_px": [
+            944.26,
+            319.42,
+            31.47,
+            30.08
+          ]
+        },
+        {
+          "boss_clear_px": 0,
+          "projected_px": 424,
+          "rear_offset": 2.49000000953674,
+          "x_offset": 0.0,
+          "xywh_px": [
+            944.32,
+            304.84,
+            31.36,
+            29.89
+          ]
+        },
+        {
+          "boss_clear_px": 0,
+          "projected_px": 422,
+          "rear_offset": 2.79999995231628,
+          "x_offset": 0.0,
+          "xywh_px": [
+            944.36,
+            295.85,
+            31.29,
+            29.77
+          ]
+        },
+        {
+          "boss_clear_px": 62,
+          "projected_px": 414,
+          "rear_offset": 3.29999995231628,
+          "x_offset": 0.0,
+          "xywh_px": [
+            944.41,
+            281.43,
+            31.18,
+            29.59
+          ]
+        },
+        {
+          "boss_clear_px": 82,
+          "projected_px": 422,
+          "rear_offset": 2.79999995231628,
+          "x_offset": 1.70000004768372,
+          "xywh_px": [
+            1000.91,
+            295.85,
+            31.32,
+            29.77
+          ]
+        },
+        {
+          "boss_clear_px": 444,
+          "projected_px": 444,
+          "rear_offset": 0.0,
+          "x_offset": -3.29999995231628,
+          "xywh_px": [
+            831.94,
+            378.51,
+            32.01,
+            30.86
+          ]
+        },
+        {
+          "boss_clear_px": 444,
+          "projected_px": 444,
+          "rear_offset": 0.0,
+          "x_offset": 3.29999995231628,
+          "xywh_px": [
+            1056.05,
+            378.51,
+            32.01,
+            30.86
+          ]
+        }
+      ]
+    },
+    "new_core_xywh_px": [
+      907.89,
+      319.01,
+      104.23,
+      104.71
+    ],
+    "new_envelope_xywh_px": [
+      907.89,
+      319.01,
+      104.23,
+      122.02
+    ],
+    "five_other_lineup_xywh_unchanged": {
+      "CLEANER": true,
+      "Enemy": true,
+      "Player": true,
+      "Y": true,
+      "N": true
+    },
+    "active_3grid_first_and_r1_pixel_identical": true,
+    "critical_pixels_first_4grid": 144,
+    "critical_pixels_first_3grid": 93,
+    "critical_pixels_r1_3grid": 285,
+    "projectile_passes_at_60hz_every_third_frame": [
+      {
+        "body": "white",
+        "first_4grid": {
+          "submitted_samples": 32,
+          "fully_hidden_ticks": [
+            39,
+            42,
+            45,
+            48
+          ],
+          "partial_ticks": [
+            36,
+            51
+          ],
+          "min_visible_ratio": 0.0
+        },
+        "r1_3grid": {
+          "submitted_samples": 32,
+          "fully_hidden_ticks": [
+            39,
+            42,
+            45
+          ],
+          "partial_ticks": [
+            48
+          ],
+          "min_visible_ratio": 0.0
+        }
+      },
+      {
+        "body": "Y",
+        "first_4grid": {
+          "submitted_samples": 48,
+          "fully_hidden_ticks": [
+            45,
+            48,
+            51,
+            54,
+            57,
+            60,
+            63,
+            66,
+            69,
+            72,
+            75
+          ],
+          "partial_ticks": [
+            33,
+            36,
+            39,
+            42,
+            78,
+            81,
+            84,
+            87
+          ],
+          "min_visible_ratio": 0.0
+        },
+        "r1_3grid": {
+          "submitted_samples": 48,
+          "fully_hidden_ticks": [],
+          "partial_ticks": [
+            39,
+            42,
+            45,
+            48,
+            51,
+            54,
+            57,
+            60,
+            63,
+            66,
+            69,
+            72,
+            75,
+            78,
+            81
+          ],
+          "min_visible_ratio": 0.034384
+        }
+      },
+      {
+        "body": "N",
+        "first_4grid": {
+          "submitted_samples": 48,
+          "fully_hidden_ticks": [
+            81,
+            84,
+            87,
+            90,
+            93,
+            96
+          ],
+          "partial_ticks": [
+            63,
+            66,
+            69,
+            72,
+            75,
+            78,
+            99,
+            102,
+            105,
+            108,
+            111,
+            114,
+            117
+          ],
+          "min_visible_ratio": 0.0
+        },
+        "r1_3grid": {
+          "submitted_samples": 48,
+          "fully_hidden_ticks": [],
+          "partial_ticks": [
+            75,
+            78,
+            81,
+            84,
+            87,
+            90,
+            93,
+            96,
+            99
+          ],
+          "min_visible_ratio": 0.790087
+        }
+      }
+    ]
+  }
+}

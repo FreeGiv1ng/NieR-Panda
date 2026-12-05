@@ -1,0 +1,204 @@
+{
+  "source": "dde97ca900a9733c5ef41a96f514feb0445c4b1f",
+  "setup": "Workspace assets/scenes, baseline project.godot and main.tscn, fresh cache and app directories, no local plugins.",
+  "engine": "Godot 4.7.2",
+  "checks": [
+    {
+      "check": "clean_import",
+      "mode": "headless",
+      "args": [
+        "--import"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "Main",
+      "mode": "headless",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://main.tscn"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "p2_a",
+      "mode": "headless",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_a/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "p2_b",
+      "mode": "headless",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_b/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "p2_c",
+      "mode": "headless",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_c/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "p2_d",
+      "mode": "headless",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_d/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "p2_e",
+      "mode": "headless",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_e/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "C-wall",
+      "mode": "headless",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_c/wall.tscn"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E1-mixed",
+      "mode": "headless",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_e/mixed.tscn"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "A-import",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_a/check_import.gd"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "B-room",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_b/check_room.gd"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "C-models",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_models.gd"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "D-events",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_events.gd"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E1-rooms",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/check_rooms.gd"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E2-entry",
+      "mode": "headless",
+      "args": [
+        "--quit-after",
+        "40",
+        "res://scenes/visual_tests/p2_e/boss/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E2-model",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/boss/check_model.gd",
+        "--",
+        "OUT/model.json"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E2-stage",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/boss/check_stage.gd",
+        "--",
+        "OUT/stage.json"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E2-scan",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/boss/check_scan.gd",
+        "--",
+        "--report=OUT/scan.json"
+      ],
+      "exit": 0,
+      "messages": []
+    }
+  ],
+  "revision": "P2-E.2-R1",
+  "same_18_check_names_modes_and_arguments_as_first_look": true,
+  "stage_headless_assertions": 74
+}

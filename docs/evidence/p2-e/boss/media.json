@@ -1,0 +1,24 @@
+{
+  "source": "Godot SubViewport readback, 1920x1080; calibrated native crops.",
+  "colour_difference_metric": "count of pixels with max absolute RGB8 change >= 24 in paired frames",
+  "transfer_pixels_t045": 130,
+  "critical_pixels_vs_active": 144,
+  "b05": {
+    "frames_decoded": 204,
+    "fps": 60,
+    "seconds": 3.4,
+    "width_height": [
+      1920,
+      1080
+    ]
+  },
+  "transfer": {
+    "frames_decoded": 96,
+    "fps": 60,
+    "seconds": 1.6,
+    "width_height": [
+      440,
+      224
+    ]
+  }
+}

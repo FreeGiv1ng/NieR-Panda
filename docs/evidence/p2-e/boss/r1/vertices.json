@@ -1,0 +1,214 @@
+{
+	"engine": "4.7.2-stable (official)",
+	"failures": [],
+	"max_error_units": 0.0000000596046447753906,
+	"method": "Compare imported LOD0 vertex i in world space to first-look vertex i times 0.75 about the grounded origin, in neutral pose.",
+	"surface_count": 29,
+	"surfaces": [
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "ClawParts/KnuckleLeft1/0",
+			"world_vertices": 110
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "ClawParts/KnuckleLeft2/0",
+			"world_vertices": 110
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "ClawParts/KnuckleLeft3/0",
+			"world_vertices": 114
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "ClawParts/KnuckleRight1/0",
+			"world_vertices": 110
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "ClawParts/KnuckleRight2/0",
+			"world_vertices": 114
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "ClawParts/KnuckleRight3/0",
+			"world_vertices": 112
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "ClawParts/PalmLeft/0",
+			"world_vertices": 112
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "ClawParts/PalmRight/0",
+			"world_vertices": 112
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0000000596046447753906,
+			"surface": "CoreParts/Core/0",
+			"world_vertices": 1986
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "EarParts/EarLeft/0",
+			"world_vertices": 140
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "EarParts/EarLeftInset/0",
+			"world_vertices": 100
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "EarParts/EarRight/0",
+			"world_vertices": 140
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "EarParts/EarRightInset/0",
+			"world_vertices": 100
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "IncenseParts/Ferrule0/0",
+			"world_vertices": 128
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "IncenseParts/Ferrule1/0",
+			"world_vertices": 120
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "IncenseParts/Ferrule2/0",
+			"world_vertices": 128
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "IncenseParts/Shaft0/0",
+			"world_vertices": 116
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "IncenseParts/Shaft1/0",
+			"world_vertices": 112
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "IncenseParts/Shaft2/0",
+			"world_vertices": 116
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "IncenseParts/Tip0/0",
+			"world_vertices": 127
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "IncenseParts/Tip1/0",
+			"world_vertices": 124
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "IncenseParts/Tip2/0",
+			"world_vertices": 120
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "MaskParts/EyeLeft/0",
+			"world_vertices": 130
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "MaskParts/EyeRight/0",
+			"world_vertices": 130
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "MaskParts/MaskUnderlay/0",
+			"world_vertices": 436
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "MaskParts/Nose/0",
+			"world_vertices": 182
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "MaskParts/OrbitalLeft/0",
+			"world_vertices": 268
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "MaskParts/OrbitalRight/0",
+			"world_vertices": 268
+		},
+		{
+			"indices_match": true,
+			"material_binding_matches": true,
+			"max_error_units": 0.0,
+			"surface": "MaskParts/Visor/0",
+			"world_vertices": 436
+		}
+	],
+	"tolerance_units": 0.00001,
+	"world_vertices": 6301
+}
