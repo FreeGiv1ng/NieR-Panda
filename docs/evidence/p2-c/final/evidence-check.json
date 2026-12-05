@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-05",
+  "scope": "P2-C.6 原始证据、同机位掩模与成片复核",
+  "historical_physical_bytes": {
+    "initial": {
+      "files": 31,
+      "stored_manifest_and_backup_match": true
+    },
+    "initial_and_R1": {
+      "files": 61,
+      "stored_manifest_and_backup_match": true
+    },
+    "scope": "公开脱敏前已验证 31 + 30 件工作树字节与仓外清单相同；仓外原件保留。Git 的 LF 规范化和公开文本的隐私清理另计。"
+  },
+  "prior_runnable_resources_kept_off_repository": {
+    "Initial": {
+      "n.tscn": "78b2bf3431f5452bed8b2d8eff939725b7e6d7aef421b7a88065cb6788879b70",
+      "n_ring.gdshader": "86f5f201f067409aa9ea5a1aa3533754f873bb52c9759326596bc2542ed22ce7",
+      "n_ring.gdshader.uid": "1ffb6b4fe704b7810b7b1dd53fe0ef2afdc93b6cf7d735f164f552557f9e9933",
+      "player.tscn": "1a6f7b1fa3ec3ced1abe7719f7657124da35aad3542fac2cb5216ead4c812d78",
+      "shot_sphere.tres": "42692b9022a1679b73ef4e921f655f91c3de3a65718b89c97481129f26dfb727",
+      "white_body.gdshader": "0a27c7f82ddee9a6591e3151c94b007dfc03395cc3be9cc3d626dd3ec327263f",
+      "white_body.gdshader.uid": "696e2aac54bbc7085339c3f34c15bb44838255e8abf354abc36a10eb194b91e9",
+      "y.tscn": "bce9c9b3d33042c0d2fbbde2bc930c2324341f28a0623b15374534a3bb18541e"
+    },
+    "R1": {
+      "n.tscn": "c740c5d98d7aa0d4effa33d3334feb7a46ffa913bce8ff53eafa2d8dbc13952c",
+      "orb_body.gdshader": "400bf70fd8c13a0fd836ec14094d0d5d8303eaac0989a65c5f563ebce051defa",
+      "orb_body.gdshader.uid": "c3586fb8bdc1ecc99d22bca55b8b306b10404d713d796af8a7f7eaa74498371b",
+      "orb_halo.gdshader": "e069e642813fcbd443c0e27a0d6d56a35e5a360fc4207478a51ba6c335194782",
+      "orb_halo.gdshader.uid": "2a50611691e2ac385b28bfdad605d43d2edafbba7d3fa453a1103aacbbd38eea",
+      "player.tscn": "1a6f7b1fa3ec3ced1abe7719f7657124da35aad3542fac2cb5216ead4c812d78",
+      "shot_sphere.tres": "42692b9022a1679b73ef4e921f655f91c3de3a65718b89c97481129f26dfb727",
+      "white_body.gdshader": "e0cb8d2ce95f91434caf7f8791ea3238fd7fb10690c0674f57257e5378543d0f",
+      "white_body.gdshader.uid": "696e2aac54bbc7085339c3f34c15bb44838255e8abf354abc36a10eb194b91e9",
+      "y.tscn": "3324d997192ec360bb1d77bebca6fbc6a98eb66891c6ec63d8844a9fd4b3c678"
+    }
+  },
+  "lighting": {
+    "player": {
+      "interior_samples": 157,
+      "wall_cast_disabled": {
+        "actual": {
+          "max_rgb_delta_255": 0,
+          "changed_at_least_8": 0
+        },
+        "lit_control": {
+          "max_rgb_delta_255": 27,
+          "changed_at_least_8": 45
+        }
+      },
+      "key_yaw_plus_180": {
+        "actual": {
+          "max_rgb_delta_255": 0,
+          "changed_at_least_8": 0
+        },
+        "lit_control": {
+          "max_rgb_delta_255": 22,
+          "changed_at_least_8": 125
+        }
+      }
+    },
+    "y": {
+      "interior_samples": 208,
+      "wall_cast_disabled": {
+        "actual": {
+          "max_rgb_delta_255": 0,
+          "changed_at_least_8": 0
+        },
+        "lit_control": {
+          "max_rgb_delta_255": 26,
+          "changed_at_least_8": 17
+        }
+      },
+      "key_yaw_plus_180": {
+        "actual": {
+          "max_rgb_delta_255": 0,
+          "changed_at_least_8": 0
+        },
+        "lit_control": {
+          "max_rgb_delta_255": 38,
+          "changed_at_least_8": 168
+        }
+      }
+    },
+    "n": {
+      "interior_samples": 217,
+      "wall_cast_disabled": {
+        "actual": {
+          "max_rgb_delta_255": 0,
+          "changed_at_least_8": 0
+        },
+        "lit_control": {
+          "max_rgb_delta_255": 25,
+          "changed_at_least_8": 16
+        }
+      },
+      "key_yaw_plus_180": {
+        "actual": {
+          "max_rgb_delta_255": 0,
+          "changed_at_least_8": 0
+        },
+        "lit_control": {
+          "max_rgb_delta_255": 38,
+          "changed_at_least_8": 173
+        }
+      }
+    }
+  },
+  "lighting_method": "同机位补取洋红 Body 掩模，重渲的原色裁片、灰材质裁片和统计文件与历史文件逐字节一致。独立内缩一个像素，对历史图中三个光照行逐通道重算；阈值不应用于外晕与背景混色。",
+  "background_median_display_gray_255": {
+    "far_wall": {
+      "player": 252,
+      "y": 180,
+      "n": 78
+    },
+    "floor": {
+      "player": 252,
+      "y": 180,
+      "n": 78
+    },
+    "black_block": {
+      "player": 252,
+      "y": 182,
+      "n": 77
+    }
+  },
+  "white_side_patch_median_rgb": [
+    [
+      238,
+      238,
+      238
+    ],
+    [
+      226,
+      231,
+      236
+    ],
+    [
+      253,
+      253,
+      253
+    ]
+  ],
+  "motion": {
+    "frames": 50,
+    "quantized_GIF_pixels_match_source_frames": true,
+    "step_ms": 20,
+    "separation_units": 0.2,
+    "near_empty_columns_histogram": {
+      "8": 31,
+      "7": 19
+    }
+  },
+  "near_wall_animation": {
+    "lossless_decoded_equal_to_original_PNGs": 72,
+    "cycle_ms": 2400
+  },
+  "near_wall_geometry": {
+    "identical_rows_initial_R1_R2": 204,
+    "per_asset": {
+      "CLEANER": 51,
+      "Player": 51,
+      "Y": 51,
+      "N": 51
+    },
+    "only_omitted_key": "contrast_pixels_24"
+  },
+  "halo_max_distance_px": {
+    "enclosed": {
+      "n": 0,
+      "player": 0,
+      "y": 0
+    },
+    "floor": {
+      "n": 1.0,
+      "player": 2.0,
+      "y": 2.0
+    },
+    "near_contact": {
+      "n": 1.41,
+      "player": 2.0,
+      "y": 2.24
+    }
+  },
+  "halo_method": "测量距最近的主体投影像素中心的欧氏距离，比较开关外晕时的实体外通道差 ≥8/255。近墙 Y 的最大值是 √5 像素，保留两位小数为 2.24。完全包入墙体的 3 个 80×80 区域对空场最大差均为 0。",
+  "asset_parameter_check": "几何 JSON 与 R2 运行场景一致。白弹旋转后局部 XYZ 包络为 0.22×0.22×0.52，三轴均为世界单位；摘要的 0.52×0.22×0.22 采用长×宽×高。白色晕层厚度 0.028 为各局部面法向的伸出量。Y/N 由内外球直径差的一半得到 0.036/0.032。弹心 0.58，短尾 0.14，三类参考速度 16/5/5。",
+  "contact_sheet": {
+    "original_RGB_crops_without_scaling": 9,
+    "rows": [
+      "Initial",
+      "R1",
+      "R2"
+    ]
+  }
+}

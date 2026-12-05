@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/p2_c/block.glb" id="1"]
+
+[sub_resource type="StandardMaterial3D" id="ShieldWhite"]
+resource_name = "ShieldPorcelain"
+albedo_color = Color(0.94, 0.94, 0.91, 1)
+roughness = 0.61
+
+[node name="BlockShield" type="Node3D"]
+
+[node name="Model" parent="." instance=ExtResource("1")]
+
+[node name="PyramidFront" parent="Model/BlockRoot" index="1"]
+material_override = SubResource("ShieldWhite")
+
+[editable path="Model"]

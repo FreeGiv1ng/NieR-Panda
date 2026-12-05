@@ -1,0 +1,142 @@
+{
+	"adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+	"driver": "vulkan",
+	"failures": [],
+	"fov_degrees": 34.5,
+	"pitch_degrees": -67.9999923706055,
+	"renderer": "forward_plus",
+	"shots": {
+		"black_block": {
+			"n": {
+				"occluded_body_pixel_centres": 0,
+				"on_background_delta_rgb_at_least_24": 223,
+				"on_background_median_display_gray_255": 77,
+				"on_background_median_max_channel_delta_255": 143,
+				"on_intended_background": 223,
+				"projected_body_pixel_centres": 265,
+				"root_xyz": [
+					2.5,
+					0.579999983310699,
+					-4.41499996185303
+				]
+			},
+			"player": {
+				"occluded_body_pixel_centres": 0,
+				"on_background_delta_rgb_at_least_24": 221,
+				"on_background_median_display_gray_255": 252,
+				"on_background_median_max_channel_delta_255": 225,
+				"on_intended_background": 221,
+				"projected_body_pixel_centres": 221,
+				"root_xyz": [
+					-4.0,
+					0.579999983310699,
+					-4.50500011444092
+				]
+			},
+			"y": {
+				"occluded_body_pixel_centres": 0,
+				"on_background_delta_rgb_at_least_24": 223,
+				"on_background_median_display_gray_255": 182,
+				"on_background_median_max_channel_delta_255": 226,
+				"on_intended_background": 223,
+				"projected_body_pixel_centres": 265,
+				"root_xyz": [
+					-2.0,
+					0.579999983310699,
+					-4.41499996185303
+				]
+			}
+		},
+		"far_wall": {
+			"n": {
+				"occluded_body_pixel_centres": 0,
+				"on_background_delta_rgb_at_least_24": 236,
+				"on_background_median_display_gray_255": 78,
+				"on_background_median_max_channel_delta_255": 123,
+				"on_intended_background": 236,
+				"projected_body_pixel_centres": 253,
+				"root_xyz": [
+					2.5,
+					0.579999983310699,
+					-8.28999996185303
+				]
+			},
+			"player": {
+				"occluded_body_pixel_centres": 0,
+				"on_background_delta_rgb_at_least_24": 192,
+				"on_background_median_display_gray_255": 252,
+				"on_background_median_max_channel_delta_255": 72,
+				"on_intended_background": 192,
+				"projected_body_pixel_centres": 192,
+				"root_xyz": [
+					-4.0,
+					0.579999983310699,
+					-8.38000011444092
+				]
+			},
+			"y": {
+				"occluded_body_pixel_centres": 0,
+				"on_background_delta_rgb_at_least_24": 234,
+				"on_background_median_display_gray_255": 180,
+				"on_background_median_max_channel_delta_255": 115,
+				"on_intended_background": 234,
+				"projected_body_pixel_centres": 251,
+				"root_xyz": [
+					-2.0,
+					0.579999983310699,
+					-8.28999996185303
+				]
+			}
+		},
+		"floor": {
+			"n": {
+				"occluded_body_pixel_centres": 0,
+				"on_background_delta_rgb_at_least_24": 296,
+				"on_background_median_display_gray_255": 78,
+				"on_background_median_max_channel_delta_255": 152,
+				"on_intended_background": 296,
+				"projected_body_pixel_centres": 296,
+				"root_xyz": [
+					2.5,
+					0.579999983310699,
+					1.0
+				]
+			},
+			"player": {
+				"occluded_body_pixel_centres": 0,
+				"on_background_delta_rgb_at_least_24": 258,
+				"on_background_median_display_gray_255": 252,
+				"on_background_median_max_channel_delta_255": 62,
+				"on_intended_background": 258,
+				"projected_body_pixel_centres": 258,
+				"root_xyz": [
+					-4.0,
+					0.579999983310699,
+					1.0
+				]
+			},
+			"y": {
+				"occluded_body_pixel_centres": 0,
+				"on_background_delta_rgb_at_least_24": 294,
+				"on_background_median_display_gray_255": 180,
+				"on_background_median_max_channel_delta_255": 127,
+				"on_intended_background": 294,
+				"projected_body_pixel_centres": 294,
+				"root_xyz": [
+					-2.0,
+					0.579999983310699,
+					1.0
+				]
+			}
+		}
+	},
+	"stage_size": [
+		1920,
+		1080
+	],
+	"tile_size": [
+		100,
+		76
+	],
+	"yaw_degrees": -90
+}

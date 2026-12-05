@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="SphereMesh" path="res://assets/projectiles/p2_c/shot_sphere.tres" id="1"]
+[ext_resource type="Shader" path="res://assets/projectiles/p2_c/orb_body.gdshader" id="2"]
+[ext_resource type="Shader" path="res://assets/projectiles/p2_c/orb_halo.gdshader" id="3"]
+
+[sub_resource type="ShaderMaterial" id="Amber"]
+shader = ExtResource("2")
+shader_parameter/surface_color = Color(0.96, 0.51, 0.11, 1)
+shader_parameter/core_color = Color(1.0, 0.81, 0.35, 1)
+
+[sub_resource type="ShaderMaterial" id="AmberGlow"]
+shader = ExtResource("3")
+shader_parameter/glow_color = Color(1.0, 0.64, 0.20, 1)
+shader_parameter/density = 0.60
+
+[node name="YShot" type="Node3D"]
+
+[node name="Body" type="MeshInstance3D" parent="."]
+cast_shadow = 0
+mesh = ExtResource("1")
+material_override = SubResource("Amber")
+
+[node name="Halo" type="MeshInstance3D" parent="."]
+scale = Vector3(1.18, 1.18, 1.18)
+cast_shadow = 0
+mesh = ExtResource("1")
+material_override = SubResource("AmberGlow")

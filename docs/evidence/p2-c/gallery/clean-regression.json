@@ -1,0 +1,256 @@
+{
+  "base_commit": "3d56a14dc0a527591e7ac6183e0a777b2d6505b0",
+  "fixture": "Parent project.godot, main.tscn, assets and scenes from git archive, plus P2-C runtime files. Empty import cache. No addons or Blender in runtime dependencies.",
+  "p2a": "P2-A checks PASS failures=0",
+  "p2b_room": {
+    "baseline": {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "draw_calls": 45.0,
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "fps": 143.87,
+      "frames": 240,
+      "msaa": "4x",
+      "primitives": 30438.0,
+      "renderer": "forward_plus",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "vsync_mode": 1,
+      "wall_clock_ms_per_frame": 6.951,
+      "warmup_frames": 120
+    },
+    "camera": {
+      "distance": 36.0,
+      "far_threshold_top_y_px": 48.0741882324219,
+      "far_wall_top_y_px": 56.2227172851563,
+      "fov_vertical_deg": 34.5,
+      "hud_gap_px": 39.4302978515625,
+      "near_plinth_bottom_y_px": 966.569702148438,
+      "net_corners_px": {
+        "(-10.5, 0.0, -8.5)": [
+          502.299,
+          119.669
+        ],
+        "(-10.5, 0.0, 8.5)": [
+          415.363,
+          857.416
+        ],
+        "(10.5, 0.0, -8.5)": [
+          1417.701,
+          119.669
+        ],
+        "(10.5, 0.0, 8.5)": [
+          1504.637,
+          857.416
+        ]
+      },
+      "pitch_deg": -67.9999923706055,
+      "position": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "target": [
+        0.0,
+        0.0,
+        1.89999771118164
+      ]
+    },
+    "failures": [],
+    "geometry": {
+      "door_width": 3,
+      "floor_cells": 357,
+      "gates": 6,
+      "walls": 74
+    },
+    "grid_samples": [
+      {
+        "boundary_srgb": "c6c0ac",
+        "cell_srgb": "dbd5be",
+        "pitch_x_px": 44.64,
+        "z": -6
+      },
+      {
+        "boundary_srgb": "c5c0ab",
+        "cell_srgb": "dbd5be",
+        "pitch_x_px": 47.37,
+        "z": 0
+      },
+      {
+        "boundary_srgb": "c6c1ac",
+        "cell_srgb": "dbd5be",
+        "pitch_x_px": 50.46,
+        "z": 6
+      }
+    ],
+    "visible_top_samples_out_of_81": {
+      "Gauge_-10_-8": 81,
+      "Gauge_-10_0": 81,
+      "Gauge_-10_8": 72,
+      "Gauge_0_-8": 81,
+      "Gauge_0_0": 81,
+      "Gauge_0_8": 72,
+      "Gauge_10_-8": 81,
+      "Gauge_10_0": 81,
+      "Gauge_10_8": 72,
+      "InsetProbe": 81,
+      "LipProbe": 27
+    }
+  },
+  "p2b_display": {
+    "failures": [],
+    "method": "headless layout and synthetic input",
+    "samples": [
+      {
+        "center_xz": [
+          0.0,
+          1.89999771118164
+        ],
+        "client": [
+          1920,
+          1080
+        ],
+        "content_rect": [
+          0.0,
+          0.0,
+          1920.0,
+          1080.0
+        ],
+        "max_round_trip_error_px": 9.65595245361328E-05
+      },
+      {
+        "center_xz": [
+          0.0,
+          1.89999771118164
+        ],
+        "client": [
+          1280,
+          720
+        ],
+        "content_rect": [
+          0.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "max_round_trip_error_px": 0.000167325692018494
+      },
+      {
+        "center_xz": [
+          0.0,
+          1.89999771118164
+        ],
+        "client": [
+          960,
+          720
+        ],
+        "content_rect": [
+          0.0,
+          90.0,
+          960.0,
+          540.0
+        ],
+        "max_round_trip_error_px": 0.0001220703125
+      },
+      {
+        "center_xz": [
+          0.0,
+          1.89999771118164
+        ],
+        "client": [
+          1720,
+          720
+        ],
+        "content_rect": [
+          220.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "max_round_trip_error_px": 0.000167325692018494
+      },
+      {
+        "center_xz": [
+          0.0,
+          1.89999771118164
+        ],
+        "client": [
+          1001,
+          777
+        ],
+        "content_rect": [
+          0.0,
+          107.0,
+          1001.0,
+          563.0625
+        ],
+        "max_round_trip_error_px": 0.0001220703125
+      },
+      {
+        "center_xz": [
+          0.0,
+          1.89999771118164
+        ],
+        "client": [
+          1721,
+          721
+        ],
+        "content_rect": [
+          220.0,
+          0.0,
+          1281.77783203125,
+          721.0
+        ],
+        "max_round_trip_error_px": 0.000134815956698731
+      }
+    ]
+  },
+  "p2c_models": "P2-C model checks failures=0",
+  "p2c_gallery": {
+    "combined_static": {
+      "draw_calls": 73.0,
+      "frames": 240,
+      "mean_fps": 143.9,
+      "mean_wall_clock_ms": 6.949,
+      "models": 5,
+      "primitives": 36514.0,
+      "resource_count": 64.0,
+      "rounds": 9,
+      "video_memory_bytes": 284429376.0,
+      "warmup_frames": 120
+    },
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "driver": "vulkan",
+    "engine": "4.7.2-stable (official)",
+    "failures": [],
+    "motion": {
+      "enemy_center_separation": 0.899999976158142,
+      "measured_speed_units_per_s": [
+        16.0,
+        5.0,
+        5.0
+      ],
+      "sample_seconds": [
+        0.5,
+        0.75
+      ]
+    },
+    "msaa_samples": 4,
+    "renderer": "forward_plus",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "vsync": 1
+  },
+  "main_headless_exit_code": 0,
+  "local_protected_sha256_before_and_after": {
+    "project.godot": "17180ab531497dec1b10326be26c1c7481099f698c713cfdd85a6599353cc089",
+    "main.tscn": "109e5b49d1caed038c97365a9c4fb995c5541bfd0b30d9ef1568af98bb815a94",
+    "AGENTS.md": "21c699baaff584bc20a9b433133a5691f2c52466c6095e1286fdfe57844a0da8"
+  },
+  "prototype_commit": "6bd2361a9757a13745848a8b0cc341e8ef0e304b",
+  "prototype_worktree": "clean before and after"
+}

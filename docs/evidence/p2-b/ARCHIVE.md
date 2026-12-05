@@ -78,3 +78,7 @@
 ```
 
 `$godot` 为控制台版，`$godotGui` 为同版 GUI 程序，`$python` 为 Python 3。另取新的输出目录和文件，原始日志保存在工程外。复核本批历史人工日志时，选用首轮 `docs/evidence/p2-b/room-check.json`。本批至此等待 ChatGPT 对固定远程提交独立复审。
+
+## 2026-12-05 · 固定远程提交独立复审补记
+
+ChatGPT 对 P2-B 正式 `main` 固定提交 `3d56a14dc0a527591e7ac6183e0a777b2d6505b0` 的最终远程独立复审已通过。按 DEC-104 随 P2-C.6 归档补记，前文记载的是 P2-B 同步当时的状态。近墙遮挡、正式输入及高密负载的后续责任继续按路线图跟踪。[P2-B 受审提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/3d56a14dc0a527591e7ac6183e0a777b2d6505b0) · [P2-C 归档及后续责任](../p2-c/ARCHIVE.md)

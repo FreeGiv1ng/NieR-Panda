@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-05",
+  "batch": "P2-C.6",
+  "parent": "3d56a14dc0a527591e7ac6183e0a777b2d6505b0",
+  "method": "在新的仓外目录从父提交导出 project.godot、main.tscn、assets 和 scenes，再加入本批模型、弹丸与测试场景。新建用户目录；确认无 .godot 缓存及 addons 后执行 --headless --import。随后分别以独立 Godot 进程运行以下检查。",
+  "engine": "4.7.2-stable (official)",
+  "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "driver": "vulkan",
+  "renderer": "forward_plus",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "msaa_samples": 4,
+  "runs": [
+    {
+      "test": "import",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "test": "main",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "test": "a",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "test": "b-room",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "test": "b-display",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "test": "c-models",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "test": "c-rounds",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "test": "c-gallery",
+      "exit": 0,
+      "errors": 0
+    }
+  ],
+  "run_names": {
+    "main": "正式主场景，通过项目入口图形启动 10 帧后退出",
+    "a": "P2-A 三试件独立导入及图形回归",
+    "b-room": "P2-B M 房实渲",
+    "b-display": "P2-B 六布局与合成输入回归",
+    "c-models": "P2-C 五个模型包装及材质几何回读",
+    "c-rounds": "P2-C 三类弹丸、近景、全景与几何检查",
+    "c-gallery": "综合展示、动态轨迹、按键切换及近墙往返"
+  },
+  "p2b": {
+    "room": {
+      "door_width": 3,
+      "floor_cells": 357,
+      "gates": 6,
+      "walls": 74
+    },
+    "camera_pitch": -67.9999923706055,
+    "vertical_fov": 34.5,
+    "top_samples_out_of_81": {
+      "Gauge_-10_-8": 81,
+      "Gauge_-10_0": 81,
+      "Gauge_-10_8": 72,
+      "Gauge_0_-8": 81,
+      "Gauge_0_0": 81,
+      "Gauge_0_8": 72,
+      "Gauge_10_-8": 81,
+      "Gauge_10_0": 81,
+      "Gauge_10_8": 72,
+      "InsetProbe": 81,
+      "LipProbe": 27
+    },
+    "layout_cases": 6
+  },
+  "p2c": {
+    "gallery": {
+      "combined_static": {
+        "draw_calls": 82.0,
+        "frames": 240,
+        "mean_fps": 143.87,
+        "mean_wall_clock_ms": 6.951,
+        "models": 5,
+        "primitives": 41158.0,
+        "resource_count": 70.0,
+        "rounds": 9,
+        "video_memory_bytes": 284430192.0,
+        "warmup_frames": 120
+      },
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "failures": [],
+      "motion": {
+        "enemy_center_separation": 0.899999976158142,
+        "measured_speed_units_per_s": [
+          16.0,
+          5.0,
+          5.0
+        ],
+        "sample_seconds": [
+          0.5,
+          0.75
+        ]
+      },
+      "msaa_samples": 4,
+      "renderer": "forward_plus",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "vsync": 1
+    },
+    "r2_asset_and_scene_directories": {
+      "check": "逐目录比较工作树、用户第三轮审看的 R2 隔离副本和本次干净导入副本。相对文件路径集合及逐文件 SHA-256 均一致。",
+      "files_checked": {
+        "assets/models/p2_c": 13,
+        "assets/projectiles/p2_c": 12,
+        "scenes/visual_tests/p2_c": 22
+      }
+    },
+    "fresh_outputs_identical_sha256": {
+      "r2/detail.png": "9f40825560b013b103c3c91ce3a47913f6d6bc76adc7de59600f9e0af933143f",
+      "r2/scale.png": "206f154ae6de88c226a81aeedbd177449a8b3d1c4db9ca724656e880ea8cdf05",
+      "r2/native-crop.png": "c3cd7265ad8f814dc70f3a625394ab015f8c63387b9b4ffa0bbc4c23a0a8c18c",
+      "r2/combined.png": "ae51fe64d991627340016e1d410f760c3a49e27bf0e2935d9b9db5ac8888402f",
+      "r2/geometry.json": "79e33d356f4d18a84935a5edb6bbc703d76ff5c0dc7be08387e26e18d70fed2d",
+      "models/imported-models.json": "092b1123f8052c193f1fbb1f5f6e570070efd396fca11139d1f46032663c12f4"
+    }
+  },
+  "editable_model_sources": {
+    "method": "本次只读复核仓外可编辑源与已留存的重导产物。将 ZIP 内 13 项与对应现存的 4 个 .blend、4 个导出、4 张预览及生成脚本逐字节比较。对照四个正式 GLB、原导出 GLB、重开重导 GLB 及 models/models.json 的 SHA-256。实际 Blender 重开与重导发生在首轮制作。",
+    "private_zip_sha256": "d8d6b7abdbad553309da1d554c66c772d14e709998b6b1742152391ee07da7b9",
+    "zip_members_identical": 13,
+    "four_glb_export_and_reopen_sha256": {
+      "cleaner.glb": "42ae87bf3986e2d8d22ad58490fefdbacadc519b5f60c1a3fe574f7fec74e99f",
+      "block.glb": "7358636b3775c30b6aafb6060bf49542ea57df33cfd36102c32b057efba6cfb4",
+      "cylinder.glb": "0d833cfb5367a59f682e7f10726fea9342465af5a71f11d1df5c6fed2237c36c",
+      "sphere.glb": "ccf5a85d9a5a08b732cb9935d4fb480a8864b7e2fcebaef1f6a40e31646b100c"
+    }
+  },
+  "limitations": "本次执行固定 M 房视觉和工程回归。人工艺术验收由用户完成。高密实战、帧时间分位及长期回收按后续阶段验证。"
+}

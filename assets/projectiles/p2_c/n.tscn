@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="SphereMesh" path="res://assets/projectiles/p2_c/shot_sphere.tres" id="1"]
+[ext_resource type="Shader" path="res://assets/projectiles/p2_c/orb_body.gdshader" id="2"]
+[ext_resource type="Shader" path="res://assets/projectiles/p2_c/orb_halo.gdshader" id="3"]
+
+[sub_resource type="ShaderMaterial" id="Violet"]
+shader = ExtResource("2")
+shader_parameter/surface_color = Color(0.24, 0.13, 0.46, 1)
+shader_parameter/core_color = Color(0.46, 0.26, 0.76, 1)
+
+[sub_resource type="ShaderMaterial" id="VioletGlow"]
+shader = ExtResource("3")
+shader_parameter/glow_color = Color(0.44, 0.29, 0.79, 1)
+shader_parameter/density = 0.37
+
+[node name="NShot" type="Node3D"]
+
+[node name="Body" type="MeshInstance3D" parent="."]
+cast_shadow = 0
+mesh = ExtResource("1")
+material_override = SubResource("Violet")
+
+[node name="Halo" type="MeshInstance3D" parent="."]
+scale = Vector3(1.16, 1.16, 1.16)
+cast_shadow = 0
+mesh = ExtResource("1")
+material_override = SubResource("VioletGlow")

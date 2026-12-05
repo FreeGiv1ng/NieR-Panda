@@ -1,0 +1,101 @@
+{
+	"failures": [],
+	"rows": {
+		"enclosed": {
+			"n": {
+				"centre_xz": [
+					6.0,
+					9.0
+				],
+				"exterior_halo_pixels_delta_ge_8": 0,
+				"furthest_distance_to_body_pixel_centres_px": 0.0,
+				"max_delta_against_empty": 0,
+				"max_exterior_halo_delta": 0
+			},
+			"player": {
+				"centre_xz": [
+					-5.0,
+					9.0
+				],
+				"exterior_halo_pixels_delta_ge_8": 0,
+				"furthest_distance_to_body_pixel_centres_px": 0.0,
+				"max_delta_against_empty": 0,
+				"max_exterior_halo_delta": 0
+			},
+			"y": {
+				"centre_xz": [
+					3.0,
+					9.0
+				],
+				"exterior_halo_pixels_delta_ge_8": 0,
+				"furthest_distance_to_body_pixel_centres_px": 0.0,
+				"max_delta_against_empty": 0,
+				"max_exterior_halo_delta": 0
+			}
+		},
+		"floor": {
+			"n": {
+				"centre_xz": [
+					6.0,
+					0.0
+				],
+				"exterior_halo_pixels_delta_ge_8": 42,
+				"furthest_distance_to_body_pixel_centres_px": 1.0,
+				"max_delta_against_empty": 164,
+				"max_exterior_halo_delta": 14
+			},
+			"player": {
+				"centre_xz": [
+					-5.0,
+					0.0
+				],
+				"exterior_halo_pixels_delta_ge_8": 91,
+				"furthest_distance_to_body_pixel_centres_px": 2.0,
+				"max_delta_against_empty": 75,
+				"max_exterior_halo_delta": 28
+			},
+			"y": {
+				"centre_xz": [
+					3.0,
+					0.0
+				],
+				"exterior_halo_pixels_delta_ge_8": 68,
+				"furthest_distance_to_body_pixel_centres_px": 2.0,
+				"max_delta_against_empty": 146,
+				"max_exterior_halo_delta": 26
+			}
+		},
+		"near_contact": {
+			"n": {
+				"centre_xz": [
+					6.0,
+					8.30000019073486
+				],
+				"exterior_halo_pixels_delta_ge_8": 35,
+				"furthest_distance_to_body_pixel_centres_px": 1.41,
+				"max_delta_against_empty": 165,
+				"max_exterior_halo_delta": 13
+			},
+			"player": {
+				"centre_xz": [
+					-5.0,
+					8.23999977111816
+				],
+				"exterior_halo_pixels_delta_ge_8": 75,
+				"furthest_distance_to_body_pixel_centres_px": 2.0,
+				"max_delta_against_empty": 65,
+				"max_exterior_halo_delta": 24
+			},
+			"y": {
+				"centre_xz": [
+					3.0,
+					8.30000019073486
+				],
+				"exterior_halo_pixels_delta_ge_8": 58,
+				"furthest_distance_to_body_pixel_centres_px": 2.24,
+				"max_delta_against_empty": 147,
+				"max_exterior_halo_delta": 27
+			}
+		}
+	}
+}

@@ -1,0 +1,167 @@
+{
+  "blender": "5.3.0",
+  "build": "02f0899d78e3",
+  "source_axis": "Blender X width / Y forward / Z up",
+  "assets": {
+    "cleaner": {
+      "blender_xyz_bounds": [
+        [
+          -0.47,
+          -0.49,
+          0.0
+        ],
+        [
+          0.47,
+          0.49,
+          0.24
+        ]
+      ],
+      "root_and_parts_identity": true,
+      "parts": {
+        "AxialKeel": {
+          "source_vertices": 30,
+          "triangles": 56,
+          "material": "GraphiteChassis",
+          "closed_consistent_normals": true,
+          "positive_volume": 0.02000869,
+          "smooth_faces": 0
+        },
+        "NoseCap": {
+          "source_vertices": 24,
+          "triangles": 44,
+          "material": "PorcelainShell",
+          "closed_consistent_normals": true,
+          "positive_volume": 0.00386705,
+          "smooth_faces": 0
+        },
+        "ShellPort": {
+          "source_vertices": 13,
+          "triangles": 22,
+          "material": "PorcelainShell",
+          "closed_consistent_normals": true,
+          "positive_volume": 0.00633474,
+          "smooth_faces": 0
+        },
+        "ShellStarboard": {
+          "source_vertices": 13,
+          "triangles": 22,
+          "material": "PorcelainShell",
+          "closed_consistent_normals": true,
+          "positive_volume": 0.00633474,
+          "smooth_faces": 0
+        },
+        "SubWingPort": {
+          "source_vertices": 13,
+          "triangles": 22,
+          "material": "GraphiteChassis",
+          "closed_consistent_normals": true,
+          "positive_volume": 0.0095165,
+          "smooth_faces": 0
+        },
+        "SubWingStarboard": {
+          "source_vertices": 13,
+          "triangles": 22,
+          "material": "GraphiteChassis",
+          "closed_consistent_normals": true,
+          "positive_volume": 0.0095165,
+          "smooth_faces": 0
+        }
+      },
+      "reopened_glb_byte_identical": true,
+      "glb_bytes": 16368,
+      "sha256": "42ae87bf3986e2d8d22ad58490fefdbacadc519b5f60c1a3fe574f7fec74e99f"
+    },
+    "block": {
+      "blender_xyz_bounds": [
+        [
+          -0.41,
+          -0.625,
+          0.0
+        ],
+        [
+          0.41,
+          0.625,
+          0.64
+        ]
+      ],
+      "root_and_parts_identity": true,
+      "parts": {
+        "BlockBody": {
+          "source_vertices": 8,
+          "triangles": 12,
+          "material": "CarbonBlack",
+          "closed_consistent_normals": true,
+          "positive_volume": 0.38310399,
+          "smooth_faces": 0
+        },
+        "PyramidFront": {
+          "source_vertices": 5,
+          "triangles": 6,
+          "material": "CarbonBlack",
+          "closed_consistent_normals": true,
+          "positive_volume": 0.09096533,
+          "smooth_faces": 0
+        }
+      },
+      "reopened_glb_byte_identical": true,
+      "glb_bytes": 2792,
+      "sha256": "7358636b3775c30b6aafb6060bf49542ea57df33cfd36102c32b057efba6cfb4"
+    },
+    "cylinder": {
+      "blender_xyz_bounds": [
+        [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        [
+          0.5,
+          0.5,
+          0.77
+        ]
+      ],
+      "root_and_parts_identity": true,
+      "parts": {
+        "Drum": {
+          "source_vertices": 96,
+          "triangles": 188,
+          "material": "CarbonBlack",
+          "closed_consistent_normals": true,
+          "positive_volume": 0.60303098,
+          "smooth_faces": 48
+        }
+      },
+      "reopened_glb_byte_identical": true,
+      "glb_bytes": 6796,
+      "sha256": "0d833cfb5367a59f682e7f10726fea9342465af5a71f11d1df5c6fed2237c36c"
+    },
+    "sphere": {
+      "blender_xyz_bounds": [
+        [
+          -0.59,
+          -0.59,
+          0.0
+        ],
+        [
+          0.59,
+          0.59,
+          1.18
+        ]
+      ],
+      "root_and_parts_identity": true,
+      "parts": {
+        "Core": {
+          "source_vertices": 762,
+          "triangles": 1520,
+          "material": "CarbonBlack",
+          "closed_consistent_normals": true,
+          "positive_volume": 0.85148275,
+          "smooth_faces": 800
+        }
+      },
+      "reopened_glb_byte_identical": true,
+      "glb_bytes": 28528,
+      "sha256": "ccf5a85d9a5a08b732cb9935d4fb480a8864b7e2fcebaef1f6a40e31646b100c"
+    }
+  }
+}

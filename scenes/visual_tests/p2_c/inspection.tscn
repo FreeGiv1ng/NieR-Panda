@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/visual_tests/p2_b/inspection.tscn" id="1_base"]
+[ext_resource type="Script" path="res://scenes/visual_tests/p2_c/gallery.gd" id="2_gallery"]
+[ext_resource type="Script" path="res://scenes/visual_tests/p2_c/inspection.gd" id="3_input"]
+
+[node name="Inspection" instance=ExtResource("1_base")]
+script = ExtResource("3_input")
+
+[node name="Gallery" type="Node3D" parent="Stage/Room"]
+script = ExtResource("2_gallery")

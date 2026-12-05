@@ -1,0 +1,49 @@
+{
+	"body_center_y": 0.58,
+	"device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+	"dimensions_xyz": {
+		"enemy": [
+			0.400000005960464,
+			0.399999976158142,
+			0.400000005960464
+		],
+		"player_rolled": [
+			0.220000013709068,
+			0.220000013709068,
+			0.519999980926514
+		],
+		"trail_length": 0.139999985694885
+	},
+	"failures": [],
+	"halo_geometry": {
+		"NShot": {
+			"body_diameter": 0.400000005960464,
+			"diameter": 0.46399998664856,
+			"triangles_body": 768
+		},
+		"PlayerShot": {
+			"padding_local_xyz": [
+				0.0279999971389771,
+				0.0279999971389771,
+				0.0279999971389771
+			]
+		},
+		"YShot": {
+			"body_diameter": 0.400000005960464,
+			"diameter": 0.471999973058701,
+			"triangles_body": 768
+		}
+	},
+	"images": {
+		"detail": "68 degree lens, distance 4, 1400x384 pixel crop",
+		"native-crop": "224x72 pixels from scale.png, no resampling",
+		"scale": "1920x1080, inherited M camera"
+	},
+	"renderer": "forward_plus",
+	"shot_yaw_degrees": 74.0,
+	"triangles_all_visible_meshes": {
+		"NShot": 1536,
+		"PlayerShot": 36,
+		"YShot": 1536
+	}
+}

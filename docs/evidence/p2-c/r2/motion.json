@@ -1,0 +1,37 @@
+{
+  "seconds": 1,
+  "samples_per_second": 50,
+  "world_speed_player_y_n": [
+    16,
+    5,
+    5
+  ],
+  "center_spacing_y_to_n": 0.6,
+  "geometric_gap": 0.2,
+  "measured_clear_columns_min_max": [
+    9,
+    10
+  ],
+  "sampled_rows_in_crop": [
+    74,
+    75,
+    76
+  ],
+  "first_sample": {
+    "clear_columns": 9,
+    "y_center_x": 294.5,
+    "n_center_x": 323.0,
+    "background_columns_delta_lt_8": 8
+  },
+  "last_sample": {
+    "clear_columns": 10,
+    "y_center_x": 530.5,
+    "n_center_x": 560.0,
+    "background_columns_delta_lt_8": 8
+  },
+  "pixel_measurement_source": "Original RGB frames before GIF quantization",
+  "background_columns_delta_lt_8_min_max": [
+    7,
+    8
+  ]
+}
