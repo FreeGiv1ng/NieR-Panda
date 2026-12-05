@@ -1,0 +1,613 @@
+{
+  "display": "headless",
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "method": "Runtime scene inspection and projection at 1920x1080. Entity bounds use projected mesh vertices before occlusion, excluding projectile Halo and Trail.",
+  "rooms": {
+    "L": {
+      "camera": {
+        "angle_deg": 67.9999923706055,
+        "distance": 42.8571456489781,
+        "ring_and_apron_bottom_y_px": 963.055786132813,
+        "ring_and_apron_top_y_px": 48.0742530822754,
+        "target_z": 2.26189994812012,
+        "vertical_fov_deg": 34.5
+      },
+      "cells": 525,
+      "clear_xz": [
+        25,
+        21
+      ],
+      "entities": {
+        "res://assets/models/p2_c/block_black.tscn": {
+          "body_projection_wh_px": [
+            43.4871826171875,
+            51.3565673828125
+          ],
+          "world_xyz": [
+            -4.0,
+            0.0,
+            -2.79999995231628
+          ]
+        },
+        "res://assets/models/p2_c/cleaner.tscn": {
+          "body_projection_wh_px": [
+            35.050537109375,
+            40.76904296875
+          ],
+          "world_xyz": [
+            -2.0,
+            0.0,
+            2.5
+          ]
+        },
+        "res://assets/models/p2_c/cylinder.tscn": {
+          "body_projection_wh_px": [
+            43.40283203125,
+            49.699951171875
+          ],
+          "world_xyz": [
+            4.0,
+            0.0,
+            1.60000002384186
+          ]
+        },
+        "res://assets/models/p2_c/sphere.tscn": {
+          "body_projection_wh_px": [
+            46.1087646484375,
+            46.4439392089844
+          ],
+          "world_xyz": [
+            1.0,
+            0.0,
+            -3.59999990463257
+          ]
+        },
+        "res://assets/projectiles/p2_c/n.tscn": {
+          "body_projection_wh_px": [
+            16.04541015625,
+            16.0538024902344
+          ],
+          "world_xyz": [
+            2.40000009536743,
+            0.579999983310699,
+            -0.5
+          ]
+        },
+        "res://assets/projectiles/p2_c/player.tscn": {
+          "body_projection_wh_px": [
+            17.9169921875,
+            20.8419189453125
+          ],
+          "world_xyz": [
+            -1.04999995231628,
+            0.579999983310699,
+            0.800000011920929
+          ]
+        },
+        "res://assets/projectiles/p2_c/y.tscn": {
+          "body_projection_wh_px": [
+            16.04541015625,
+            16.0538024902344
+          ],
+          "world_xyz": [
+            1.0,
+            0.579999983310699,
+            -0.5
+          ]
+        }
+      },
+      "gallery_nodes": 172,
+      "gates": 6,
+      "motion": {
+        "positions": [
+          {
+            "player_y_n_xyz": [
+              [
+                0.00000000000000177635683940025,
+                0.579999983310699,
+                1.70000004768372
+              ],
+              [
+                -0.699999988079071,
+                0.579999983310699,
+                -0.850000023841858
+              ],
+              [
+                0.699999988079071,
+                0.579999983310699,
+                -0.850000023841858
+              ]
+            ],
+            "seconds": 0.4,
+            "y_n_body_gap_units": 0.999999970197678
+          },
+          {
+            "player_y_n_xyz": [
+              [
+                6.40000009536743,
+                0.579999983310699,
+                1.70000004768372
+              ],
+              [
+                1.29999995231628,
+                0.579999983310699,
+                -0.850000023841858
+              ],
+              [
+                2.70000004768372,
+                0.579999983310699,
+                -0.850000023841858
+              ]
+            ],
+            "seconds": 0.8,
+            "y_n_body_gap_units": 1.00000008940697
+          },
+          {
+            "player_y_n_xyz": [
+              [
+                -0.00000000000000177635683940025,
+                0.579999983310699,
+                1.70000004768372
+              ],
+              [
+                -0.699999988079071,
+                0.579999983310699,
+                -0.850000023841858
+              ],
+              [
+                0.699999988079071,
+                0.579999983310699,
+                -0.850000023841858
+              ]
+            ],
+            "seconds": 1.2,
+            "y_n_body_gap_units": 0.999999970197678
+          },
+          {
+            "player_y_n_xyz": [
+              [
+                -6.40000009536743,
+                0.579999983310699,
+                1.70000004768372
+              ],
+              [
+                -2.70000004768372,
+                0.579999983310699,
+                -0.850000023841858
+              ],
+              [
+                -1.29999995231628,
+                0.579999983310699,
+                -0.850000023841858
+              ]
+            ],
+            "seconds": 1.6,
+            "y_n_body_gap_units": 1.00000008940697
+          }
+        ]
+      },
+      "occupied_perimeter_cells": 96,
+      "reference_camera": {
+        "angle_deg": 60.0,
+        "distance": 42.8571463180829,
+        "ring_and_apron_bottom_y_px": 948.592712402344,
+        "ring_and_apron_top_y_px": 97.4520263671875,
+        "target_z": 2.26189994812012,
+        "vertical_fov_deg": 34.5
+      },
+      "region_placements": 63,
+      "walls": 90
+    },
+    "M": {
+      "camera": {
+        "angle_deg": 67.9999923706055,
+        "distance": 36.0000010285709,
+        "ring_and_apron_bottom_y_px": 963.055725097656,
+        "ring_and_apron_top_y_px": 48.0741882324219,
+        "target_z": 1.89999771118164,
+        "vertical_fov_deg": 34.5
+      },
+      "cells": 357,
+      "clear_xz": [
+        21,
+        17
+      ],
+      "entities": {
+        "res://assets/models/p2_c/block_black.tscn": {
+          "body_projection_wh_px": [
+            52.1222534179688,
+            60.8650817871094
+          ],
+          "world_xyz": [
+            -4.0,
+            0.0,
+            -2.79999995231628
+          ]
+        },
+        "res://assets/models/p2_c/cleaner.tscn": {
+          "body_projection_wh_px": [
+            42.02783203125,
+            48.9437255859375
+          ],
+          "world_xyz": [
+            -2.0,
+            0.0,
+            2.5
+          ]
+        },
+        "res://assets/models/p2_c/cylinder.tscn": {
+          "body_projection_wh_px": [
+            52.5283203125,
+            59.3225708007813
+          ],
+          "world_xyz": [
+            4.0,
+            0.0,
+            1.60000002384186
+          ]
+        },
+        "res://assets/models/p2_c/sphere.tscn": {
+          "body_projection_wh_px": [
+            54.7037963867188,
+            55.1716918945313
+          ],
+          "world_xyz": [
+            1.0,
+            0.0,
+            -3.59999990463257
+          ]
+        },
+        "res://assets/projectiles/p2_c/n.tscn": {
+          "body_projection_wh_px": [
+            19.131103515625,
+            19.1416625976563
+          ],
+          "world_xyz": [
+            2.40000009536743,
+            0.579999983310699,
+            -0.5
+          ]
+        },
+        "res://assets/projectiles/p2_c/player.tscn": {
+          "body_projection_wh_px": [
+            21.4403686523438,
+            24.9270629882813
+          ],
+          "world_xyz": [
+            -1.04999995231628,
+            0.579999983310699,
+            0.800000011920929
+          ]
+        },
+        "res://assets/projectiles/p2_c/y.tscn": {
+          "body_projection_wh_px": [
+            19.1311645507813,
+            19.1416625976563
+          ],
+          "world_xyz": [
+            1.0,
+            0.579999983310699,
+            -0.5
+          ]
+        }
+      },
+      "gallery_nodes": 156,
+      "gates": 6,
+      "occupied_perimeter_cells": 80,
+      "reference_camera": {
+        "angle_deg": 60.0,
+        "distance": 36.0,
+        "ring_and_apron_bottom_y_px": 948.5927734375,
+        "ring_and_apron_top_y_px": 97.4519271850586,
+        "target_z": 1.89999771118164,
+        "vertical_fov_deg": 34.5
+      },
+      "region_placements": 63,
+      "walls": 74
+    },
+    "S": {
+      "camera": {
+        "angle_deg": 67.9999923706055,
+        "distance": 29.1428584653054,
+        "ring_and_apron_bottom_y_px": 963.0556640625,
+        "ring_and_apron_top_y_px": 48.0742835998535,
+        "target_z": 1.53809261322021,
+        "vertical_fov_deg": 34.5
+      },
+      "cells": 195,
+      "clear_xz": [
+        15,
+        13
+      ],
+      "entities": {
+        "res://assets/models/p2_c/block_black.tscn": {
+          "body_projection_wh_px": [
+            65.0117797851563,
+            74.6940612792969
+          ],
+          "world_xyz": [
+            -4.0,
+            0.0,
+            -2.79999995231628
+          ]
+        },
+        "res://assets/models/p2_c/cleaner.tscn": {
+          "body_projection_wh_px": [
+            52.471923828125,
+            61.2156982421875
+          ],
+          "world_xyz": [
+            -2.0,
+            0.0,
+            2.5
+          ]
+        },
+        "res://assets/models/p2_c/cylinder.tscn": {
+          "body_projection_wh_px": [
+            66.4765625,
+            73.5653381347656
+          ],
+          "world_xyz": [
+            4.0,
+            0.0,
+            1.60000002384186
+          ]
+        },
+        "res://assets/models/p2_c/sphere.tscn": {
+          "body_projection_wh_px": [
+            67.2371826171875,
+            68.019287109375
+          ],
+          "world_xyz": [
+            1.0,
+            0.0,
+            -3.59999990463257
+          ]
+        },
+        "res://assets/projectiles/p2_c/n.tscn": {
+          "body_projection_wh_px": [
+            23.6864013671875,
+            23.7002563476563
+          ],
+          "world_xyz": [
+            2.40000009536743,
+            0.579999983310699,
+            -0.5
+          ]
+        },
+        "res://assets/projectiles/p2_c/player.tscn": {
+          "body_projection_wh_px": [
+            26.6883544921875,
+            31.0038452148438
+          ],
+          "world_xyz": [
+            -1.04999995231628,
+            0.579999983310699,
+            0.800000011920929
+          ]
+        },
+        "res://assets/projectiles/p2_c/y.tscn": {
+          "body_projection_wh_px": [
+            23.686279296875,
+            23.7002563476563
+          ],
+          "world_xyz": [
+            1.0,
+            0.579999983310699,
+            -0.5
+          ]
+        }
+      },
+      "gallery_nodes": 136,
+      "gates": 6,
+      "occupied_perimeter_cells": 60,
+      "reference_camera": {
+        "angle_deg": 60.0,
+        "distance": 29.1428580867499,
+        "ring_and_apron_bottom_y_px": 948.5927734375,
+        "ring_and_apron_top_y_px": 97.4519271850586,
+        "target_z": 1.5380916595459,
+        "vertical_fov_deg": 34.5
+      },
+      "region_placements": 63,
+      "walls": 54
+    },
+    "XL": {
+      "camera": {
+        "angle_deg": 67.9999923706055,
+        "distance": 49.7142861551018,
+        "ring_and_apron_bottom_y_px": 963.055786132813,
+        "ring_and_apron_top_y_px": 48.0741539001465,
+        "target_z": 2.62380409240723,
+        "vertical_fov_deg": 34.5
+      },
+      "cells": 725,
+      "clear_xz": [
+        29,
+        25
+      ],
+      "entities": {
+        "res://assets/models/p2_c/block_black.tscn": {
+          "body_projection_wh_px": [
+            37.3017578125,
+            44.4172668457031
+          ],
+          "world_xyz": [
+            -4.0,
+            0.0,
+            -2.79999995231628
+          ]
+        },
+        "res://assets/models/p2_c/cleaner.tscn": {
+          "body_projection_wh_px": [
+            30.059814453125,
+            34.9336547851563
+          ],
+          "world_xyz": [
+            -2.0,
+            0.0,
+            2.5
+          ]
+        },
+        "res://assets/models/p2_c/cylinder.tscn": {
+          "body_projection_wh_px": [
+            36.97216796875,
+            42.7633361816406
+          ],
+          "world_xyz": [
+            4.0,
+            0.0,
+            1.60000002384186
+          ]
+        },
+        "res://assets/models/p2_c/sphere.tscn": {
+          "body_projection_wh_px": [
+            39.8479614257813,
+            40.1003112792969
+          ],
+          "world_xyz": [
+            1.0,
+            0.0,
+            -3.59999990463257
+          ]
+        },
+        "res://assets/projectiles/p2_c/n.tscn": {
+          "body_projection_wh_px": [
+            13.8167724609375,
+            13.8238525390625
+          ],
+          "world_xyz": [
+            2.40000009536743,
+            0.579999983310699,
+            -0.5
+          ]
+        },
+        "res://assets/projectiles/p2_c/player.tscn": {
+          "body_projection_wh_px": [
+            15.38818359375,
+            17.9072875976563
+          ],
+          "world_xyz": [
+            -1.04999995231628,
+            0.579999983310699,
+            0.800000011920929
+          ]
+        },
+        "res://assets/projectiles/p2_c/y.tscn": {
+          "body_projection_wh_px": [
+            13.8168334960938,
+            13.8238525390625
+          ],
+          "world_xyz": [
+            1.0,
+            0.579999983310699,
+            -0.5
+          ]
+        }
+      },
+      "gallery_nodes": 188,
+      "gates": 6,
+      "motion": {
+        "positions": [
+          {
+            "player_y_n_xyz": [
+              [
+                0.00000000000000177635683940025,
+                0.579999983310699,
+                1.70000004768372
+              ],
+              [
+                -0.699999988079071,
+                0.579999983310699,
+                -0.850000023841858
+              ],
+              [
+                0.699999988079071,
+                0.579999983310699,
+                -0.850000023841858
+              ]
+            ],
+            "seconds": 0.4,
+            "y_n_body_gap_units": 0.999999970197678
+          },
+          {
+            "player_y_n_xyz": [
+              [
+                6.40000009536743,
+                0.579999983310699,
+                1.70000004768372
+              ],
+              [
+                1.29999995231628,
+                0.579999983310699,
+                -0.850000023841858
+              ],
+              [
+                2.70000004768372,
+                0.579999983310699,
+                -0.850000023841858
+              ]
+            ],
+            "seconds": 0.8,
+            "y_n_body_gap_units": 1.00000008940697
+          },
+          {
+            "player_y_n_xyz": [
+              [
+                -0.00000000000000177635683940025,
+                0.579999983310699,
+                1.70000004768372
+              ],
+              [
+                -0.699999988079071,
+                0.579999983310699,
+                -0.850000023841858
+              ],
+              [
+                0.699999988079071,
+                0.579999983310699,
+                -0.850000023841858
+              ]
+            ],
+            "seconds": 1.2,
+            "y_n_body_gap_units": 0.999999970197678
+          },
+          {
+            "player_y_n_xyz": [
+              [
+                -6.40000009536743,
+                0.579999983310699,
+                1.70000004768372
+              ],
+              [
+                -2.70000004768372,
+                0.579999983310699,
+                -0.850000023841858
+              ],
+              [
+                -1.29999995231628,
+                0.579999983310699,
+                -0.850000023841858
+              ]
+            ],
+            "seconds": 1.6,
+            "y_n_body_gap_units": 1.00000008940697
+          }
+        ]
+      },
+      "occupied_perimeter_cells": 112,
+      "reference_camera": {
+        "angle_deg": 60.0,
+        "distance": 49.7142860289166,
+        "ring_and_apron_bottom_y_px": 948.5927734375,
+        "ring_and_apron_top_y_px": 97.4519577026367,
+        "target_z": 2.62380409240723,
+        "vertical_fov_deg": 34.5
+      },
+      "region_placements": 63,
+      "walls": 106
+    }
+  },
+  "switch_cycles": 2
+}

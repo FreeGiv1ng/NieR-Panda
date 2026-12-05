@@ -5,6 +5,7 @@ const ROOM := preload("res://scenes/visual_tests/p2_b/room.tscn")
 const PLAYER := preload("res://assets/projectiles/p2_c/player.tscn")
 const Y_SHOT := preload("res://assets/projectiles/p2_c/y.tscn")
 const N_SHOT := preload("res://assets/projectiles/p2_c/n.tscn")
+const SPHERE_ENEMY := preload("res://assets/models/p2_c/sphere.tscn")
 
 var problems: Array[String] = []
 var destination: String
@@ -68,8 +69,14 @@ func _measure() -> void:
 	var y_body := shots[1].get_node("Body") as MeshInstance3D
 	var n_body := shots[2].get_node("Body") as MeshInstance3D
 	_check(y_body.mesh == n_body.mesh, "shared sphere mesh")
-	var sphere_bounds := y_body.mesh.get_aabb().size
-	_check(sphere_bounds.is_equal_approx(Vector3.ONE * 0.4), "sphere dimensions")
+	var sphere_enemy := SPHERE_ENEMY.instantiate() as Node3D
+	room.add_child(sphere_enemy)
+	var core := sphere_enemy.find_child("Core", true, false) as MeshInstance3D
+	var core_size := (core.global_transform * core.mesh.get_aabb()).size
+	sphere_enemy.free()
+	var sphere_bounds := (y_body.global_transform * y_body.mesh.get_aabb()).size
+	_check(sphere_bounds.is_equal_approx(core_size * 0.75), "Y is 75% of the actual sphere enemy")
+	_check(sphere_bounds.is_equal_approx((n_body.global_transform * n_body.mesh.get_aabb()).size), "Y/N world dimensions")
 	var halos := {}
 	for shot in [shots[1], shots[2]]:
 		var halo := shot.get_node_or_null("Halo") as MeshInstance3D
@@ -127,7 +134,7 @@ func _measure() -> void:
 
 func _capture_motion(view: SubViewport, camera: Camera3D, shots: Array[Node3D], folder: String) -> void:
 	# Exact sample times avoid conflating capture or encoder latency with flight speed.
-	# The enemy pair has a 0.20-grid clear gap between the spherical surfaces.
+	# Historical trajectory: centres remain 0.60 units apart, also on overlap.
 	var start := Vector3(-8, 0.58, 0)
 	shots[0].rotation.y = -PI / 2.0
 	var center := Vector2i(camera.unproject_position(Vector3(0, 0.58, 0)))
@@ -141,6 +148,15 @@ func _capture_motion(view: SubViewport, camera: Camera3D, shots: Array[Node3D], 
 		var crop := view.get_texture().get_image().get_region(region)
 		var path := folder.path_join("motion-%02d.png" % index)
 		_check(crop.save_png(path) == OK, "write motion frame %d" % index)
+	var body := shots[1].get_node("Body") as MeshInstance3D
+	var geometry := FileAccess.open(folder.path_join("pair-geometry.json"), FileAccess.WRITE)
+	_check(geometry != null, "write motion geometry")
+	if geometry:
+		geometry.store_line(JSON.stringify({
+			"diameter": (body.global_transform * body.mesh.get_aabb()).size.x,
+			"spacing": shots[1].position.distance_to(shots[2].position)
+		}))
+		geometry.close()
 	# 同机位空场用于测量包含辉光在内的可见弹隙。
 	for shot in shots:
 		shot.hide()

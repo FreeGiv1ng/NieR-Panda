@@ -1,0 +1,124 @@
+{
+  "parent": "88aedfc13d9c575946beecfa29f545acfca1da6e",
+  "godot": "4.7.2.stable.official.ed1daf0bf",
+  "setup": "Fresh .godot cache, isolated Windows user directory. Clean project.godot/main.tscn from parent, workspace assets and scenes, no addons.",
+  "checks": [
+    {
+      "name": "clean_import",
+      "arguments": [
+        "--import"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "main",
+      "arguments": [
+        "--quit-after",
+        "20",
+        "res://main.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2_a_entry",
+      "arguments": [
+        "--quit-after",
+        "40",
+        "res://scenes/visual_tests/p2_a/inspection.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2_b_entry",
+      "arguments": [
+        "--quit-after",
+        "40",
+        "res://scenes/visual_tests/p2_b/inspection.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2_c_entry",
+      "arguments": [
+        "--quit-after",
+        "40",
+        "res://scenes/visual_tests/p2_c/inspection.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2_d_entry",
+      "arguments": [
+        "--quit-after",
+        "40",
+        "res://scenes/visual_tests/p2_d/inspection.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2_e_entry",
+      "arguments": [
+        "--quit-after",
+        "40",
+        "res://scenes/visual_tests/p2_e/inspection.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "C_wall_entry",
+      "arguments": [
+        "--quit-after",
+        "20",
+        "res://scenes/visual_tests/p2_c/wall.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "B_display",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_b/check_display.gd"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "C_models",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_models.gd"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "E_check",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/check_rooms.gd"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "clean_geometry_byte_match": true
+}

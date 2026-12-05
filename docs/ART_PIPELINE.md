@@ -100,3 +100,11 @@ Get-FileHash -Algorithm SHA256 "$replay/exports/*.glb"
 AS-S01 由空间 Shader 和实例遮罩脚本实现。运动模型以局部坐标采样，固定门禁副本可用世界坐标，每个网格实例接收自己的方格消隐进度。复位恢复原材质引用和可见性。AS-S08 提供共用哑光碎片材质。FX-A 每个事件建立一个 MultiMesh，复用同一立方体网格。驱动按事件持续时间计算进度，将实际轨迹段或当前起止点传给碎片实例。确定性种子用于复看同一相位，完成、取消及重置均释放该事件占用的实例。运行资源由工程编写，沿用已获验收的 P2-B 房间、P2-C 模型和弹丸。[共享资源](../assets/effects/p2_d/) · [展示驱动及检查脚本](../scenes/visual_tests/p2_d/)
 
 在 Godot 4.7.2 干净导入工程后，独立运行 `res://scenes/visual_tests/p2_d/inspection.tscn`。重采时使用空的仓外输出目录，在 1920×1080、4× MSAA 的战斗视口依 60 Hz 采样无损 PNG。原速和 ¼× 的模拟步长分别为 1/60 秒和 1/240 秒。用原 PNG 核像素和关键帧，再用已有 FFmpeg、Pillow 生成验收成片。入库材料包含可运行资源、脚本、去除私有路径的测量、选定截图及编码成片。逐帧原图、私有日志和工具本体留在本地。[运行与重采命令](evidence/p2-d/FIRST_LOOK.md) · [最终媒体核对](evidence/p2-d/final/media.json) · [正式归档](evidence/p2-d/ARCHIVE.md)
+
+## P2-E.1 房型与敌弹尺寸复现
+
+在 Godot 4.7.2 中用 F6 打开[四房查看入口](../scenes/visual_tests/p2_e/inspection.tscn)，1～4 换房，Tab 切换近墙、边角和三弹运动布局。另用 F6 打开[XL 有限混合试件](../scenes/visual_tests/p2_e/mixed.tscn)，空格暂停。两个入口均直接引用 P2-B 的环境及 P2-C 的真实资产。
+
+黑球直径取 [sphere.tscn](../assets/models/p2_c/sphere.tscn) 中主体实例的世界顶点包络。将 Y/N 共用的 [SphereMesh](../assets/projectiles/p2_c/shot_sphere.tres) 同时设为半径 0.4425、高度 0.885，保留节点的单位缩放及原有细分。每种弹的 Body 与 Halo 复用同一网格，外晕相对尺度由 Y/N 包装控制。以主体世界顶点核对 0.75D；在空间、色差及遮挡测量中单独计算实体与外晕。P2-D 抵消展示的球面接触偏移由主体网格半径取得。
+
+旧版为 P2-C R2 资源及 E.1 首轮取证，R1 的新旧比较使用相同观察条件、视口、轨迹和显示时间。真实接触样位随半径更新，历史中心距另标诊断条件。保留首轮图像与检测原件，R1 结果置于独立目录。相机、资源测量、运行与复审入口见[本批归档](evidence/p2-e/ARCHIVE.md)。

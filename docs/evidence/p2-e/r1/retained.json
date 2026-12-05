@@ -1,0 +1,44 @@
+{
+  "baseline_commit": "88aedfc13d9c575946beecfa29f545acfca1da6e",
+  "asset_check": {
+    "scope": [
+      "assets/",
+      "main.tscn",
+      "scenes/visual_tests/p2_b/room.gd",
+      "scenes/visual_tests/p2_b/room.tscn"
+    ],
+    "files_checked": 41,
+    "text_line_endings": "normalised LF; GLB compared as binary",
+    "changed": [
+      "assets/projectiles/p2_c/shot_sphere.tres"
+    ]
+  },
+  "room_profile_unchanged_from_user_reviewed_packet": true,
+  "first_look_file_count": 19,
+  "first_look_file_bytes_sha256": {
+    "docs/evidence/p2-e/rooms/cleaner.png": "591f407ca29ef37dd84efd97acd0662251de6bdf3b1052db725af55dd9ea197f",
+    "docs/evidence/p2-e/rooms/comparison.png": "c4d420746543412ba84ef2812c1b710e8204235062120f178a9dc499d7f65960",
+    "docs/evidence/p2-e/rooms/contacts.png": "6cb826a12cf8f2e4deb64762858ddc159662729471d5ca88ee861d11236349a7",
+    "docs/evidence/p2-e/rooms/empty-M.png": "553b6923afd1a0ff25c8a659a3532a27e62b98e0ae15b3e919f4e88c3f2d25b1",
+    "docs/evidence/p2-e/rooms/FIRST_LOOK.md": "0c1751aa93d3892eaa03f69c8d49c9c2428d309d435b74e149203565855040c0",
+    "docs/evidence/p2-e/rooms/geometry.json": "d9a0cff946316d1078e4cc4a3f324e2309b8dd70ea8f0b61bdc03273fa88c6db",
+    "docs/evidence/p2-e/rooms/motion.json": "89f39fdf8dd5ed18798a3e4a6142a265e90b08fb51f23f9c8bfe1653337e8705",
+    "docs/evidence/p2-e/rooms/motion.png": "389313c0c18b3a9d575b1f77878b12a5cc566d4a2c707fc4b073db6526ec9b73",
+    "docs/evidence/p2-e/rooms/overview-L.png": "d9acc610e79a966dbde8e81ed4ed8c98efcd847edac98e4876f4de4b592c4987",
+    "docs/evidence/p2-e/rooms/overview-M.png": "0805e8bd46eec13ddb5838334c93e0facd333b48b8d7a6517d1ba50361a6a648",
+    "docs/evidence/p2-e/rooms/overview-S.png": "b2260ce25ece39e1d775ed93f737a7f315ed86753e8750408d5f3d7e18d9b34a",
+    "docs/evidence/p2-e/rooms/overview-XL.png": "de77dc84b009237040c7e3f4567ce0f12a69599c640d3c57698e9a1db4d83613",
+    "docs/evidence/p2-e/rooms/raster.json": "39ffee794d271a603a19b06a989223d60048972509c786bca8e6208de5d29b39",
+    "docs/evidence/p2-e/rooms/regression.json": "6815c539795b9d1fe3c7d7a372fd305c8c1afd40a435a3704f7e3ebb8849fc43",
+    "docs/evidence/p2-e/rooms/samples.json": "0be88ecc61693192584c88e2d87b65513dbb64137675aeab9cb8b0f2f4f4fbd2",
+    "docs/evidence/p2-e/rooms/wall-L.png": "cc54460270a0df03cecb17c442183170991c7b7d372150f36f54307b6e508145",
+    "docs/evidence/p2-e/rooms/wall-M.png": "8f3e2d3f780462e4978a0998ebaf63f42b9917722edf4dbf2a348f81bfc54ba3",
+    "docs/evidence/p2-e/rooms/wall-S.png": "cc57e6616ec73c8438008f4b099745aabe2e968580d5fa3e5904b8bc6146353d",
+    "docs/evidence/p2-e/rooms/wall-XL.png": "f168109810c2cf85b883bf5fbc69ed25c023285a35711db8b10fed7db20a0fd7"
+  },
+  "line_endings": "first_look_file_bytes_sha256 describes the original local delivery. Git uses LF for text; exceptions below provide the normalized blob-byte SHA-256.",
+  "normalized_text_exceptions": {
+    "docs/evidence/p2-e/rooms/raster.json": "0c8ba406da4888ef19c5471f4383bc82831665a437ee10c21739ed9e3f0c4bf8",
+    "docs/evidence/p2-e/rooms/regression.json": "31c99d14b271db60cebcd1d83c3bb968b16df4b4ac0804a1d5aca78668e96020"
+  }
+}

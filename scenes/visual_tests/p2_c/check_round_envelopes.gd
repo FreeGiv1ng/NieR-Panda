@@ -91,11 +91,16 @@ func run() -> void:
 	for region in ["floor", "near_contact", "enclosed"]:
 		for i in actors.size():
 			var z := 0.0
+			var y := 0.58
 			if region == "near_contact":
-				z = 8.5 - [0.26, 0.20, 0.20][i]
+				var body := actors[i].get_node("Body") as MeshInstance3D
+				z = 8.5 - (body.global_transform * body.mesh.get_aabb()).size.z * 0.5
 			elif region == "enclosed":
-				z = 9.0
-			actors[i].position = Vector3([-5.0, 3.0, 6.0][i], 0.58, z)
+				# The enlarged halo exceeds a unit cube. Bury the probe below
+				# the wall top and behind its front face for a full depth control.
+				z = 8.96
+				y = 0.44
+			actors[i].position = Vector3([-5.0, 3.0, 6.0][i], y, z)
 			actors[i].show()
 			actors[i].get_node("Halo").hide()
 		var without_halo := await take()

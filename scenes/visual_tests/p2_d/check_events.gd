@@ -32,6 +32,13 @@ func run() -> void:
 	demo.sample(1.21)
 	check(demo.clouds.is_empty(), "dissolve batches released")
 	demo.select_case(2)
+	demo.sample(Demo.LEAD)
+	var player_body: MeshInstance3D = demo.actors.cancelP.get_node("Body")
+	var enemy_body: MeshInstance3D = demo.actors.cancelE.get_node("Body")
+	var front_x := (player_body.global_transform * player_body.mesh.get_aabb()).end.x
+	var facing_x := (enemy_body.global_transform * enemy_body.mesh.get_aabb()).position.x
+	check(is_equal_approx(front_x, facing_x) and is_equal_approx(front_x, -2.0), "actual bodies touch at the cancel effect")
+	measurements["cancel_contact_x"] = [front_x, facing_x]
 	demo.sample(0.46)
 	check(demo.clouds.has("cancel") and not demo.actors.cancelP.visible, "cancel removes both rounds")
 	demo.sample(1.055)

@@ -11,7 +11,6 @@ const SHOTS := [
 const LABELS := ["player", "y", "n"]
 const ROWS := ["far_wall", "floor", "black_block"]
 const SHOT_X := [-4.0, -2.0, 2.5]
-const HALF_DEPTH := [0.11, 0.20, 0.20]
 const BLOCK_Z := -5.25
 const CROP := Vector2i(100, 76)
 var stage: SubViewport
@@ -135,14 +134,16 @@ func run() -> void:
 		for col in SHOTS.size():
 			var shot := SHOTS[col].instantiate() as Node3D
 			room.add_child(shot)
+			shot.rotation.y = -PI / 2
+			var body := shot.get_node("Body") as MeshInstance3D
+			var half_depth := (body.global_transform * body.mesh.get_aabb()).size.z * 0.5
 			var z := 1.0
 			if row == 0:
-				z = -8.5 + HALF_DEPTH[col] + 0.01
+				z = -8.5 + half_depth + 0.01
 			elif row == 2:
 				# 黑体的后端为局部 +Z 0.625。弹壳离端面一律 0.01 格。
-				z = BLOCK_Z + 0.625 + HALF_DEPTH[col] + 0.01
+				z = BLOCK_Z + 0.625 + half_depth + 0.01
 			shot.position = Vector3(SHOT_X[col], 0.58, z)
-			shot.rotation.y = -PI / 2
 			shot.hide()
 			shots.append(shot)
 	for i in 24:

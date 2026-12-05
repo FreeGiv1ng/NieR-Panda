@@ -113,8 +113,7 @@ func crop_into(sheet: Image, frame: Image, actor: Node3D, col: int, row: int) ->
 
 func capture_motion_cycle() -> void:
 	# Fixed native-pixel crop of two hazards crossing the closed near doorway.
-	# The shared path has a 2.4 s period at 5 cells/s. Keep one clear cell
-	# between the two visible spheres throughout, including at the turnaround.
+	# Preserve the historical 1.40 centre spacing at 5 cells/s over 2.4 s.
 	var folder := out_dir.path_join("motion_frames")
 	if DirAccess.make_dir_recursive_absolute(folder) != OK:
 		failures.append("motion frame directory")

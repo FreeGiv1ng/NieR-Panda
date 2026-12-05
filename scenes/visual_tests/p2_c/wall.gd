@@ -12,7 +12,7 @@ const REGIONS := ["center", "far", "near", "left", "right", "far_left", "far_rig
 	"near_left", "near_right", "far_gate", "near_gate"]
 const SPEED := [6.0, 16.0, 5.0, 5.0]
 const HEIGHT := [0.0, 0.58, 0.58, 0.58]
-# At yaw 0 the long axis of Player is perpendicular to the near wall.
+# Original centre distances for before/after comparison, including interpenetration.
 const INSET := [0.43, 0.26, 0.20, 0.20]
 var actors: Array[Node3D] = []
 var selected := 0

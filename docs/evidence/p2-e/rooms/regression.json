@@ -1,0 +1,225 @@
+{
+  "engine": "4.7.2.stable.official.ed1daf0bf",
+  "display": "headless",
+  "baseline": "88aedfc13d9c575946beecfa29f545acfca1da6e",
+  "source": "git archive HEAD assets scenes project.godot main.tscn plus scenes/visual_tests/p2_e",
+  "clean_cache": true,
+  "isolated_profile": true,
+  "p2e_sources": [
+    {
+      "path": "scenes/visual_tests/p2_e/capture.gd",
+      "sha256": "7adb49f111c92ed5ad6f7847ad9feb516d5a5f6adf282f09452274813b617030"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/capture.gd.uid",
+      "sha256": "c18b0286e954cfa2790fffa25de3f41d68230be6ed0816d64f19ee5ce75a7a31"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/check_rooms.gd",
+      "sha256": "3ac00f7839442e31fa7ed437d917ebc484761c286899e416e7f31442723f0cb0"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/check_rooms.gd.uid",
+      "sha256": "7a73e8d3c516c3499357bd611389cc91fb77f31b900a0232220ca15a5f489508"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/exhibits.gd",
+      "sha256": "72459dbe88702334a2c50911b4b4c5d9ecbdd34b1b1f3674b848448332755ecc"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/exhibits.gd.uid",
+      "sha256": "e886a6cbf9b22bb7fede6e1c69c9e17043ebf7e704ca912482782993e986019d"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/inspection.gd",
+      "sha256": "f30084027b686d2b70af9b4e4672345a2080b093fcbe56de6a6db40f540a3328"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/inspection.gd.uid",
+      "sha256": "1749bc5edc2937d84468de93efa224d459248915f280de3a6b44e9ea0092f063"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/inspection.tscn",
+      "sha256": "95cb63e5ea66e94d32ae4182b37a283ce826a9df0540ac047c0769b11508e486"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/room_profiles.gd",
+      "sha256": "9fdbe0e4f205269f4f8c43ef66c5599f932a1a10c60c44cc2d945788f944ce9e"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/room_profiles.gd.uid",
+      "sha256": "81ba5e8023cb44b4d5fab743f893ca1f665d449dae864d1c25d52cda359ee806"
+    }
+  ],
+  "checks": [
+    {
+      "name": "fresh_import",
+      "arguments": [
+        "--import"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "main",
+      "arguments": [
+        "--quit-after",
+        "12",
+        "res://main.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2a",
+      "arguments": [
+        "--quit-after",
+        "12",
+        "res://scenes/visual_tests/p2_a/inspection.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2b",
+      "arguments": [
+        "--quit-after",
+        "12",
+        "res://scenes/visual_tests/p2_b/inspection.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2b_display",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_b/check_display.gd"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2c",
+      "arguments": [
+        "--quit-after",
+        "12",
+        "res://scenes/visual_tests/p2_c/inspection.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2c_models",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_models.gd"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2c_wall",
+      "arguments": [
+        "--quit-after",
+        "12",
+        "res://scenes/visual_tests/p2_c/wall.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2d",
+      "arguments": [
+        "--quit-after",
+        "12",
+        "res://scenes/visual_tests/p2_d/inspection.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2e1",
+      "arguments": [
+        "--quit-after",
+        "60",
+        "res://scenes/visual_tests/p2_e/inspection.tscn"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "p2e1_checks",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/check_rooms.gd"
+      ],
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "motion_crosscheck": {
+    "source": "capture.gd motion.json",
+    "sha256": "89f39fdf8dd5ed18798a3e4a6142a265e90b08fb51f23f9c8bfe1653337e8705",
+    "fps": 60,
+    "asset_order": [
+      "Player",
+      "Y",
+      "N"
+    ],
+    "method": "All 96 adjacent frame pairs including wrap checked against 16/5/5 units/s. Y/N clearance measured between 0.20-radius bodies. Frames 24/48/72/0 compared to headless positions at 0.4/0.8/1.2/1.6s.",
+    "rooms": {
+      "L": {
+        "frame_count": 96,
+        "min_max_speed_units_s": [
+          [
+            15.99998474121115,
+            4.9999952316281915,
+            4.9999952316281915
+          ],
+          [
+            16.000013351440217,
+            5.00000953674359,
+            5.00000953674359
+          ]
+        ],
+        "body_gap_units": [
+          0.9999998569488499,
+          1.0000000953674397
+        ],
+        "max_headless_pose_delta": 3.5527136788005E-15
+      },
+      "XL": {
+        "frame_count": 96,
+        "min_max_speed_units_s": [
+          [
+            15.99998474121115,
+            4.9999952316281915,
+            4.9999952316281915
+          ],
+          [
+            16.000013351440217,
+            5.00000953674359,
+            5.00000953674359
+          ]
+        ],
+        "body_gap_units": [
+          0.9999998569488499,
+          1.0000000953674397
+        ],
+        "max_headless_pose_delta": 3.5527136788005E-15
+      }
+    }
+  }
+}

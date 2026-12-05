@@ -1,0 +1,637 @@
+{
+  "baseline": "88aedfc13d9c575946beecfa29f545acfca1da6e",
+  "engine": "Godot 4.7.2 Stable ed1daf0bf",
+  "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "renderer": "forward_plus",
+  "driver": "vulkan",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "msaa": 4,
+  "setup": "Fresh import of formal project.godot with main.tscn, current assets and P2-A through D visual scenes; separate project cache and user profile, no addons. OUT denotes the local temporary output folder. Graphical tests use --rendering-driver vulkan --resolution 1920x1080 --disable-vsync. No frame-rate qualification.",
+  "checks": [
+    {
+      "name": "import",
+      "arguments": [
+        "--import"
+      ],
+      "headless": true,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "world_vertices",
+      "arguments": [
+        "--script",
+        "res://tools/p2_c/measure_bodies.gd",
+        "--",
+        "OUT/vertices-r1.json"
+      ],
+      "headless": true,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "main",
+      "arguments": [
+        "--quit-after",
+        "15",
+        "res://main.tscn"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "a-import",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_a/check_import.gd"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "b-room",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_b/check_room.gd"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "b-display",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_b/check_display.gd"
+      ],
+      "headless": true,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "c-models",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_models.gd",
+        "--",
+        "OUT/models.json"
+      ],
+      "headless": true,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "c-check",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_projectiles.gd",
+        "--",
+        "OUT/rounds",
+        "OUT/frames"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "c-gallery",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_gallery.gd"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "c-envelopes",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_round_envelopes.gd",
+        "--",
+        "OUT/halo.json"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "c-light",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_round_lighting.gd",
+        "--",
+        "OUT/lighting-r2"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "c-backgrounds",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_round_backgrounds.gd",
+        "--",
+        "OUT/backgrounds"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "c-wall",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/wall_check.gd",
+        "--",
+        "--wall-out=OUT/wall"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "d-scene",
+      "arguments": [
+        "--quit-after",
+        "15",
+        "res://scenes/visual_tests/p2_d/inspection.tscn"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "d-events",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_events.gd"
+      ],
+      "headless": true,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "d-cleaner",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_cleaner.gd",
+        "--",
+        "OUT/cleaner.json"
+      ],
+      "headless": true,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "d-mask",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_shared.gd",
+        "--",
+        "OUT/mask.json"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "d-display",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_display.gd",
+        "--",
+        "OUT/display.json"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "d-load",
+      "arguments": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_load.gd",
+        "--",
+        "OUT/load.json"
+      ],
+      "headless": false,
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "extra_checks": [
+    {
+      "name": "baseline_world_vertices",
+      "tool": "tools/p2_c/measure_bodies.gd",
+      "exit_code": 0
+    },
+    {
+      "name": "c_motion_50_frames",
+      "tool": "tools/p2_c/projectile_motion.py",
+      "exit_code": 0
+    }
+  ],
+  "fixture_correction": "The first expanded-radius wall-light control barely intersected the known shadow and failed N positive control (1 pixel at delta >=8, minimum 5). Reinstated historical centres with wall overlap for this lighting-only probe; repeated with the same thresholds. Far-wall/background tangent and fully buried controls use the enlarged dimensions separately.",
+  "world_vertices": "asset-check.json",
+  "checks_on_unchanged_models": [],
+  "receiver_lighting": {
+    "n": {
+      "wall_cast_disabled": {
+        "surface_max_delta": 0,
+        "lit_control_pixels_delta_ge_8": 11
+      },
+      "key_yaw_plus_180": {
+        "surface_max_delta": 0,
+        "lit_control_pixels_delta_ge_8": 931
+      }
+    },
+    "player": {
+      "wall_cast_disabled": {
+        "surface_max_delta": 0,
+        "lit_control_pixels_delta_ge_8": 45
+      },
+      "key_yaw_plus_180": {
+        "surface_max_delta": 0,
+        "lit_control_pixels_delta_ge_8": 125
+      }
+    },
+    "y": {
+      "wall_cast_disabled": {
+        "surface_max_delta": 0,
+        "lit_control_pixels_delta_ge_8": 8
+      },
+      "key_yaw_plus_180": {
+        "surface_max_delta": 0,
+        "lit_control_pixels_delta_ge_8": 896
+      }
+    }
+  },
+  "native_backgrounds": {
+    "black_block": {
+      "n": {
+        "occluded_body_pixel_centres": 0,
+        "on_background_delta_rgb_at_least_24": 458,
+        "on_background_median_display_gray_255": 75,
+        "on_background_median_max_channel_delta_255": 138,
+        "on_intended_background": 458,
+        "projected_body_pixel_centres": 1305,
+        "root_xyz": [
+          2.5,
+          0.579999983310699,
+          -4.1725001335144
+        ]
+      },
+      "player": {
+        "occluded_body_pixel_centres": 0,
+        "on_background_delta_rgb_at_least_24": 221,
+        "on_background_median_display_gray_255": 252,
+        "on_background_median_max_channel_delta_255": 225,
+        "on_intended_background": 221,
+        "projected_body_pixel_centres": 221,
+        "root_xyz": [
+          -4.0,
+          0.579999983310699,
+          -4.50500011444092
+        ]
+      },
+      "y": {
+        "occluded_body_pixel_centres": 0,
+        "on_background_delta_rgb_at_least_24": 461,
+        "on_background_median_display_gray_255": 177,
+        "on_background_median_max_channel_delta_255": 225,
+        "on_intended_background": 461,
+        "projected_body_pixel_centres": 1306,
+        "root_xyz": [
+          -2.0,
+          0.579999983310699,
+          -4.1725001335144
+        ]
+      }
+    },
+    "far_wall": {
+      "n": {
+        "occluded_body_pixel_centres": 0,
+        "on_background_delta_rgb_at_least_24": 539,
+        "on_background_median_display_gray_255": 76,
+        "on_background_median_max_channel_delta_255": 124,
+        "on_intended_background": 539,
+        "projected_body_pixel_centres": 1236,
+        "root_xyz": [
+          2.5,
+          0.579999983310699,
+          -8.04749965667725
+        ]
+      },
+      "player": {
+        "occluded_body_pixel_centres": 0,
+        "on_background_delta_rgb_at_least_24": 192,
+        "on_background_median_display_gray_255": 252,
+        "on_background_median_max_channel_delta_255": 72,
+        "on_intended_background": 192,
+        "projected_body_pixel_centres": 192,
+        "root_xyz": [
+          -4.0,
+          0.579999983310699,
+          -8.38000011444092
+        ]
+      },
+      "y": {
+        "occluded_body_pixel_centres": 0,
+        "on_background_delta_rgb_at_least_24": 539,
+        "on_background_median_display_gray_255": 178,
+        "on_background_median_max_channel_delta_255": 119,
+        "on_intended_background": 539,
+        "projected_body_pixel_centres": 1233,
+        "root_xyz": [
+          -2.0,
+          0.579999983310699,
+          -8.04749965667725
+        ]
+      }
+    },
+    "floor": {
+      "n": {
+        "occluded_body_pixel_centres": 0,
+        "on_background_delta_rgb_at_least_24": 1438,
+        "on_background_median_display_gray_255": 77,
+        "on_background_median_max_channel_delta_255": 153,
+        "on_intended_background": 1438,
+        "projected_body_pixel_centres": 1438,
+        "root_xyz": [
+          2.5,
+          0.579999983310699,
+          1.0
+        ]
+      },
+      "player": {
+        "occluded_body_pixel_centres": 0,
+        "on_background_delta_rgb_at_least_24": 258,
+        "on_background_median_display_gray_255": 252,
+        "on_background_median_max_channel_delta_255": 62,
+        "on_intended_background": 258,
+        "projected_body_pixel_centres": 258,
+        "root_xyz": [
+          -4.0,
+          0.579999983310699,
+          1.0
+        ]
+      },
+      "y": {
+        "occluded_body_pixel_centres": 0,
+        "on_background_delta_rgb_at_least_24": 1432,
+        "on_background_median_display_gray_255": 180,
+        "on_background_median_max_channel_delta_255": 128,
+        "on_intended_background": 1432,
+        "projected_body_pixel_centres": 1432,
+        "root_xyz": [
+          -2.0,
+          0.579999983310699,
+          1.0
+        ]
+      }
+    }
+  },
+  "halo_controls": {
+    "enclosed": {
+      "n": {
+        "centre_xz": [
+          6.0,
+          8.96000003814697
+        ],
+        "exterior_halo_pixels_delta_ge_8": 0,
+        "furthest_distance_to_body_pixel_centres_px": 0.0,
+        "max_delta_against_empty": 0,
+        "max_exterior_halo_delta": 0
+      },
+      "player": {
+        "centre_xz": [
+          -5.0,
+          8.96000003814697
+        ],
+        "exterior_halo_pixels_delta_ge_8": 0,
+        "furthest_distance_to_body_pixel_centres_px": 0.0,
+        "max_delta_against_empty": 0,
+        "max_exterior_halo_delta": 0
+      },
+      "y": {
+        "centre_xz": [
+          3.0,
+          8.96000003814697
+        ],
+        "exterior_halo_pixels_delta_ge_8": 0,
+        "furthest_distance_to_body_pixel_centres_px": 0.0,
+        "max_delta_against_empty": 0,
+        "max_exterior_halo_delta": 0
+      }
+    },
+    "floor": {
+      "n": {
+        "centre_xz": [
+          6.0,
+          0.0
+        ],
+        "exterior_halo_pixels_delta_ge_8": 190,
+        "furthest_distance_to_body_pixel_centres_px": 2.0,
+        "max_delta_against_empty": 167,
+        "max_exterior_halo_delta": 17
+      },
+      "player": {
+        "centre_xz": [
+          -5.0,
+          0.0
+        ],
+        "exterior_halo_pixels_delta_ge_8": 91,
+        "furthest_distance_to_body_pixel_centres_px": 2.0,
+        "max_delta_against_empty": 75,
+        "max_exterior_halo_delta": 28
+      },
+      "y": {
+        "centre_xz": [
+          3.0,
+          0.0
+        ],
+        "exterior_halo_pixels_delta_ge_8": 322,
+        "furthest_distance_to_body_pixel_centres_px": 4.0,
+        "max_delta_against_empty": 150,
+        "max_exterior_halo_delta": 30
+      }
+    },
+    "near_contact": {
+      "n": {
+        "centre_xz": [
+          6.0,
+          8.05749988555908
+        ],
+        "exterior_halo_pixels_delta_ge_8": 193,
+        "furthest_distance_to_body_pixel_centres_px": 2.24,
+        "max_delta_against_empty": 167,
+        "max_exterior_halo_delta": 17
+      },
+      "player": {
+        "centre_xz": [
+          -5.0,
+          8.23999977111816
+        ],
+        "exterior_halo_pixels_delta_ge_8": 75,
+        "furthest_distance_to_body_pixel_centres_px": 2.0,
+        "max_delta_against_empty": 65,
+        "max_exterior_halo_delta": 24
+      },
+      "y": {
+        "centre_xz": [
+          3.0,
+          8.05749988555908
+        ],
+        "exterior_halo_pixels_delta_ge_8": 303,
+        "furthest_distance_to_body_pixel_centres_px": 4.24,
+        "max_delta_against_empty": 150,
+        "max_exterior_halo_delta": 30
+      }
+    }
+  },
+  "c_wall_rows": 204,
+  "c_motion_fixed_centres": {
+    "seconds": 1,
+    "samples_per_second": 50,
+    "world_speed_player_y_n": [
+      16,
+      5,
+      5
+    ],
+    "center_spacing_y_to_n": 0.599999904632568,
+    "geometric_gap": -0.285000205039978,
+    "measured_clear_columns_min_max": [
+      2,
+      4
+    ],
+    "sampled_rows_in_crop": [
+      74,
+      75,
+      76
+    ],
+    "first_sample": {
+      "clear_columns": 3,
+      "y_center_x": 290.0,
+      "n_center_x": 327.5,
+      "background_columns_delta_lt_8": 0
+    },
+    "last_sample": {
+      "clear_columns": 3,
+      "y_center_x": 528.0,
+      "n_center_x": 565.5,
+      "background_columns_delta_lt_8": 0
+    },
+    "pixel_measurement_source": "Original RGB frames before GIF quantization",
+    "background_columns_delta_lt_8_min_max": [
+      0,
+      0
+    ]
+  },
+  "c_gallery_motion": {
+    "enemy_center_separation": 0.899999976158142,
+    "measured_speed_units_per_s": [
+      16.0,
+      5.0,
+      5.0
+    ],
+    "sample_seconds": [
+      0.5,
+      0.75
+    ]
+  },
+  "d_events": {
+    "100_cycles": {
+      "cancel_during_impact": 50,
+      "end_nodes": 117,
+      "normal_end": 50,
+      "peak_nodes": 136,
+      "start_nodes": 117
+    },
+    "cancel_contact_x": [
+      -2.0,
+      -2.0
+    ],
+    "combined_basic_520ms": {
+      "active_effects": 10,
+      "configured_particles": 68,
+      "endpoint_drops": 0,
+      "enemy_alive": [
+        false,
+        false,
+        false
+      ],
+      "gate_unlocked": false,
+      "spawn_state": "idle",
+      "submitted_fragments": 58
+    },
+    "combined_standard_520ms": {
+      "active_effects": 10,
+      "configured_particles": 144,
+      "endpoint_drops": 0,
+      "enemy_alive": [
+        false,
+        false,
+        false
+      ],
+      "gate_unlocked": false,
+      "spawn_state": "idle",
+      "submitted_fragments": 124
+    },
+    "deaths_650ms": {
+      "active_effects": 2,
+      "configured_particles": 64,
+      "endpoint_drops": 0,
+      "enemy_alive": [
+        false,
+        false
+      ],
+      "gate_unlocked": false,
+      "spawn_state": "idle",
+      "submitted_fragments": 64
+    }
+  },
+  "d_depth": {
+    "comparison_crop": [
+      1128,
+      826,
+      178,
+      112
+    ],
+    "failures": [],
+    "renderer": "forward_plus",
+    "sample_s": 0.09,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "wall_present_changed_pixels": 0,
+    "wall_removed_changed_pixels": 863
+  },
+  "failures": []
+}

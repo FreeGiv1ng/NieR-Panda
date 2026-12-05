@@ -131,6 +131,8 @@ func run() -> void:
 	for i in SHOTS.size():
 		var shot := SHOTS[i].instantiate() as Node3D
 		room.add_child(shot)
+		# Historical light-control centre, inside the measured wall shadow.
+		# The enlarged enemy sphere overlaps the wall in this diagnostic.
 		var inset := 0.12 if i == 0 else 0.21
 		shot.position = Vector3(-10.5 + inset, 0.58, -2.0 + i * 2.0)
 		shots.append(shot)

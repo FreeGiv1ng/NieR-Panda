@@ -211,7 +211,8 @@ func _pair(key: String, t: float, contact_time: float, center: Vector3, passes: 
 	# Two projectile noses meet at center. For the N pass the two centers cross.
 	var gap := 0.0 if passes else 1.0
 	player.position = center + Vector3.RIGHT * (clampf(offset, -0.39, 0.35) * 16.0 - 0.26 * gap)
-	enemy.position = center + Vector3.RIGHT * (clampf(-offset, -0.35, 0.39) * 5.0 + 0.20 * gap)
+	var radius: float = enemy.get_node("Body").mesh.radius
+	enemy.position = center + Vector3.RIGHT * (clampf(-offset, -0.35, 0.39) * 5.0 + radius * gap)
 	player.visible = offset >= -0.39 and (offset < 0 or (passes and offset < 0.35))
 	enemy.visible = player.visible
 	if not passes:

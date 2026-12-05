@@ -1,0 +1,368 @@
+{
+  "baseline": "88aedfc13d9c575946beecfa29f545acfca1da6e",
+  "engine": "Godot 4.7.2-stable ed1daf0bf",
+  "unit": "world unit",
+  "measurement": "tools/p2_c/measure_bodies.gd traversed active mesh surfaces after scene instantiation. World extrema include mesh, model and wrapper transforms. Projectile measurements use Body only. Before uses the baseline shared mesh in a control copy. Unit-scale body sizes agree with the independent pre-edit measurements to 0.000001 units.",
+  "design": {
+    "black_sphere_diameter": 1.18,
+    "old_enemy_diameter": 0.4,
+    "new_enemy_diameter": 0.885,
+    "new_radius": 0.4425,
+    "new_fraction_black_sphere": 0.75,
+    "new_to_old_scale": 2.2125
+  },
+  "before": {
+    "models/p2_c/block_black": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "BlockBody": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "PyramidFront": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.819999992847443,
+        0.639999985694885,
+        1.25
+      ],
+      "vertices": 40
+    },
+    "models/p2_c/block_shield": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "BlockBody": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "PyramidFront": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.819999992847443,
+        0.639999985694885,
+        1.25
+      ],
+      "vertices": 40
+    },
+    "models/p2_c/cleaner": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "AxialKeel": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "NoseCap": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "ShellPort": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "ShellStarboard": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "SubWingPort": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "SubWingStarboard": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.939999997615814,
+        0.239999994635582,
+        0.980000019073486
+      ],
+      "vertices": 440
+    },
+    "models/p2_c/cylinder": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "Drum": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        1.0,
+        0.769999980926514,
+        1.0
+      ],
+      "vertices": 192
+    },
+    "models/p2_c/sphere": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "Core": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        1.18000030517578,
+        1.17999994754791,
+        1.18000030517578
+      ],
+      "vertices": 762
+    },
+    "projectiles/p2_c/n": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "Body": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.400000005960464,
+        0.400000005960464,
+        0.400000005960464
+      ],
+      "vertices": 425
+    },
+    "projectiles/p2_c/player": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "Body": [
+          0.999999940395355,
+          0.999999940395355,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.220000013709068,
+        0.220000013709068,
+        0.519999980926514
+      ],
+      "vertices": 24
+    },
+    "projectiles/p2_c/y": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "Body": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.400000005960464,
+        0.400000005960464,
+        0.400000005960464
+      ],
+      "vertices": 425
+    }
+  },
+  "after": {
+    "models/p2_c/block_black": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "BlockBody": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "PyramidFront": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.819999992847443,
+        0.639999985694885,
+        1.25
+      ],
+      "vertices": 40
+    },
+    "models/p2_c/block_shield": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "BlockBody": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "PyramidFront": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.819999992847443,
+        0.639999985694885,
+        1.25
+      ],
+      "vertices": 40
+    },
+    "models/p2_c/cleaner": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "AxialKeel": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "NoseCap": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "ShellPort": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "ShellStarboard": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "SubWingPort": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "SubWingStarboard": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.939999997615814,
+        0.239999994635582,
+        0.980000019073486
+      ],
+      "vertices": 440
+    },
+    "models/p2_c/cylinder": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "Drum": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        1.0,
+        0.769999980926514,
+        1.0
+      ],
+      "vertices": 192
+    },
+    "models/p2_c/sphere": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "Core": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        1.18000030517578,
+        1.17999994754791,
+        1.18000030517578
+      ],
+      "vertices": 762
+    },
+    "projectiles/p2_c/n": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "Body": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.884999990463257,
+        0.884999990463257,
+        0.884999990463257
+      ],
+      "vertices": 425
+    },
+    "projectiles/p2_c/player": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "Body": [
+          0.999999940395355,
+          0.999999940395355,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.220000013709068,
+        0.220000013709068,
+        0.519999980926514
+      ],
+      "vertices": 24
+    },
+    "projectiles/p2_c/y": {
+      "collision_shapes": 0,
+      "scale_by_part": {
+        "Body": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "size_xyz": [
+        0.884999990463257,
+        0.884999990463257,
+        0.884999990463257
+      ],
+      "vertices": 425
+    }
+  },
+  "body_sizes_excluding_halo_trail_shadow": true,
+  "shared_mesh": "assets/projectiles/p2_c/shot_sphere.tres",
+  "other_tracked_assets_unchanged_against_baseline": 37,
+  "after_halo_geometry": {
+    "NShot": {
+      "body_diameter": 0.884999990463257,
+      "diameter": 1.02660000324249,
+      "triangles_body": 768
+    },
+    "PlayerShot": {
+      "padding_local_xyz": [
+        0.0279999971389771,
+        0.0279999971389771,
+        0.0279999971389771
+      ]
+    },
+    "YShot": {
+      "body_diameter": 0.884999990463257,
+      "diameter": 1.04429996013641,
+      "triangles_body": 768
+    }
+  },
+  "player_trail_length": 0.139999985694885,
+  "failures": []
+}

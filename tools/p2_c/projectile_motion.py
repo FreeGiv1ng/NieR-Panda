@@ -71,22 +71,29 @@ def main():
         if encoded.n_frames != 50 or encoded.info["duration"] != 20:
             raise ValueError("unexpected animation timing")
     gaps = [s["clear_columns"] for s in samples]
+    geometry_file = args.frames / "pair-geometry.json"
+    if geometry_file.exists():
+        geometry = json.loads(geometry_file.read_text(encoding="utf-8"))
+    else:
+        # Historical P2-C frame sequences predate capture-side geometry metadata.
+        geometry = {"spacing": 0.60, "diameter": 0.40}
+    surface_gap = geometry["spacing"] - geometry["diameter"]
     report = {
         "seconds": 1, "samples_per_second": 50,
         "world_speed_player_y_n": [16, 5, 5],
-        "center_spacing_y_to_n": 0.6, "geometric_gap": 0.2,
+        "center_spacing_y_to_n": geometry["spacing"], "geometric_gap": surface_gap,
         "measured_clear_columns_min_max": [min(gaps), max(gaps)],
         "sampled_rows_in_crop": [74, 75, 76],
         "first_sample": samples[0], "last_sample": samples[-1],
         "pixel_measurement_source": "Original RGB frames before GIF quantization"
     }
-    if min(gaps) <= 0 or any(samples[i]["y_center_x"] <= samples[i - 1]["y_center_x"]
+    if (surface_gap > 0 and min(gaps) <= 0) or any(samples[i]["y_center_x"] <= samples[i - 1]["y_center_x"]
                              for i in range(1, len(samples))):
         raise ValueError("unexpected pair spacing or motion")
     if empty is not None:
         clear = [s["background_columns_delta_lt_8"] for s in samples]
         report["background_columns_delta_lt_8_min_max"] = [min(clear), max(clear)]
-        if min(clear) == 0:
+        if surface_gap > 0 and min(clear) == 0:
             raise ValueError("no continuous background gap between the two spheres")
     (args.output / "motion.json").write_text(
         json.dumps(report, indent=2) + "\n", encoding="utf-8")
