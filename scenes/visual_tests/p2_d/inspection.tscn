@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/visual_tests/p2_b/inspection.tscn" id="1"]
+[ext_resource type="Script" path="res://scenes/visual_tests/p2_d/inspection.gd" id="2"]
+[ext_resource type="Script" path="res://scenes/visual_tests/p2_d/event_demo.gd" id="3"]
+[ext_resource type="Script" path="res://scenes/visual_tests/p2_d/cleaner_demo.gd" id="4"]
+
+[node name="Inspection" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Events" type="Node3D" parent="Stage/Room"]
+script = ExtResource("3")
+
+[node name="Cleaner" type="Node3D" parent="Stage/Room"]
+script = ExtResource("4")

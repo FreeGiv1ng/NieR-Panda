@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-05",
+  "batch": "P2-D.6",
+  "parent": "c41bb66a6e0f8cd96a4fdd1929f2f7704a72f324",
+  "clean_regression": {
+    "setup": "从固定父提交 git archive 导出 project.godot、main.tscn、assets、scenes，再复制 assets/effects/p2_d 和 scenes/visual_tests/p2_d。导入前确认没有 .godot、addons 和插件启用配置。使用全新用户目录、Godot 4.7.2 Stable、真实图形输出及本机 CPU/GPU，不运行编辑器插件或 Blender。",
+    "main_scene": "res://main.tscn",
+    "hardware": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "graphics": "Vulkan 1.4.325 / Forward+ / 1920×1080",
+    "runs": [
+      {
+        "name": "import",
+        "exit_code": 0,
+        "errors": 0
+      },
+      {
+        "name": "main",
+        "exit_code": 0,
+        "errors": 0
+      },
+      {
+        "name": "a-import",
+        "exit_code": 0,
+        "errors": 0
+      },
+      {
+        "name": "b-room",
+        "exit_code": 0,
+        "errors": 0
+      },
+      {
+        "name": "c-models",
+        "exit_code": 0,
+        "errors": 0
+      },
+      {
+        "name": "c-projectiles",
+        "exit_code": 0,
+        "errors": 0
+      },
+      {
+        "name": "d-scene",
+        "exit_code": 0,
+        "errors": 0
+      },
+      {
+        "name": "d-cleaner",
+        "exit_code": 0,
+        "errors": 0
+      },
+      {
+        "name": "d-events",
+        "exit_code": 0,
+        "errors": 0
+      },
+      {
+        "name": "d-mask",
+        "exit_code": 0,
+        "errors": 0
+      },
+      {
+        "name": "d-depth",
+        "exit_code": 0,
+        "errors": 0
+      }
+    ]
+  },
+  "inherited_runtime": {
+    "git_diff_against_parent_paths": [],
+    "tracked_paths_checked": 65,
+    "scope": [
+      "main.tscn",
+      "assets",
+      "scenes"
+    ],
+    "project_configuration": "干净工程使用父提交的 project.godot，工作树的本机插件启用项由本次提交排除。"
+  },
+  "source_identity": {
+    "first_look_final_isolated_files_identical": 26,
+    "capture_project_files_identical": 20,
+    "capture_project_other_entries": "六个检查/采集脚本的 UID 文件随后在首次最终干净导入时生成。全部运行脚本、Shader、场景和原始资源可与拍摄副本比对。",
+    "sha256_method": "各文本文件先将 CRLF 转成 LF，再求 SHA-256，可对比此次提交中的 Git blob 内容字节。若原工作区字节不同，另列 worktree_sha256。",
+    "paths": {
+      "assets/effects/p2_d/chip.tres": {
+        "lf_sha256": "674daf504fd82aa1a064f513be122110c21b46f48cb94da5c9a51fd069efd292"
+      },
+      "assets/effects/p2_d/fragments.gd": {
+        "lf_sha256": "561803ee5cfefe46f227aa10381e41fbdbe8649c513522ce37928a8ee1eacf05"
+      },
+      "assets/effects/p2_d/fragments.gd.uid": {
+        "lf_sha256": "91e4218e19f30f5502474822f72dfa871510da9d6668a138f1b13669a8a4931a"
+      },
+      "assets/effects/p2_d/grid_mask.gd": {
+        "lf_sha256": "5a1201f37ee3227c94b0aafe206a672e0a6702f47468618e9b2202a3df8a18fc"
+      },
+      "assets/effects/p2_d/grid_mask.gd.uid": {
+        "lf_sha256": "13b28a390b867c3941c1f653c669ec1738733e2fb2ea93923be35c276214cca4"
+      },
+      "assets/effects/p2_d/grid_mask.gdshader": {
+        "lf_sha256": "2e76cb6bf8c87d133f6d306ad0a8fe5efa6ba7630419f6b4ddd00d32396f957d"
+      },
+      "assets/effects/p2_d/grid_mask.gdshader.uid": {
+        "lf_sha256": "3175bd4b397284341c3a980b3d9ac1229a97099031584903a3b7a087f244d644"
+      },
+      "scenes/visual_tests/p2_d/capture.gd": {
+        "lf_sha256": "9938316dfcdfd1b3898a500a51447d901a3cd6b9e66bd51e910d65cd9188d4f4"
+      },
+      "scenes/visual_tests/p2_d/capture.gd.uid": {
+        "lf_sha256": "acc9caef6d6a6cb4f5bb3cee7e400a1e64d76f35ec978facdc9fd556f2905803"
+      },
+      "scenes/visual_tests/p2_d/check_cleaner.gd": {
+        "lf_sha256": "72bcec7cfd6d614516138f466c5054a50890eaf108f728aaeb55f73914958d16"
+      },
+      "scenes/visual_tests/p2_d/check_cleaner.gd.uid": {
+        "lf_sha256": "23028d64c23b5d63f8d7b09499076088d16b056457aeb41ad405d8c506dfb6ed"
+      },
+      "scenes/visual_tests/p2_d/check_display.gd": {
+        "lf_sha256": "93e7d979aa510692742cc954fedf4a2f6d62982035dfb1e5dd2e291c3937fc9f"
+      },
+      "scenes/visual_tests/p2_d/check_display.gd.uid": {
+        "lf_sha256": "b57238a39b0735ffd4ad48f6d33cc4642c37916e4599be1c234e07bce68e78f8"
+      },
+      "scenes/visual_tests/p2_d/check_events.gd": {
+        "lf_sha256": "5b3451549fd150244ee9ae93de12f45aa8c9e1c4ec2bcf30e8fdce0b53270a9c",
+        "worktree_sha256": "40a2ef0957206c286b0f807c81625feb3501d401a37272380c510af86c6518d8"
+      },
+      "scenes/visual_tests/p2_d/check_events.gd.uid": {
+        "lf_sha256": "acd0824bb805e392b6625bbfc062bb81013d8954eb94823f939d3471e060b8c7"
+      },
+      "scenes/visual_tests/p2_d/check_load.gd": {
+        "lf_sha256": "d33909a69dbeb732c868ac2c000f0e01c6394271525088ca77afef14ceade516"
+      },
+      "scenes/visual_tests/p2_d/check_load.gd.uid": {
+        "lf_sha256": "c1886aee8aa981695f489f342a78cd0d868c7dbef55141b24f36b0c6a2192ded"
+      },
+      "scenes/visual_tests/p2_d/check_shared.gd": {
+        "lf_sha256": "1299f0017304ff5881cc58e6e62ed5f6bd84e348489e958efeabc3a3b42f4df8"
+      },
+      "scenes/visual_tests/p2_d/check_shared.gd.uid": {
+        "lf_sha256": "dd31ababaee2fdbe4c417da91c256cef729f45496fb880e2272427e259d4fbe9"
+      },
+      "scenes/visual_tests/p2_d/cleaner_demo.gd": {
+        "lf_sha256": "85f0b72a509f091f8f7f33d187e41a4c3608d1d388dbac7aef337fe8f4222973"
+      },
+      "scenes/visual_tests/p2_d/cleaner_demo.gd.uid": {
+        "lf_sha256": "2dba1ce7ebcadda4633a5f5d9b593d899e6efdfe9450f639803b7e3ee07b7fdd"
+      },
+      "scenes/visual_tests/p2_d/event_demo.gd": {
+        "lf_sha256": "5adfdf599ec1eb0fa83d809aae7a89195b8894ff245cab16c13e009ae24155f3",
+        "worktree_sha256": "116029cbe92e48f984b3214c98a381263abe4f9d3ed816f64a86a97829323d97"
+      },
+      "scenes/visual_tests/p2_d/event_demo.gd.uid": {
+        "lf_sha256": "4237d47bec4df15cc899e47e5d35256c973e7c7b915fa3c19dcad2135b05ea76"
+      },
+      "scenes/visual_tests/p2_d/inspection.gd": {
+        "lf_sha256": "32ef62d8f312d39f908d9d5181c863170bfe0553312d1294aecb0e71e676886a"
+      },
+      "scenes/visual_tests/p2_d/inspection.gd.uid": {
+        "lf_sha256": "d0ab679099ef16c7886f7ab4da7126ab61b97f76943476630dfbca57f06d41e8"
+      },
+      "scenes/visual_tests/p2_d/inspection.tscn": {
+        "lf_sha256": "0d3fca79967bfd3e76cfee3989f243f4e6716c3e2b8c642e2e982349e2bfc10a"
+      }
+    }
+  },
+  "runtime_comparison": {
+    "same_parsed_values_as_first_look": [
+      "cleaner-check.json",
+      "event-check.json",
+      "shared-check.json",
+      "display-check.json"
+    ],
+    "first_look_regression_runs": 13,
+    "r2_geometry_json": "新生成的弹丸 geometry.json 与 P2-C R2 的同名文件逐字节相同。",
+    "r2_geometry_raw_sha256": "79e33d356f4d18a84935a5edb6bbc703d76ff5c0dc7be08387e26e18d70fed2d",
+    "m_room": {
+      "door_width": 3,
+      "floor_cells": 357,
+      "gates": 6,
+      "walls": 74
+    },
+    "camera": {
+      "pitch_degrees": -67.9999923706055,
+      "distance": 36.0,
+      "vertical_fov_degrees": 34.5
+    }
+  },
+  "rerender": {
+    "method": "同版本 capture.gd 从本次独立副本导入后逐帧重渲。每段按文件名排序，逐文件比较归档前的 PNG 字节；清单摘要为每行小写 SHA-256、两个 ASCII 空格、四位帧名及 LF 的 UTF-8 串的 SHA-256。原始序列保存在本地。",
+    "clips": {
+      "dash": {
+        "identical_pngs": 64,
+        "manifest_sha256": "bfc6fc632c101d0cf0033cb4246b22065905bd501c4495e5b313fc1f06b64231"
+      },
+      "death": {
+        "identical_pngs": 115,
+        "manifest_sha256": "b67a451dac771a343c317e7f9e66d4caa66bcc499b8d048da2f1f14eaea775ab"
+      },
+      "combined": {
+        "identical_pngs": 139,
+        "manifest_sha256": "925e67ada22820aef8c70d0f0e6d8ea54ba2e94e7effb3252b6e5ba9a914ff76"
+      }
+    }
+  },
+  "checks_on_evidence": {
+    "trajectory_cases": 6,
+    "position_samples": 60,
+    "max_projection_error_cells_in_godot": 0.0,
+    "independent_decimal_double_recompute_max_abs_distance_cells": 4.577636705249688e-07,
+    "wall_end_z": 7.98000001907349,
+    "first_restored_60hz_sample_after_trigger_ms": 183.333,
+    "event_duration_ms": 180,
+    "mask_occupied_pixels_at_full_removal": 0,
+    "peer_original_material_and_restored_reference_verified": true,
+    "all_four_kinds_submitted_at_completion": 0,
+    "depth_comparison_px": [
+      178,
+      112
+    ],
+    "depth_wall_on_off_changed_pixels": [
+      0,
+      863
+    ],
+    "full_run_peaks": {
+      "effects": 11,
+      "configured": 188,
+      "submitted": 172
+    },
+    "natural_expiry_cycles": 50,
+    "interrupted_cycles": 50,
+    "stable_idle_equal_to_first_look_initial_for_all_reported_fields": true,
+    "performance_provenance": "首轮 load-check.json，本次读取 JSON 和对应脚本并复核方法。各 300 帧的固定模拟步长、渲染回调间隔和最近视口 GPU 时间戳只覆盖隔离试件。",
+    "first_look_callback_p50_p95_p99_ms": {
+      "single_dash_ms": [
+        1.244,
+        1.624,
+        1.796
+      ],
+      "combined_ms": [
+        1.276,
+        1.68,
+        1.802
+      ]
+    },
+    "first_look_stage_gpu_p50_p95_p99_ms": {
+      "single_dash_ms": [
+        1.106,
+        1.524,
+        1.639
+      ],
+      "combined_ms": [
+        1.125,
+        1.561,
+        1.68
+      ]
+    }
+  },
+  "notes": [
+    "0.80 秒是两波头启动间距，完整单波 0.63 秒，正常两波之间的空档 0.17 秒。源或目标消失可提前停止。",
+    "近墙轨迹由隔离驱动预设。正式碰撞、免伤、生成、传输、死亡恢复及长期密集负载仍待后续批次。"
+  ]
+}

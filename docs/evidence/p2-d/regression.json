@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-05",
+  "baseline": "c41bb66a6e0f8cd96a4fdd1929f2f7704a72f324",
+  "method": "固定提交导出 main.tscn、project.godot、assets、scenes，加入本批源码，使用空 .godot 缓存、独立用户目录、无 addons 的工程。图形项均在 Vulkan Forward+ 设备执行。",
+  "renderer": "Godot 4.7.2 Stable / Vulkan Forward+ / RTX 5060 Laptop GPU",
+  "stage": "1920x1080, 4x MSAA",
+  "checks": [
+    {
+      "check": "import",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "main",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "p2-a",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "p2-b-room",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "p2-b-display",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "p2-c-models",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "p2-c-rounds",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "p2-c-gallery",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "p2-d-scene",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "p2-d-cleaner",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "p2-d-events",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "p2-d-mask",
+      "exit": 0,
+      "errors": 0
+    },
+    {
+      "check": "p2-d-display",
+      "exit": 0,
+      "errors": 0
+    }
+  ]
+}

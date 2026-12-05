@@ -1,0 +1,152 @@
+[
+  {
+    "capture_fps": 60,
+    "case": 1,
+    "clip": "enemy",
+    "diagnostics": false,
+    "frames": 91,
+    "time_scale": 1.0,
+    "variant": 0,
+    "review_start_frame": 0
+  },
+  {
+    "capture_fps": 60,
+    "case": 2,
+    "clip": "impacts",
+    "diagnostics": false,
+    "frames": 138,
+    "time_scale": 1.0,
+    "variant": 0,
+    "review_start_frame": 91
+  },
+  {
+    "capture_fps": 60,
+    "case": 3,
+    "clip": "gate",
+    "diagnostics": false,
+    "frames": 76,
+    "time_scale": 1.0,
+    "variant": 0,
+    "review_start_frame": 229
+  },
+  {
+    "capture_fps": 60,
+    "case": 4,
+    "clip": "dash",
+    "diagnostics": false,
+    "frames": 64,
+    "time_scale": 1.0,
+    "variant": 1,
+    "review_start_frame": 305
+  },
+  {
+    "capture_fps": 60,
+    "case": 4,
+    "clip": "dash-slow",
+    "diagnostics": true,
+    "frames": 253,
+    "time_scale": 0.25,
+    "variant": 1,
+    "review_start_frame": 369
+  },
+  {
+    "capture_fps": 60,
+    "case": 5,
+    "clip": "spawn",
+    "diagnostics": false,
+    "frames": 184,
+    "time_scale": 1.0,
+    "variant": 0,
+    "review_start_frame": 622
+  },
+  {
+    "capture_fps": 60,
+    "case": 6,
+    "clip": "transfer",
+    "diagnostics": false,
+    "frames": 142,
+    "time_scale": 1.0,
+    "variant": 0,
+    "review_start_frame": 806
+  },
+  {
+    "capture_fps": 60,
+    "case": 9,
+    "clip": "region",
+    "diagnostics": false,
+    "frames": 172,
+    "time_scale": 1.0,
+    "variant": 0,
+    "review_start_frame": 948
+  },
+  {
+    "capture_fps": 60,
+    "case": 7,
+    "clip": "death",
+    "diagnostics": false,
+    "frames": 115,
+    "time_scale": 1.0,
+    "variant": 0,
+    "review_start_frame": 1120
+  },
+  {
+    "capture_fps": 60,
+    "case": 8,
+    "clip": "combined",
+    "diagnostics": false,
+    "frames": 139,
+    "time_scale": 1.0,
+    "variant": 0,
+    "review_start_frame": 1235
+  },
+  {
+    "capture_fps": 60,
+    "case": 4,
+    "clip": "forward",
+    "diagnostics": false,
+    "frames": 64,
+    "time_scale": 1.0,
+    "variant": 0,
+    "review_start_frame": 1374
+  },
+  {
+    "capture_fps": 60,
+    "case": 4,
+    "clip": "diagonal",
+    "diagnostics": false,
+    "frames": 64,
+    "time_scale": 1.0,
+    "variant": 2,
+    "review_start_frame": 1438
+  },
+  {
+    "capture_fps": 60,
+    "case": 4,
+    "clip": "strafe",
+    "diagnostics": false,
+    "frames": 64,
+    "time_scale": 1.0,
+    "variant": 3,
+    "review_start_frame": 1502
+  },
+  {
+    "capture_fps": 60,
+    "case": 4,
+    "clip": "wall",
+    "diagnostics": false,
+    "frames": 64,
+    "time_scale": 1.0,
+    "variant": 4,
+    "review_start_frame": 1566
+  },
+  {
+    "capture_fps": 60,
+    "case": 4,
+    "clip": "repeat",
+    "diagnostics": false,
+    "frames": 85,
+    "time_scale": 1.0,
+    "variant": 5,
+    "review_start_frame": 1630
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "local": {
+    "changed_pixels": 0,
+    "covered_before": 8287
+  },
+  "renderer": "forward_plus",
+  "submitted_at_45_percent_of_16": {
+    "dissolve": 16,
+    "extract": 16,
+    "reconstruct": 16,
+    "transfer": 14
+  },
+  "viewport": "224x224 orthographic, co-moving camera and model, alpha threshold 0.5",
+  "world": {
+    "changed_pixels": 6930,
+    "covered_before": 8287
+  }
+}

@@ -91,3 +91,7 @@ $s = 'res://scenes/visual_tests/p2_c'
 ~~~
 
 人工查看可在 Godot 打开 [inspection.tscn](../../../scenes/visual_tests/p2_c/inspection.tscn) 按 F6，按 1 查看综合房间、3 查看敌人、4 查看弹丸、5 播放原速轨迹、6 进入近墙专项，Tab 返回。可与固定提交内的三轮图像并排复看。[开发日志](../../DEV_LOG.md) · [测试日志](../../TEST_LOG.md)
+
+## 2026-12-05 · 固定远程提交独立复审补记
+
+用户在 P2-D 启动授权中确认，ChatGPT 已对正式 `main` 的 P2-C 固定提交 `c41bb66a6e0f8cd96a4fdd1929f2f7704a72f324` 完成最终远程独立复审，通过，无阻塞性修正。以上三轮记录保留归档当时的状态。[下一批首轮记录](../p2-d/FIRST_LOOK.md)

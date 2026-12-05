@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-05",
+  "purpose": "P2-D.6 首轮受验媒体正式归档复核",
+  "capture_hz": 60,
+  "all_clips_match_original_png_reencode_per_frame": true,
+  "all_reel_segments_match_labeled_clip_reencode_per_frame": true,
+  "verification_method": "逐个完整解码公开 MP4，按显示顺序读取每帧 8-bit YUV420p 的 SHA-256。另从本地原 PNG 以 encode.py 的 libx264 参数重算 15 段，在内存中解码比对所有 YUV 帧；用同一段名和速度标签对每个单段重算合辑片段，复核 1715 个对应帧及分段边界。重算使用内存 Matroska 容器。文件级 SHA-256 固定实际受验 MP4。时间列为 MP4 mvhd 的原始时标及持续刻度，各段拼接有毫秒舍入。",
+  "raw_png_manifest_method": "以 motion/index.json 的段落次序及每段从 0000 起的文件名顺序，把每个原 PNG 的小写 SHA-256、两个 ASCII 空格、相对捕获根的路径（斜杠分隔）、一个 LF 组成 UTF-8 清单，记录分段及全清单的 SHA-256。解码序列散列则将各帧 SHA-256 的 32 个原始字节按帧顺序连接后再取 SHA-256。",
+  "decoded_frames_singles": 1715,
+  "mp4_files": 16,
+  "mp4_bytes": 3414707,
+  "mp4_largest": "review.mp4",
+  "mp4_largest_bytes": 1728421,
+  "local_raw_png_files": 1715,
+  "local_raw_png_bytes": 341063308,
+  "local_raw_png_manifest_sha256": "07b0e15de39ce9a1c8a60bb18eb4dfb409214eb75494dd6483949d8006676357",
+  "media_metadata": "逐个核查均为一条 H.264/avc1、逐行 1920×1080、yuv420p 视频流。major_brand=isom，minor_version=512，compatible_brands=isomiso2avc1mp41，encoder=Lavf59.6.100，handler_name=VideoHandler，vendor_id 全零，语言 und；mvhd 创建和修改时间均为零。无音轨或附件。两份 PNG 仅综合帧带 sRGB 意图，均无 EXIF。",
+  "stills": [
+    {
+      "file": "dash-phases.png",
+      "size_px": [
+        1016,
+        596
+      ],
+      "bytes": 79491,
+      "sha256": "8bf05599119c1a9ad4bbf6b061477489c0d1861a49ea30c25ad9c5dcb308db4a",
+      "metadata": {}
+    },
+    {
+      "file": "combined.png",
+      "size_px": [
+        1920,
+        1080
+      ],
+      "bytes": 231894,
+      "sha256": "f1c7a47d739676119b8423b1d905ad16c4fc43b4efbc1429a2044c28942f91fb",
+      "metadata": {
+        "srgb": 0
+      }
+    }
+  ],
+  "visual_crosscheck": "综合截图与原始 combined/0032.png 逐字节相同；相位图从同批实拍由 cleaner_frames.py 重建后逐字节相同。目检六组并列图、1×/¼× 标记、原点与 Center、完整墙和并发实弹，逐段读取并检查合辑 15 个标题与速度标记。原速从第 27 帧开始运动，第 38 帧是第一个恢复采样（触发后 183.33 ms），模拟终点在 180 ms。死亡第 72、114 帧与独立空场的指定原 PNG 裁片一致。",
+  "clips": [
+    {
+      "file": "enemy.mp4",
+      "bytes": 106224,
+      "sha256": "c1a2c5c29ec39f639c1d9e1134ec00df48cb0e1bf865556338a77adf44ce1d9f",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 1517,
+      "frames_decoded": 91,
+      "time_scale": 1.0,
+      "review_start_frame": 0,
+      "decoded_yuv_sequence_sha256": "5167374f404d7e0740ac75089ff4e5e8db16c7a701104f5a4f8014ee3920a92f",
+      "raw_png_bytes": 18075353,
+      "raw_png_manifest_sha256": "7a49ac1ca78743290bd5ac8cc6d8485ce55d1f805908b714903462be16129436"
+    },
+    {
+      "file": "impacts.mp4",
+      "bytes": 98698,
+      "sha256": "d49b365749c04b79e2bfb5fcebbe873d5ea7cce46a3461d8bc6c8bad2a02bd2f",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 2300,
+      "frames_decoded": 138,
+      "time_scale": 1.0,
+      "review_start_frame": 91,
+      "decoded_yuv_sequence_sha256": "b8e7c41ce79796a84fdc1d7e113a649d280303aec581eae10e08f0c6f1c67bb5",
+      "raw_png_bytes": 26914689,
+      "raw_png_manifest_sha256": "35da5ba5330576eaf36728d7c7fa44a4cde95ca8da327d2d6a62ff2f427f953e"
+    },
+    {
+      "file": "gate.mp4",
+      "bytes": 93447,
+      "sha256": "9c5c86b1f4eec6fb10cf2ca6c8e14b492645b5345eb9d3d9f2a6de4c143a2daa",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 1267,
+      "frames_decoded": 76,
+      "time_scale": 1.0,
+      "review_start_frame": 229,
+      "decoded_yuv_sequence_sha256": "06a032532fad0225f22edf4edfa1d060f3d0a80700810d1a4e7ec3942b3c8ebb",
+      "raw_png_bytes": 14261800,
+      "raw_png_manifest_sha256": "e0415be4f9fee98be81c190246ea1ca16352284b300a640c33f7bcdc50aa9c18"
+    },
+    {
+      "file": "dash.mp4",
+      "bytes": 85145,
+      "sha256": "854c757c495900aafb57c9e436bd8bb708b8c6ca8effd6a6272626b69983a8e5",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 1067,
+      "frames_decoded": 64,
+      "time_scale": 1.0,
+      "review_start_frame": 305,
+      "decoded_yuv_sequence_sha256": "aeb3ed846013b6df5f4ff3348ddac538820b246b47df72107daff599a019050c",
+      "raw_png_bytes": 12578348,
+      "raw_png_manifest_sha256": "f8f76b24ba95e10483037d16f6248cab55258736f75fbb5b42a4fa69ea6a6470"
+    },
+    {
+      "file": "dash-slow.mp4",
+      "bytes": 173610,
+      "sha256": "fb1356375ad84fd8642151d3f96dc24ae0e67b09df7a829f030f4969cc1e5898",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 4217,
+      "frames_decoded": 253,
+      "time_scale": 0.25,
+      "review_start_frame": 369,
+      "decoded_yuv_sequence_sha256": "5ab720d66a1629e970a58fce25bb66437289384234dd7bc741ca04bb011176fe",
+      "raw_png_bytes": 49948120,
+      "raw_png_manifest_sha256": "d0575bd54453b05bd59db1c605c1c2653d853b252a9996fc3e1c3827feac24bb"
+    },
+    {
+      "file": "spawn.mp4",
+      "bytes": 113930,
+      "sha256": "7d3a7a6c5c23a43b88f31f2ed35e0d0a80df68bda718f3888cb3ab06e1723b65",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 3067,
+      "frames_decoded": 184,
+      "time_scale": 1.0,
+      "review_start_frame": 622,
+      "decoded_yuv_sequence_sha256": "258f49d195e9988730d262ec252de196ea443e807bcc0441d89bd7ce561c4899",
+      "raw_png_bytes": 36299910,
+      "raw_png_manifest_sha256": "41e0529571a0a23bd9ce074a047a394f0b3aa3881833596f191664a606b37ca0"
+    },
+    {
+      "file": "transfer.mp4",
+      "bytes": 138864,
+      "sha256": "2be5d906c001dcc7c4adbbb5c0a64cd567589fc124bf54a8454adc6ab24a6a2d",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 2367,
+      "frames_decoded": 142,
+      "time_scale": 1.0,
+      "review_start_frame": 806,
+      "decoded_yuv_sequence_sha256": "8681431ff49c904d2468498beff3b2fe88ff1845520a020554b2adb3d64c3926",
+      "raw_png_bytes": 28948194,
+      "raw_png_manifest_sha256": "a12a146814a6d1cdba399bc9a968a9e8a994d9c61f964828e008e0428484b6b3"
+    },
+    {
+      "file": "region.mp4",
+      "bytes": 105030,
+      "sha256": "9233f3c10533ade6a6df6eb8c93665d72964748833c42bfee83cea6ef2dee710",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 2867,
+      "frames_decoded": 172,
+      "time_scale": 1.0,
+      "review_start_frame": 948,
+      "decoded_yuv_sequence_sha256": "5df3076411140e20a3bf7c5f081829cdbaa87605b9735d4168d49e6156bc2590",
+      "raw_png_bytes": 33694521,
+      "raw_png_manifest_sha256": "4072a71e85516435d8075bc8885d382ebb456ea17f77801da8b8099bdb349100"
+    },
+    {
+      "file": "death.mp4",
+      "bytes": 107617,
+      "sha256": "bd4cda03ecd5e7cbaa6aba7b5aeb669e096d4be1a1fb7bc2d500869a8d3eb87b",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 1917,
+      "frames_decoded": 115,
+      "time_scale": 1.0,
+      "review_start_frame": 1120,
+      "decoded_yuv_sequence_sha256": "9e14f75ad87efe2a4053bb9b3445a450a985a5b2ec426c02779e418c52a82049",
+      "raw_png_bytes": 22512072,
+      "raw_png_manifest_sha256": "1e35cb5132d8de77f90a63c1d2551964bd981d6866436f1dff6d734d3a05de0c"
+    },
+    {
+      "file": "combined.mp4",
+      "bytes": 231851,
+      "sha256": "6eefd321a8388dd768bbf5ee8d1f516feece453f3a37cf1ef70ddf6ea05c047a",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 2317,
+      "frames_decoded": 139,
+      "time_scale": 1.0,
+      "review_start_frame": 1235,
+      "decoded_yuv_sequence_sha256": "97938d12f2fffa62dfaf1f5b422ecbc0617d85dff300a9f2ceef7c9076079d02",
+      "raw_png_bytes": 30809380,
+      "raw_png_manifest_sha256": "e1de8d4cfa53c4b9dd88888f2ef7a493ef0c76716cb758c73ffcf9cf95805610"
+    },
+    {
+      "file": "forward.mp4",
+      "bytes": 84163,
+      "sha256": "6fd1abf0caa7bedea9f782c145a7bc1c6cd924a476b66261d32ec608367fe0a0",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 1067,
+      "frames_decoded": 64,
+      "time_scale": 1.0,
+      "review_start_frame": 1374,
+      "decoded_yuv_sequence_sha256": "abebcd75469d1a65aac03ac3a27a4559d8cafeeec3c5297af4decb711aa255f5",
+      "raw_png_bytes": 12562693,
+      "raw_png_manifest_sha256": "451bacb19c4bb760b9e9aecac8467de0656b31638632274cda4d66d6c498db5d"
+    },
+    {
+      "file": "diagonal.mp4",
+      "bytes": 85234,
+      "sha256": "fdd3bb2eeb2d42fc997a594eaaa4c46acbc277508f4b342475c4ba11b3180d88",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 1067,
+      "frames_decoded": 64,
+      "time_scale": 1.0,
+      "review_start_frame": 1438,
+      "decoded_yuv_sequence_sha256": "66979855a2898cd34774a75c2d35358c259e6d474499272bf5902747b4d31bd2",
+      "raw_png_bytes": 12586099,
+      "raw_png_manifest_sha256": "3629f4418f311a6c56ccbe8f6927198e8346216a56cb6236dd59e1fa4d458c2d"
+    },
+    {
+      "file": "strafe.mp4",
+      "bytes": 85151,
+      "sha256": "93c88926e161e6fc929b6ab242d68541a663523b6f1d6d0d57cf395ab561f4b4",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 1067,
+      "frames_decoded": 64,
+      "time_scale": 1.0,
+      "review_start_frame": 1502,
+      "decoded_yuv_sequence_sha256": "9238a987fb81ef7a1ea7c723c5d00c2ac494e25c95d208e2b28fa80226da63bf",
+      "raw_png_bytes": 12585594,
+      "raw_png_manifest_sha256": "a00b09db339892014842c70137fca5e18186e0fb8dc907d48e104ad142cd73e0"
+    },
+    {
+      "file": "wall.mp4",
+      "bytes": 83544,
+      "sha256": "18c7077b61eaabb45446b720260fd0c790696f510434259e650b373b1072c0bc",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 1067,
+      "frames_decoded": 64,
+      "time_scale": 1.0,
+      "review_start_frame": 1566,
+      "decoded_yuv_sequence_sha256": "255aa6d4c738bd54dcec8de3ef7a09291cc8047965564d44df9cccbe6d2bbc18",
+      "raw_png_bytes": 12564256,
+      "raw_png_manifest_sha256": "72c2104cbab4287dce3e8aac516957b658ef0b9c9ba50fa8ff38358605868d9c"
+    },
+    {
+      "file": "repeat.mp4",
+      "bytes": 93778,
+      "sha256": "3bb10b1dc8fc5f324174b1ef5ca5ce59633c9fce2b2a87a2477dcb33462c6f25",
+      "movie_timescale": 1000,
+      "movie_duration_ticks": 1417,
+      "frames_decoded": 85,
+      "time_scale": 1.0,
+      "review_start_frame": 1630,
+      "decoded_yuv_sequence_sha256": "21dcecdd0473aee209d9f189792a0d29a62803743c5b08cb5c3800240d78617a",
+      "raw_png_bytes": 16722279,
+      "raw_png_manifest_sha256": "f7877a4d1fdc219c453e433fe704c2c245668247c647f4f6cc4b7f73842cc539"
+    }
+  ],
+  "review": {
+    "file": "review.mp4",
+    "bytes": 1728421,
+    "sha256": "2aa9eee6a2bfac6bd2bcbb9e99f4d5c887c971bbec57002bb5b6a2b68f16e94e",
+    "movie_timescale": 1000,
+    "movie_duration_ticks": 28588,
+    "frames_decoded": 1715,
+    "decoded_yuv_sequence_sha256": "7aa02d37400bc7fca1f3f5cf677a0988c62faa9bf4178441c28b988909526c33"
+  }
+}

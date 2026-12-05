@@ -1,0 +1,50 @@
+{
+  "failures": [],
+  "samples": {
+    "100_cycles": {
+      "cancel_during_impact": 50,
+      "end_nodes": 117,
+      "normal_end": 50,
+      "peak_nodes": 136,
+      "start_nodes": 117
+    },
+    "combined_basic_520ms": {
+      "active_effects": 10,
+      "configured_particles": 68,
+      "endpoint_drops": 0,
+      "enemy_alive": [
+        false,
+        false,
+        false
+      ],
+      "gate_unlocked": false,
+      "spawn_state": "idle",
+      "submitted_fragments": 58
+    },
+    "combined_standard_520ms": {
+      "active_effects": 10,
+      "configured_particles": 144,
+      "endpoint_drops": 0,
+      "enemy_alive": [
+        false,
+        false,
+        false
+      ],
+      "gate_unlocked": false,
+      "spawn_state": "idle",
+      "submitted_fragments": 124
+    },
+    "deaths_650ms": {
+      "active_effects": 2,
+      "configured_particles": 64,
+      "endpoint_drops": 0,
+      "enemy_alive": [
+        false,
+        false
+      ],
+      "gate_unlocked": false,
+      "spawn_state": "idle",
+      "submitted_fragments": 64
+    }
+  }
+}

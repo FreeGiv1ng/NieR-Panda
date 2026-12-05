@@ -1,0 +1,953 @@
+{
+  "consecutive_endpoints": [
+    [
+      3.59999990463257,
+      0.0,
+      0.0
+    ],
+    [
+      5.76000022888184,
+      0.0,
+      2.87999987602234
+    ]
+  ],
+  "dash_recovery_cycles": 100,
+  "dash_runs": [
+    {
+      "direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "distance": 3.6,
+      "max_wall_chip_center_z": null,
+      "samples": [
+        {
+          "core_ground_projection": [
+            -2.0,
+            0.0,
+            0.819999992847443
+          ],
+          "core_visible": true,
+          "ms": 9,
+          "reference_root": [
+            -2.0,
+            0.0,
+            0.819999992847443
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -2.0,
+            0.0,
+            0.639999985694885
+          ],
+          "core_visible": true,
+          "ms": 18,
+          "reference_root": [
+            -2.0,
+            0.0,
+            0.639999985694885
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -2.0,
+            0.0,
+            0.279999971389771
+          ],
+          "core_visible": true,
+          "ms": 36,
+          "reference_root": [
+            -2.0,
+            0.0,
+            0.279999971389771
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -2.0,
+            0.0,
+            -0.440000057220459
+          ],
+          "core_visible": true,
+          "ms": 72,
+          "reference_root": [
+            -2.0,
+            0.0,
+            -0.440000057220459
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -2.0,
+            0.0,
+            -0.799999952316284
+          ],
+          "core_visible": true,
+          "ms": 90,
+          "reference_root": [
+            -2.0,
+            0.0,
+            -0.799999952316284
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -2.0,
+            0.0,
+            -1.40000009536743
+          ],
+          "core_visible": true,
+          "ms": 120,
+          "reference_root": [
+            -2.0,
+            0.0,
+            -1.40000009536743
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -2.0,
+            0.0,
+            -1.88000011444092
+          ],
+          "core_visible": true,
+          "ms": 144,
+          "reference_root": [
+            -2.0,
+            0.0,
+            -1.88000011444092
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -2.0,
+            0.0,
+            -2.24000000953674
+          ],
+          "core_visible": true,
+          "ms": 162,
+          "reference_root": [
+            -2.0,
+            0.0,
+            -2.24000000953674
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -2.0,
+            0.0,
+            -2.57999992370605
+          ],
+          "core_visible": true,
+          "ms": 179,
+          "reference_root": [
+            -2.0,
+            0.0,
+            -2.57999992370605
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -2.0,
+            0.0,
+            -2.59999990463257
+          ],
+          "core_visible": false,
+          "ms": 180,
+          "reference_root": [
+            -2.0,
+            0.0,
+            -2.59999990463257
+          ]
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "distance": 3.6,
+      "max_wall_chip_center_z": null,
+      "samples": [
+        {
+          "core_ground_projection": [
+            -1.8199999332428,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 9,
+          "reference_root": [
+            -1.8199999332428,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -1.63999998569489,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 18,
+          "reference_root": [
+            -1.63999998569489,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -1.27999997138977,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 36,
+          "reference_root": [
+            -1.27999997138977,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -0.559999942779541,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 72,
+          "reference_root": [
+            -0.559999942779541,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -0.200000047683716,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 90,
+          "reference_root": [
+            -0.200000047683716,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            0.400000095367432,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 120,
+          "reference_root": [
+            0.400000095367432,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            0.880000114440918,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 144,
+          "reference_root": [
+            0.880000114440918,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            1.24000000953674,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 162,
+          "reference_root": [
+            1.24000000953674,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            1.57999992370605,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 179,
+          "reference_root": [
+            1.57999992370605,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            1.59999990463257,
+            0.0,
+            1.0
+          ],
+          "core_visible": false,
+          "ms": 180,
+          "reference_root": [
+            1.59999990463257,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "direction": [
+        0.800000011920929,
+        0.0,
+        -0.600000023841858
+      ],
+      "distance": 3.6,
+      "max_wall_chip_center_z": null,
+      "samples": [
+        {
+          "core_ground_projection": [
+            -1.85599994659424,
+            0.0,
+            0.891999959945679
+          ],
+          "core_visible": true,
+          "ms": 9,
+          "reference_root": [
+            -1.85599994659424,
+            0.0,
+            0.891999959945679
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -1.71200001239777,
+            0.0,
+            0.783999979496002
+          ],
+          "core_visible": true,
+          "ms": 18,
+          "reference_root": [
+            -1.71200001239777,
+            0.0,
+            0.783999979496002
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -1.42400002479553,
+            0.0,
+            0.567999958992004
+          ],
+          "core_visible": true,
+          "ms": 36,
+          "reference_root": [
+            -1.42400002479553,
+            0.0,
+            0.567999958992004
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -0.847999930381775,
+            0.0,
+            0.135999917984009
+          ],
+          "core_visible": true,
+          "ms": 72,
+          "reference_root": [
+            -0.847999930381775,
+            0.0,
+            0.135999917984009
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -0.560000061988831,
+            0.0,
+            -0.0800000429153442
+          ],
+          "core_visible": true,
+          "ms": 90,
+          "reference_root": [
+            -0.560000061988831,
+            0.0,
+            -0.0800000429153442
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -0.0799999237060547,
+            0.0,
+            -0.440000057220459
+          ],
+          "core_visible": true,
+          "ms": 120,
+          "reference_root": [
+            -0.0799999237060547,
+            0.0,
+            -0.440000057220459
+          ]
+        },
+        {
+          "core_ground_projection": [
+            0.30400013923645,
+            0.0,
+            -0.728000164031982
+          ],
+          "core_visible": true,
+          "ms": 144,
+          "reference_root": [
+            0.30400013923645,
+            0.0,
+            -0.728000164031982
+          ]
+        },
+        {
+          "core_ground_projection": [
+            0.592000007629395,
+            0.0,
+            -0.944000124931335
+          ],
+          "core_visible": true,
+          "ms": 162,
+          "reference_root": [
+            0.592000007629395,
+            0.0,
+            -0.944000124931335
+          ]
+        },
+        {
+          "core_ground_projection": [
+            0.864000082015991,
+            0.0,
+            -1.14800000190735
+          ],
+          "core_visible": true,
+          "ms": 179,
+          "reference_root": [
+            0.864000082015991,
+            0.0,
+            -1.14800000190735
+          ]
+        },
+        {
+          "core_ground_projection": [
+            0.879999876022339,
+            0.0,
+            -1.16000008583069
+          ],
+          "core_visible": false,
+          "ms": 180,
+          "reference_root": [
+            0.879999876022339,
+            0.0,
+            -1.16000008583069
+          ]
+        }
+      ],
+      "variant": 2
+    },
+    {
+      "direction": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "distance": 3.6,
+      "max_wall_chip_center_z": null,
+      "samples": [
+        {
+          "core_ground_projection": [
+            -2.1800000667572,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 9,
+          "reference_root": [
+            -2.1800000667572,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -2.3600001335144,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 18,
+          "reference_root": [
+            -2.3600001335144,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -2.72000002861023,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 36,
+          "reference_root": [
+            -2.72000002861023,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -3.44000005722046,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 72,
+          "reference_root": [
+            -3.44000005722046,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -3.79999995231628,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 90,
+          "reference_root": [
+            -3.79999995231628,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -4.40000009536743,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 120,
+          "reference_root": [
+            -4.40000009536743,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -4.88000011444092,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 144,
+          "reference_root": [
+            -4.88000011444092,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -5.23999977111816,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 162,
+          "reference_root": [
+            -5.23999977111816,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -5.57999992370605,
+            0.0,
+            1.0
+          ],
+          "core_visible": true,
+          "ms": 179,
+          "reference_root": [
+            -5.57999992370605,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -5.59999990463257,
+            0.0,
+            1.0
+          ],
+          "core_visible": false,
+          "ms": 180,
+          "reference_root": [
+            -5.59999990463257,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "variant": 3
+    },
+    {
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "distance": 1.18,
+      "max_wall_chip_center_z": 7.98000001907349,
+      "samples": [
+        {
+          "core_ground_projection": [
+            4.5,
+            0.0,
+            6.98000001907349
+          ],
+          "core_visible": true,
+          "ms": 9,
+          "reference_root": [
+            4.5,
+            0.0,
+            6.98000001907349
+          ]
+        },
+        {
+          "core_ground_projection": [
+            4.5,
+            0.0,
+            7.16000032424927
+          ],
+          "core_visible": true,
+          "ms": 18,
+          "reference_root": [
+            4.5,
+            0.0,
+            7.16000032424927
+          ]
+        },
+        {
+          "core_ground_projection": [
+            4.5,
+            0.0,
+            7.52000045776367
+          ],
+          "core_visible": true,
+          "ms": 36,
+          "reference_root": [
+            4.5,
+            0.0,
+            7.52000045776367
+          ]
+        },
+        {
+          "core_ground_projection": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ],
+          "core_visible": true,
+          "ms": 72,
+          "reference_root": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ]
+        },
+        {
+          "core_ground_projection": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ],
+          "core_visible": true,
+          "ms": 90,
+          "reference_root": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ]
+        },
+        {
+          "core_ground_projection": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ],
+          "core_visible": true,
+          "ms": 120,
+          "reference_root": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ]
+        },
+        {
+          "core_ground_projection": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ],
+          "core_visible": true,
+          "ms": 144,
+          "reference_root": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ]
+        },
+        {
+          "core_ground_projection": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ],
+          "core_visible": true,
+          "ms": 162,
+          "reference_root": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ]
+        },
+        {
+          "core_ground_projection": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ],
+          "core_visible": true,
+          "ms": 179,
+          "reference_root": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ]
+        },
+        {
+          "core_ground_projection": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ],
+          "core_visible": false,
+          "ms": 180,
+          "reference_root": [
+            4.5,
+            0.0,
+            7.98000001907349
+          ]
+        }
+      ],
+      "variant": 4
+    },
+    {
+      "direction": [
+        0.600000023841858,
+        0.0,
+        0.800000011920929
+      ],
+      "distance": 3.6,
+      "max_wall_chip_center_z": null,
+      "samples": [
+        {
+          "core_ground_projection": [
+            -1.89199995994568,
+            0.0,
+            1.14400005340576
+          ],
+          "core_visible": true,
+          "ms": 9,
+          "reference_root": [
+            -1.89199995994568,
+            0.0,
+            1.14400005340576
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -1.78399991989136,
+            0.0,
+            1.28799998760223
+          ],
+          "core_visible": true,
+          "ms": 18,
+          "reference_root": [
+            -1.78399991989136,
+            0.0,
+            1.28799998760223
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -1.567999958992,
+            0.0,
+            1.57599997520447
+          ],
+          "core_visible": true,
+          "ms": 36,
+          "reference_root": [
+            -1.567999958992,
+            0.0,
+            1.57599997520447
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -1.13599991798401,
+            0.0,
+            2.15199995040894
+          ],
+          "core_visible": true,
+          "ms": 72,
+          "reference_root": [
+            -1.13599991798401,
+            0.0,
+            2.15199995040894
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -0.919999957084656,
+            0.0,
+            2.44000005722046
+          ],
+          "core_visible": true,
+          "ms": 90,
+          "reference_root": [
+            -0.919999957084656,
+            0.0,
+            2.44000005722046
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -0.559999942779541,
+            0.0,
+            2.92000007629395
+          ],
+          "core_visible": true,
+          "ms": 120,
+          "reference_root": [
+            -0.559999942779541,
+            0.0,
+            2.92000007629395
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -0.271999835968018,
+            0.0,
+            3.30400013923645
+          ],
+          "core_visible": true,
+          "ms": 144,
+          "reference_root": [
+            -0.271999835968018,
+            0.0,
+            3.30400013923645
+          ]
+        },
+        {
+          "core_ground_projection": [
+            -0.0559998750686646,
+            0.0,
+            3.59200000762939
+          ],
+          "core_visible": true,
+          "ms": 162,
+          "reference_root": [
+            -0.0559998750686646,
+            0.0,
+            3.59200000762939
+          ]
+        },
+        {
+          "core_ground_projection": [
+            0.148000001907349,
+            0.0,
+            3.86400008201599
+          ],
+          "core_visible": true,
+          "ms": 179,
+          "reference_root": [
+            0.148000001907349,
+            0.0,
+            3.86400008201599
+          ]
+        },
+        {
+          "core_ground_projection": [
+            0.160000085830688,
+            0.0,
+            3.87999987602234
+          ],
+          "core_visible": false,
+          "ms": 180,
+          "reference_root": [
+            0.160000085830688,
+            0.0,
+            3.87999987602234
+          ]
+        }
+      ],
+      "variant": 5
+    }
+  ],
+  "death": {
+    "death_play_count": 1,
+    "observed_empty_hold_s": 4.0,
+    "seconds": 0.72,
+    "suppressed_events": [
+      "manual_retry",
+      "guard_node_destroyed",
+      "damage",
+      "dash_end"
+    ]
+  },
+  "direct_children_before_after": [
+    1,
+    1
+  ],
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "max_core_projection_error_cells": 0.0,
+  "region": {
+    "arrive_s": 0.55,
+    "depart_s": 0.45,
+    "wait_ready_test_s": 3,
+    "wait_switch_test_s": 2
+  }
+}

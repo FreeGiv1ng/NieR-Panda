@@ -1,0 +1,9 @@
+[gd_resource type="BoxMesh" format=3]
+
+[sub_resource type="StandardMaterial3D" id="Matte"]
+vertex_color_use_as_albedo = true
+roughness = 0.86
+metallic_specular = 0.22
+
+[resource]
+material = SubResource("Matte")
