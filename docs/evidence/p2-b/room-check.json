@@ -1,0 +1,107 @@
+{
+  "angle_comparison": {
+    "camera_position": [
+      0.0,
+      33.3786163330078,
+      15.3858413696289
+    ],
+    "degrees": 68,
+    "visible_top_samples_out_of_81": {
+      "Gauge_-10_-8": 81,
+      "Gauge_-10_0": 81,
+      "Gauge_-10_8": 72,
+      "Gauge_0_-8": 81,
+      "Gauge_0_0": 81,
+      "Gauge_0_8": 72,
+      "Gauge_10_-8": 81,
+      "Gauge_10_0": 81,
+      "Gauge_10_8": 72,
+      "InsetProbe": 81,
+      "LipProbe": 18
+    }
+  },
+  "baseline": {
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "draw_calls": 50.0,
+    "driver": "vulkan",
+    "engine": "4.7.2-stable (official)",
+    "fps": 143.92,
+    "frames": 240,
+    "msaa": "4x",
+    "primitives": 30486.0,
+    "renderer": "forward_plus",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "vsync_mode": 1,
+    "wall_clock_ms_per_frame": 6.948,
+    "warmup_frames": 120
+  },
+  "camera": {
+    "fov": 32.0,
+    "net_corners_px": {
+      "(-10.5, 0.0, -8.5)": [
+        480.057,
+        128.316
+      ],
+      "(-10.5, 0.0, 8.5)": [
+        355.302,
+        869.173
+      ],
+      "(10.5, 0.0, -8.5)": [
+        1439.943,
+        128.316
+      ],
+      "(10.5, 0.0, 8.5)": [
+        1564.698,
+        869.173
+      ]
+    },
+    "position": [
+      0.0,
+      31.1769142150879,
+      19.8999996185303
+    ]
+  },
+  "failures": [],
+  "geometry": {
+    "door_width": 3,
+    "floor_cells": 357,
+    "gates": 6,
+    "walls": 74
+  },
+  "grid_samples": [
+    {
+      "boundary_srgb": "c2bda8",
+      "cell_srgb": "dbd5be",
+      "pitch_x_px": 47.14,
+      "z": -6
+    },
+    {
+      "boundary_srgb": "c2bca8",
+      "cell_srgb": "dbd5be",
+      "pitch_x_px": 50.97,
+      "z": 0
+    },
+    {
+      "boundary_srgb": "c4beaa",
+      "cell_srgb": "dbd5be",
+      "pitch_x_px": 55.47,
+      "z": 6
+    }
+  ],
+  "visible_top_samples_out_of_81": {
+    "Gauge_-10_-8": 81,
+    "Gauge_-10_0": 81,
+    "Gauge_-10_8": 63,
+    "Gauge_0_-8": 81,
+    "Gauge_0_0": 81,
+    "Gauge_0_8": 63,
+    "Gauge_10_-8": 81,
+    "Gauge_10_0": 81,
+    "Gauge_10_8": 63,
+    "InsetProbe": 81,
+    "LipProbe": 0
+  }
+}

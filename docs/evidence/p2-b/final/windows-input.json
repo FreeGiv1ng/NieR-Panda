@@ -1,0 +1,1152 @@
+{
+  "layout_status": "passed",
+  "focus_status": "not_run",
+  "method": "Win32 SendInput (absolute mouse, left click and sample key), keybd_event, GetClientRect/GetDpiForWindow; Godot root viewport PNG",
+  "dpi": 120,
+  "primary_display_px": [
+    2560,
+    1440
+  ],
+  "screenshots": [
+    "room-closed.png",
+    "reticle-wall.png",
+    "reticle-surround.png",
+    "room-open.png",
+    "occlusion.png",
+    "hud-sample.png",
+    "small.png",
+    "narrow.png",
+    "wide.png"
+  ],
+  "before_test": {
+    "accepted_clicks": 0,
+    "alt_down": false,
+    "content_rect": [
+      0.0,
+      0.0,
+      1920.0,
+      1080.0
+    ],
+    "content_xy": [
+      960.0,
+      540.0
+    ],
+    "diagnostics": false,
+    "engine_ms": 1559,
+    "event": "sample",
+    "focus": true,
+    "gates_open": false,
+    "hud_sample": 0,
+    "last_valid_xz": [
+      0.0,
+      1.89999771118164
+    ],
+    "left_down": false,
+    "tab_down": false,
+    "valid": true,
+    "window_size": [
+      1920,
+      1080
+    ],
+    "window_xy": [
+      960.0,
+      540.0
+    ],
+    "xz": [
+      0.0,
+      1.89999771118164
+    ]
+  },
+  "samples": [
+    {
+      "intended_xy": [
+        1270,
+        458
+      ],
+      "win32_after_send_xy": [
+        1270,
+        458
+      ],
+      "native_client_size": [
+        1920,
+        1080
+      ],
+      "engine": {
+        "accepted_clicks": 0,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          0.0,
+          1920.0,
+          1080.0
+        ],
+        "content_xy": [
+          1270.0,
+          458.0
+        ],
+        "diagnostics": false,
+        "engine_ms": 1607,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          6.54179239273071,
+          0.0336904525756836
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1920,
+          1080
+        ],
+        "window_xy": [
+          1270.0,
+          458.0
+        ],
+        "xz": [
+          6.54179239273071,
+          0.0336904525756836
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        1139,
+        877
+      ],
+      "win32_after_send_xy": [
+        1139,
+        877
+      ],
+      "native_client_size": [
+        1920,
+        1080
+      ],
+      "engine": {
+        "accepted_clicks": 0,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          0.0,
+          1920.0,
+          1080.0
+        ],
+        "content_xy": [
+          1139.0,
+          877.0
+        ],
+        "diagnostics": false,
+        "engine_ms": 1774,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          3.43635845184326,
+          8.87765312194824
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1920,
+          1080
+        ],
+        "window_xy": [
+          1139.0,
+          877.0
+        ],
+        "xz": [
+          3.43635845184326,
+          8.87765312194824
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        235,
+        310
+      ],
+      "win32_after_send_xy": [
+        235,
+        310
+      ],
+      "native_client_size": [
+        1920,
+        1080
+      ],
+      "engine": {
+        "accepted_clicks": 0,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          0.0,
+          1920.0,
+          1080.0
+        ],
+        "content_xy": [
+          235.0,
+          310.0
+        ],
+        "diagnostics": false,
+        "engine_ms": 1941,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          -15.8550968170166,
+          -3.52491474151611
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1920,
+          1080
+        ],
+        "window_xy": [
+          235.0,
+          310.0
+        ],
+        "xz": [
+          -15.8550968170166,
+          -3.52491474151611
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        1270,
+        458
+      ],
+      "win32_after_send_xy": [
+        1270,
+        458
+      ],
+      "native_client_size": [
+        1920,
+        1080
+      ],
+      "engine": {
+        "accepted_clicks": 0,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          0.0,
+          1920.0,
+          1080.0
+        ],
+        "content_xy": [
+          1270.0,
+          458.0
+        ],
+        "diagnostics": false,
+        "engine_ms": 2101,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          6.54179239273071,
+          0.0336904525756836
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1920,
+          1080
+        ],
+        "window_xy": [
+          1270.0,
+          458.0
+        ],
+        "xz": [
+          6.54179239273071,
+          0.0336904525756836
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        960,
+        540
+      ],
+      "win32_after_send_xy": [
+        960,
+        540
+      ],
+      "native_client_size": [
+        1920,
+        1080
+      ],
+      "engine": {
+        "accepted_clicks": 1,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          0.0,
+          1920.0,
+          1080.0
+        ],
+        "content_xy": [
+          960.0,
+          540.0
+        ],
+        "diagnostics": false,
+        "engine_ms": 2921,
+        "event": "click",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          0.0,
+          1.89999771118164
+        ],
+        "left_down": true,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1920,
+          1080
+        ],
+        "window_xy": [
+          960.0,
+          540.0
+        ],
+        "xz": [
+          0.0,
+          1.89999771118164
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        640,
+        360
+      ],
+      "win32_after_send_xy": [
+        640,
+        360
+      ],
+      "native_client_size": [
+        1280,
+        720
+      ],
+      "engine": {
+        "accepted_clicks": 2,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "content_xy": [
+          960.0,
+          540.0
+        ],
+        "diagnostics": false,
+        "engine_ms": 3442,
+        "event": "click",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          0.0,
+          1.89999771118164
+        ],
+        "left_down": true,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1280,
+          720
+        ],
+        "window_xy": [
+          640.0,
+          360.0
+        ],
+        "xz": [
+          0.0,
+          1.89999771118164
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        8,
+        8
+      ],
+      "win32_after_send_xy": [
+        8,
+        8
+      ],
+      "native_client_size": [
+        1280,
+        720
+      ],
+      "engine": {
+        "accepted_clicks": 2,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "content_xy": [
+          12.0,
+          12.0
+        ],
+        "diagnostics": false,
+        "engine_ms": 3505,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          -22.3678951263428,
+          -11.5364618301392
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1280,
+          720
+        ],
+        "window_xy": [
+          8.0,
+          8.0
+        ],
+        "xz": [
+          -22.3678951263428,
+          -11.5364618301392
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        1271,
+        711
+      ],
+      "win32_after_send_xy": [
+        1271,
+        711
+      ],
+      "native_client_size": [
+        1280,
+        720
+      ],
+      "engine": {
+        "accepted_clicks": 2,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "content_xy": [
+          1906.5,
+          1066.5
+        ],
+        "diagnostics": false,
+        "engine_ms": 3560,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          17.4576930999756,
+          12.373664855957
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1280,
+          720
+        ],
+        "window_xy": [
+          1271.0,
+          711.0
+        ],
+        "xz": [
+          17.4576930999756,
+          12.373664855957
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        640,
+        360
+      ],
+      "win32_after_send_xy": [
+        640,
+        360
+      ],
+      "native_client_size": [
+        1280,
+        720
+      ],
+      "engine": {
+        "accepted_clicks": 2,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "content_xy": [
+          960.0,
+          540.0
+        ],
+        "diagnostics": false,
+        "engine_ms": 3609,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          0.0,
+          1.89999771118164
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1280,
+          720
+        ],
+        "window_xy": [
+          640.0,
+          360.0
+        ],
+        "xz": [
+          0.0,
+          1.89999771118164
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        600,
+        450
+      ],
+      "win32_after_send_xy": [
+        600,
+        450
+      ],
+      "native_client_size": [
+        1200,
+        900
+      ],
+      "engine": {
+        "accepted_clicks": 3,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          113.0,
+          1200.0,
+          675.0
+        ],
+        "content_xy": [
+          960.0,
+          539.200012207031
+        ],
+        "diagnostics": false,
+        "engine_ms": 4193,
+        "event": "click",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          0.0,
+          1.8821325302124
+        ],
+        "left_down": true,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1200,
+          900
+        ],
+        "window_xy": [
+          600.0,
+          450.0
+        ],
+        "xz": [
+          0.0,
+          1.8821325302124
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        8,
+        120
+      ],
+      "win32_after_send_xy": [
+        8,
+        120
+      ],
+      "native_client_size": [
+        1200,
+        900
+      ],
+      "engine": {
+        "accepted_clicks": 3,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          113.0,
+          1200.0,
+          675.0
+        ],
+        "content_xy": [
+          12.8000001907349,
+          11.1999998092651
+        ],
+        "diagnostics": false,
+        "engine_ms": 4256,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          -22.3537521362305,
+          -11.5596685409546
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1200,
+          900
+        ],
+        "window_xy": [
+          8.0,
+          120.0
+        ],
+        "xz": [
+          -22.3537521362305,
+          -11.5596685409546
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        1191,
+        779
+      ],
+      "win32_after_send_xy": [
+        1191,
+        779
+      ],
+      "native_client_size": [
+        1200,
+        900
+      ],
+      "engine": {
+        "accepted_clicks": 3,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          113.0,
+          1200.0,
+          675.0
+        ],
+        "content_xy": [
+          1905.59997558594,
+          1065.59997558594
+        ],
+        "diagnostics": false,
+        "engine_ms": 4310,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          17.4443473815918,
+          12.3577098846436
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1200,
+          900
+        ],
+        "window_xy": [
+          1191.0,
+          779.0
+        ],
+        "xz": [
+          17.4443473815918,
+          12.3577098846436
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        600,
+        40
+      ],
+      "win32_after_send_xy": [
+        600,
+        40
+      ],
+      "native_client_size": [
+        1200,
+        900
+      ],
+      "engine": {
+        "accepted_clicks": 3,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          113.0,
+          1200.0,
+          675.0
+        ],
+        "content_xy": null,
+        "diagnostics": false,
+        "engine_ms": 4369,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          17.4443473815918,
+          12.3577098846436
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": false,
+        "window_size": [
+          1200,
+          900
+        ],
+        "window_xy": [
+          600.0,
+          40.0
+        ],
+        "xz": null
+      }
+    },
+    {
+      "intended_xy": [
+        600,
+        40
+      ],
+      "win32_after_send_xy": [
+        600,
+        40
+      ],
+      "native_client_size": [
+        1200,
+        900
+      ],
+      "engine": {
+        "accepted_clicks": 3,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          113.0,
+          1200.0,
+          675.0
+        ],
+        "content_xy": null,
+        "diagnostics": false,
+        "engine_ms": 4416,
+        "event": "click",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          17.4443473815918,
+          12.3577098846436
+        ],
+        "left_down": true,
+        "tab_down": false,
+        "valid": false,
+        "window_size": [
+          1200,
+          900
+        ],
+        "window_xy": [
+          600.0,
+          40.0
+        ],
+        "xz": null
+      }
+    },
+    {
+      "intended_xy": [
+        600,
+        450
+      ],
+      "win32_after_send_xy": [
+        600,
+        450
+      ],
+      "native_client_size": [
+        1200,
+        900
+      ],
+      "engine": {
+        "accepted_clicks": 3,
+        "alt_down": false,
+        "content_rect": [
+          0.0,
+          113.0,
+          1200.0,
+          675.0
+        ],
+        "content_xy": [
+          960.0,
+          539.200012207031
+        ],
+        "diagnostics": false,
+        "engine_ms": 4479,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          0.0,
+          1.8821325302124
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1200,
+          900
+        ],
+        "window_xy": [
+          600.0,
+          450.0
+        ],
+        "xz": [
+          0.0,
+          1.8821325302124
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        840,
+        360
+      ],
+      "win32_after_send_xy": [
+        840,
+        360
+      ],
+      "native_client_size": [
+        1680,
+        720
+      ],
+      "engine": {
+        "accepted_clicks": 4,
+        "alt_down": false,
+        "content_rect": [
+          200.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "content_xy": [
+          960.0,
+          540.0
+        ],
+        "diagnostics": false,
+        "engine_ms": 5061,
+        "event": "click",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          0.0,
+          1.89999771118164
+        ],
+        "left_down": true,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1680,
+          720
+        ],
+        "window_xy": [
+          840.0,
+          360.0
+        ],
+        "xz": [
+          0.0,
+          1.89999771118164
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        208,
+        8
+      ],
+      "win32_after_send_xy": [
+        208,
+        8
+      ],
+      "native_client_size": [
+        1680,
+        720
+      ],
+      "engine": {
+        "accepted_clicks": 4,
+        "alt_down": false,
+        "content_rect": [
+          200.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "content_xy": [
+          12.0,
+          12.0
+        ],
+        "diagnostics": false,
+        "engine_ms": 5125,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          -22.3678951263428,
+          -11.5364618301392
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1680,
+          720
+        ],
+        "window_xy": [
+          208.0,
+          8.0
+        ],
+        "xz": [
+          -22.3678951263428,
+          -11.5364618301392
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        1471,
+        711
+      ],
+      "win32_after_send_xy": [
+        1471,
+        711
+      ],
+      "native_client_size": [
+        1680,
+        720
+      ],
+      "engine": {
+        "accepted_clicks": 4,
+        "alt_down": false,
+        "content_rect": [
+          200.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "content_xy": [
+          1906.5,
+          1066.5
+        ],
+        "diagnostics": false,
+        "engine_ms": 5180,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          17.4576930999756,
+          12.373664855957
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1680,
+          720
+        ],
+        "window_xy": [
+          1471.0,
+          711.0
+        ],
+        "xz": [
+          17.4576930999756,
+          12.373664855957
+        ]
+      }
+    },
+    {
+      "intended_xy": [
+        80,
+        360
+      ],
+      "win32_after_send_xy": [
+        80,
+        360
+      ],
+      "native_client_size": [
+        1680,
+        720
+      ],
+      "engine": {
+        "accepted_clicks": 4,
+        "alt_down": false,
+        "content_rect": [
+          200.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "content_xy": null,
+        "diagnostics": false,
+        "engine_ms": 5237,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          17.4576930999756,
+          12.373664855957
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": false,
+        "window_size": [
+          1680,
+          720
+        ],
+        "window_xy": [
+          80.0,
+          360.0
+        ],
+        "xz": null
+      }
+    },
+    {
+      "intended_xy": [
+        80,
+        360
+      ],
+      "win32_after_send_xy": [
+        80,
+        360
+      ],
+      "native_client_size": [
+        1680,
+        720
+      ],
+      "engine": {
+        "accepted_clicks": 4,
+        "alt_down": false,
+        "content_rect": [
+          200.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "content_xy": null,
+        "diagnostics": false,
+        "engine_ms": 5283,
+        "event": "click",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          17.4576930999756,
+          12.373664855957
+        ],
+        "left_down": true,
+        "tab_down": false,
+        "valid": false,
+        "window_size": [
+          1680,
+          720
+        ],
+        "window_xy": [
+          80.0,
+          360.0
+        ],
+        "xz": null
+      }
+    },
+    {
+      "intended_xy": [
+        840,
+        360
+      ],
+      "win32_after_send_xy": [
+        840,
+        360
+      ],
+      "native_client_size": [
+        1680,
+        720
+      ],
+      "engine": {
+        "accepted_clicks": 4,
+        "alt_down": false,
+        "content_rect": [
+          200.0,
+          0.0,
+          1280.0,
+          720.0
+        ],
+        "content_xy": [
+          960.0,
+          540.0
+        ],
+        "diagnostics": false,
+        "engine_ms": 5348,
+        "event": "sample",
+        "focus": true,
+        "gates_open": false,
+        "hud_sample": 0,
+        "last_valid_xz": [
+          0.0,
+          1.89999771118164
+        ],
+        "left_down": false,
+        "tab_down": false,
+        "valid": true,
+        "window_size": [
+          1680,
+          720
+        ],
+        "window_xy": [
+          840.0,
+          360.0
+        ],
+        "xz": [
+          0.0,
+          1.89999771118164
+        ]
+      }
+    }
+  ],
+  "focus_sequence": []
+}

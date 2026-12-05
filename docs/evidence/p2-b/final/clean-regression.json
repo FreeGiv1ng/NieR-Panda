@@ -1,0 +1,53 @@
+{
+  "baseline": "01b75ff640bfdf991b8c924ff335ae4730164e45",
+  "clean_copy": "基线的 project.godot、main.tscn、P2-A GLB 和场景，加本批 P2-B 场景与脚本；新的引擎配置目录与导入缓存，无 addons",
+  "engine": "4.7.2-stable (official)",
+  "renderer": "forward_plus",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "headless_import": "通过",
+  "p2_a": "P2-A checks PASS failures=0",
+  "p2_b_geometry": {
+    "door_width": 3,
+    "floor_cells": 357,
+    "gates": 6,
+    "walls": 74
+  },
+  "p2_b_camera": {
+    "distance": 36.0,
+    "far_threshold_top_y_px": 48.0741882324219,
+    "far_wall_top_y_px": 56.2227172851563,
+    "fov_vertical_deg": 34.5,
+    "hud_gap_px": 39.4302978515625,
+    "near_plinth_bottom_y_px": 966.569702148438,
+    "net_corners_px": {
+      "(-10.5, 0.0, -8.5)": [
+        502.299,
+        119.669
+      ],
+      "(-10.5, 0.0, 8.5)": [
+        415.363,
+        857.416
+      ],
+      "(10.5, 0.0, -8.5)": [
+        1417.701,
+        119.669
+      ],
+      "(10.5, 0.0, 8.5)": [
+        1504.637,
+        857.416
+      ]
+    },
+    "pitch_deg": -67.9999923706055,
+    "position": [
+      0.0,
+      33.3786201477051,
+      15.3858366012573
+    ],
+    "target": [
+      0.0,
+      0.0,
+      1.89999771118164
+    ]
+  },
+  "p2_b_failures": []
+}

@@ -153,3 +153,13 @@ E 阶段在路线图和两份日志登记最终结果，订正 GDD、美术、UI
 DEC-104 自本批起将正常制作批次的归档、审查、精确暂存、提交和向正式 main 快进推送纳入统一授权。每批有具体限制时以该次授权为准。ChatGPT 在同步后复核固定提交，必要修正按授权范围回归并补充同步。一般复审结果随下一批归档，一级阶段结项时核齐。[决策](DECISIONS.md) · [协作规范](../AGENTS.md) · [Git 工作流程](GIT_WORKFLOW.md) · [开发路线](ROADMAP.md)
 
 本次将工具链与对该归档首次生效的流程作为一笔提交，父基线为 `99f1817215b14079c226250fabd147ef040aabec`。归档前，正式仓库 HEAD、origin/main、GitHub 直接查询结果相同，暂存区为空。固定版本可用 `git log -1 --format="%H %P" --fixed-strings --grep="art: archive accepted P2-A toolchain and batch workflow" main` 定位，精确变更清单可用 `git show --name-status <该提交>` 读取。推送后的三方 SHA 在本次交付回执核对；最终远程归档复核待 ChatGPT 执行。
+
+## 2026-12-05 · P2-B 代表性 M 房与画面基准
+
+P2-B 从 P2-A 的固定提交 `01b75ff640bfdf991b8c924ff335ae4730164e45` 开始。ChatGPT 对该 P2-A 远程提交的最终独立复核通过，无需修正，本批随档补记。[P2-A 验收记录](evidence/p2-a/ARCHIVE.md)
+
+WB-02 在独立场景搭建了一间净尺寸 21×17 的 M 房。地板按世界坐标绘制格线，74 个不透明墙块与 6 个斜纹门禁共用 P2-A 自制倒角网格。房间底座、两端门槛及三组场外几何由脚本生成。WB-09、WB-10 在同一场景接入固定透视、等比内容区、五格生命与连续能量条、断开十字准星及可切换的显示试样。[场景入口](../scenes/visual_tests/p2_b/inspection.tscn)
+
+用户和 ChatGPT 接受首轮地板、墙体、门禁、场外密度、基础光照和 HUD。首轮暂留 60°，另取得 68° 对照。随后调整 M 房至 68°、垂直 FOV 34.5°，镜距 36，目标 (0,0,1.9)。用户查看最终实景后确认画面通过。两轮参数和截图分别留存，贴墙盲区继续复验。场景资产达到 Visual Verified，正式玩法集成和最终验收留给对应阶段。[首轮观察](evidence/p2-b/FIRST_LOOK.md) · [最终实景](evidence/p2-b/final/room-closed.png)
+
+人工焦点专项从用户实际 Alt+Tab 操作取得失焦、获焦、恢复首击及松开后的采样。工程记录另保留首轮 Win32 采集的证据缺口，以及最终机位的窗口回归。ChatGPT 已复审首轮本地材料，P2-B 固定远程提交仍待独立复核；下批实施须单独授权。[测试日志](TEST_LOG.md) · [P2-B 归档与证据索引](evidence/p2-b/ARCHIVE.md)
