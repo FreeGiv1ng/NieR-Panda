@@ -1,0 +1,30 @@
+{
+  "source": "worktree",
+  "runs": [
+    {
+      "exit": 1,
+      "issues": [],
+      "fps": 30,
+      "steps": 322,
+      "display_frames": 161,
+      "assertions": 67,
+      "failures": [
+        "pending lethal boundary dash: new pulse/dash protects only with permission"
+      ],
+      "trace_sha256": "47c798e6f4c3a37db1d08b1cc37c1aa6213037ecc42a60f051c9375149878ac4"
+    },
+    {
+      "exit": 1,
+      "issues": [],
+      "fps": 144,
+      "steps": 322,
+      "display_frames": 771,
+      "assertions": 67,
+      "failures": [
+        "pending lethal boundary dash: new pulse/dash protects only with permission"
+      ],
+      "trace_sha256": "47c798e6f4c3a37db1d08b1cc37c1aa6213037ecc42a60f051c9375149878ac4"
+    }
+  ],
+  "passed": false
+}

@@ -1,0 +1,35 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+SCRIPT ERROR: Parse Error: Cannot infer the type of "end_text" variable because the value doesn't have a set type.
+   at: GDScript::reload (res://tools/p3_d/lab.gd:135)
+ERROR: Failed to load script "res://tools/p3_d/lab.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Invalid call. Nonexistent function '_unhandled_key_input' in base 'Node3D'.
+   at: lab_key (res://tools/p3_d/bench.gd:168)
+   GDScript backtrace (most recent call first):
+       [0] lab_key (res://tools/p3_d/bench.gd:168)
+       [1] lab_smoke (res://tools/p3_d/bench.gd:174)
+       [2] run (res://tools/p3_d/bench.gd:198)
+SCRIPT ERROR: Invalid access to property or key 'mode' on a base object of type 'Node3D'.
+   at: lab_smoke (res://tools/p3_d/bench.gd:177)
+   GDScript backtrace (most recent call first):
+       [0] lab_smoke (res://tools/p3_d/bench.gd:177)
+
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+SCRIPT ERROR: Parse Error: Cannot infer the type of "end_text" variable because the value doesn't have a set type.
+   at: GDScript::reload (res://tools/p3_d/lab.gd:135)
+ERROR: Failed to load script "res://tools/p3_d/lab.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+SCRIPT ERROR: Invalid call. Nonexistent function '_unhandled_key_input' in base 'Node3D'.
+   at: lab_key (res://tools/p3_d/bench.gd:168)
+   GDScript backtrace (most recent call first):
+       [0] lab_key (res://tools/p3_d/bench.gd:168)
+       [1] lab_smoke (res://tools/p3_d/bench.gd:174)
+       [2] run (res://tools/p3_d/bench.gd:198)
+SCRIPT ERROR: Invalid access to property or key 'mode' on a base object of type 'Node3D'.
+   at: lab_smoke (res://tools/p3_d/bench.gd:177)
+   GDScript backtrace (most recent call first):
+       [0] lab_smoke (res://tools/p3_d/bench.gd:177)

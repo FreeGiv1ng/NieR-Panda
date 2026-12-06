@@ -36,7 +36,7 @@ class CombatTrial(native.Trial):
         hwnd = int(cfg["hwnd"])
         owner = wt.DWORD()
         api.GetWindowThreadProcessId(hwnd, ct.byref(owner))
-        self.check("owned HWND; official default denies firing", owner.value == self.process.pid
+        self.check("owned HWND; no fixture veto or shot before first input", owner.value == self.process.pid
                    and cfg["default_permit_empty"] and cfg["player_shots"] == 0)
         self.window = win.Session(hwnd, None, None, self.out)
         self.window.focus()
@@ -95,7 +95,7 @@ class CombatTrial(native.Trial):
         firing = self.sample("fresh input after focus")
         self.check("fresh press resumes shots", firing["player_shots"] > back["player_shots"])
         reset = self.sample("reset held", "reset")
-        self.check("old room and player released; permit cleared", reset["old_room_gone"]
+            self.check("old room and player released; fixture veto cleared", reset["old_room_gone"]
                    and reset["old_player_gone"] and reset["default_permit_empty"])
         self.still("new generation reauthorized, old held request cleared", reset)
         self.release()

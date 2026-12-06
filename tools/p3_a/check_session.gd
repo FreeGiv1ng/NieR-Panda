@@ -48,18 +48,21 @@ func run() -> void:
 	var unexpected: Array[String] = []
 	var player := session.room.get_node("Cleaner") as CharacterBody3D
 	var reticle := player.get_node("AimReticle")
+	var vitals := main.get_node("Vitals")
+	check(vitals.get_script() == preload("res://scripts/player/vitals.gd") and vitals.session == session,
+			"07 HUD reads the active session's actual health and energy")
 	var bodies := [player, session.room.get_node("WallBarrier"), session.room.get_node("GateBarrier")]
 	check(bodies[1] is StaticBody3D and bodies[2] is StaticBody3D,
 			"07 active player and static wall/gate bodies")
 	for node in main.find_children("*", "", true, false):
 		var script: Script = node.get_script()
-		if (node is Control or node is CanvasLayer) and node != reticle and not reticle.is_ancestor_of(node):
+		if (node is Control or node is CanvasLayer) and node != vitals and node != reticle and not reticle.is_ancestor_of(node):
 			unexpected.append(node.name)
 		if node is Timer or (node is CollisionObject3D and node not in bodies):
 			unexpected.append(node.name)
 		if script != null and "visual_tests" in script.resource_path:
 			unexpected.append(script.resource_path)
-	check(unexpected.is_empty(), "07 only formal bodies and reticle, no viewer or combat HUD")
+	check(unexpected.is_empty(), "07 only formal bodies, reticle and live vitals, no viewer")
 	check(events.size() == 2 and matches_event(0, &"room_ready", 1, 1, 0)
 			and matches_event(1, &"session_ready", 1, 2, 0), "09 first generation event order")
 
@@ -143,7 +146,10 @@ func run() -> void:
 				and matches_event(start_index + 1, &"room_ready", previous_generation + 1, 1, 0) \
 				and matches_event(start_index + 2, &"session_ready", previous_generation + 1, 2, 0) \
 				and matches_event(start_index + 3, &"reset_completed", previous_generation + 1, 3, 0)
-	check(cycle_checks.events and session.lifecycle.get_connections().size() == 1,
+	check(cycle_checks.events and session.lifecycle.get_connections().size() == 2
+			and session.lifecycle.is_connected(observe)
+			and session.lifecycle.is_connected(main._on_session_event)
+			and session.combat.resolved.get_connections().size() == 1,
 			"09 twelve resets have exactly one observation per event in lifecycle order")
 	check(cycle_checks.clock, "11 identical configuration, seed and reset input restart the same clock")
 	check(cycle_checks.nodes and cycle_checks.weak_rooms,

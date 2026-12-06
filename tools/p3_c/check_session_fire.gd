@@ -86,8 +86,13 @@ func run() -> void:
 	session.combat.resolved.connect(observe)
 	await physics_frame
 	await tick(Vector2.ZERO, true)
-	check("F5 legal held input has no default payment or projectile", player.primary_held
-			and not session.shot_permit.is_valid() and session.combat.shots.is_empty())
+	check("F5 legal held input buys one projectile from shared energy", player.primary_held
+			and not session.shot_permit.is_valid() and births.size() == 1 and session.resources.energy < 100)
+	session.reset_for_test()
+	births.clear()
+	player = session.room.get_node("Cleaner")
+	player.set_replay_enabled(true)
+	session.combat.resolved.connect(observe)
 	session.shot_permit = pay
 	await tick(Vector2.ZERO, true)
 	check("eligible hold invokes exactly one refused payment", report.permits.size() == 1 and births.is_empty())

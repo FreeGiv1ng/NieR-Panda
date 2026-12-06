@@ -1,0 +1,344 @@
+{
+  "checks": {
+    "all_lab_scenes_exercised": true,
+    "cycle_00": true,
+    "cycle_01": true,
+    "cycle_02": true,
+    "cycle_03": true,
+    "cycle_04": true,
+    "cycle_05": true,
+    "cycle_06": true,
+    "cycle_07": true,
+    "cycle_08": true,
+    "cycle_09": true,
+    "cycle_10": true,
+    "cycle_11": true,
+    "d02_config": true,
+    "graze_density_real_abilities": true,
+    "lab_1": true,
+    "lab_2": true,
+    "lab_3": true,
+    "lab_4": true,
+    "lab_5": true,
+    "lab_6": true,
+    "lab_end_0": true,
+    "lab_end_1": true,
+    "lab_end_2": true,
+    "lab_graze_options": true,
+    "lab_mixed_ring": true,
+    "lab_paid_actions": true,
+    "lab_pulse_cleared": true,
+    "lab_release_field": true,
+    "reference_real_abilities": true,
+    "stress_real_abilities": true
+  },
+  "config": {
+    "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "client": [
+      1920,
+      1080
+    ],
+    "driver": "vulkan",
+    "engine": "4.7.2-stable (official)",
+    "msaa": 2,
+    "physics_hz": 60,
+    "refresh_hz": 143.91200256347656,
+    "renderer": "forward_plus",
+    "texture": [
+      1920,
+      1080
+    ]
+  },
+  "cycles": [
+    {
+      "after": {
+        "bytes": 80776617,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 81992882,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 1,
+      "released": true
+    },
+    {
+      "after": {
+        "bytes": 80779589,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 81995814,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 2,
+      "released": true
+    },
+    {
+      "after": {
+        "bytes": 80782609,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 81998834,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 3,
+      "released": true
+    },
+    {
+      "after": {
+        "bytes": 80790213,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 82006438,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 4,
+      "released": true
+    },
+    {
+      "after": {
+        "bytes": 80793281,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 82009546,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 5,
+      "released": true
+    },
+    {
+      "after": {
+        "bytes": 80796301,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 82012566,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 6,
+      "released": true
+    },
+    {
+      "after": {
+        "bytes": 80799393,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 82015618,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 7,
+      "released": true
+    },
+    {
+      "after": {
+        "bytes": 80802413,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 82018638,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 8,
+      "released": true
+    },
+    {
+      "after": {
+        "bytes": 80805433,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 82021658,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 9,
+      "released": true
+    },
+    {
+      "after": {
+        "bytes": 80808549,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 82024814,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 10,
+      "released": true
+    },
+    {
+      "after": {
+        "bytes": 80811569,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 82027794,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 11,
+      "released": true
+    },
+    {
+      "after": {
+        "bytes": 80814589,
+        "nodes": 1,
+        "orphans": 0,
+        "resources": 77
+      },
+      "before": {
+        "bytes": 82030814,
+        "nodes": 231,
+        "orphans": 0,
+        "resources": 77
+      },
+      "cycle": 12,
+      "released": true
+    }
+  ],
+  "trials": {
+    "graze_density": {
+      "counters": {
+        "bytes": 83505654,
+        "nodes": 314,
+        "orphans": 0,
+        "resources": 77
+      },
+      "counts": {
+        "dash": 2,
+        "exit_cancel": 32,
+        "exit_pulse": 11,
+        "exit_wall": 286,
+        "graze": 176,
+        "graze_enter": 195,
+        "graze_rejected": 2,
+        "graze_reward": 176,
+        "natural": 661,
+        "pulse": 2,
+        "rejected_cancel": 2,
+        "shot": 18,
+        "spawn_n": 133,
+        "spawn_player": 18,
+        "spawn_y": 166
+      },
+      "frames": 1155,
+      "hp": 5,
+      "ledger_rows": 859,
+      "packet": 20,
+      "sample_seconds": 8.006719,
+      "target_live": 60,
+      "ticks": 485
+    },
+    "reference": {
+      "counters": {
+        "bytes": 82671722,
+        "nodes": 230,
+        "orphans": 0,
+        "resources": 77
+      },
+      "counts": {
+        "dash": 2,
+        "exit_cancel": 26,
+        "exit_pulse": 3,
+        "exit_wall": 81,
+        "graze": 16,
+        "graze_enter": 19,
+        "graze_rejected": 1,
+        "graze_reward": 16,
+        "natural": 501,
+        "pulse": 2,
+        "rejected_cancel": 1,
+        "shot": 18,
+        "spawn_n": 34,
+        "spawn_player": 18,
+        "spawn_y": 58
+      },
+      "frames": 1153,
+      "hp": 5,
+      "ledger_rows": 539,
+      "packet": 2,
+      "sample_seconds": 8.000006,
+      "target_live": 32,
+      "ticks": 485
+    },
+    "stress": {
+      "counters": {
+        "bytes": 84144038,
+        "nodes": 422,
+        "orphans": 0,
+        "resources": 77
+      },
+      "counts": {
+        "dash": 2,
+        "exit_cancel": 36,
+        "exit_pulse": 17,
+        "exit_wall": 426,
+        "graze": 249,
+        "graze_enter": 268,
+        "graze_rejected": 2,
+        "graze_reward": 249,
+        "natural": 734,
+        "pulse": 2,
+        "rejected_cancel": 2,
+        "shot": 18,
+        "spawn_n": 195,
+        "spawn_player": 18,
+        "spawn_y": 250
+      },
+      "frames": 1154,
+      "hp": 5,
+      "ledger_rows": 1005,
+      "packet": 28,
+      "sample_seconds": 8.00661,
+      "target_live": 96,
+      "ticks": 485
+    }
+  }
+}

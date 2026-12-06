@@ -1,0 +1,36 @@
+{
+  "rows": 4320,
+  "paired_equal": true,
+  "stats": {
+    "reference_false": {
+      "samples": 1080,
+      "total_us": 133380,
+      "p50_us": 117,
+      "p95_us": 157,
+      "p99_us": 454
+    },
+    "reference_true": {
+      "samples": 1080,
+      "total_us": 148873,
+      "p50_us": 128,
+      "p95_us": 197,
+      "p99_us": 443
+    },
+    "reference_physical_hash_sequence_sha256": "23fad69e038fbec0426a0fdd6528e404ee6289bb9b5cb717b3a46cccd2f0549f",
+    "high_density_false": {
+      "samples": 1080,
+      "total_us": 334100,
+      "p50_us": 286,
+      "p95_us": 434,
+      "p99_us": 1235
+    },
+    "high_density_true": {
+      "samples": 1080,
+      "total_us": 382981,
+      "p50_us": 321,
+      "p95_us": 518,
+      "p99_us": 1271
+    },
+    "high_density_physical_hash_sequence_sha256": "f681000705a949ff2d29f392463976951dd864f0c8a55bf8f7336c470407a691"
+  }
+}

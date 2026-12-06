@@ -1,0 +1,653 @@
+{
+  "checks": [
+    {
+      "case": "independent energy timeline",
+      "check": "insufficient single shot",
+      "passed": true
+    },
+    {
+      "case": "independent energy timeline",
+      "check": "held empty half second pays 0.5 x 8",
+      "passed": true
+    },
+    {
+      "case": "independent energy timeline",
+      "check": "only a new request spends the income",
+      "passed": true
+    },
+    {
+      "case": "independent energy timeline",
+      "check": "release restarts 0.8s delay; overlapping supply contributes 9",
+      "passed": true
+    },
+    {
+      "case": "independent energy timeline",
+      "check": "fast rate 22 plus remaining supply 3; graze preserves delay",
+      "passed": true
+    },
+    {
+      "case": "independent energy timeline",
+      "check": "partial reward stores 2 and discards 3",
+      "passed": true
+    },
+    {
+      "case": "independent energy timeline",
+      "check": "full reward overflow consumed",
+      "passed": true
+    },
+    {
+      "case": "independent energy timeline",
+      "check": "empty pulse pays once",
+      "passed": true
+    },
+    {
+      "case": "independent energy timeline",
+      "check": "early cooldown rejection leaves delay untouched",
+      "passed": true
+    },
+    {
+      "case": "independent energy timeline",
+      "check": "new pulse is eligible at exactly the cooldown deadline",
+      "passed": true
+    },
+    {
+      "case": "independent energy timeline",
+      "check": "retired generation refuses later income and spending",
+      "passed": true
+    },
+    {
+      "case": "competition 54 reverse=false",
+      "check": "requests sorted dash, pulse, shot",
+      "passed": true
+    },
+    {
+      "case": "competition 54 reverse=false",
+      "check": "permissions",
+      "passed": true
+    },
+    {
+      "case": "competition 54 reverse=false",
+      "check": "net debit and unique white birth",
+      "passed": true
+    },
+    {
+      "case": "competition 30 reverse=false",
+      "check": "requests sorted dash, pulse, shot",
+      "passed": true
+    },
+    {
+      "case": "competition 30 reverse=false",
+      "check": "permissions",
+      "passed": true
+    },
+    {
+      "case": "competition 30 reverse=false",
+      "check": "net debit and unique white birth",
+      "passed": true
+    },
+    {
+      "case": "competition 4 reverse=false",
+      "check": "requests sorted dash, pulse, shot",
+      "passed": true
+    },
+    {
+      "case": "competition 4 reverse=false",
+      "check": "permissions",
+      "passed": true
+    },
+    {
+      "case": "competition 4 reverse=false",
+      "check": "net debit and unique white birth",
+      "passed": true
+    },
+    {
+      "case": "competition 3 reverse=false",
+      "check": "requests sorted dash, pulse, shot",
+      "passed": true
+    },
+    {
+      "case": "competition 3 reverse=false",
+      "check": "permissions",
+      "passed": true
+    },
+    {
+      "case": "competition 3 reverse=false",
+      "check": "net debit and unique white birth",
+      "passed": true
+    },
+    {
+      "case": "competition 54 reverse=true",
+      "check": "requests sorted dash, pulse, shot",
+      "passed": true
+    },
+    {
+      "case": "competition 54 reverse=true",
+      "check": "permissions",
+      "passed": true
+    },
+    {
+      "case": "competition 54 reverse=true",
+      "check": "net debit and unique white birth",
+      "passed": true
+    },
+    {
+      "case": "competition 30 reverse=true",
+      "check": "requests sorted dash, pulse, shot",
+      "passed": true
+    },
+    {
+      "case": "competition 30 reverse=true",
+      "check": "permissions",
+      "passed": true
+    },
+    {
+      "case": "competition 30 reverse=true",
+      "check": "net debit and unique white birth",
+      "passed": true
+    },
+    {
+      "case": "competition 4 reverse=true",
+      "check": "requests sorted dash, pulse, shot",
+      "passed": true
+    },
+    {
+      "case": "competition 4 reverse=true",
+      "check": "permissions",
+      "passed": true
+    },
+    {
+      "case": "competition 4 reverse=true",
+      "check": "net debit and unique white birth",
+      "passed": true
+    },
+    {
+      "case": "competition 3 reverse=true",
+      "check": "requests sorted dash, pulse, shot",
+      "passed": true
+    },
+    {
+      "case": "competition 3 reverse=true",
+      "check": "permissions",
+      "passed": true
+    },
+    {
+      "case": "competition 3 reverse=true",
+      "check": "net debit and unique white birth",
+      "passed": true
+    },
+    {
+      "case": "zero graze held fire",
+      "check": "0.5, 1.0, 1.5, 2.0 seconds pay four shots",
+      "passed": true
+    },
+    {
+      "case": "zero graze held fire",
+      "check": "shot 0 actual physical time",
+      "passed": true
+    },
+    {
+      "case": "zero graze held fire",
+      "check": "shot 1 actual physical time",
+      "passed": true
+    },
+    {
+      "case": "zero graze held fire",
+      "check": "shot 2 actual physical time",
+      "passed": true
+    },
+    {
+      "case": "zero graze held fire",
+      "check": "shot 3 actual physical time",
+      "passed": true
+    },
+    {
+      "case": "zero graze held fire",
+      "check": "each approved shot creates exactly one ID",
+      "passed": true
+    },
+    {
+      "case": "zero graze held fire",
+      "check": "held at zero uses combat recovery",
+      "passed": true
+    },
+    {
+      "case": "zero graze held fire",
+      "check": "release at 2.5; delay endpoints",
+      "passed": true
+    },
+    {
+      "case": "zero graze held fire",
+      "check": "next second restores 22 without any graze",
+      "passed": true
+    },
+    {
+      "case": "zero graze held fire",
+      "check": "zero graze resources can fund normal dodge",
+      "passed": true
+    },
+    {
+      "case": "release before funds arrive",
+      "check": "later income cannot replay failed single shot",
+      "passed": true
+    },
+    {
+      "case": "black bar and return",
+      "check": "black bar cancels attack and starts recovery delay",
+      "passed": true
+    },
+    {
+      "case": "black bar and return",
+      "check": "reentry without a new press cannot recharge in attack mode or fire",
+      "passed": true
+    },
+    {
+      "case": "dash pulse while held",
+      "check": "holding both edges generates one of each; shooting continues",
+      "passed": true
+    },
+    {
+      "case": "dash pulse while held",
+      "check": "fresh dodge after finish; pulse rejected independently",
+      "passed": true
+    },
+    {
+      "case": "pulse inside active dodge and shot",
+      "check": "release and muzzle use actual moved center",
+      "passed": true
+    },
+    {
+      "case": "pulse inside active dodge and shot",
+      "check": "empty pulse starts independent cooldown",
+      "passed": true
+    },
+    {
+      "case": "earlier fatal before attempts",
+      "check": "fatal cuts accrual at contact",
+      "passed": true
+    },
+    {
+      "case": "earlier fatal before attempts",
+      "check": "dead generation cannot consume, emit or recover",
+      "passed": true
+    },
+    {
+      "case": "pending lethal boundary pulse",
+      "check": "previous right-end group stays undecided",
+      "passed": true
+    },
+    {
+      "case": "pending lethal boundary pulse",
+      "check": "new pulse/dash protects only with permission",
+      "passed": true
+    },
+    {
+      "case": "pending lethal boundary pulse",
+      "check": "boundary request has exact stamp",
+      "passed": true
+    },
+    {
+      "case": "pending lethal boundary dash",
+      "check": "previous right-end group stays undecided",
+      "passed": true
+    },
+    {
+      "case": "pending lethal boundary dash",
+      "check": "new pulse/dash protects only with permission",
+      "passed": false
+    },
+    {
+      "case": "pending lethal boundary dash",
+      "check": "boundary request has exact stamp",
+      "passed": true
+    },
+    {
+      "case": "pending lethal boundary short",
+      "check": "previous right-end group stays undecided",
+      "passed": true
+    },
+    {
+      "case": "pending lethal boundary short",
+      "check": "new pulse/dash protects only with permission",
+      "passed": true
+    },
+    {
+      "case": "pending lethal boundary short",
+      "check": "boundary request has exact stamp",
+      "passed": true
+    },
+    {
+      "case": "protection expires at active dodge",
+      "check": "new dash covers prior protection endpoint without extending it",
+      "passed": true
+    },
+    {
+      "case": "graze on seam cannot buy earlier pulse",
+      "check": "held boundary reward follows the earlier failed request",
+      "passed": true
+    },
+    {
+      "case": "graze on seam cannot buy earlier pulse",
+      "check": "a new pulse edge spends credited reward",
+      "passed": true
+    },
+    {
+      "case": "generation cleanup",
+      "check": "discarded player is freed; old owner cannot change",
+      "passed": true
+    }
+  ],
+  "display_frames": 771,
+  "failures": [
+    "pending lethal boundary dash: new pulse/dash protects only with permission"
+  ],
+  "oracle_ledger": [
+    {
+      "accepted": false,
+      "actual": 0.0,
+      "balance": 0.0,
+      "before": 0.0,
+      "generation": 2,
+      "kind": "shot",
+      "nominal": 4.0,
+      "overflow": 0.0,
+      "reason": "insufficient",
+      "sequence": 1,
+      "session_id": 17,
+      "time": 0.0
+    },
+    {
+      "accepted": true,
+      "actual": 4.0,
+      "balance": 4.0,
+      "before": 0.0,
+      "combat_seconds": 0.5,
+      "from": 0.0,
+      "generation": 2,
+      "kind": "natural",
+      "nominal": 4.0,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 2,
+      "session_id": 17,
+      "time": 0.5
+    },
+    {
+      "accepted": true,
+      "actual": -4.0,
+      "balance": 0.0,
+      "before": 4.0,
+      "generation": 2,
+      "kind": "shot",
+      "nominal": 4.0,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 3,
+      "session_id": 17,
+      "time": 0.5
+    },
+    {
+      "accepted": true,
+      "actual": 4.0,
+      "balance": 4.0,
+      "before": 0.0,
+      "combat_seconds": 0.5,
+      "from": 0.5,
+      "generation": 2,
+      "kind": "natural",
+      "nominal": 4.0,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 4,
+      "session_id": 17,
+      "time": 1.0
+    },
+    {
+      "accepted": true,
+      "actual": 6.4,
+      "balance": 10.4,
+      "before": 4.0,
+      "combat_seconds": 0.8,
+      "from": 1.0,
+      "generation": 2,
+      "kind": "natural",
+      "nominal": 6.4,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 5,
+      "session_id": 17,
+      "time": 1.8
+    },
+    {
+      "accepted": true,
+      "actual": 7.200000000000001,
+      "balance": 17.6,
+      "before": 10.4,
+      "from": 1.0,
+      "generation": 2,
+      "kind": "supply",
+      "nominal": 7.2,
+      "overflow": 0.0,
+      "rate": 9.0,
+      "reason": "",
+      "sequence": 6,
+      "session_id": 17,
+      "time": 1.8
+    },
+    {
+      "accepted": true,
+      "actual": 2.1999999999999957,
+      "balance": 19.799999999999997,
+      "before": 17.6,
+      "combat_seconds": 0.0,
+      "from": 1.8,
+      "generation": 2,
+      "kind": "natural",
+      "nominal": 2.199999999999997,
+      "overflow": 1.3322676295501878e-15,
+      "reason": "",
+      "sequence": 7,
+      "session_id": 17,
+      "time": 1.9
+    },
+    {
+      "accepted": true,
+      "actual": 0.3000000000000007,
+      "balance": 20.099999999999998,
+      "before": 19.799999999999997,
+      "from": 1.8,
+      "generation": 2,
+      "kind": "supply",
+      "nominal": 0.2999999999999996,
+      "overflow": 0.0,
+      "rate": 3.0,
+      "reason": "",
+      "sequence": 8,
+      "session_id": 17,
+      "time": 1.9
+    },
+    {
+      "accepted": true,
+      "actual": 5.0,
+      "balance": 25.099999999999998,
+      "before": 20.099999999999998,
+      "generation": 2,
+      "id": 19,
+      "kind": "graze",
+      "nominal": 5.0,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 9,
+      "session_id": 17,
+      "time": 1.9
+    },
+    {
+      "accepted": true,
+      "actual": 2.200000000000003,
+      "balance": 27.3,
+      "before": 25.099999999999998,
+      "combat_seconds": 0.0,
+      "from": 1.9,
+      "generation": 2,
+      "kind": "natural",
+      "nominal": 2.200000000000002,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 10,
+      "session_id": 17,
+      "time": 2.0
+    },
+    {
+      "accepted": true,
+      "actual": 0.3000000000000007,
+      "balance": 27.6,
+      "before": 27.3,
+      "from": 1.9,
+      "generation": 2,
+      "kind": "supply",
+      "nominal": 0.30000000000000027,
+      "overflow": 0.0,
+      "rate": 3.0,
+      "reason": "",
+      "sequence": 11,
+      "session_id": 17,
+      "time": 2.0
+    },
+    {
+      "accepted": true,
+      "actual": 2.0,
+      "balance": 100.0,
+      "before": 98.0,
+      "generation": 2,
+      "id": 20,
+      "kind": "graze",
+      "nominal": 5.0,
+      "overflow": 3.0,
+      "reason": "",
+      "sequence": 12,
+      "session_id": 17,
+      "time": 2.0
+    },
+    {
+      "accepted": true,
+      "actual": 0.0,
+      "balance": 100.0,
+      "before": 100.0,
+      "generation": 2,
+      "id": 21,
+      "kind": "graze",
+      "nominal": 5.0,
+      "overflow": 5.0,
+      "reason": "",
+      "sequence": 13,
+      "session_id": 17,
+      "time": 2.0
+    },
+    {
+      "accepted": true,
+      "actual": -30.0,
+      "balance": 70.0,
+      "before": 100.0,
+      "generation": 2,
+      "kind": "pulse",
+      "nominal": 30.0,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 14,
+      "session_id": 17,
+      "time": 2.0
+    },
+    {
+      "accepted": true,
+      "actual": 0.7999999999999972,
+      "balance": 70.8,
+      "before": 70.0,
+      "combat_seconds": 0.10000000000000009,
+      "from": 2.0,
+      "generation": 2,
+      "kind": "natural",
+      "nominal": 0.8000000000000007,
+      "overflow": 3.552713678800501e-15,
+      "reason": "",
+      "sequence": 15,
+      "session_id": 17,
+      "time": 2.1
+    },
+    {
+      "accepted": true,
+      "actual": 0.29999999999999716,
+      "balance": 71.1,
+      "before": 70.8,
+      "from": 2.0,
+      "generation": 2,
+      "kind": "supply",
+      "nominal": 0.30000000000000027,
+      "overflow": 3.1086244689504383e-15,
+      "rate": 3.0,
+      "reason": "",
+      "sequence": 16,
+      "session_id": 17,
+      "time": 2.1
+    },
+    {
+      "accepted": false,
+      "actual": 0.0,
+      "balance": 71.1,
+      "before": 71.1,
+      "generation": 2,
+      "kind": "pulse",
+      "nominal": 30.0,
+      "overflow": 0.0,
+      "reason": "cooldown",
+      "sequence": 17,
+      "session_id": 17,
+      "time": 2.1
+    },
+    {
+      "accepted": true,
+      "actual": 28.900000000000006,
+      "balance": 100.0,
+      "before": 71.1,
+      "combat_seconds": 0.6999999999999997,
+      "from": 2.1,
+      "generation": 2,
+      "kind": "natural",
+      "nominal": 43.0,
+      "overflow": 14.099999999999994,
+      "reason": "",
+      "sequence": 18,
+      "session_id": 17,
+      "time": 4.5
+    },
+    {
+      "accepted": true,
+      "actual": 0.0,
+      "balance": 100.0,
+      "before": 100.0,
+      "from": 2.1,
+      "generation": 2,
+      "kind": "supply",
+      "nominal": 7.199999999999999,
+      "overflow": 7.199999999999999,
+      "rate": 3.0,
+      "reason": "",
+      "sequence": 19,
+      "session_id": 17,
+      "time": 4.5
+    },
+    {
+      "accepted": true,
+      "actual": -30.0,
+      "balance": 70.0,
+      "before": 100.0,
+      "generation": 2,
+      "kind": "pulse",
+      "nominal": 30.0,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 20,
+      "session_id": 17,
+      "time": 4.5
+    }
+  ],
+  "steps": 322
+}

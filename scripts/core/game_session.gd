@@ -4,6 +4,7 @@ const RoomSpec := preload("res://scripts/world/room_spec.gd")
 const WorldRoom := preload("res://scripts/world/world_room.gd")
 const CombatWorld := preload("res://scripts/combat/combat_world.gd")
 const CombatTuning := preload("res://scripts/combat/tuning.gd")
+const SharedEnergy := preload("res://scripts/combat/shared_energy.gd")
 const Cleaner := preload("res://scripts/player/cleaner.gd")
 
 # The sender plus generation identifies one run. Sequence orders observations
@@ -41,7 +42,9 @@ var _last_step_start := 0.0
 var _last_step_duration := 0.0
 var _transitioning := false
 var combat: CombatWorld
-# Installed by the resource owner for this generation. A successful call pays for one shot.
+var resources: SharedEnergy
+# Optional extra veto for isolated P3-C fixtures. Every grant still pays
+# from this generation's real balance inside the validated spawn transaction.
 var shot_permit: Callable
 var _next_shot := 0.0
 var _player: Cleaner
@@ -100,6 +103,8 @@ func _begin(spec: RoomSpec, seed_value: int) -> bool:
 	_player = _room.get_node("Cleaner")
 	_player.set_physics_process(false)
 	combat = CombatWorld.new()
+	resources = SharedEnergy.new(get_instance_id(), _generation)
+	combat.resources = resources
 	combat.name = "Combat"
 	_room.add_child(combat)
 	combat.set_room_walls(_room)
@@ -115,6 +120,8 @@ func _release() -> void:
 	shot_permit = Callable()
 	_next_shot = 0.0
 	combat.clear_combat("session_exit", _logic_seconds)
+	resources.close(combat.failed_at if combat.failed else _logic_seconds)
+	resources = null
 	combat = null
 	_player = null
 	_room.free()
@@ -138,25 +145,51 @@ func _physics_process(delta: float) -> void:
 	_last_step_start = _logic_seconds
 	_last_step_duration = delta
 	_physics_step += 1
-	_try_shot(_last_step_start)
-	_player.advance_motion(delta)
+	combat.settle_before_requests(_last_step_start)
+	if not combat.failed:
+		_arbitrate(_last_step_start)
+		_player.advance_motion(delta, _last_step_start)
 	combat.step(_last_step_start, delta, _player.motion_path)
 	if combat.failed:
 		_last_step_duration = clampf(combat.failed_at - _last_step_start, 0.0, delta)
 		_player.stop_at_defeat(_last_step_duration / delta)
+		resources.close(combat.failed_at)
 		set_physics_process(false)
-	_logic_seconds = _last_step_start + _last_step_duration
+	else:
+		resources.advance_to(combat.settled_until(_last_step_start + delta))
+	_logic_seconds = combat.failed_at if combat.failed else _last_step_start + _last_step_duration
 	_transitioning = false
 
 
-func _try_shot(now: float) -> void:
-	if not _player.primary_held or not _player.pointer_valid or not shot_permit.is_valid():
-		return
-	if now + 1e-12 < _next_shot or not _player.aim_point.is_finite():
+func _arbitrate(now: float) -> void:
+	var frontier := combat.settled_until(now)
+	resources.set_attack(now, _player.primary_held and _player.pointer_valid, frontier)
+	var requests := _player.take_ability_presses()
+	for heading: Vector3 in requests.dash_headings:
+		var reason := ""
+		if now + 1e-12 < _player.dash_until:
+			reason = "executing"
+		elif heading.is_zero_approx():
+			reason = "direction"
+		if resources.request("dash", now, reason, frontier):
+			_player.begin_dash(now, heading)
+			combat.dash_from = now
+			combat.dash_until = _player.dash_until
+	for i in int(requests.pulse):
+		if resources.request("pulse", now, "", frontier):
+			combat.request_pulse(now, _player.global_position)
+	if not resources.attacking or now + 1e-12 < _next_shot or not _player.aim_point.is_finite():
 		return
 	var origin := _player.logical_muzzle(CombatTuning.SHOT_HEIGHT)
-	if combat.spawn_paid_player(origin, _player.aim_direction, now, shot_permit.bind(now)) > 0:
+	if combat.spawn_paid_player(origin, _player.aim_direction, now, _pay_shot.bind(now, frontier)) > 0:
 		_next_shot = now + CombatTuning.SHOT_INTERVAL
+
+
+func _pay_shot(now: float, frontier: float) -> bool:
+	var reason := ""
+	if resources.energy + 1e-12 >= CombatTuning.SHOT_COST and shot_permit.is_valid() and not shot_permit.call(now):
+		reason = "permit"
+	return resources.request("shot", now, reason, frontier)
 
 
 # Boundary lifecycle events use logic_seconds. Later geometry can express a

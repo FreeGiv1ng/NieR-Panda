@@ -2,6 +2,8 @@ extends Node3D
 
 const RoomSpec := preload("res://scripts/world/room_spec.gd")
 const GameSession := preload("res://scripts/core/game_session.gd")
+const Vitals := preload("res://scripts/player/vitals.gd")
+const PulseView := preload("res://scripts/player/pulse_view.gd")
 
 @export var initial_room: RoomSpec
 @export var initial_seed := 0
@@ -18,6 +20,20 @@ func _enter_tree() -> void:
 
 
 func _ready() -> void:
+	session.lifecycle.connect(_on_session_event)
 	if not session.start(initial_room, initial_seed):
 		push_error("Main could not initialize the configured room.")
 		get_tree().quit(1)
+		return
+	var hud := Vitals.new()
+	hud.name = "Vitals"
+	hud.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	hud.session = session
+	add_child(hud)
+	hud.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+
+
+func _on_session_event(kind: StringName, _id: int, _generation: int, _sequence: int,
+		_step: int, _seconds: float) -> void:
+	if kind == &"session_ready":
+		session.combat.resolved.connect(PulseView.on_resolved.bind(session.room))

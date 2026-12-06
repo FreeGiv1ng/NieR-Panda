@@ -18,6 +18,12 @@ var hp := T.BASE_HP
 var failed := false
 var failed_at := -1.0
 var protected_until := -INF
+var dash_from := -INF
+var dash_until := -INF
+# Bound only to this CombatWorld's generation, independently of observers.
+var resources: RefCounted
+var last_graze_queries := 0
+var _pulse_sequence := 0
 # Optional independently timed immunity. P3-C supplies this only in fixtures.
 var immunity_intervals: Array[Vector2] = []
 var last_checks := 0
@@ -39,11 +45,11 @@ func spawn_paid_player(origin: Vector3, direction: Vector3, born: float, permit:
 
 
 func spawn_shot(kind: String, origin: Vector3, direction: Vector3, born: float,
-		speed: float = -1.0, damage: int = 1, lifetime: float = -1.0) -> int:
+		speed: float = -1.0, damage: int = 1, lifetime: float = -1.0, graze_allowed: bool = true) -> int:
 	if kind != "y" and kind != "n":
 		return 0
 	return _spawn(kind, origin, direction, born, T.ENEMY_SPEED if speed == -1.0 else speed,
-			damage, T.ENEMY_LIFE if lifetime == -1.0 else lifetime)
+			damage, T.ENEMY_LIFE if lifetime == -1.0 else lifetime, graze_allowed)
 
 
 func _valid_origin(origin: Vector3, direction: Vector3, born: float) -> bool:
@@ -51,7 +57,7 @@ func _valid_origin(origin: Vector3, direction: Vector3, born: float) -> bool:
 
 
 func _spawn(kind: String, origin: Vector3, direction: Vector3, born: float,
-		speed: float, damage: int, lifetime: float) -> int:
+		speed: float, damage: int, lifetime: float, graze_allowed: bool = true) -> int:
 	if failed or not _valid_origin(origin, direction, born) or damage <= 0 or not is_finite(speed) or not is_finite(lifetime) or speed < 0 or lifetime <= 0:
 		return 0
 	var id := _next_id
@@ -65,6 +71,7 @@ func _spawn(kind: String, origin: Vector3, direction: Vector3, born: float,
 	var shot := {"id":id, "kind":kind, "faction":"player" if kind == "player" else "enemy",
 			"interceptable":kind == "y", "origin":origin, "born":born, "pos":origin,
 			"dir":direction, "speed":speed, "damage":damage, "expires":born+lifetime, "view":view}
+	shot.graze_state = "fresh" if kind != "player" and graze_allowed and resources != null else "disabled"
 	shots[id] = shot
 	_emit("shot", born, {"id":id,"kind":kind,"position":origin,"direction":direction,"speed":speed,
 			"damage":damage,"faction":shot.faction,"interceptable":shot.interceptable,"expires":shot.expires})
@@ -91,6 +98,38 @@ func clear_combat(reason: String, time: float) -> void:
 	targets.clear()
 	_queue.clear()
 	immunity_intervals.clear()
+	dash_from = -INF
+	dash_until = -INF
+	resources = null
+
+
+# Old right-end groups still within the tie tolerance must see this instant's
+# legal inputs. Older contacts, including death, commit before a new request.
+func settle_before_requests(at: float) -> void:
+	if not _queue.is_empty():
+		_settle(at)
+
+
+# Resource integration can advance only as far as the first unresolved
+# absolute contact, including a potentially lethal open right-end group.
+func settled_until(end_time: float) -> float:
+	if failed:
+		return minf(end_time,failed_at)
+	var limit := end_time
+	for e: Dictionary in _queue:
+		limit = minf(limit,e.at)
+	return limit
+
+
+static func pulse_contains(center: Vector3, point: Vector3, object_radius: float = 0.0) -> bool:
+	return _xz(center-point).length() <= T.PULSE_RADIUS + object_radius + G.EPS
+
+
+func request_pulse(at: float, center: Vector3) -> void:
+	if failed:
+		return
+	_pulse_sequence += 1
+	_schedule("pulse",at,{"id":-_pulse_sequence,"center":center})
 
 
 func _emit(kind: String, time: float, fields: Dictionary) -> void:
@@ -112,6 +151,7 @@ func _exit(id: int, time: float, reason: String) -> void:
 		return
 	var s: Dictionary = shots[id]
 	time = maxf(time,s.born)
+	_reject_graze(s,time,reason)
 	shots.erase(id)
 	s.view.free()
 	_emit("exit", time, {"id":id,"kind":s.kind,"position":_position(s,time),"reason":reason})
@@ -127,6 +167,9 @@ func step(start: float, dt: float, player_path: Array) -> void:
 	_duration = dt
 	# The previous tick may have left its right-boundary contact group here.
 	last_checks = 0
+	last_graze_queries = 0
+	if dash_from == start and dash_until > start:
+		_extend_graze_coverage(start)
 	var allies: Array[Dictionary] = []
 	var interceptable: Array[Dictionary] = []
 	for s: Dictionary in shots.values():
@@ -256,6 +299,8 @@ func _path_danger(id: int, target: String, amount: int, origin: Vector3, velocit
 		var p := _xz(origin+velocity*(lo-born)-player)
 		var v := velocity-pv
 		var d := _xz(v)*(hi-lo)
+		if id != 0 and resources != null and shots[id].graze_state in ["fresh","inside"]:
+			_path_graze(shots[id],p,d,lo,hi)
 		var r := radius+T.HURT_RADIUS
 		if not _near_bounds(p,d,Rect2(Vector2.ZERO,Vector2.ZERO),r+0.00001):
 			continue
@@ -268,6 +313,76 @@ func _path_danger(id: int, target: String, amount: int, origin: Vector3, velocit
 		_schedule("danger",t,{"id":id,"target":target,"amount":amount,"end":lerpf(hi,lo,maxf(0,leave)),
 				"relative_velocity":v,"player_position":player+pv*(t-lo),"player_velocity":pv,
 				"source_center":origin+velocity*(t-born),"source_velocity":velocity,"initial_overlap_or_touch":entry==0})
+
+
+func _path_graze(s: Dictionary, p: Vector2, d: Vector2, lo: float, hi: float) -> void:
+	var r := T.GRAZE_RADIUS + T.ENEMY_RADIUS
+	if not _near_bounds(p,d,Rect2(Vector2.ZERO,Vector2.ZERO),r+G.EPS):
+		return
+	last_graze_queries += 1
+	var entry := G.circle_entry(p,d,r)
+	if entry < 0:
+		return
+	if s.graze_state == "fresh":
+		_schedule("graze_enter",lerpf(lo,hi,entry),{"id":s.id})
+	# A segment ending exactly on the boundary can turn back inside next.
+	# A positive exterior continuation proves departure, including tangency.
+	if (p+d).length() > r+G.EPS:
+		var reverse_entry := G.circle_entry(p+d,-d,r)
+		if reverse_entry >= 0:
+			_schedule("graze_leave",lerpf(hi,lo,reverse_entry),{"id":s.id})
+
+
+func _enter_graze(s: Dictionary, at: float, group_end: float) -> void:
+	if s.graze_state != "fresh":
+		return
+	s.graze_state = "inside"
+	s.graze_entered = at
+	s.graze_immune_through = _group_vulnerable_at(at,group_end)
+	s.graze_started_immune = s.graze_immune_through > at
+	_emit("graze_enter",at,{"id":s.id,"kind":s.kind,"position":_position(s,at)})
+
+
+# If an overlapping protection extends coverage, only a passage that has
+# stayed protected since entry can still be an entirely invulnerable pass.
+func _extend_graze_coverage(at: float) -> void:
+	if resources == null:
+		return
+	for s: Dictionary in shots.values():
+		if s.graze_state == "inside" and s.graze_immune_through >= at:
+			s.graze_immune_through = _next_vulnerable(at)
+			s.graze_started_immune = s.graze_immune_through > s.graze_entered
+
+
+func _reject_graze(s: Dictionary, at: float, reason: String) -> void:
+	if s.graze_state != "inside":
+		return
+	s.graze_state = "rejected"
+	_emit("graze_rejected",at,{"id":s.id,"kind":s.kind,"entered":s.graze_entered,"reason":reason})
+
+
+func _complete_graze(s: Dictionary, at: float) -> void:
+	if s.graze_state != "inside":
+		return
+	if s.graze_started_immune and at <= s.graze_immune_through:
+		_reject_graze(s,at,"fully_immune_pass")
+		return
+	s.graze_state = "rewarded"
+	resources.credit_graze(at,s.id)
+	_emit("graze_reward",at,{"id":s.id,"kind":s.kind,"entered":s.graze_entered,
+			"reward":T.GRAZE_REWARD,"position":_position(s,at)})
+
+
+func _resolve_pulse(e: Dictionary) -> void:
+	var cleared: Array[int] = []
+	for s: Dictionary in shots.values():
+		if s.kind == "y" and s.interceptable and s.born <= e.at and s.expires+T.TIME_EPS >= e.at:
+			if pulse_contains(e.center,_position(s,e.at),T.ENEMY_RADIUS):
+				cleared.append(s.id)
+	cleared.sort()
+	for id in cleared:
+		_exit(id,e.at,"pulse")
+	_emit("pulse",e.at,{"center":e.center,"radius":T.PULSE_RADIUS,"cleared_ids":cleared})
 
 
 static func _box_witness(s: Dictionary, point: Vector3, time: float) -> Vector2:
@@ -305,6 +420,12 @@ func _settle(open_end: float = INF) -> void:
 		# Stable identity breaks geometrically equivalent contests, never node order.
 		group.sort_custom(_identity_order)
 		for e: Dictionary in group:
+			if e.kind == "graze_enter" and shots.has(e.id):
+				_enter_graze(shots[e.id],e.at,time+T.TIME_EPS)
+		for e: Dictionary in group:
+			if e.kind == "pulse":
+				_resolve_pulse(e)
+		for e: Dictionary in group:
 			if e.kind == "cancel" and shots.has(e.id) and shots.has(e.other):
 				var a: Dictionary = shots[e.id]
 				var b: Dictionary = shots[e.other]
@@ -329,6 +450,9 @@ func _settle(open_end: float = INF) -> void:
 		for e: Dictionary in group:
 			if e.kind == "expiry":
 				_exit(e.id,e.at,"lifetime")
+		for e: Dictionary in group:
+			if e.kind == "graze_leave" and shots.has(e.id):
+				_complete_graze(shots[e.id],e.at)
 	if failed:
 		_queue.clear()
 
@@ -429,12 +553,23 @@ func _next_vulnerable(time: float) -> float:
 	# Traverse even unsorted overlapping or adjacent independent intervals.
 	while true:
 		var before := next
+		if next >= dash_from and next < dash_until:
+			next = dash_until
 		for w: Vector2 in immunity_intervals:
 			if next >= w.x and next < w.y:
 				next = w.y
 		if before == next:
 			return next
 	return next
+
+
+# A new dash is one of this anchored instant's actions. A retained contact
+# a few nanoseconds before the input boundary can belong to that very group.
+# Only start eligibility is shared: resume at the exact half-open end.
+func _group_vulnerable_at(at: float, group_end: float) -> float:
+	if at < dash_from and dash_from <= group_end:
+		return _next_vulnerable(dash_from)
+	return _next_vulnerable(at)
 
 
 func _settle_danger(group: Array[Dictionary], group_end: float) -> void:
@@ -449,7 +584,7 @@ func _settle_danger(group: Array[Dictionary], group_end: float) -> void:
 		if e.id == 0 and (not targets.has(e.target) or targets[e.target].hp <= 0):
 			continue
 		var at: float = e.at
-		var next := _next_vulnerable(at)
+		var next := _group_vulnerable_at(at,group_end)
 		var center := _xz(e.player_position)
 		var offset := _xz(e.source_center)-center
 		var fields := {"id":e.id,"target":e.target,"amount":e.amount,"position":e.player_position,
@@ -459,6 +594,8 @@ func _settle_danger(group: Array[Dictionary], group_end: float) -> void:
 			fields.shot_position = _position(shots[e.id],at)
 		_emit("contact",at,fields.duplicate())
 		if next > at:
+			if e.id != 0:
+				_reject_graze(shots[e.id],at,"immune_contact")
 			_emit("immune",at,fields)
 			var follow := _resume_contact(e,next)
 			if not follow.is_empty():
@@ -483,6 +620,7 @@ func _settle_danger(group: Array[Dictionary], group_end: float) -> void:
 		failed_at = time
 	else:
 		protected_until = time+T.HURT_PROTECTION
+		_extend_graze_coverage(time)
 	_emit("damage",time,{"hp":hp,"amount":amount,"sources":sources})
 	for e: Dictionary in candidates:
 		if e.id != 0:
@@ -492,6 +630,8 @@ func _settle_danger(group: Array[Dictionary], group_end: float) -> void:
 			if not follow.is_empty():
 				_insert_contact(follow)
 	if hp == 0:
+		dash_from = -INF
+		dash_until = -INF
 		_emit("death",time,{"hp":0})
 		for id: int in shots.keys():
 			_exit(id,time,"failure")

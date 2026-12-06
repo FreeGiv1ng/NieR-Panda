@@ -1,0 +1,170 @@
+{
+  "probe": "bench",
+  "monitors": [
+    {
+      "rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "effective_dpi": [
+        120,
+        120
+      ],
+      "hresult": 0
+    }
+  ],
+  "samples": [],
+  "assertions": [],
+  "engine_sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+  "host_sources": {
+    "tools/p3_d/native_d.py": "b5b12db367f489f8ed2fa7af49660e0ecd308ddd9c383648234d8e4a04709739",
+    "tools/p3_b/native_run.py": "3048647ba81aba9c72d876e4353c46a9e581bc234b9da744425bc568bbb71017",
+    "tools/p2_b/native_window.py": "e845eac0587241e35469321963956a88b5ad73205f7202a91a5b372bd84f2c37",
+    "tools/p3_a/bench.py": "ca9e235abbf0b7e79c061c8b12b7dca737c0681351b09c162fb6aa45ab118be0"
+  },
+  "exit": 0,
+  "reference": {
+    "frame_us": {
+      "n": 1153,
+      "mean": 6938.42671292281,
+      "p95": 10496,
+      "p99": 11677,
+      "max": 12559
+    },
+    "fps": 144.12489190633107,
+    "d02_frame_budget": true,
+    "live": {
+      "n": 485,
+      "mean": 32.64742268041237,
+      "p95": 35,
+      "p99": 36,
+      "max": 36
+    },
+    "checks": {
+      "n": 485,
+      "mean": 0.26804123711340205,
+      "p95": 1,
+      "p99": 3,
+      "max": 28
+    },
+    "graze_queries": {
+      "n": 485,
+      "mean": 0.4309278350515464,
+      "p95": 2,
+      "p99": 2,
+      "max": 2
+    },
+    "step_us": {
+      "n": 485,
+      "mean": 308.4020618556701,
+      "p95": 479,
+      "p99": 632,
+      "max": 949
+    },
+    "rewards": {
+      "count": 16,
+      "distinct_ids": 16,
+      "nominal": 80.0,
+      "actual": 80.0,
+      "overflow": 0.0,
+      "full_overflow": 0
+    }
+  },
+  "graze_density": {
+    "frame_us": {
+      "n": 1155,
+      "mean": 6932.224242424242,
+      "p95": 10654,
+      "p99": 11827,
+      "max": 12441
+    },
+    "fps": 144.25384480209684,
+    "d02_frame_budget": true,
+    "live": {
+      "n": 485,
+      "mean": 68.38969072164949,
+      "p95": 90,
+      "p99": 91,
+      "max": 91
+    },
+    "checks": {
+      "n": 485,
+      "mean": 0.8845360824742268,
+      "p95": 7,
+      "p99": 9,
+      "max": 44
+    },
+    "graze_queries": {
+      "n": 485,
+      "mean": 4.103092783505154,
+      "p95": 20,
+      "p99": 20,
+      "max": 20
+    },
+    "step_us": {
+      "n": 485,
+      "mean": 588.8,
+      "p95": 856,
+      "p99": 1085,
+      "max": 1613
+    },
+    "rewards": {
+      "count": 176,
+      "distinct_ids": 176,
+      "nominal": 880.0,
+      "actual": 140.80612676295493,
+      "overflow": 739.1938732370451,
+      "full_overflow": 144
+    }
+  },
+  "stress": {
+    "frame_us": {
+      "n": 1154,
+      "mean": 6938.136915077989,
+      "p95": 10526,
+      "p99": 11764,
+      "max": 12380
+    },
+    "fps": 144.13091183409708,
+    "d02_frame_budget": true,
+    "live": {
+      "n": 485,
+      "mean": 107.34845360824742,
+      "p95": 137,
+      "p99": 138,
+      "max": 139
+    },
+    "checks": {
+      "n": 485,
+      "mean": 1.177319587628866,
+      "p95": 8,
+      "p99": 14,
+      "max": 65
+    },
+    "graze_queries": {
+      "n": 485,
+      "mean": 5.725773195876289,
+      "p95": 28,
+      "p99": 28,
+      "max": 28
+    },
+    "step_us": {
+      "n": 485,
+      "mean": 844.5979381443299,
+      "p95": 1152,
+      "p99": 1357,
+      "max": 2406
+    },
+    "rewards": {
+      "count": 249,
+      "distinct_ids": 249,
+      "nominal": 1245.0,
+      "actual": 140.84183025036128,
+      "overflow": 1104.1581697496388,
+      "full_overflow": 217
+    }
+  },
+  "clean_log": true
+}

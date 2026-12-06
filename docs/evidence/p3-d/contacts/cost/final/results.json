@@ -1,0 +1,359 @@
+{
+  "cases": [
+    {
+      "enters": 0,
+      "graze_allowed": false,
+      "graze_queries": 0,
+      "hp": 5,
+      "label": "reference",
+      "near_lanes": 4,
+      "pair": 0,
+      "population": 32,
+      "resource_rows": 0,
+      "rewards": 0,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 117,
+        "p95_us": 153,
+        "p99_us": 480,
+        "samples": 270,
+        "total_us": 33267
+      }
+    },
+    {
+      "enters": 12,
+      "graze_allowed": true,
+      "graze_queries": 395,
+      "hp": 5,
+      "label": "reference",
+      "near_lanes": 4,
+      "pair": 0,
+      "population": 32,
+      "resource_rows": 24,
+      "rewards": 12,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 128,
+        "p95_us": 205,
+        "p99_us": 470,
+        "samples": 270,
+        "total_us": 37351
+      }
+    },
+    {
+      "enters": 12,
+      "graze_allowed": true,
+      "graze_queries": 395,
+      "hp": 5,
+      "label": "reference",
+      "near_lanes": 4,
+      "pair": 1,
+      "population": 32,
+      "resource_rows": 24,
+      "rewards": 12,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 129,
+        "p95_us": 188,
+        "p99_us": 436,
+        "samples": 270,
+        "total_us": 36638
+      }
+    },
+    {
+      "enters": 0,
+      "graze_allowed": false,
+      "graze_queries": 0,
+      "hp": 5,
+      "label": "reference",
+      "near_lanes": 4,
+      "pair": 1,
+      "population": 32,
+      "resource_rows": 0,
+      "rewards": 0,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 117,
+        "p95_us": 208,
+        "p99_us": 474,
+        "samples": 270,
+        "total_us": 34494
+      }
+    },
+    {
+      "enters": 0,
+      "graze_allowed": false,
+      "graze_queries": 0,
+      "hp": 5,
+      "label": "reference",
+      "near_lanes": 4,
+      "pair": 2,
+      "population": 32,
+      "resource_rows": 0,
+      "rewards": 0,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 117,
+        "p95_us": 125,
+        "p99_us": 454,
+        "samples": 270,
+        "total_us": 32977
+      }
+    },
+    {
+      "enters": 12,
+      "graze_allowed": true,
+      "graze_queries": 395,
+      "hp": 5,
+      "label": "reference",
+      "near_lanes": 4,
+      "pair": 2,
+      "population": 32,
+      "resource_rows": 24,
+      "rewards": 12,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 129,
+        "p95_us": 193,
+        "p99_us": 483,
+        "samples": 270,
+        "total_us": 37143
+      }
+    },
+    {
+      "enters": 12,
+      "graze_allowed": true,
+      "graze_queries": 395,
+      "hp": 5,
+      "label": "reference",
+      "near_lanes": 4,
+      "pair": 3,
+      "population": 32,
+      "resource_rows": 24,
+      "rewards": 12,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 128,
+        "p95_us": 219,
+        "p99_us": 443,
+        "samples": 270,
+        "total_us": 37741
+      }
+    },
+    {
+      "enters": 0,
+      "graze_allowed": false,
+      "graze_queries": 0,
+      "hp": 5,
+      "label": "reference",
+      "near_lanes": 4,
+      "pair": 3,
+      "population": 32,
+      "resource_rows": 0,
+      "rewards": 0,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 115,
+        "p95_us": 157,
+        "p99_us": 448,
+        "samples": 270,
+        "total_us": 32642
+      }
+    },
+    {
+      "enters": 0,
+      "graze_allowed": false,
+      "graze_queries": 0,
+      "hp": 5,
+      "label": "high_density",
+      "near_lanes": 64,
+      "pair": 0,
+      "population": 80,
+      "resource_rows": 0,
+      "rewards": 0,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 276,
+        "p95_us": 459,
+        "p99_us": 1225,
+        "samples": 270,
+        "total_us": 82817
+      }
+    },
+    {
+      "enters": 192,
+      "graze_allowed": true,
+      "graze_queries": 6106,
+      "hp": 5,
+      "label": "high_density",
+      "near_lanes": 64,
+      "pair": 0,
+      "population": 80,
+      "resource_rows": 312,
+      "rewards": 192,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 317,
+        "p95_us": 528,
+        "p99_us": 1260,
+        "samples": 270,
+        "total_us": 94800
+      }
+    },
+    {
+      "enters": 192,
+      "graze_allowed": true,
+      "graze_queries": 6106,
+      "hp": 5,
+      "label": "high_density",
+      "near_lanes": 64,
+      "pair": 1,
+      "population": 80,
+      "resource_rows": 312,
+      "rewards": 192,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 317,
+        "p95_us": 569,
+        "p99_us": 1284,
+        "samples": 270,
+        "total_us": 95976
+      }
+    },
+    {
+      "enters": 0,
+      "graze_allowed": false,
+      "graze_queries": 0,
+      "hp": 5,
+      "label": "high_density",
+      "near_lanes": 64,
+      "pair": 1,
+      "population": 80,
+      "resource_rows": 0,
+      "rewards": 0,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 288,
+        "p95_us": 404,
+        "p99_us": 1262,
+        "samples": 270,
+        "total_us": 83049
+      }
+    },
+    {
+      "enters": 0,
+      "graze_allowed": false,
+      "graze_queries": 0,
+      "hp": 5,
+      "label": "high_density",
+      "near_lanes": 64,
+      "pair": 2,
+      "population": 80,
+      "resource_rows": 0,
+      "rewards": 0,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 276,
+        "p95_us": 386,
+        "p99_us": 1459,
+        "samples": 270,
+        "total_us": 81380
+      }
+    },
+    {
+      "enters": 192,
+      "graze_allowed": true,
+      "graze_queries": 6106,
+      "hp": 5,
+      "label": "high_density",
+      "near_lanes": 64,
+      "pair": 2,
+      "population": 80,
+      "resource_rows": 312,
+      "rewards": 192,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 331,
+        "p95_us": 495,
+        "p99_us": 1377,
+        "samples": 270,
+        "total_us": 97022
+      }
+    },
+    {
+      "enters": 192,
+      "graze_allowed": true,
+      "graze_queries": 6106,
+      "hp": 5,
+      "label": "high_density",
+      "near_lanes": 64,
+      "pair": 3,
+      "population": 80,
+      "resource_rows": 312,
+      "rewards": 192,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 324,
+        "p95_us": 494,
+        "p99_us": 1284,
+        "samples": 270,
+        "total_us": 95183
+      }
+    },
+    {
+      "enters": 0,
+      "graze_allowed": false,
+      "graze_queries": 0,
+      "hp": 5,
+      "label": "high_density",
+      "near_lanes": 64,
+      "pair": 3,
+      "population": 80,
+      "resource_rows": 0,
+      "rewards": 0,
+      "same_physical_trace": true,
+      "time": {
+        "p50_us": 290,
+        "p95_us": 474,
+        "p99_us": 1235,
+        "samples": 270,
+        "total_us": 86854
+      }
+    }
+  ],
+  "cpu": "Intel(R) Core(TM) i7-14650HX",
+  "engine": "4.7.2-stable (official)",
+  "headless": true,
+  "physics_hz": 60,
+  "pooled": {
+    "high_density_false": {
+      "p50_us": 286,
+      "p95_us": 434,
+      "p99_us": 1235,
+      "samples": 1080,
+      "total_us": 334100
+    },
+    "high_density_true": {
+      "p50_us": 321,
+      "p95_us": 518,
+      "p99_us": 1271,
+      "samples": 1080,
+      "total_us": 382981
+    },
+    "reference_false": {
+      "p50_us": 117,
+      "p95_us": 157,
+      "p99_us": 454,
+      "samples": 1080,
+      "total_us": 133380
+    },
+    "reference_true": {
+      "p50_us": 128,
+      "p95_us": 197,
+      "p99_us": 443,
+      "samples": 1080,
+      "total_us": 148873
+    }
+  },
+  "valid": true
+}

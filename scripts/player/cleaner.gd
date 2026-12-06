@@ -18,6 +18,10 @@ var aim_point := Vector3.ZERO
 var pointer_position := Vector2.ZERO
 var pointer_valid := false
 var primary_held := false
+var dash_until := -1.0
+var dash_direction := Vector3.ZERO
+# PF-006 trial choices: reset, retain normal velocity, short transition.
+var dash_end_mode := 0
 var contacts: Array[KinematicCollision3D] = []
 # Fractions of the last physical interval in traversal order, including rests.
 var motion_path: Array[Dictionary] = []
@@ -25,11 +29,23 @@ var motion_path: Array[Dictionary] = []
 const FLOOR_PLANE := Plane(Vector3.UP, 0.0)
 const MODEL_TURN_RATE := 12.0
 const CENTER_EPSILON := 0.0001
+const T := preload("res://scripts/combat/tuning.gd")
+const DashEffect := preload("res://scripts/player/dash_effect.gd")
+const TRANSITION_SECONDS := 0.08
 
 var _keys := {}
 var _movement := Vector2.ZERO
 var _pointer_inside := false
 var _primary_down := false
+var _dash_down := false
+var _pulse_down := false
+var _dash_headings: Array[Vector3] = []
+var _pulse_presses := 0
+var _dashing := false
+var _pre_dash_velocity := Vector3.ZERO
+var _discard_exit_velocity := false
+var _transition_left := 0.0
+var _effect: DashEffect
 var _focused := false
 var _mouse_in_window := false
 var _replay := false
@@ -96,7 +112,9 @@ func _input(event: InputEvent) -> void:
 		return
 	if event is InputEventKey and not event.echo:
 		var key: Key = event.physical_keycode if event.physical_keycode != KEY_NONE else event.keycode
-		if key in [KEY_A, KEY_D, KEY_W, KEY_S]:
+		if key == KEY_SPACE:
+			_set_dash(event.pressed)
+		elif key in [KEY_A, KEY_D, KEY_W, KEY_S]:
 			if event.pressed:
 				_keys[key] = true
 			else:
@@ -105,9 +123,12 @@ func _input(event: InputEvent) -> void:
 					int(_keys.has(KEY_S)) - int(_keys.has(KEY_W)))
 	elif event is InputEventMouseMotion:
 		_set_pointer(event.position, _mouse_in_window)
-	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+	elif event is InputEventMouseButton and event.button_index in [MOUSE_BUTTON_LEFT, MOUSE_BUTTON_RIGHT]:
 		_set_pointer(event.position, _mouse_in_window)
-		_set_primary(event.pressed)
+		if event.button_index == MOUSE_BUTTON_LEFT:
+			_set_primary(event.pressed)
+		else:
+			_set_pulse(event.pressed)
 
 
 # The replay owns samples until explicitly disabled. It uses the same
@@ -120,12 +141,57 @@ func set_replay_enabled(enabled: bool) -> void:
 
 
 func set_replay_input(move_xz: Vector2, pointer_logical: Vector2,
-		pointer_inside: bool = true, primary_down: bool = false) -> void:
+		pointer_inside: bool = true, primary_down: bool = false,
+		dash_down: bool = false, pulse_down: bool = false) -> void:
 	if not _replay or _defeated:
 		return
 	_movement = move_xz if move_xz.is_finite() else Vector2.ZERO
 	_set_pointer(pointer_logical, pointer_inside)
 	_set_primary(primary_down)
+	_set_dash(dash_down)
+	_set_pulse(pulse_down)
+
+
+func _set_dash(pressed: bool) -> void:
+	if pressed and not _dash_down:
+		_dash_headings.append(dash_heading())
+	_dash_down = pressed
+
+
+func _set_pulse(pressed: bool) -> void:
+	if pressed and not _pulse_down and pointer_valid:
+		_pulse_presses += 1
+	_pulse_down = pressed
+
+
+func take_ability_presses() -> Dictionary:
+	var requests := {"dash": _dash_headings.size(), "dash_headings": _dash_headings, "pulse": _pulse_presses}
+	_dash_headings = []
+	_pulse_presses = 0
+	return requests
+
+
+func dash_heading() -> Vector3:
+	var move := Vector3(_movement.x, 0, _movement.y).normalized()
+	if move != Vector3.ZERO:
+		return move
+	return aim_direction if pointer_valid else Vector3.ZERO
+
+
+func begin_dash(at: float, heading: Vector3) -> void:
+	if _defeated or _dashing or not heading.is_finite() or heading.is_zero_approx():
+		return
+	dash_direction = heading.normalized()
+	dash_until = at + T.DASH_DURATION
+	_dashing = true
+	_discard_exit_velocity = false
+	_transition_left = 0.0
+	_pre_dash_velocity = velocity.limit_length(max_speed)
+	if _effect == null:
+		_effect = DashEffect.new()
+		_model.add_child(_effect)
+		_effect.bind(_model)
+	_effect.start(global_position, at)
 
 
 func _set_primary(pressed: bool) -> void:
@@ -144,6 +210,12 @@ func _clear_input() -> void:
 	motion_velocity = Vector3.ZERO
 	_primary_down = false
 	primary_held = false
+	_dash_down = false
+	_pulse_down = false
+	_dash_headings.clear()
+	_pulse_presses = 0
+	_discard_exit_velocity = true
+	_transition_left = 0.0
 	_set_pointer(pointer_position, false)
 
 
@@ -151,23 +223,58 @@ func _physics_process(delta: float) -> void:
 	advance_motion(delta)
 
 
-func advance_motion(delta: float) -> void:
+func advance_motion(delta: float, start_clock := 0.0) -> void:
+	if delta <= 0.0:
+		return
+	var start := global_position
+	contacts.clear()
+	motion_path.clear()
 	move_direction = Vector3(_movement.x, 0.0, _movement.y).normalized()
-	var rate := deceleration if move_direction == Vector3.ZERO else acceleration
-	velocity = velocity.move_toward(move_direction * max_speed, rate * delta)
-	_sweep(delta)
+	var fast_time := clampf(dash_until - start_clock, 0.0, delta) if _dashing else 0.0
+	if fast_time > 0.0:
+		velocity = dash_direction * T.DASH_SPEED
+		_sweep(fast_time, 0.0, fast_time / delta)
+		_effect.sample(start_clock, delta, motion_path, T.DASH_DURATION)
+	if _dashing and start_clock + delta >= dash_until - 1e-12:
+		_finish_dash()
+	var ordinary_time := delta - fast_time
+	if ordinary_time > 0.0:
+		var desired := move_direction * max_speed
+		if _transition_left > 0.0:
+			velocity = velocity.lerp(desired, minf(1.0, ordinary_time / _transition_left))
+			_transition_left = maxf(0.0, _transition_left - ordinary_time)
+		else:
+			var rate := deceleration if move_direction == Vector3.ZERO else acceleration
+			velocity = velocity.move_toward(desired, rate * ordinary_time)
+		_sweep(ordinary_time, fast_time / delta, 1.0)
+	motion_velocity = (global_position - start) / delta
 	# A stationary mouse still describes a different direction after movement.
 	_update_aim()
 	var yaw := atan2(-aim_direction.x, -aim_direction.z)
 	_model.rotation.y = rotate_toward(_model.rotation.y, yaw, MODEL_TURN_RATE * delta)
 
 
-func _sweep(delta: float) -> void:
-	var start := global_position
+func _finish_dash() -> void:
+	_dashing = false
+	_effect.finish()
+	if _discard_exit_velocity or dash_end_mode == 0:
+		velocity = Vector3.ZERO
+	elif dash_end_mode == 1:
+		velocity = _pre_dash_velocity
+		for hit in contacts:
+			var normal := hit.get_normal()
+			normal.y = 0.0
+			if velocity.dot(normal) < 0.0:
+				velocity = velocity.slide(normal.normalized())
+	else:
+		velocity = velocity.limit_length(max_speed)
+		_transition_left = TRANSITION_SECONDS
+
+
+func _sweep(delta: float, interval_start: float, interval_end: float) -> void:
 	var remaining := velocity * delta
 	var cursor := 0.0
-	motion_path.clear()
-	contacts.clear()
+	var first_segment := motion_path.size()
 	for iteration in 4:
 		if remaining.length_squared() < 1e-12:
 			break
@@ -208,7 +315,11 @@ func _sweep(delta: float) -> void:
 			velocity = velocity.slide(normal)
 		remaining = (remaining * (1.0 - fraction)).slide(normal)
 	_record_segment(cursor, 1.0, global_position)
-	motion_velocity = (global_position - start) / delta
+	if interval_start != 0.0 or interval_end != 1.0:
+		for i in range(first_segment, motion_path.size()):
+			var segment := motion_path[i]
+			segment.t0 = lerpf(interval_start, interval_end, segment.t0)
+			segment.t1 = lerpf(interval_start, interval_end, segment.t1)
 
 
 func _record_segment(t0: float, t1: float, from: Vector3) -> void:
@@ -227,6 +338,11 @@ func stop_at_defeat(fraction: float) -> void:
 			motion_path.resize(i + 1)
 			break
 	_defeated = true
+	_dashing = false
+	dash_until = -1.0
+	dash_direction = Vector3.ZERO
+	if _effect != null:
+		_effect.finish()
 	_clear_input()
 
 

@@ -1,0 +1,101 @@
+{
+  "p2_unchanged_assets": 56,
+  "manifests": {
+    "final/sources.json": {
+      "files": 387,
+      "identical": 387,
+      "crlf_only": [],
+      "different": [],
+      "manifest_sha256": "dbe1e68b525b1e56740870bbf9364d71994bd19585b15419765dee60608ded3b"
+    },
+    "regression/source-sha256.json": {
+      "files": 387,
+      "identical": 387,
+      "crlf_only": [],
+      "different": [],
+      "manifest_sha256": "b56841821435299469a3417e4d43e7392d89b48b87a9f19571d71e47363bf85d"
+    },
+    "native/attempt-05/sources.json": {
+      "files": 264,
+      "identical": 244,
+      "crlf_only": [
+        "assets/functions/entity.gd",
+        "assets/functions/geometry.gd",
+        "scenes/visual_tests/p2_b/room.tscn",
+        "scenes/visual_tests/p2_d/check_events.gd",
+        "scenes/visual_tests/p2_d/event_demo.gd",
+        "scenes/visual_tests/p2_e/capture.gd",
+        "scenes/visual_tests/p2_e/exhibits.gd",
+        "scenes/visual_tests/p2_e/functions/check_layout.gd",
+        "scenes/visual_tests/p2_e/functions/check_models.gd",
+        "scenes/visual_tests/p2_e/functions/check_stage.gd",
+        "scenes/visual_tests/p2_e/functions/events.gd",
+        "scenes/visual_tests/p2_e/functions/hall.gd",
+        "scenes/visual_tests/p2_e/functions/inspection.gd",
+        "scenes/visual_tests/p2_e/functions/inspection.tscn",
+        "scenes/visual_tests/p2_e/functions/layout.gd",
+        "scenes/visual_tests/p2_e/functions/supply.gd",
+        "scenes/visual_tests/p2_e/inspection.gd",
+        "scenes/visual_tests/p2_e/inspection.tscn",
+        "scripts/combat/parts.gd",
+        "tools/p3_b/native_probe.gd"
+      ],
+      "different": [],
+      "manifest_sha256": "4457464611c4770576103151004bbd318c6f45fa4094f01173d91919d61cb18d"
+    },
+    "bench/attempt-05/sources.json": {
+      "files": 264,
+      "identical": 244,
+      "crlf_only": [
+        "assets/functions/entity.gd",
+        "assets/functions/geometry.gd",
+        "scenes/visual_tests/p2_b/room.tscn",
+        "scenes/visual_tests/p2_d/check_events.gd",
+        "scenes/visual_tests/p2_d/event_demo.gd",
+        "scenes/visual_tests/p2_e/capture.gd",
+        "scenes/visual_tests/p2_e/exhibits.gd",
+        "scenes/visual_tests/p2_e/functions/check_layout.gd",
+        "scenes/visual_tests/p2_e/functions/check_models.gd",
+        "scenes/visual_tests/p2_e/functions/check_stage.gd",
+        "scenes/visual_tests/p2_e/functions/events.gd",
+        "scenes/visual_tests/p2_e/functions/hall.gd",
+        "scenes/visual_tests/p2_e/functions/inspection.gd",
+        "scenes/visual_tests/p2_e/functions/inspection.tscn",
+        "scenes/visual_tests/p2_e/functions/layout.gd",
+        "scenes/visual_tests/p2_e/functions/supply.gd",
+        "scenes/visual_tests/p2_e/inspection.gd",
+        "scenes/visual_tests/p2_e/inspection.tscn",
+        "scripts/combat/parts.gd",
+        "tools/p3_b/native_probe.gd"
+      ],
+      "different": [],
+      "manifest_sha256": "4457464611c4770576103151004bbd318c6f45fa4094f01173d91919d61cb18d"
+    },
+    "native/attempt-05/host_sources": {
+      "files": 4,
+      "identical": 3,
+      "crlf_only": [
+        "tools/p3_b/native_run.py"
+      ],
+      "different": []
+    },
+    "bench/attempt-05/host_sources": {
+      "files": 4,
+      "identical": 3,
+      "crlf_only": [
+        "tools/p3_b/native_run.py"
+      ],
+      "different": []
+    }
+  },
+  "trace_sha256": {
+    "final/30/trace.jsonl": "1b4b76924a568f195e62a5b9feaf4f671dc3e60d677bbe908bb97341e0ef4cf6",
+    "final/144/trace.jsonl": "1b4b76924a568f195e62a5b9feaf4f671dc3e60d677bbe908bb97341e0ef4cf6",
+    "final/dash-30/curves.jsonl": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+    "final/dash-144/curves.jsonl": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+    "regression/combat-30/trace.jsonl": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+    "regression/combat-144/trace.jsonl": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+    "regression/motion/30/trace.csv": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+    "regression/motion/144/trace.csv": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "source": "public index",
+  "runs": [
+    {
+      "exit": 0,
+      "issues": [],
+      "fps": 30,
+      "steps": 502,
+      "display_frames": 251,
+      "assertions": 69,
+      "failures": [],
+      "trace_sha256": "1b4b76924a568f195e62a5b9feaf4f671dc3e60d677bbe908bb97341e0ef4cf6"
+    },
+    {
+      "exit": 0,
+      "issues": [],
+      "fps": 144,
+      "steps": 502,
+      "display_frames": 1203,
+      "assertions": 69,
+      "failures": [],
+      "trace_sha256": "1b4b76924a568f195e62a5b9feaf4f671dc3e60d677bbe908bb97341e0ef4cf6"
+    }
+  ],
+  "additional_checks": {
+    "contacts": {
+      "exit": 0,
+      "issues": []
+    },
+    "pulse-view": {
+      "exit": 0,
+      "issues": []
+    },
+    "input-edges": {
+      "exit": 0,
+      "issues": []
+    },
+    "dash-30": {
+      "exit": 0,
+      "issues": []
+    },
+    "dash-144": {
+      "exit": 0,
+      "issues": []
+    },
+    "dash_identical": true,
+    "finite_height_exit": 0
+  },
+  "passed": true
+}

@@ -1,0 +1,3517 @@
+{
+  "probe": "native",
+  "monitors": [
+    {
+      "rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "effective_dpi": [
+        120,
+        120
+      ],
+      "hresult": 0
+    }
+  ],
+  "samples": [
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        2419.49975585938,
+        749.999877929688
+      ],
+      "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "aim": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "aim_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "app_events": [],
+      "balance": 100.0,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.0,
+      "content_size_px": [
+        1280.0,
+        720.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "dpi": 120,
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "focus": true,
+      "generation": 1,
+      "hwnd": 6556898,
+      "id": 1,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "msaa": 2,
+      "nodes": 130.0,
+      "origin_px": [
+        0.0,
+        0.0
+      ],
+      "orphans": 0.0,
+      "physics_hz": 60,
+      "player_pointer_logical": [
+        2419.49975585938,
+        749.999877929688
+      ],
+      "pointer_valid": false,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "refresh": 143.912002563477,
+      "renderer": "forward_plus",
+      "requests": [],
+      "resources": 70.0,
+      "screens": 1,
+      "step": 0,
+      "us": 1669009,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "viewport": [
+        1920.0,
+        1080.0
+      ],
+      "vsync": 1,
+      "window_events": [],
+      "window_mode": 0,
+      "label": "formal scene, fresh energy account",
+      "command": {
+        "id": 1,
+        "op": "config"
+      },
+      "host_start_ns": 39804660287500,
+      "host_end_ns": 39806347232100
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        2906.0,
+        732.0
+      ],
+      "aim": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "aim_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "app_events": [],
+      "balance": 100.0,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.65,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 2,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 130.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        2419.49975585938,
+        749.999877929688
+      ],
+      "pointer_valid": false,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [],
+      "resources": 70.0,
+      "step": 39,
+      "us": 2384074,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "before cursor move",
+      "command": {
+        "id": 2,
+        "op": "sample"
+      },
+      "host_start_ns": 39807051160400,
+      "host_end_ns": 39807068622000,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        860.0,
+        -158.0
+      ],
+      "aim": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "aim_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "app_events": [],
+      "balance": 100.0,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.750000000000001,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 3,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 130.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        860.0,
+        -158.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [],
+      "resources": 70.0,
+      "step": 45,
+      "us": 2481054,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "pointer 430,11",
+      "command": {
+        "id": 3,
+        "op": "sample"
+      },
+      "host_start_ns": 39807153242700,
+      "host_end_ns": 39807172295200,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true,
+      "intended_xy": [
+        430,
+        11
+      ],
+      "win32_observed_xy": [
+        430,
+        11
+      ]
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        860.0,
+        -158.0
+      ],
+      "aim": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "aim_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "app_events": [],
+      "balance": 100.0,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.766666666666667,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 130.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        860.0,
+        -158.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [],
+      "resources": 70.0,
+      "step": 46,
+      "us": 2508708,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "before cursor move",
+      "command": {
+        "id": 4,
+        "op": "sample"
+      },
+      "host_start_ns": 39807176824600,
+      "host_end_ns": 39807195413800,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        1300.0,
+        462.0
+      ],
+      "aim": [
+        0.811884164810181,
+        0.0,
+        -0.58381849527359
+      ],
+      "aim_point": [
+        7.16807985305786,
+        0.0,
+        0.126408576965332
+      ],
+      "app_events": [],
+      "balance": 100.0,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.866666666666668,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 5,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 130.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1300.0,
+        462.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [],
+      "resources": 70.0,
+      "step": 52,
+      "us": 2606441,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "pointer 650,321",
+      "command": {
+        "id": 5,
+        "op": "sample"
+      },
+      "host_start_ns": 39807279297600,
+      "host_end_ns": 39807297851200,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true,
+      "intended_xy": [
+        650,
+        321
+      ],
+      "win32_observed_xy": [
+        650,
+        321
+      ],
+      "expected_ground": [
+        7.168080326768449,
+        0,
+        0.12641175855673126
+      ]
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        1300.0,
+        462.0
+      ],
+      "aim": [
+        0.811884164810181,
+        0.0,
+        -0.58381849527359
+      ],
+      "aim_point": [
+        7.16807985305786,
+        0.0,
+        0.126408576965332
+      ],
+      "app_events": [],
+      "balance": 100.0,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 1.2,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 6,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 130.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1300.0,
+        462.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [],
+      "resources": 70.0,
+      "step": 72,
+      "us": 2932857,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "bar to content",
+      "command": {
+        "id": 6,
+        "op": "sample"
+      },
+      "host_start_ns": 39807601877900,
+      "host_end_ns": 39807619169100,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        1300.0,
+        462.0
+      ],
+      "aim": [
+        0.811884164810181,
+        0.0,
+        -0.58381849527359
+      ],
+      "aim_point": [
+        7.16807985305786,
+        0.0,
+        0.126408576965332
+      ],
+      "app_events": [],
+      "balance": 100.0,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 1.43333333333333,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 7,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 130.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1300.0,
+        462.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [],
+      "resources": 70.0,
+      "step": 86,
+      "us": 3176099,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "before cursor move",
+      "command": {
+        "id": 7,
+        "op": "sample"
+      },
+      "host_start_ns": 39807845046700,
+      "host_end_ns": 39807864276600,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "aim": [
+        0.81304007768631,
+        0.0,
+        -0.58220762014389
+      ],
+      "aim_point": [
+        6.94410991668701,
+        0.0,
+        0.311324119567871
+      ],
+      "app_events": [],
+      "balance": 100.0,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 1.55,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 8,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 130.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [],
+      "resources": 70.0,
+      "step": 93,
+      "us": 3280937,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "pointer 645,325",
+      "command": {
+        "id": 8,
+        "op": "sample"
+      },
+      "host_start_ns": 39807949849100,
+      "host_end_ns": 39807967894800,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true,
+      "intended_xy": [
+        645,
+        325
+      ],
+      "win32_observed_xy": [
+        645,
+        325
+      ],
+      "expected_ground": [
+        6.944110131067763,
+        0,
+        0.3113253529508988
+      ]
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 4
+      },
+      "actual_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "aim": [
+        0.327172815799713,
+        0.0,
+        -0.944964468479156
+      ],
+      "aim_point": [
+        6.94410991668701,
+        0.0,
+        0.311324119567871
+      ],
+      "app_events": [],
+      "balance": 38.5333333333333,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 2.11666666666666,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 1.73,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 9,
+      "move": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 151.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        4.97453308105469,
+        0.0,
+        6.0
+      ],
+      "primary_held": true,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 94,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 50.0,
+          "before": 80.0,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 95,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 46.0,
+          "before": 50.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 96,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 43.3333333333333,
+          "before": 47.3333333333333,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 107,
+          "session_id": 51858376149,
+          "time": 1.71666666666667
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 40.6666666666667,
+          "before": 44.6666666666667,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 118,
+          "session_id": 51858376149,
+          "time": 1.88333333333333
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 38.0,
+          "before": 42.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 129,
+          "session_id": 51858376149,
+          "time": 2.05
+        }
+      ],
+      "resources": 70.0,
+      "step": 127,
+      "us": 3856884,
+      "velocity": [
+        7.49999952316284,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "all four inputs held; valid dash has completed",
+      "command": {
+        "id": 9,
+        "op": "sample"
+      },
+      "host_start_ns": 39808527071800,
+      "host_end_ns": 39808545348400,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 4
+      },
+      "actual_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "aim": [
+        0.308444321155548,
+        0.0,
+        -0.951242387294769
+      ],
+      "aim_point": [
+        6.94410991668701,
+        0.0,
+        0.311324119567871
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        }
+      ],
+      "balance": 41.8666666666666,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 2.53333333333333,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 1.73,
+      "display_focus": false,
+      "focus": false,
+      "generation": 1,
+      "id": 10,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 143.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        5.09953308105469,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 94,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 50.0,
+          "before": 80.0,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 95,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 46.0,
+          "before": 50.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 96,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 43.3333333333333,
+          "before": 47.3333333333333,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 107,
+          "session_id": 51858376149,
+          "time": 1.71666666666667
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 40.6666666666667,
+          "before": 44.6666666666667,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 118,
+          "session_id": 51858376149,
+          "time": 1.88333333333333
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 38.0,
+          "before": 42.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 129,
+          "session_id": 51858376149,
+          "time": 2.05
+        }
+      ],
+      "resources": 70.0,
+      "step": 152,
+      "us": 4280820,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        }
+      ],
+      "window_mode": 0,
+      "label": "blur while D, space, LMB and RMB physically held",
+      "command": {
+        "id": 10,
+        "op": "sample"
+      },
+      "host_start_ns": 39808951407200,
+      "host_end_ns": 39808970843500,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": false
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 4
+      },
+      "actual_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "aim": [
+        0.308444321155548,
+        0.0,
+        -0.951242387294769
+      ],
+      "aim_point": [
+        6.94410991668701,
+        0.0,
+        0.311324119567871
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        }
+      ],
+      "balance": 65.2333333333332,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 3.84999999999999,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 1.73,
+      "display_focus": false,
+      "focus": false,
+      "generation": 1,
+      "id": 11,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 135.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        5.09953308105469,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 94,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 50.0,
+          "before": 80.0,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 95,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 46.0,
+          "before": 50.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 96,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 43.3333333333333,
+          "before": 47.3333333333333,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 107,
+          "session_id": 51858376149,
+          "time": 1.71666666666667
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 40.6666666666667,
+          "before": 44.6666666666667,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 118,
+          "session_id": 51858376149,
+          "time": 1.88333333333333
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 38.0,
+          "before": 42.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 129,
+          "session_id": 51858376149,
+          "time": 2.05
+        }
+      ],
+      "resources": 70.0,
+      "step": 231,
+      "us": 5601170,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        }
+      ],
+      "window_mode": 0,
+      "label": "release all in helper; resources continue",
+      "command": {
+        "id": 11,
+        "op": "sample"
+      },
+      "host_start_ns": 39810272917000,
+      "host_end_ns": 39810290593800,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": false
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 4
+      },
+      "actual_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "aim": [
+        0.308444321155548,
+        0.0,
+        -0.951242387294769
+      ],
+      "aim_point": [
+        6.94410991668701,
+        0.0,
+        0.311324119567871
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 72.5666666666665,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 4.18333333333332,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 1.73,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 12,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 135.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        5.09953308105469,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 94,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 50.0,
+          "before": 80.0,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 95,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 46.0,
+          "before": 50.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 96,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 43.3333333333333,
+          "before": 47.3333333333333,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 107,
+          "session_id": 51858376149,
+          "time": 1.71666666666667
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 40.6666666666667,
+          "before": 44.6666666666667,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 118,
+          "session_id": 51858376149,
+          "time": 1.88333333333333
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 38.0,
+          "before": 42.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 129,
+          "session_id": 51858376149,
+          "time": 2.05
+        }
+      ],
+      "resources": 70.0,
+      "step": 251,
+      "us": 5935319,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "back to game",
+      "command": {
+        "id": 12,
+        "op": "sample"
+      },
+      "host_start_ns": 39810603486700,
+      "host_end_ns": 39810621461900,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 4
+      },
+      "actual_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "aim": [
+        0.308444321155548,
+        0.0,
+        -0.951242387294769
+      ],
+      "aim_point": [
+        6.94410991668701,
+        0.0,
+        0.311324119567871
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 76.2333333333331,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 4.34999999999999,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 1.73,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 13,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 135.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        5.09953308105469,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 94,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 50.0,
+          "before": 80.0,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 95,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 46.0,
+          "before": 50.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 96,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 43.3333333333333,
+          "before": 47.3333333333333,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 107,
+          "session_id": 51858376149,
+          "time": 1.71666666666667
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 40.6666666666667,
+          "before": 44.6666666666667,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 118,
+          "session_id": 51858376149,
+          "time": 1.88333333333333
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 38.0,
+          "before": 42.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 129,
+          "session_id": 51858376149,
+          "time": 2.05
+        }
+      ],
+      "resources": 70.0,
+      "step": 261,
+      "us": 6102000,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "waiting for real pulse cooldown",
+      "command": {
+        "id": 13,
+        "op": "sample"
+      },
+      "host_start_ns": 39810773704900,
+      "host_end_ns": 39810791679800,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 4
+      },
+      "actual_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "aim": [
+        0.308444321155548,
+        0.0,
+        -0.951242387294769
+      ],
+      "aim_point": [
+        6.94410991668701,
+        0.0,
+        0.311324119567871
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 80.2666666666663,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 4.53333333333332,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 1.73,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 14,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 135.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        5.09953308105469,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 94,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 50.0,
+          "before": 80.0,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 95,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 46.0,
+          "before": 50.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 96,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 43.3333333333333,
+          "before": 47.3333333333333,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 107,
+          "session_id": 51858376149,
+          "time": 1.71666666666667
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 40.6666666666667,
+          "before": 44.6666666666667,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 118,
+          "session_id": 51858376149,
+          "time": 1.88333333333333
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 38.0,
+          "before": 42.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 129,
+          "session_id": 51858376149,
+          "time": 2.05
+        }
+      ],
+      "resources": 70.0,
+      "step": 272,
+      "us": 6276072,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "waiting for real pulse cooldown",
+      "command": {
+        "id": 14,
+        "op": "sample"
+      },
+      "host_start_ns": 39810944686700,
+      "host_end_ns": 39810962961400,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 4
+      },
+      "actual_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "aim": [
+        0.308444321155548,
+        0.0,
+        -0.951242387294769
+      ],
+      "aim_point": [
+        6.94410991668701,
+        0.0,
+        0.311324119567871
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 83.9333333333329,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 4.69999999999999,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 1.73,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 15,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 135.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        5.09953308105469,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 94,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 50.0,
+          "before": 80.0,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 95,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 46.0,
+          "before": 50.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 96,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 43.3333333333333,
+          "before": 47.3333333333333,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 107,
+          "session_id": 51858376149,
+          "time": 1.71666666666667
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 40.6666666666667,
+          "before": 44.6666666666667,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 118,
+          "session_id": 51858376149,
+          "time": 1.88333333333333
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 38.0,
+          "before": 42.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 129,
+          "session_id": 51858376149,
+          "time": 2.05
+        }
+      ],
+      "resources": 70.0,
+      "step": 282,
+      "us": 6449402,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "waiting for real pulse cooldown",
+      "command": {
+        "id": 15,
+        "op": "sample"
+      },
+      "host_start_ns": 39811116512200,
+      "host_end_ns": 39811134956500,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 4
+      },
+      "actual_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "aim": [
+        0.308444321155548,
+        0.0,
+        -0.951242387294769
+      ],
+      "aim_point": [
+        6.94410991668701,
+        0.0,
+        0.311324119567871
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 87.5999999999995,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 4.86666666666665,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 1.73,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 16,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 135.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        5.09953308105469,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 94,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 50.0,
+          "before": 80.0,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 95,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 46.0,
+          "before": 50.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 96,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 43.3333333333333,
+          "before": 47.3333333333333,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 107,
+          "session_id": 51858376149,
+          "time": 1.71666666666667
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 40.6666666666667,
+          "before": 44.6666666666667,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 118,
+          "session_id": 51858376149,
+          "time": 1.88333333333333
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 38.0,
+          "before": 42.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 129,
+          "session_id": 51858376149,
+          "time": 2.05
+        }
+      ],
+      "resources": 70.0,
+      "step": 292,
+      "us": 6616224,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "waiting for real pulse cooldown",
+      "command": {
+        "id": 16,
+        "op": "sample"
+      },
+      "host_start_ns": 39811285465400,
+      "host_end_ns": 39811305068800,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 4
+      },
+      "actual_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "aim": [
+        0.308444321155548,
+        0.0,
+        -0.951242387294769
+      ],
+      "aim_point": [
+        6.94410991668701,
+        0.0,
+        0.311324119567871
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 87.9666666666662,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 4.88333333333332,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 1.73,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 17,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 135.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1290.0,
+        470.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        5.09953308105469,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 94,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 50.0,
+          "before": 80.0,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 95,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 46.0,
+          "before": 50.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 96,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 43.3333333333333,
+          "before": 47.3333333333333,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 107,
+          "session_id": 51858376149,
+          "time": 1.71666666666667
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 40.6666666666667,
+          "before": 44.6666666666667,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 118,
+          "session_id": 51858376149,
+          "time": 1.88333333333333
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 38.0,
+          "before": 42.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 129,
+          "session_id": 51858376149,
+          "time": 2.05
+        }
+      ],
+      "resources": 70.0,
+      "step": 293,
+      "us": 6637015,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "before cursor move",
+      "command": {
+        "id": 17,
+        "op": "sample"
+      },
+      "host_start_ns": 39811305094900,
+      "host_end_ns": 39811323087500,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 4
+      },
+      "actual_pointer_logical": [
+        1284.0,
+        466.0
+      ],
+      "aim": [
+        0.285895705223084,
+        0.0,
+        -0.958260774612427
+      ],
+      "aim_point": [
+        6.82429981231689,
+        0.0,
+        0.218954086303711
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 90.1666666666661,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 4.98333333333332,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 1.73,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 18,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 135.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1284.0,
+        466.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        5.09953308105469,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 94,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 50.0,
+          "before": 80.0,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 95,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 46.0,
+          "before": 50.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 96,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 43.3333333333333,
+          "before": 47.3333333333333,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 107,
+          "session_id": 51858376149,
+          "time": 1.71666666666667
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 40.6666666666667,
+          "before": 44.6666666666667,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 118,
+          "session_id": 51858376149,
+          "time": 1.88333333333333
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 38.0,
+          "before": 42.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 129,
+          "session_id": 51858376149,
+          "time": 2.05
+        }
+      ],
+      "resources": 70.0,
+      "step": 299,
+      "us": 6734434,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "pointer 642,323",
+      "command": {
+        "id": 18,
+        "op": "sample"
+      },
+      "host_start_ns": 39811406667100,
+      "host_end_ns": 39811424672200,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true,
+      "intended_xy": [
+        642,
+        323
+      ],
+      "win32_observed_xy": [
+        642,
+        323
+      ],
+      "expected_ground": [
+        6.824300140178377,
+        0,
+        0.21895597740361694
+      ]
+    },
+    {
+      "actions": {
+        "dash": 2,
+        "pulse": 2,
+        "shot": 7
+      },
+      "actual_pointer_logical": [
+        1284.0,
+        466.0
+      ],
+      "aim": [
+        0.285895138978958,
+        0.0,
+        -0.958260893821716
+      ],
+      "aim_point": [
+        6.82429981231689,
+        0.0,
+        0.218954086303711
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 31.8666666666661,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 5.41666666666665,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 5.17999999999999,
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "id": 19,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 147.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1284.0,
+        466.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        6.12875938415527,
+        0.0,
+        2.55026054382324
+      ],
+      "primary_held": true,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 94,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 50.0,
+          "before": 80.0,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 95,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 46.0,
+          "before": 50.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 96,
+          "session_id": 51858376149,
+          "time": 1.55
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 43.3333333333333,
+          "before": 47.3333333333333,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 107,
+          "session_id": 51858376149,
+          "time": 1.71666666666667
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 40.6666666666667,
+          "before": 44.6666666666667,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 118,
+          "session_id": 51858376149,
+          "time": 1.88333333333333
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 38.0,
+          "before": 42.0,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 129,
+          "session_id": 51858376149,
+          "time": 2.05
+        },
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 70.5333333333328,
+          "before": 90.5333333333328,
+          "generation": 1,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 307,
+          "session_id": 51858376149,
+          "time": 4.99999999999999
+        },
+        {
+          "accepted": true,
+          "actual": -30.0,
+          "balance": 40.5333333333328,
+          "before": 70.5333333333328,
+          "generation": 1,
+          "kind": "pulse",
+          "nominal": 30.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 308,
+          "session_id": 51858376149,
+          "time": 4.99999999999999
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 36.5333333333328,
+          "before": 40.5333333333328,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 309,
+          "session_id": 51858376149,
+          "time": 4.99999999999999
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 33.8666666666661,
+          "before": 37.8666666666661,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 320,
+          "session_id": 51858376149,
+          "time": 5.16666666666665
+        },
+        {
+          "accepted": true,
+          "actual": -4.0,
+          "balance": 31.1999999999995,
+          "before": 35.1999999999995,
+          "generation": 1,
+          "kind": "shot",
+          "nominal": 4.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 331,
+          "session_id": 51858376149,
+          "time": 5.33333333333332
+        }
+      ],
+      "resources": 70.0,
+      "step": 325,
+      "us": 7165077,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "new edges after focus restoration",
+      "command": {
+        "id": 19,
+        "op": "sample"
+      },
+      "host_start_ns": 39811832731000,
+      "host_end_ns": 39811850708400,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        1284.0,
+        466.0
+      ],
+      "aim": [
+        0.804280877113342,
+        0.0,
+        -0.594249308109283
+      ],
+      "aim_point": [
+        6.82429981231689,
+        0.0,
+        0.218954086303711
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 100.0,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.0,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "focus": true,
+      "generation": 2,
+      "id": 20,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 130.0,
+      "old_player_gone": true,
+      "old_room_gone": true,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1284.0,
+        466.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [],
+      "reset_ok": true,
+      "resources": 70.0,
+      "step": 0,
+      "us": 7201840,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "reset while all three held",
+      "command": {
+        "id": 20,
+        "op": "reset"
+      },
+      "host_start_ns": 39811850731800,
+      "host_end_ns": 39811884543400,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        1284.0,
+        466.0
+      ],
+      "aim": [
+        0.804280877113342,
+        0.0,
+        -0.594249308109283
+      ],
+      "aim_point": [
+        6.82429981231689,
+        0.0,
+        0.218954086303711
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 100.0,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.5,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "focus": true,
+      "generation": 2,
+      "id": 21,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 130.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1284.0,
+        466.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [],
+      "resources": 70.0,
+      "step": 30,
+      "us": 7674747,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "new account with old hardware holds",
+      "command": {
+        "id": 21,
+        "op": "sample"
+      },
+      "host_start_ns": 39812339456000,
+      "host_end_ns": 39812357856400,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        1284.0,
+        466.0
+      ],
+      "aim": [
+        0.804280877113342,
+        0.0,
+        -0.594249308109283
+      ],
+      "aim_point": [
+        6.82429981231689,
+        0.0,
+        0.218954086303711
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 100.0,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.5,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "focus": true,
+      "generation": 2,
+      "id": 22,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 130.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1284.0,
+        466.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [],
+      "resources": 70.0,
+      "step": 30,
+      "us": 7686535,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "before cursor move",
+      "command": {
+        "id": 22,
+        "op": "sample"
+      },
+      "host_start_ns": 39812358615900,
+      "host_end_ns": 39812376931300,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        250.0,
+        540.0
+      ],
+      "aim": [
+        -0.958003461360931,
+        0.0,
+        -0.286756545305252
+      ],
+      "aim_point": [
+        -14.6973905563354,
+        0.0,
+        1.89999771118164
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 100.0,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.616666666666667,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": -1.0,
+      "display_focus": true,
+      "focus": true,
+      "generation": 2,
+      "id": 23,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 130.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        250.0,
+        540.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [],
+      "resources": 70.0,
+      "step": 37,
+      "us": 7795551,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "pointer 125,360",
+      "command": {
+        "id": 23,
+        "op": "sample"
+      },
+      "host_start_ns": 39812460342300,
+      "host_end_ns": 39812480522400,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true,
+      "intended_xy": [
+        125,
+        360
+      ],
+      "win32_observed_xy": [
+        125,
+        360
+      ],
+      "expected_ground": [
+        -14.697390767645638,
+        0,
+        1.899999541840348
+      ]
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        250.0,
+        540.0
+      ],
+      "aim": [
+        -0.973039209842682,
+        0.0,
+        -0.230639591813087
+      ],
+      "aim_point": [
+        -14.6973905563354,
+        0.0,
+        1.89999771118164
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 3880258
+        },
+        {
+          "focus": true,
+          "us": 5623610
+        }
+      ],
+      "balance": 82.8000000000001,
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.983333333333335,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "dash_until": 0.813333333333334,
+      "display_focus": true,
+      "focus": true,
+      "generation": 2,
+      "id": 24,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 135.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        250.0,
+        540.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        2.60000014305115,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "requests": [
+        {
+          "accepted": true,
+          "actual": -20.0,
+          "balance": 80.0,
+          "before": 100.0,
+          "generation": 2,
+          "kind": "dash",
+          "nominal": 20.0,
+          "overflow": 0.0,
+          "reason": "",
+          "sequence": 39,
+          "session_id": 51858376149,
+          "time": 0.633333333333334
+        }
+      ],
+      "resources": 70.0,
+      "step": 59,
+      "us": 8166098,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 3898537
+        },
+        {
+          "focus": true,
+          "us": 5627468
+        }
+      ],
+      "window_mode": 0,
+      "label": "one native batch D down, space down, D up, space up",
+      "command": {
+        "id": 24,
+        "op": "sample"
+      },
+      "host_start_ns": 39812835191400,
+      "host_end_ns": 39812852889900,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    }
+  ],
+  "assertions": [
+    {
+      "label": "owned game, fresh balance 100",
+      "pass": true
+    },
+    {
+      "label": "native cursor/client, engine rect and validity",
+      "pass": true
+    },
+    {
+      "label": "black bar retained aim",
+      "pass": true
+    },
+    {
+      "label": "right free before injection",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "native cursor/client, engine rect and validity",
+      "pass": true
+    },
+    {
+      "label": "logical pointer matches physical pixel",
+      "pass": true
+    },
+    {
+      "label": "ground ray within 0.09 world units",
+      "pass": true
+    },
+    {
+      "label": "bar press and held re-entry created no mouse action",
+      "pass": true
+    },
+    {
+      "label": "owned regular focus helper",
+      "pass": true
+    },
+    {
+      "label": "native cursor/client, engine rect and validity",
+      "pass": true
+    },
+    {
+      "label": "logical pointer matches physical pixel",
+      "pass": true
+    },
+    {
+      "label": "ground ray within 0.09 world units",
+      "pass": true
+    },
+    {
+      "label": "key 68 free before injection",
+      "pass": true
+    },
+    {
+      "label": "key 32 free before injection",
+      "pass": true
+    },
+    {
+      "label": "right free before injection",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "single edge abilities and recurring paid shots",
+      "pass": true
+    },
+    {
+      "label": "Alt+Tab reached owned ordinary helper",
+      "pass": true
+    },
+    {
+      "label": "focus loss cleared move and hold",
+      "pass": true
+    },
+    {
+      "label": "no delayed ability or fire",
+      "pass": true
+    },
+    {
+      "label": "rest regenerated energy after focus loss",
+      "pass": true
+    },
+    {
+      "label": "restored window and no stale actions",
+      "pass": true
+    },
+    {
+      "label": "native cursor/client, engine rect and validity",
+      "pass": true
+    },
+    {
+      "label": "logical pointer matches physical pixel",
+      "pass": true
+    },
+    {
+      "label": "ground ray within 0.09 world units",
+      "pass": true
+    },
+    {
+      "label": "key 32 free before injection",
+      "pass": true
+    },
+    {
+      "label": "right free before injection",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "fresh right, left and space accepted",
+      "pass": true
+    },
+    {
+      "label": "old room/player gone, full new account",
+      "pass": true
+    },
+    {
+      "label": "held keys did not carry over or replay",
+      "pass": true
+    },
+    {
+      "label": "native cursor/client, engine rect and validity",
+      "pass": true
+    },
+    {
+      "label": "logical pointer matches physical pixel",
+      "pass": true
+    },
+    {
+      "label": "ground ray within 0.09 world units",
+      "pass": true
+    },
+    {
+      "label": "aim left before edge batch",
+      "pass": true
+    },
+    {
+      "label": "edge kept +X dash despite release and opposite aim",
+      "pass": true
+    }
+  ],
+  "engine_sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+  "host_sources": {
+    "tools/p3_d/native_d.py": "b5b12db367f489f8ed2fa7af49660e0ecd308ddd9c383648234d8e4a04709739",
+    "tools/p3_b/native_run.py": "3048647ba81aba9c72d876e4353c46a9e581bc234b9da744425bc568bbb71017",
+    "tools/p2_b/native_window.py": "e845eac0587241e35469321963956a88b5ad73205f7202a91a5b372bd84f2c37",
+    "tools/p3_a/bench.py": "ca9e235abbf0b7e79c061c8b12b7dca737c0681351b09c162fb6aa45ab118be0"
+  },
+  "exit": 0,
+  "clean_log": true
+}

@@ -1,0 +1,18 @@
+{
+  "capture": {
+    "faded_strength": 0.7869931702839866,
+    "origin": "(-1.0, 0.0, 6.0)",
+    "position": "(-1.0, 0.048, 6.0)",
+    "size": "(9.0, 9.0)"
+  },
+  "checks": {
+    "attached_to_new_generation": true,
+    "cooldown_refusal_has_no_field": true,
+    "fades": true,
+    "freed_after_fade": true,
+    "full_field_on_release": true,
+    "no_idle_field": true,
+    "reset_releases_early": true,
+    "stationary_during_movement": true
+  }
+}

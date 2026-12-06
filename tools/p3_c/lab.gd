@@ -155,5 +155,5 @@ func _process(_delta: float) -> void:
 		body.global_transform = world.targets.target.pose
 	var policy := ("   %s" % CANDIDATE_NAMES[candidate_index]) if mode == 3 else ""
 	var status := "玩家 0 HP · 失败 · R 重来" if world.failed else "玩家 %d HP" % world.hp
-	details.text = "%s   %s   %s%s\n%s\nWASD 移动 · 鼠标左键按住射击（逐发测试许可） · 1–5 切场 · R 重置\n玩家支付发射 %d   消弹 %d   退出 %d   %s" % [
+	details.text = "%s   %s   %s%s\n%s\nWASD 移动 · 鼠标左键按住射击（共享能量逐发支付） · 1–5 切场 · R 重置\n玩家支付发射 %d   消弹 %d   退出 %d   %s" % [
 		mode + 1, TITLES[mode], status, policy, INSTRUCTIONS[mode], shots_paid, cancel_count, exits, last_result]
