@@ -1,0 +1,99 @@
+{
+  "method": "bench",
+  "monitors": [
+    {
+      "rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "effective_dpi": [
+        120,
+        120
+      ],
+      "hresult": 0
+    }
+  ],
+  "samples": [],
+  "assertions": [],
+  "host_sources": {
+    "tools/p3_c/native_run.py": "4e2beb9d11aba4b1d086880440aed33b5a0302bfde7e94067bc9d429bccdb561",
+    "tools/p3_b/native_run.py": "3048647ba81aba9c72d876e4353c46a9e581bc234b9da744425bc568bbb71017",
+    "tools/p2_b/native_window.py": "e845eac0587241e35469321963956a88b5ad73205f7202a91a5b372bd84f2c37",
+    "tools/p3_a/bench.py": "ca9e235abbf0b7e79c061c8b12b7dca737c0681351b09c162fb6aa45ab118be0"
+  },
+  "engine_sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+  "exit": 0,
+  "reference": {
+    "frame_us": {
+      "samples": 1154,
+      "mean": 6933.874350086655,
+      "p95": 8236,
+      "p99": 11348,
+      "min": 1417,
+      "max": 12366,
+      "fps": 144.2195155998901
+    },
+    "live": {
+      "samples": 485,
+      "mean": 35.66391752577319,
+      "p95": 36,
+      "p99": 36,
+      "min": 20,
+      "max": 36
+    },
+    "checks": {
+      "samples": 485,
+      "mean": 0.3402061855670103,
+      "p95": 1,
+      "p99": 12,
+      "min": 0,
+      "max": 18
+    },
+    "step_us": {
+      "samples": 485,
+      "mean": 306.16494845360825,
+      "p95": 463,
+      "p99": 659,
+      "min": 222,
+      "max": 1011
+    }
+  },
+  "stress": {
+    "frame_us": {
+      "samples": 1154,
+      "mean": 6936.937608318891,
+      "p95": 9632,
+      "p99": 11570,
+      "min": 1609,
+      "max": 12305,
+      "fps": 144.1558302039193
+    },
+    "live": {
+      "samples": 485,
+      "mean": 79.25773195876289,
+      "p95": 80,
+      "p99": 80,
+      "min": 44,
+      "max": 80
+    },
+    "checks": {
+      "samples": 485,
+      "mean": 0.9092783505154639,
+      "p95": 1,
+      "p99": 34,
+      "min": 0,
+      "max": 50
+    },
+    "step_us": {
+      "samples": 485,
+      "mean": 748.6618556701031,
+      "p95": 915,
+      "p99": 1350,
+      "min": 515,
+      "max": 1661
+    }
+  },
+  "clean_log": true
+}

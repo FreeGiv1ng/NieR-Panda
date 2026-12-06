@@ -1,0 +1,338 @@
+{
+	"checks": {
+		"1080p_forward_4x": true,
+		"cycle_01": true,
+		"cycle_02": true,
+		"cycle_03": true,
+		"cycle_04": true,
+		"cycle_05": true,
+		"cycle_06": true,
+		"cycle_07": true,
+		"cycle_08": true,
+		"cycle_09": true,
+		"cycle_10": true,
+		"cycle_11": true,
+		"cycle_12": true,
+		"lab_black_inside": true,
+		"lab_black_side": true,
+		"lab_fixture_3": true,
+		"lab_fixture_4": true,
+		"lab_reject_birth_inside": true,
+		"lab_reject_birth_side": true,
+		"lab_rendered_failed_pose": true,
+		"lab_white_inside": true,
+		"lab_white_side": true,
+		"overlap_target": true,
+		"reference_genuine_combat": true,
+		"stress_genuine_combat": true
+	},
+	"config": {
+		"adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+		"client": [
+			1920,
+			1080
+		],
+		"driver": "vulkan",
+		"engine": "4.7.2-stable (official)",
+		"max_fps": 0,
+		"msaa": 2,
+		"physics_hz": 60,
+		"refresh_hz": 143.912002563477,
+		"renderer": "forward_plus",
+		"viewport": [
+			1920,
+			1080
+		],
+		"vsync": 1
+	},
+	"cycles": [
+		{
+			"before": {
+				"bytes": 77071350,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 1,
+			"drained": {
+				"bytes": 76106910,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77069906,
+				"nodes": 234,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 2,
+			"drained": {
+				"bytes": 76109050,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77075678,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 3,
+			"drained": {
+				"bytes": 76111238,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77077890,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 4,
+			"drained": {
+				"bytes": 76113450,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77076542,
+				"nodes": 234,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 5,
+			"drained": {
+				"bytes": 76115686,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77082314,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 6,
+			"drained": {
+				"bytes": 76117874,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77084862,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 7,
+			"drained": {
+				"bytes": 76120422,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77083466,
+				"nodes": 234,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 8,
+			"drained": {
+				"bytes": 76122610,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77089238,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 9,
+			"drained": {
+				"bytes": 76124798,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77091554,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 10,
+			"drained": {
+				"bytes": 76127082,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77090242,
+				"nodes": 234,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 11,
+			"drained": {
+				"bytes": 76129270,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77096014,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 12,
+			"drained": {
+				"bytes": 76131458,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		}
+	],
+	"trials": {
+		"fail_pose": {
+			"expected_x": -0.994000136852264,
+			"failed_at": 0.00800000548362717,
+			"first_x": -1.0,
+			"settled_x": -0.994000136852264,
+			"settled_yaw": 0.00519976252689958,
+			"step_end": 0.0166666666666667,
+			"step_end_x": -0.987500309944153,
+			"step_end_yaw": 0.0108328321948648,
+			"visible_x": -0.994000136852264,
+			"visible_yaw": 0.00519976252689958
+		},
+		"lab_d03": [
+			{
+				"case": "white_side",
+				"exit_count": 1,
+				"feedback": "白锥拦截 · 靶剩余 10 HP · t 0.08313",
+				"hp": 10
+			},
+			{
+				"case": "white_inside",
+				"exit_count": 1,
+				"feedback": "黑体命中 · 靶剩余 9 HP · t 0.00000",
+				"hp": 9
+			},
+			{
+				"case": "black_side",
+				"exit_count": 1,
+				"feedback": "黑体命中 · 靶剩余 9 HP · t 0.08313",
+				"hp": 9
+			},
+			{
+				"case": "black_inside",
+				"exit_count": 1,
+				"feedback": "黑体命中 · 靶剩余 9 HP · t 0.00000",
+				"hp": 9
+			},
+			{
+				"case": "reject_birth_side",
+				"exit_count": 1,
+				"feedback": "退出 #1 · part_pending",
+				"hp": 10
+			},
+			{
+				"case": "reject_birth_inside",
+				"exit_count": 1,
+				"feedback": "退出 #1 · birth_rejected",
+				"hp": 10
+			}
+		],
+		"reference": {
+			"cancelled": 75,
+			"counters": {
+				"bytes": 76979446,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"desired_live": 36,
+			"exited": 205,
+			"frames": 1154,
+			"hp": 5,
+			"live_at_end": 34,
+			"spawned": 239,
+			"ticks": 485
+		},
+		"stress": {
+			"cancelled": 165,
+			"counters": {
+				"bytes": 77572890,
+				"nodes": 380,
+				"orphans": 0,
+				"resources": 76
+			},
+			"desired_live": 80,
+			"exited": 450,
+			"frames": 1154,
+			"hp": 5,
+			"live_at_end": 80,
+			"spawned": 530,
+			"ticks": 485
+		}
+	}
+}

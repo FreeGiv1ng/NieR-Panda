@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -39,6 +40,7 @@ def run():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--godot", required=True)
     parser.add_argument("--out", required=True, type=Path, help="New directory for portable results")
+    parser.add_argument("--combat", action="store_true", help="Include P3-C session, contact and dual-rate fixtures")
     options = parser.parse_args()
     out = options.out.resolve()
     out.mkdir(parents=True, exist_ok=False)
@@ -69,6 +71,21 @@ def run():
             checks.append((f"logic-{fps}", "headless",
                            ["--fixed-fps", str(fps), "--script", "res://tools/p3_a/check_session.gd"]))
         checks.append(("room-review", "headless", ["--script", "res://tools/p3_b/check_review.gd"]))
+        combat_outputs = {}
+        if options.combat:
+            combat_outputs = {
+                "fire": ("results.json",),
+                "geometry": ("results.json", "frames.csv", "review.html"),
+                "combat-30": ("results.json", "trace.jsonl"),
+                "combat-144": ("results.json", "trace.jsonl"),
+            }
+            for label, script, fps, destination in [
+                    ("fire", "check_session_fire", 60, "OUT/results.json"),
+                    ("geometry", "geometry_test", 60, "OUT"),
+                    ("combat-30", "combat_test", 30, "OUT"),
+                    ("combat-144", "combat_test", 144, "OUT")]:
+                checks.append((label, "headless", ["--fixed-fps", str(fps), "--script",
+                               f"res://tools/p3_c/{script}.gd", "--", destination]))
         checks.append(("formal-entry", "Vulkan", ["--quit-after", "45"]))
         checks.append(("viewport", "Vulkan", ["--script", "res://tools/p3_a/check_viewport.gd",
                                               "--", "OUT/viewport.json"]))
@@ -116,6 +133,14 @@ def run():
                 row.setdefault("json_reports", []).append(file.name)
             if any(arg.endswith(".json") for arg in args) and not row.get("json_reports"):
                 issues.append("Missing requested JSON")
+            if label in combat_outputs:
+                target = out / label
+                target.mkdir()
+                for name in combat_outputs[label]:
+                    if (raw / name).is_file():
+                        shutil.copyfile(raw / name, target / name)
+                    else:
+                        issues.append("Missing output " + name)
             if label.startswith("logic-"):
                 payload = next((s.removeprefix("P3A_SESSION ") for s in log.splitlines()
                                 if s.startswith("P3A_SESSION ")), "")
@@ -144,11 +169,17 @@ def run():
         slow, fast = [json.loads((out / f"logic-{fps}.json").read_bytes()) for fps in (30, 144)]
         result["trace_equal"] = slow["trace"] == fast["trace"]
         result["distinct_display_frame_counts"] = slow["display_frames"] != fast["display_frames"]
+        if options.combat:
+            traces = [(out / f"combat-{fps}" / "trace.jsonl").read_bytes() for fps in (30, 144)]
+            combat_runs = [json.loads((out / f"combat-{fps}" / "results.json").read_bytes()) for fps in (30, 144)]
+            result["combat_trace_sha256"] = [hashlib.sha256(t).hexdigest() for t in traces]
+            result["combat_dual_rate"] = bool(traces[0]) and traces[0] == traces[1] and (
+                combat_runs[0]["display_frames"] != combat_runs[1]["display_frames"])
         after = source_inventory(project)
         result["changed_source_after_checks"] = [key for key in inventory if inventory[key] != after[key]]
         write_json(out / "checks.json", result)
         return int(not (result["trace_equal"] and result["distinct_display_frame_counts"])
-                   or bool(result["changed_source_after_checks"]))
+                   or not result.get("combat_dual_rate", True) or bool(result["changed_source_after_checks"]))
 
 
 if __name__ == "__main__":

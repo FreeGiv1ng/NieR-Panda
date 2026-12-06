@@ -1,0 +1,26 @@
+{
+  "runs": [
+    {
+      "fixed_fps": 30,
+      "exit_code": 0,
+      "diagnostics": [],
+      "assertions": 124,
+      "failed": [],
+      "display_frames": 264,
+      "physics_steps": 528,
+      "trace_sha256": "6b9ea1f16e227d579de7540fc1c24252600d28119487d9a9693d38379bdc3426"
+    },
+    {
+      "fixed_fps": 144,
+      "exit_code": 0,
+      "diagnostics": [],
+      "assertions": 124,
+      "failed": [],
+      "display_frames": 1267,
+      "physics_steps": 528,
+      "trace_sha256": "6b9ea1f16e227d579de7540fc1c24252600d28119487d9a9693d38379bdc3426"
+    }
+  ],
+  "traces_identical": true,
+  "passed": true
+}

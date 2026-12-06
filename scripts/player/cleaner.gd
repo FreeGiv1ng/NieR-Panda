@@ -19,6 +19,8 @@ var pointer_position := Vector2.ZERO
 var pointer_valid := false
 var primary_held := false
 var contacts: Array[KinematicCollision3D] = []
+# Fractions of the last physical interval in traversal order, including rests.
+var motion_path: Array[Dictionary] = []
 
 const FLOOR_PLANE := Plane(Vector3.UP, 0.0)
 const MODEL_TURN_RATE := 12.0
@@ -32,6 +34,7 @@ var _focused := false
 var _mouse_in_window := false
 var _replay := false
 var _hiding_cursor := false
+var _defeated := false
 
 @onready var _model: Node3D = $Model
 @onready var _reticle: Node2D = $AimReticle
@@ -50,7 +53,7 @@ func _ready() -> void:
 
 func _set_focus(focused: bool) -> void:
 	_focused = focused
-	if _replay:
+	if _replay or _defeated:
 		return
 	if focused:
 		_sample_pointer()
@@ -89,7 +92,7 @@ func _leave_window() -> void:
 
 
 func _input(event: InputEvent) -> void:
-	if _replay or not _focused or not is_node_ready():
+	if _replay or _defeated or not _focused or not is_node_ready():
 		return
 	if event is InputEventKey and not event.echo:
 		var key: Key = event.physical_keycode if event.physical_keycode != KEY_NONE else event.keycode
@@ -118,7 +121,7 @@ func set_replay_enabled(enabled: bool) -> void:
 
 func set_replay_input(move_xz: Vector2, pointer_logical: Vector2,
 		pointer_inside: bool = true, primary_down: bool = false) -> void:
-	if not _replay:
+	if not _replay or _defeated:
 		return
 	_movement = move_xz if move_xz.is_finite() else Vector2.ZERO
 	_set_pointer(pointer_logical, pointer_inside)
@@ -145,6 +148,10 @@ func _clear_input() -> void:
 
 
 func _physics_process(delta: float) -> void:
+	advance_motion(delta)
+
+
+func advance_motion(delta: float) -> void:
 	move_direction = Vector3(_movement.x, 0.0, _movement.y).normalized()
 	var rate := deceleration if move_direction == Vector3.ZERO else acceleration
 	velocity = velocity.move_toward(move_direction * max_speed, rate * delta)
@@ -158,6 +165,8 @@ func _physics_process(delta: float) -> void:
 func _sweep(delta: float) -> void:
 	var start := global_position
 	var remaining := velocity * delta
+	var cursor := 0.0
+	motion_path.clear()
 	contacts.clear()
 	for iteration in 4:
 		if remaining.length_squared() < 1e-12:
@@ -166,8 +175,11 @@ func _sweep(delta: float) -> void:
 		# intended segment so a face at the very end is also returned. Only
 		# the requested displacement can be consumed below.
 		var hit := move_and_collide(remaining + remaining.normalized() * 0.02, true)
+		var before := global_position
 		if hit == null:
 			global_position += remaining
+			_record_segment(cursor, 1.0, before)
+			cursor = 1.0
 			break
 		var normal := hit.get_normal()
 		normal.y = 0.0
@@ -177,18 +189,53 @@ func _sweep(delta: float) -> void:
 			# A parallel or separating contact does not determine a plane
 			# crossing. Let the physics engine clip this exceptional segment.
 			move_and_collide(remaining)
+			var travelled := clampf((global_position - before).dot(remaining) / remaining.length_squared(), 0.0, 1.0)
+			var stop_fraction := lerpf(cursor, 1.0, travelled)
+			_record_segment(cursor, stop_fraction, before)
+			cursor = stop_fraction
 			break
 		var center: Vector3 = $MovementShape.global_position
 		var clearance := (center - hit.get_position()).dot(normal) - movement_radius - safe_margin
 		var fraction := clampf(clearance / approach, 0.0, 1.0)
 		global_position += remaining * fraction
+		var reached := lerpf(cursor, 1.0, fraction)
+		_record_segment(cursor, reached, before)
+		cursor = reached
 		if fraction >= 1.0:
 			break
 		contacts.append(hit)
 		if velocity.dot(normal) < 0.0:
 			velocity = velocity.slide(normal)
 		remaining = (remaining * (1.0 - fraction)).slide(normal)
+	_record_segment(cursor, 1.0, global_position)
 	motion_velocity = (global_position - start) / delta
+
+
+func _record_segment(t0: float, t1: float, from: Vector3) -> void:
+	if t1 > t0:
+		motion_path.append({"t0": t0, "t1": t1, "from": from, "to": global_position})
+
+
+func stop_at_defeat(fraction: float) -> void:
+	for i in motion_path.size():
+		var segment := motion_path[i]
+		if fraction <= segment.t1:
+			global_position = segment.from.lerp(segment.to, clampf(
+					(fraction - segment.t0) / (segment.t1 - segment.t0), 0.0, 1.0))
+			segment.to = global_position
+			segment.t1 = fraction
+			motion_path.resize(i + 1)
+			break
+	_defeated = true
+	_clear_input()
+
+
+func logical_muzzle(height: float) -> Vector3:
+	var anchor: Vector3 = $Model/Muzzle.position
+	var shot_basis := Basis.looking_at(aim_direction)
+	var muzzle := global_position + shot_basis * anchor
+	muzzle.y = global_position.y + height
+	return muzzle
 
 
 func _set_pointer(point: Vector2, inside: bool) -> void:
@@ -203,7 +250,7 @@ func _update_aim() -> void:
 	pointer_valid = false
 	if not is_inside_tree() or _reticle == null:
 		return
-	if _pointer_inside and pointer_position.is_finite() and get_viewport().get_visible_rect().has_point(pointer_position):
+	if not _defeated and _pointer_inside and pointer_position.is_finite() and get_viewport().get_visible_rect().has_point(pointer_position):
 		var camera := get_viewport().get_camera_3d()
 		if camera != null:
 			var hit = FLOOR_PLANE.intersects_ray(camera.project_ray_origin(pointer_position),

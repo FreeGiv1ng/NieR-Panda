@@ -1,0 +1,9 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+WARNING: An input event object is being parsed more than once in the same frame, which is unsafe.
+If you are generating events in a script, you have to instantiate a new event instead of sending the same one more than once, unless the original one was sent on an earlier frame.
+You can call duplicate() on the event to get a new instance with identical values.
+   at: parse_input_event (core/input/input.cpp:1540)
+   GDScript backtrace (most recent call first):
+       [0] run (res://tools/p3_b/check_review.gd:55)
+P3B_REVIEW {"checks":[{"assertion":"formal R1 ignores review room selection","passed":true},{"assertion":"Godot action injection alone has no player movement or primary intent","passed":true},{"assertion":"Godot physical-key events W+D reach normalized diagonal","passed":true},{"assertion":"opposing A+D cancel while W remains held","passed":true},{"assertion":"released directions stay clear across an echo","passed":true},{"assertion":"content press gains primary eligibility","passed":true},{"assertion":"synthetic in-content coordinates after window exit cannot restore aim or eligibility","passed":true},{"assertion":"reentering a window does not reinstate a held click","passed":true},{"assertion":"player exit restores native pointer","passed":true},{"assertion":"review starts in M","passed":true},{"assertion":"key 1 starts T1 and releases previous player","passed":true},{"assertion":"key 2 starts R1 and releases previous player","passed":true},{"assertion":"key 3 starts R3 and releases previous player","passed":true},{"assertion":"key 4 starts B and releases previous player","passed":true}],"failures":[]}

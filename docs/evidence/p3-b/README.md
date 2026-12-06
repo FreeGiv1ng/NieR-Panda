@@ -4,6 +4,12 @@
 
 开工时本地 HEAD、origin/main、Git 协议查询及 GitHub 连接器均指向 `4ba2b0d0e10300c31fa879be8163696eef6f0621`，是本批唯一父提交。其父为 `d65655f856e89d31576acc381b2b3650bdf86ca9`。已有协作说明和私有编辑器插件开关保留在本地。本次将 P3-A 裁定、B-I～III 的实现、测试与归档合入一个工程提交。以 `git log -1 --diff-filter=A --format="%H %P" -- docs/evidence/p3-b/README.md` 可在正式 main 定位本批及其父提交。[P3-A 固定版本](https://github.com/FreeGiv1ng/NieR-Panda/commit/4ba2b0d0e10300c31fa879be8163696eef6f0621) · [复审补记](../p3-a/README.md)
 
+## P3-C 开工时补记的最终结论
+
+用户与 ChatGPT 接受固定提交 `321e1af0229af131fd139bfe54d5dc6c3fb169f4`，唯一父提交 `4ba2b0d0e10300c31fa879be8163696eef6f0621`。P3B-01～15 在各自范围内独立复审通过，零技术阻塞项、零必要修订项。四份 2,747 步运动 CSV 及 Git blob 一致，双档各 197 项断言通过。20/120 格/s、三个偏航角的六组薄墙接触，以及四份 CSV 的 6,630 个帧间隔经独立复算，十二轮有限回收证据成立。P3B-11 限当前 DPI 及已测窗口，P3B-12 普通 Alt+Tab 通过，特殊工具窗捕获异常继续开放。复审未重跑 Windows Godot、逐件复算全部源码散列或复算全部历史失败轨迹。[受审提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/321e1af0229af131fd139bfe54d5dc6c3fb169f4)
+
+用户实际试玩六项通过，包括正常移动、急停和斜移，连续反向，移动与准星独立，贴墙、压角及脱离，四房操作尺度，以及黑边、Alt+Tab 与窗口恢复。补充意见为无，保留 B 档。用户接受该版本、无需 P3-B-R1，并授权 P3-C 主体及 D03 候选连续实施与快进交付。
+
 ## 操作入口
 
 在编辑器按 **F5** 进入正式 R1，WASD 移动，鼠标瞄准。准星表示当前投影有效。可在编辑器打开独立四房场景后按 **F6**，或在工程根用 Godot 直接启动该场景。按 **1/2/3/4** 分别重新进入 S（T1）、M（R1）、L（R3）、XL（B），**F11** 切全屏。房型和按键提示在独立窗口标题中。要体验原生留边、Alt+Tab 和全屏，请使用独立游戏窗口。[四房场景](../../../tools/p3_b/room_review.tscn)

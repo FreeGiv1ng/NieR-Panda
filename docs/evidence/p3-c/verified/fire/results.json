@@ -1,0 +1,354 @@
+{
+  "checks": [
+    {
+      "check": "F5 legal held input has no default payment or projectile",
+      "passed": true
+    },
+    {
+      "check": "eligible hold invokes exactly one refused payment",
+      "passed": true
+    },
+    {
+      "check": "released request cannot spend on later credit",
+      "passed": true
+    },
+    {
+      "check": "shot uses logical yaw and muzzle XZ on first turn",
+      "passed": true
+    },
+    {
+      "check": "rapid edges during cooldown cannot buy extra shots",
+      "passed": true
+    },
+    {
+      "check": "held cadence covers at least three grants and one payment per birth",
+      "passed": true
+    },
+    {
+      "check": "black bar invalidation requires a fresh press after return",
+      "passed": true
+    },
+    {
+      "check": "fresh valid press restores a single shot",
+      "passed": true
+    },
+    {
+      "check": "diagonal wall contact keeps its two timed legs",
+      "passed": true
+    },
+    {
+      "check": "legal near-wall muzzle overlap exits at actual birth time",
+      "passed": true
+    },
+    {
+      "check": "reset restores fresh generation",
+      "passed": true
+    },
+    {
+      "check": "old combat/player released and permits removed",
+      "passed": true
+    },
+    {
+      "check": "lethal mid-step contact stops clock and movement at analytic impact",
+      "passed": true
+    },
+    {
+      "check": "defeat rejects subsequent input, grants and simulation",
+      "passed": true
+    }
+  ],
+  "events": [
+    {
+      "damage": 1,
+      "direction": "(-1.0, 0.0, -0.0)",
+      "expires": 1.6666666666666667,
+      "faction": "player",
+      "id": 1,
+      "interceptable": false,
+      "kind": "player",
+      "position": "(-1.505, 0.58, 6.0)",
+      "speed": 16.0,
+      "time": 0.06666666666666667,
+      "type": "shot"
+    },
+    {
+      "damage": 1,
+      "direction": "(-1.0, 0.0, -0.0)",
+      "expires": 1.8333333333333335,
+      "faction": "player",
+      "id": 2,
+      "interceptable": false,
+      "kind": "player",
+      "position": "(-1.491667, 0.58, 6.0)",
+      "speed": 16.0,
+      "time": 0.2333333333333333,
+      "type": "shot"
+    },
+    {
+      "damage": 1,
+      "direction": "(-1.0, 0.0, -0.0)",
+      "expires": 2.0,
+      "faction": "player",
+      "id": 3,
+      "interceptable": false,
+      "kind": "player",
+      "position": "(-1.491667, 0.58, 6.0)",
+      "speed": 16.0,
+      "time": 0.39999999999999997,
+      "type": "shot"
+    },
+    {
+      "damage": 1,
+      "direction": "(-1.0, 0.0, -0.0)",
+      "expires": 2.166666666666667,
+      "faction": "player",
+      "id": 4,
+      "interceptable": false,
+      "kind": "player",
+      "position": "(-1.491667, 0.58, 6.0)",
+      "speed": 16.0,
+      "time": 0.5666666666666668,
+      "type": "shot"
+    },
+    {
+      "id": 1,
+      "initial_overlap_or_touch": false,
+      "part": "barrier",
+      "position": "(-10.24, 0.58, 5.999999)",
+      "relative_velocity": "(-16.0, 0.0, -0.000002)",
+      "target": "WallBarrier/West",
+      "time": 0.6126041294137284,
+      "type": "contact",
+      "witness_xz": "(-10.5, 6.109999)"
+    },
+    {
+      "id": 1,
+      "kind": "player",
+      "position": "(-10.24, 0.58, 5.999999)",
+      "reason": "wall",
+      "time": 0.6126041294137284,
+      "type": "exit"
+    },
+    {
+      "id": 2,
+      "initial_overlap_or_touch": false,
+      "part": "barrier",
+      "position": "(-10.24, 0.58, 5.999999)",
+      "relative_velocity": "(-16.0, 0.0, -0.000002)",
+      "target": "WallBarrier/West",
+      "time": 0.7801041294137289,
+      "type": "contact",
+      "witness_xz": "(-10.5, 6.109999)"
+    },
+    {
+      "id": 2,
+      "kind": "player",
+      "position": "(-10.24, 0.58, 5.999999)",
+      "reason": "wall",
+      "time": 0.7801041294137289,
+      "type": "exit"
+    },
+    {
+      "id": 3,
+      "initial_overlap_or_touch": false,
+      "part": "barrier",
+      "position": "(-10.24, 0.58, 5.999999)",
+      "relative_velocity": "(-16.0, 0.0, -0.000002)",
+      "target": "WallBarrier/West",
+      "time": 0.946770796080396,
+      "type": "contact",
+      "witness_xz": "(-10.5, 6.109999)"
+    },
+    {
+      "id": 3,
+      "kind": "player",
+      "position": "(-10.24, 0.58, 5.999999)",
+      "reason": "wall",
+      "time": 0.946770796080396,
+      "type": "exit"
+    },
+    {
+      "damage": 1,
+      "direction": "(-1.0, 0.0, -0.0)",
+      "expires": 2.700000000000001,
+      "faction": "player",
+      "id": 5,
+      "interceptable": false,
+      "kind": "player",
+      "position": "(-1.491667, 0.58, 6.0)",
+      "speed": 16.0,
+      "time": 1.100000000000001,
+      "type": "shot"
+    },
+    {
+      "id": 4,
+      "initial_overlap_or_touch": false,
+      "part": "barrier",
+      "position": "(-10.24, 0.58, 5.999999)",
+      "relative_velocity": "(-16.0, 0.0, -0.000002)",
+      "target": "WallBarrier/West",
+      "time": 1.1134374627470625,
+      "type": "contact",
+      "witness_xz": "(-10.5, 6.109999)"
+    },
+    {
+      "id": 4,
+      "kind": "player",
+      "position": "(-10.24, 0.58, 5.999999)",
+      "reason": "wall",
+      "time": 1.1134374627470625,
+      "type": "exit"
+    },
+    {
+      "id": 5,
+      "initial_overlap_or_touch": false,
+      "part": "barrier",
+      "position": "(-10.24, 0.58, 5.999999)",
+      "relative_velocity": "(-16.0, 0.0, -0.000002)",
+      "target": "WallBarrier/West",
+      "time": 1.646770796080394,
+      "type": "contact",
+      "witness_xz": "(-10.5, 6.109999)"
+    },
+    {
+      "id": 5,
+      "kind": "player",
+      "position": "(-10.24, 0.58, 5.999999)",
+      "reason": "wall",
+      "time": 1.646770796080394,
+      "type": "exit"
+    },
+    {
+      "damage": 1,
+      "direction": "(1.0, 0.0, 0.000008)",
+      "expires": 5.549999999999991,
+      "faction": "player",
+      "id": 6,
+      "interceptable": false,
+      "kind": "player",
+      "position": "(10.574, 0.58, -8.068996)",
+      "speed": 16.0,
+      "time": 3.949999999999991,
+      "type": "shot"
+    },
+    {
+      "id": 6,
+      "initial_overlap_or_touch": true,
+      "part": "barrier",
+      "position": "(10.574, 0.58, -8.068996)",
+      "relative_velocity": "(16.0, 0.0, 0.00012)",
+      "target": "WallBarrier/East",
+      "time": 3.949999999999991,
+      "type": "contact",
+      "witness_xz": "(10.834, -8.178994)"
+    },
+    {
+      "id": 6,
+      "kind": "player",
+      "position": "(10.574, 0.58, -8.068996)",
+      "reason": "wall",
+      "time": 3.949999999999991,
+      "type": "exit"
+    },
+    {
+      "damage": 5,
+      "direction": "(-1.0, 0.0, 0.0)",
+      "expires": 4.8,
+      "faction": "enemy",
+      "id": 1,
+      "interceptable": false,
+      "kind": "n",
+      "position": "(-0.1075, 0.58, 6.0)",
+      "speed": 20.0,
+      "time": 0.0,
+      "type": "shot"
+    },
+    {
+      "amount": 5,
+      "id": 1,
+      "initial_overlap_or_touch": false,
+      "part": "player_hurt",
+      "position": "(-0.994231, 0.0, 6.0)",
+      "relative_velocity": "(-20.8, 0.0, 0.0)",
+      "shot_position": "(-0.251731, 0.58, 6.0)",
+      "source_center": "(-0.251731, 0.58, 6.0)",
+      "target": "",
+      "time": 0.007211537717031478,
+      "type": "contact",
+      "witness_xz": "(-0.694231, 6.0)"
+    },
+    {
+      "amount": 5,
+      "hp": 0,
+      "sources": [
+        {
+          "damage": 5,
+          "shot": 1,
+          "target": ""
+        }
+      ],
+      "time": 0.007211537717031478,
+      "type": "damage"
+    },
+    {
+      "id": 1,
+      "kind": "n",
+      "position": "(-0.251731, 0.58, 6.0)",
+      "reason": "player_hit",
+      "time": 0.007211537717031478,
+      "type": "exit"
+    },
+    {
+      "hp": 0,
+      "time": 0.007211537717031478,
+      "type": "death"
+    }
+  ],
+  "failures": [],
+  "permits": [
+    {
+      "paid": false,
+      "time": 0.016666666666666666
+    },
+    {
+      "paid": true,
+      "time": 0.06666666666666667
+    },
+    {
+      "paid": true,
+      "time": 0.2333333333333333
+    },
+    {
+      "paid": true,
+      "time": 0.39999999999999997
+    },
+    {
+      "paid": true,
+      "time": 0.5666666666666668
+    },
+    {
+      "paid": true,
+      "time": 1.100000000000001
+    },
+    {
+      "paid": true,
+      "time": 3.949999999999991
+    }
+  ],
+  "wall_path": [
+    [
+      {
+        "from": "(10.04421, 0.0, -5.030872)",
+        "t0": 0.0,
+        "t1": 0.28049427339217375,
+        "to": "(10.069, 0.0, -5.055664)"
+      },
+      {
+        "from": "(10.069, 0.0, -5.055664)",
+        "t0": 0.28049427339217375,
+        "t1": 1.0,
+        "to": "(10.069, 0.0, -5.11926)"
+      }
+    ]
+  ]
+}

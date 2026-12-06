@@ -16,3 +16,9 @@ docs/evidence/p3-a/checks/clean-import.log whitespace=cr-at-eol,-blank-at-eof,-b
 docs/evidence/p3-b/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
 docs/evidence/p3-b/**/*.csv -text whitespace=cr-at-eol
 docs/evidence/p3-b/**/*.json -text whitespace=cr-at-eol
+# Preserve raw combat replays, Windows samples and engine diagnostics.
+docs/evidence/p3-c/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+docs/evidence/p3-c/**/*.csv -text whitespace=cr-at-eol
+docs/evidence/p3-c/**/*.json -text whitespace=cr-at-eol
+docs/evidence/p3-c/**/*.jsonl -text whitespace=cr-at-eol
+docs/evidence/p3-c/**/*.html -text whitespace=cr-at-eol

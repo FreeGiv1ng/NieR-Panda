@@ -1,0 +1,281 @@
+{
+	"checks": {
+		"1080p_forward_4x": true,
+		"cycle_01": true,
+		"cycle_02": true,
+		"cycle_03": true,
+		"cycle_04": true,
+		"cycle_05": true,
+		"cycle_06": true,
+		"cycle_07": true,
+		"cycle_08": true,
+		"cycle_09": true,
+		"cycle_10": true,
+		"cycle_11": true,
+		"cycle_12": true,
+		"lab_fixture_3": true,
+		"lab_fixture_4": true,
+		"overlap_target": true,
+		"reference_genuine_combat": true,
+		"stress_genuine_combat": true
+	},
+	"config": {
+		"adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+		"client": [
+			1920,
+			1080
+		],
+		"driver": "vulkan",
+		"engine": "4.7.2-stable (official)",
+		"max_fps": 0,
+		"msaa": 2,
+		"physics_hz": 60,
+		"refresh_hz": 143.912002563477,
+		"renderer": "forward_plus",
+		"viewport": [
+			1920,
+			1080
+		],
+		"vsync": 1
+	},
+	"cycles": [
+		{
+			"before": {
+				"bytes": 76989150,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 1,
+			"drained": {
+				"bytes": 76029030,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 76987706,
+				"nodes": 234,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 2,
+			"drained": {
+				"bytes": 76031170,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 76993478,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 3,
+			"drained": {
+				"bytes": 76033358,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 76995690,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 4,
+			"drained": {
+				"bytes": 76035570,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 76994342,
+				"nodes": 234,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 5,
+			"drained": {
+				"bytes": 76037806,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77000114,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 6,
+			"drained": {
+				"bytes": 76039994,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77002374,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 7,
+			"drained": {
+				"bytes": 76042254,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77000978,
+				"nodes": 234,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 8,
+			"drained": {
+				"bytes": 76044442,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77006750,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 9,
+			"drained": {
+				"bytes": 76046630,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77009066,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 10,
+			"drained": {
+				"bytes": 76048914,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77007754,
+				"nodes": 234,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 11,
+			"drained": {
+				"bytes": 76051102,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		},
+		{
+			"before": {
+				"bytes": 77013526,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"cycle": 12,
+			"drained": {
+				"bytes": 76053290,
+				"nodes": 1,
+				"orphans": 0,
+				"resources": 76
+			},
+			"live_shots": 32,
+			"released": true
+		}
+	],
+	"trials": {
+		"reference": {
+			"cancelled": 75,
+			"counters": {
+				"bytes": 76896850,
+				"nodes": 235,
+				"orphans": 0,
+				"resources": 76
+			},
+			"desired_live": 36,
+			"exited": 205,
+			"frames": 1154,
+			"hp": 5,
+			"live_at_end": 34,
+			"spawned": 239,
+			"ticks": 484
+		},
+		"stress": {
+			"cancelled": 165,
+			"counters": {
+				"bytes": 77492438,
+				"nodes": 380,
+				"orphans": 0,
+				"resources": 76
+			},
+			"desired_live": 80,
+			"exited": 450,
+			"frames": 1154,
+			"hp": 5,
+			"live_at_end": 80,
+			"spawned": 530,
+			"ticks": 485
+		}
+	}
+}

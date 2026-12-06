@@ -1,0 +1,49 @@
+[
+  {
+    "args": [
+      "--headless",
+      "--import"
+    ],
+    "exit": 0,
+    "passed": true
+  },
+  {
+    "args": [
+      "--rendering-driver",
+      "vulkan",
+      "--resolution",
+      "1920x1080",
+      "--disable-vsync",
+      "--script",
+      "res://scenes/visual_tests/p2_c/check_gallery.gd"
+    ],
+    "exit": 0,
+    "passed": true
+  },
+  {
+    "args": [
+      "--rendering-driver",
+      "vulkan",
+      "--resolution",
+      "1920x1080",
+      "--disable-vsync",
+      "--script",
+      "res://scenes/visual_tests/p2_c/check_gallery.gd"
+    ],
+    "exit": 0,
+    "passed": true
+  },
+  {
+    "args": [
+      "--rendering-driver",
+      "vulkan",
+      "--resolution",
+      "1920x1080",
+      "--disable-vsync",
+      "--script",
+      "res://scenes/visual_tests/p2_c/check_gallery.gd"
+    ],
+    "exit": 0,
+    "passed": true
+  }
+]

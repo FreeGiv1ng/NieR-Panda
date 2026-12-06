@@ -2,6 +2,9 @@ extends Node3D
 
 const RoomSpec := preload("res://scripts/world/room_spec.gd")
 const WorldRoom := preload("res://scripts/world/world_room.gd")
+const CombatWorld := preload("res://scripts/combat/combat_world.gd")
+const CombatTuning := preload("res://scripts/combat/tuning.gd")
+const Cleaner := preload("res://scripts/player/cleaner.gd")
 
 # The sender plus generation identifies one run. Sequence orders observations
 # at the same instant; it is never a priority for gameplay decisions.
@@ -37,6 +40,11 @@ var _logic_seconds := 0.0
 var _last_step_start := 0.0
 var _last_step_duration := 0.0
 var _transitioning := false
+var combat: CombatWorld
+# Installed by the resource owner for this generation. A successful call pays for one shot.
+var shot_permit: Callable
+var _next_shot := 0.0
+var _player: Cleaner
 
 
 func _ready() -> void:
@@ -89,6 +97,12 @@ func _begin(spec: RoomSpec, seed_value: int) -> bool:
 	_sequence = 0
 	_room = candidate
 	add_child(_room)
+	_player = _room.get_node("Cleaner")
+	_player.set_physics_process(false)
+	combat = CombatWorld.new()
+	combat.name = "Combat"
+	_room.add_child(combat)
+	combat.set_room_walls(_room)
 	set_physics_process(true)
 	_publish(&"room_ready")
 	_publish(&"session_ready")
@@ -98,6 +112,11 @@ func _begin(spec: RoomSpec, seed_value: int) -> bool:
 func _release() -> void:
 	set_physics_process(false)
 	_publish(&"cleanup_started")
+	shot_permit = Callable()
+	_next_shot = 0.0
+	combat.clear_combat("session_exit", _logic_seconds)
+	combat = null
+	_player = null
 	_room.free()
 	_room = null
 	_spec = null
@@ -113,10 +132,31 @@ func _exit_tree() -> void:
 
 
 func _physics_process(delta: float) -> void:
+	if not active() or combat.failed:
+		return
+	_transitioning = true
 	_last_step_start = _logic_seconds
 	_last_step_duration = delta
-	_logic_seconds += delta
 	_physics_step += 1
+	_try_shot(_last_step_start)
+	_player.advance_motion(delta)
+	combat.step(_last_step_start, delta, _player.motion_path)
+	if combat.failed:
+		_last_step_duration = clampf(combat.failed_at - _last_step_start, 0.0, delta)
+		_player.stop_at_defeat(_last_step_duration / delta)
+		set_physics_process(false)
+	_logic_seconds = _last_step_start + _last_step_duration
+	_transitioning = false
+
+
+func _try_shot(now: float) -> void:
+	if not _player.primary_held or not _player.pointer_valid or not shot_permit.is_valid():
+		return
+	if now + 1e-12 < _next_shot or not _player.aim_point.is_finite():
+		return
+	var origin := _player.logical_muzzle(CombatTuning.SHOT_HEIGHT)
+	if combat.spawn_paid_player(origin, _player.aim_direction, now, shot_permit.bind(now)) > 0:
+		_next_shot = now + CombatTuning.SHOT_INTERVAL
 
 
 # Boundary lifecycle events use logic_seconds. Later geometry can express a

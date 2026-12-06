@@ -1,0 +1,41 @@
+{
+  "reference": "Git staged blobs from git cat-file --batch; newline-only means matching captured bytes after CRLF-to-LF in both files",
+  "manifests": {
+    "verified/source-sha256.json": {
+      "manifest_sha256": "34116d9302f38e1f976f52fad67cb52afe83347ec36b49449952d91a49f10df9",
+      "paths": 352,
+      "byte_identical": 352,
+      "newline_only": 0,
+      "other_changes": [],
+      "unavailable_originals": [],
+      "combat_world_byte_identical": true
+    },
+    "native/attempt-02/sources.json": {
+      "manifest_sha256": "dd908dd237874015960fe6a401fdd6146bd36db3cabdba4842817a7f92a08200",
+      "paths": 257,
+      "byte_identical": 234,
+      "newline_only": 23,
+      "other_changes": [],
+      "unavailable_originals": [],
+      "combat_world_byte_identical": true
+    },
+    "bench/attempt-02/sources.json": {
+      "manifest_sha256": "dd908dd237874015960fe6a401fdd6146bd36db3cabdba4842817a7f92a08200",
+      "paths": 257,
+      "byte_identical": 234,
+      "newline_only": 23,
+      "other_changes": [],
+      "unavailable_originals": [],
+      "combat_world_byte_identical": true
+    }
+  },
+  "combat_world_index_sha256": "1ec2d55a1974ff2010c59c0c57ae678bab4c9a96c674b0cf0da498673ffebe22",
+  "trace_bytes": 265682,
+  "byte_identical_trajectories": true,
+  "trace_sha256": {
+    "verified/combat-144/trace.jsonl": "c8b4e781f47954da007a87c729c6bdefc8138daaba3659f827a653a32c001e9a",
+    "verified/combat-30/trace.jsonl": "c8b4e781f47954da007a87c729c6bdefc8138daaba3659f827a653a32c001e9a",
+    "combat/dual-rate/144/trace.jsonl": "c8b4e781f47954da007a87c729c6bdefc8138daaba3659f827a653a32c001e9a",
+    "combat/dual-rate/30/trace.jsonl": "c8b4e781f47954da007a87c729c6bdefc8138daaba3659f827a653a32c001e9a"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "p2_base": "179aabf07e2377d2dc8e31219a9c37fba470a415",
+  "source": "Public Git index, fresh full checkout-index and user directories",
+  "version": "4.7.2.stable.official.ed1daf0bf",
+  "asset_changes_from_p2": [],
+  "runs": [
+    {
+      "check": "clean-import",
+      "mode": "headless",
+      "args": [
+        "--import"
+      ],
+      "exit": 0,
+      "issues": [],
+      "motion_replay_exit": 0,
+      "motion_replay_passed": true
+    },
+    {
+      "check": "world",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://tools/p3_a/check_world.gd",
+        "--",
+        "OUT/world.json"
+      ],
+      "exit": 0,
+      "issues": [],
+      "json_reports": [
+        "world.json"
+      ]
+    },
+    {
+      "check": "logic-30",
+      "mode": "headless",
+      "args": [
+        "--fixed-fps",
+        "30",
+        "--script",
+        "res://tools/p3_a/check_session.gd"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "logic-144",
+      "mode": "headless",
+      "args": [
+        "--fixed-fps",
+        "144",
+        "--script",
+        "res://tools/p3_a/check_session.gd"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "room-review",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://tools/p3_b/check_review.gd"
+      ],
+      "exit": 0,
+      "issues": [
+        "WARNING: An input event object is being parsed more than once in the same frame, which is unsafe."
+      ]
+    }
+  ]
+}

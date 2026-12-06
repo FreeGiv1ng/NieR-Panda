@@ -19,8 +19,9 @@ func press(key: Key) -> void:
 	event.keycode = key
 	event.pressed = true
 	root.push_input(event, true)
-	event.pressed = false
-	root.push_input(event, true)
+	var release := event.duplicate() as InputEventKey
+	release.pressed = false
+	root.push_input(release, true)
 
 
 func physical_key(key: Key, down: bool, echo := false) -> void:
@@ -51,8 +52,9 @@ func run() -> void:
 			Input.is_action_pressed("ui_right") and player.global_position == start
 			and player.move_direction == Vector3.ZERO and not player.primary_held)
 	Input.action_release("ui_right")
-	action.pressed = false
-	Input.parse_input_event(action)
+	var release_action := action.duplicate() as InputEventAction
+	release_action.pressed = false
+	Input.parse_input_event(release_action)
 	Input.flush_buffered_events()
 	physical_key(KEY_W, true)
 	physical_key(KEY_D, true)
@@ -80,14 +82,16 @@ func run() -> void:
 	check("content press gains primary eligibility", player.pointer_valid and player.primary_held)
 	var previous_aim: Vector3 = player.aim_direction
 	root.mouse_exited.emit()
-	click.position = Vector2(200, 300)
-	root.push_input(click, true)
+	var outside_press := click.duplicate() as InputEventMouseButton
+	outside_press.position = Vector2(200, 300)
+	root.push_input(outside_press, true)
 	check("synthetic in-content coordinates after window exit cannot restore aim or eligibility",
 			not player.pointer_valid and not player.primary_held and player.aim_direction == previous_aim)
 	root.mouse_entered.emit()
 	check("reentering a window does not reinstate a held click", not player.primary_held)
-	click.pressed = false
-	root.push_input(click, true)
+	var release_click := outside_press.duplicate() as InputEventMouseButton
+	release_click.pressed = false
+	root.push_input(release_click, true)
 	main.free()
 	check("player exit restores native pointer", Input.mouse_mode == Input.MOUSE_MODE_VISIBLE)
 	var review := REVIEW.instantiate()

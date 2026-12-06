@@ -1,0 +1,75 @@
+{
+  "source": "Controller replay in real Godot physics ticks",
+  "runs": [
+    {
+      "fixed_fps": 30,
+      "command_args": [
+        "--headless",
+        "--resolution",
+        "1152x648",
+        "--fixed-fps",
+        "30",
+        "--script",
+        "res://tools/p3_b/motion.gd",
+        "--",
+        "OUTPUT/30"
+      ],
+      "exit": 0,
+      "failures": [],
+      "display_frames": 1373,
+      "steps": 2747,
+      "assertions": 197,
+      "issues": [],
+      "trace_rows": 2747,
+      "trace_sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d"
+    },
+    {
+      "fixed_fps": 144,
+      "command_args": [
+        "--headless",
+        "--resolution",
+        "1152x648",
+        "--fixed-fps",
+        "144",
+        "--script",
+        "res://tools/p3_b/motion.gd",
+        "--",
+        "OUTPUT/144"
+      ],
+      "exit": 0,
+      "failures": [],
+      "display_frames": 6593,
+      "steps": 2747,
+      "assertions": 197,
+      "issues": [],
+      "trace_rows": 2747,
+      "trace_sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d"
+    }
+  ],
+  "identical_trace_bytes": true,
+  "comparison": {
+    "limits_abs": {
+      "x": 0.002,
+      "y": 0.002,
+      "z": 0.002,
+      "aim_x": 0.002,
+      "aim_z": 0.002,
+      "model_yaw": 0.002,
+      "real_vx": 0.12,
+      "real_vz": 0.12
+    },
+    "max_abs_difference": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "aim_x": 0.0,
+      "aim_z": 0.0,
+      "model_yaw": 0.0,
+      "real_vx": 0.0,
+      "real_vz": 0.0
+    },
+    "different_discrete_fields": {},
+    "passed": true
+  },
+  "passed": true
+}
