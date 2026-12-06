@@ -1,0 +1,580 @@
+{
+	"bounds": {
+		"mesh_vertices_local_bounds": [
+			{
+				"max": "(-0.069026, 1.508949, 1.980056)",
+				"max_xz_radius": 1.9858139753341675,
+				"min": "(-0.36497, 1.256507, 1.536927)",
+				"part": "KnuckleLeft1"
+			},
+			{
+				"max": "(-0.207776, 1.508584, 1.927556)",
+				"max_xz_radius": 1.9492290019989014,
+				"min": "(-0.50372, 1.256507, 1.469427)",
+				"part": "KnuckleLeft2"
+			},
+			{
+				"max": "(-0.346526, 1.508292, 1.875056)",
+				"max_xz_radius": 1.9234203100204468,
+				"min": "(-0.64247, 1.256507, 1.401927)",
+				"part": "KnuckleLeft3"
+			},
+			{
+				"max": "(0.36497, 1.508949, 1.980056)",
+				"max_xz_radius": 1.9858137369155884,
+				"min": "(0.069026, 1.256507, 1.536927)",
+				"part": "KnuckleRight1"
+			},
+			{
+				"max": "(0.50372, 1.508584, 1.927556)",
+				"max_xz_radius": 1.949228286743164,
+				"min": "(0.207776, 1.256507, 1.469427)",
+				"part": "KnuckleRight2"
+			},
+			{
+				"max": "(0.64247, 1.508292, 1.875056)",
+				"max_xz_radius": 1.9234193563461304,
+				"min": "(0.346526, 1.256507, 1.401927)",
+				"part": "KnuckleRight3"
+			},
+			{
+				"max": "(-0.130454, 1.393174, 1.929747)",
+				"max_xz_radius": 1.9783939123153687,
+				"min": "(-1.191672, 0.816776, 0.887209)",
+				"part": "PalmLeft"
+			},
+			{
+				"max": "(1.191672, 1.393174, 1.929747)",
+				"max_xz_radius": 1.9783899784088135,
+				"min": "(0.130454, 0.816776, 0.887209)",
+				"part": "PalmRight"
+			},
+			{
+				"max": "(1.5, 3.0, 1.5)",
+				"max_xz_radius": 1.5000498294830322,
+				"min": "(-1.5, 0.0, -1.5)",
+				"part": "Core"
+			},
+			{
+				"max": "(-0.705, 2.854352, -0.125982)",
+				"max_xz_radius": 1.5126492977142334,
+				"min": "(-1.395, 2.166853, -0.843472)",
+				"part": "EarLeft"
+			},
+			{
+				"max": "(-0.8292, 2.809958, -0.200555)",
+				"max_xz_radius": 1.3274898529052734,
+				"min": "(-1.2708, 2.538284, -0.567024)",
+				"part": "EarLeftInset"
+			},
+			{
+				"max": "(1.395, 2.854352, -0.125982)",
+				"max_xz_radius": 1.5126399993896484,
+				"min": "(0.705, 2.166853, -0.843472)",
+				"part": "EarRight"
+			},
+			{
+				"max": "(1.2708, 2.809958, -0.200555)",
+				"max_xz_radius": 1.3274898529052734,
+				"min": "(0.8292, 2.538284, -0.567024)",
+				"part": "EarRightInset"
+			},
+			{
+				"max": "(-0.110845, 1.431909, 1.869831)",
+				"max_xz_radius": 1.8776895999908447,
+				"min": "(-0.260247, 1.208091, 1.704184)",
+				"part": "Ferrule0"
+			},
+			{
+				"max": "(0.0615, 1.457734, 1.870043)",
+				"max_xz_radius": 1.8700432777404785,
+				"min": "(-0.0615, 1.227266, 1.703972)",
+				"part": "Ferrule1"
+			},
+			{
+				"max": "(0.260247, 1.431909, 1.869831)",
+				"max_xz_radius": 1.8776894807815552,
+				"min": "(0.110845, 1.208091, 1.704184)",
+				"part": "Ferrule2"
+			},
+			{
+				"max": "(-0.079897, 2.546839, 1.936656)",
+				"max_xz_radius": 1.9403698444366455,
+				"min": "(-0.422603, 0.903161, 1.415844)",
+				"part": "Shaft0"
+			},
+			{
+				"max": "(0.0495, 2.635169, 1.936796)",
+				"max_xz_radius": 1.9367955923080444,
+				"min": "(-0.0495, 0.904831, 1.415704)",
+				"part": "Shaft1"
+			},
+			{
+				"max": "(0.422603, 2.546839, 1.936656)",
+				"max_xz_radius": 1.9403694868087769,
+				"min": "(0.079897, 0.903161, 1.415844)",
+				"part": "Shaft2"
+			},
+			{
+				"max": "(-0.32208, 2.670067, 1.513225)",
+				"max_xz_radius": 1.5610848665237427,
+				"min": "(-0.456977, 2.520112, 1.369153)",
+				"part": "Tip0"
+			},
+			{
+				"max": "(0.06225, 2.760071, 1.513508)",
+				"max_xz_radius": 1.5135080814361572,
+				"min": "(-0.06225, 2.612212, 1.370134)",
+				"part": "Tip1"
+			},
+			{
+				"max": "(0.456977, 2.670067, 1.513225)",
+				"max_xz_radius": 1.5610843896865845,
+				"min": "(0.32208, 2.520112, 1.369153)",
+				"part": "Tip2"
+			},
+			{
+				"max": "(-0.3825, 3.058538, 0.894829)",
+				"max_xz_radius": 1.0319756269454956,
+				"min": "(-0.5625, 2.910897, 0.740095)",
+				"part": "EyeLeft"
+			},
+			{
+				"max": "(0.5625, 3.058538, 0.894829)",
+				"max_xz_radius": 1.031974196434021,
+				"min": "(0.3825, 2.910897, 0.740095)",
+				"part": "EyeRight"
+			},
+			{
+				"max": "(1.173375, 3.065487, 1.43765)",
+				"max_xz_radius": 1.4376500844955444,
+				"min": "(-1.173375, 2.033514, -0.141906)",
+				"part": "MaskUnderlay"
+			},
+			{
+				"max": "(0.225, 2.869793, 1.314483)",
+				"max_xz_radius": 1.3144830465316772,
+				"min": "(-0.225, 2.631896, 1.097616)",
+				"part": "Nose"
+			},
+			{
+				"max": "(-0.1725, 3.134889, 1.092339)",
+				"max_xz_radius": 1.2810990810394287,
+				"min": "(-0.915, 2.602296, 0.430508)",
+				"part": "OrbitalLeft"
+			},
+			{
+				"max": "(0.915, 3.134889, 1.092339)",
+				"max_xz_radius": 1.2810931205749512,
+				"min": "(0.1725, 2.602296, 0.430508)",
+				"part": "OrbitalRight"
+			},
+			{
+				"max": "(1.1175, 3.134965, 1.467236)",
+				"max_xz_radius": 1.467235803604126,
+				"min": "(-1.1175, 2.146376, -0.030175)",
+				"part": "Visor"
+			}
+		],
+		"references": {
+			"HitRegion": {
+				"local": "(0.0, 1.5, 0.0)"
+			},
+			"LaunchPlane": {
+				"local": "(0.0, 0.58, 0.0)",
+				"preview_muzzle_lead": 1.65
+			},
+			"MovementBlock": {
+				"local": "(0.0, 0.0, 0.0)",
+				"reference_radius": 1.5
+			}
+		}
+	},
+	"checks": [
+		[
+			"arena",
+			1.2,
+			"front has continuous contact",
+			true
+		],
+		[
+			"arena",
+			1.2,
+			"paid white emitted at near muzzle",
+			true
+		],
+		[
+			"arena",
+			1.2,
+			"white trajectory independent of movement blocker",
+			true
+		],
+		[
+			"arena",
+			1.2,
+			"opposite-side Y exists",
+			true
+		],
+		[
+			"arena",
+			1.2,
+			"paid pulse removes Y through body",
+			true
+		],
+		[
+			"arena",
+			1.2,
+			"tangent moves while in contact",
+			true
+		],
+		[
+			"arena",
+			1.2,
+			"legal rear position",
+			true
+		],
+		[
+			"arena",
+			1.2,
+			"entire ordinary and dash paths outside body",
+			true
+		],
+		[
+			"arena",
+			1.2,
+			"body contact leaves life unchanged",
+			true
+		],
+		[
+			"arena",
+			1.2,
+			"releases body and resumes maximum speed",
+			true
+		],
+		[
+			"narrow-corner-fixture",
+			1.2,
+			"passed rear and side corner corridors continuously",
+			true
+		],
+		[
+			"narrow-corner-fixture",
+			1.2,
+			"corner paths preserve both radii",
+			true
+		],
+		[
+			"overlap-initialization",
+			1.2,
+			"coincident root initializes outside blocker",
+			true
+		],
+		[
+			"overlap-initialization",
+			1.2,
+			"control restored on ground",
+			true
+		],
+		[
+			"overlap-initialization",
+			1.2,
+			"wall-constrained recovery remains inside",
+			true
+		],
+		[
+			"arena",
+			1.5,
+			"front has continuous contact",
+			true
+		],
+		[
+			"arena",
+			1.5,
+			"paid white emitted at near muzzle",
+			true
+		],
+		[
+			"arena",
+			1.5,
+			"white trajectory independent of movement blocker",
+			true
+		],
+		[
+			"arena",
+			1.5,
+			"opposite-side Y exists",
+			true
+		],
+		[
+			"arena",
+			1.5,
+			"paid pulse removes Y through body",
+			true
+		],
+		[
+			"arena",
+			1.5,
+			"tangent moves while in contact",
+			true
+		],
+		[
+			"arena",
+			1.5,
+			"legal rear position",
+			true
+		],
+		[
+			"arena",
+			1.5,
+			"entire ordinary and dash paths outside body",
+			true
+		],
+		[
+			"arena",
+			1.5,
+			"body contact leaves life unchanged",
+			true
+		],
+		[
+			"arena",
+			1.5,
+			"releases body and resumes maximum speed",
+			true
+		],
+		[
+			"narrow-corner-fixture",
+			1.5,
+			"passed rear and side corner corridors continuously",
+			true
+		],
+		[
+			"narrow-corner-fixture",
+			1.5,
+			"corner paths preserve both radii",
+			true
+		],
+		[
+			"overlap-initialization",
+			1.5,
+			"coincident root initializes outside blocker",
+			true
+		],
+		[
+			"overlap-initialization",
+			1.5,
+			"control restored on ground",
+			true
+		],
+		[
+			"overlap-initialization",
+			1.5,
+			"wall-constrained recovery remains inside",
+			true
+		]
+	],
+	"display_frames": 4030,
+	"driver": "vulkan",
+	"failed": 0,
+	"frames": [],
+	"method": "forward_plus",
+	"msaa": 2,
+	"observations": [
+		{
+			"contacts": 25,
+			"hp": 5,
+			"label": "front held",
+			"min_center_distance": 1.63100004196167,
+			"physics_step": 112,
+			"position": "(0.0, 0.0, -0.369)",
+			"r": 1.2,
+			"trial": "arena"
+		},
+		{
+			"contacts": 44,
+			"hp": 5,
+			"label": "front paid dash",
+			"min_center_distance": 1.63100004196167,
+			"physics_step": 132,
+			"position": "(0.0, 0.0, -0.369)",
+			"r": 1.2,
+			"trial": "arena"
+		},
+		{
+			"dir": "(0.0, 0.0, -1.0)",
+			"origin": "(0.0, 0.58, -0.874)",
+			"r": 1.2,
+			"step_6_position": "(0.0, 0.58, -2.474)",
+			"trial": "close shot"
+		},
+		{
+			"contacts": 56,
+			"hp": 5,
+			"label": "sliding",
+			"min_center_distance": 1.630737066268921,
+			"physics_step": 155,
+			"position": "(1.126788, 0.0, -0.755404)",
+			"r": 1.2,
+			"trial": "arena"
+		},
+		{
+			"contacts": 74,
+			"hp": 5,
+			"label": "rear paid dash from continuous route",
+			"min_center_distance": 1.630737066268921,
+			"physics_step": 286,
+			"position": "(-0.019275, 0.0, -3.630886)",
+			"r": 1.2,
+			"trial": "arena"
+		},
+		{
+			"contacts": 89,
+			"hp": 5,
+			"label": "left paid dash",
+			"min_center_distance": 1.630737066268921,
+			"physics_step": 398,
+			"position": "(-1.623994, 0.0, -1.848993)",
+			"r": 1.2,
+			"trial": "arena"
+		},
+		{
+			"contacts": 109,
+			"hp": 5,
+			"label": "diagonal paid dash",
+			"min_center_distance": 1.630737066268921,
+			"physics_step": 481,
+			"position": "(-1.000329, 0.0, -0.711783)",
+			"r": 1.2,
+			"trial": "arena"
+		},
+		{
+			"contacts": 0,
+			"hp": 5,
+			"label": "through east and rear clearances",
+			"min_center_distance": 2.0778727531433105,
+			"physics_step": 328,
+			"position": "(9.040079, 0.0, -11.85189)",
+			"r": 1.2,
+			"trial": "narrow-corner-fixture"
+		},
+		{
+			"contacts": 0,
+			"hp": 5,
+			"label": "coincident start repaired",
+			"min_center_distance": 1.6319999694824219,
+			"physics_step": 0,
+			"position": "(0.0, 0.0, -0.368)",
+			"r": 1.2,
+			"trial": "overlap-initialization"
+		},
+		{
+			"contacts": 0,
+			"hp": 5,
+			"label": "wall constrained initial recovery",
+			"min_center_distance": 1.6320000886917114,
+			"physics_step": 0,
+			"position": "(13.91454, 0.0, -3.507771)",
+			"r": 1.2,
+			"trial": "overlap-initialization"
+		},
+		{
+			"contacts": 26,
+			"hp": 5,
+			"label": "front held",
+			"min_center_distance": 1.930999994277954,
+			"physics_step": 110,
+			"position": "(0.0, 0.0, -0.069)",
+			"r": 1.5,
+			"trial": "arena"
+		},
+		{
+			"contacts": 45,
+			"hp": 5,
+			"label": "front paid dash",
+			"min_center_distance": 1.930999994277954,
+			"physics_step": 130,
+			"position": "(0.0, 0.0, -0.069)",
+			"r": 1.5,
+			"trial": "arena"
+		},
+		{
+			"dir": "(0.0, 0.0, -1.0)",
+			"origin": "(0.0, 0.58, -0.574)",
+			"r": 1.5,
+			"step_6_position": "(0.0, 0.58, -2.174)",
+			"trial": "close shot"
+		},
+		{
+			"contacts": 58,
+			"hp": 5,
+			"label": "sliding",
+			"min_center_distance": 1.9309990406036377,
+			"physics_step": 153,
+			"position": "(1.122768, 0.0, -0.412369)",
+			"r": 1.5,
+			"trial": "arena"
+		},
+		{
+			"contacts": 76,
+			"hp": 5,
+			"label": "rear paid dash from continuous route",
+			"min_center_distance": 1.9309990406036377,
+			"physics_step": 311,
+			"position": "(-0.020386, 0.0, -3.930892)",
+			"r": 1.5,
+			"trial": "arena"
+		},
+		{
+			"contacts": 92,
+			"hp": 5,
+			"label": "left paid dash",
+			"min_center_distance": 1.9309990406036377,
+			"physics_step": 421,
+			"position": "(-1.922179, 0.0, -1.815637)",
+			"r": 1.5,
+			"trial": "arena"
+		},
+		{
+			"contacts": 112,
+			"hp": 5,
+			"label": "diagonal paid dash",
+			"min_center_distance": 1.9309990406036377,
+			"physics_step": 503,
+			"position": "(-1.166995, 0.0, -0.461532)",
+			"r": 1.5,
+			"trial": "arena"
+		},
+		{
+			"contacts": 0,
+			"hp": 5,
+			"label": "through east and rear clearances",
+			"min_center_distance": 2.0778727531433105,
+			"physics_step": 328,
+			"position": "(9.040079, 0.0, -11.85189)",
+			"r": 1.5,
+			"trial": "narrow-corner-fixture"
+		},
+		{
+			"contacts": 0,
+			"hp": 5,
+			"label": "coincident start repaired",
+			"min_center_distance": 1.9320000410079956,
+			"physics_step": 0,
+			"position": "(0.0, 0.0, -0.068)",
+			"r": 1.5,
+			"trial": "overlap-initialization"
+		},
+		{
+			"contacts": 0,
+			"hp": 5,
+			"label": "wall constrained initial recovery",
+			"min_center_distance": 1.931999921798706,
+			"physics_step": 0,
+			"position": "(14.06336, 0.0, -3.606399)",
+			"r": 1.5,
+			"trial": "overlap-initialization"
+		}
+	],
+	"physical_steps": 1672,
+	"step_seconds": 0.016666666666666666,
+	"window": "(1920, 1080)"
+}

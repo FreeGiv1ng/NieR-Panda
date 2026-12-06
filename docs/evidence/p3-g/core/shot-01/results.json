@@ -1,0 +1,159 @@
+{
+	"checks": [
+		[
+			"white at front contact",
+			1.5,
+			"new paid white towards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"shot uses immediate direction towards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"native white frame towards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"white crop stored",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"full scene stored",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"native white frame towards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"white crop stored",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"native white frame towards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"white crop stored",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"native white frame towards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"white crop stored",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"new paid white outwards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"shot uses immediate direction outwards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"native white frame outwards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"white crop stored",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"full scene stored",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"native white frame outwards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"white crop stored",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"native white frame outwards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"white crop stored",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"native white frame outwards",
+			true
+		],
+		[
+			"white at front contact",
+			1.5,
+			"white crop stored",
+			true
+		]
+	],
+	"failed": 0,
+	"frames": [
+		{
+			"aim": "(0.0, 0.0, -1.0)",
+			"crop": "[P: (918, 379), S: (84, 84)]",
+			"direction": "(0.0, 0.0, -1.0)",
+			"key": "towards",
+			"model_forward": "(0.0, 0.0, -1.0)",
+			"origin": "(0.0, 0.58, -0.574)",
+			"position": "(0.0, 0.58, -0.840667)",
+			"time": 1.8499999999999983
+		},
+		{
+			"aim": "(0.0, 0.0, 1.0)",
+			"crop": "[P: (918, 428), S: (84, 84)]",
+			"direction": "(0.0, 0.0, 1.0)",
+			"key": "outwards",
+			"model_forward": "(-0.198669, 0.0, -0.980067)",
+			"origin": "(0.0, 0.58, 0.436)",
+			"position": "(0.0, 0.58, 0.702667)",
+			"time": 2.0499999999999976
+		}
+	]
+}

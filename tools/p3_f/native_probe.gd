@@ -27,14 +27,20 @@ func sample() -> Dictionary:
 		"restore":main.ui.last_restore.duplicate(true),"latest":main.flow.slot_info().state})
 	return row
 
+func entry_scene() -> String:
+	return "res://tools/p3_f/lab.tscn"
+
+func bind_session() -> void:
+	_bind_account()
+	main.session.lifecycle.connect(_watch)
+
 func run() -> void:
 	exchange = OS.get_cmdline_user_args()[0]
-	main = load("res://tools/p3_f/lab.tscn").instantiate()
+	main = load(entry_scene()).instantiate()
 	main.lab_root = OS.get_cmdline_user_args()[1]
 	root.add_child(app)
 	root.add_child(main)
-	_bind_account()
-	main.session.lifecycle.connect(_watch)
+	bind_session()
 	root.focus_entered.connect(focus_change.bind(true))
 	root.focus_exited.connect(focus_change.bind(false))
 	while true:
@@ -52,7 +58,13 @@ func run() -> void:
 		if not req is Dictionary:
 			continue
 		last_request += 1
+		if req.op == "fullscreen":
+			root.mode = Window.MODE_FULLSCREEN if req.on else Window.MODE_WINDOWED
+			for i in 6:
+				await RenderingServer.frame_post_draw
 		var row := sample()
+		if req.op == "fullscreen":
+			row["window_mode"] = root.mode
 		if req.op == "config":
 			row.merge({"hwnd":DisplayServer.window_get_native_handle(DisplayServer.WINDOW_HANDLE),
 				"engine":Engine.get_version_info().string,"msaa":root.msaa_3d,"gpu":RenderingServer.get_video_adapter_name(),

@@ -1,0 +1,1071 @@
+{
+  "reference-cap0": {
+    "config": {
+      "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cap": 0,
+      "client": [
+        1920,
+        1080
+      ],
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "headless": false,
+      "hp": 5,
+      "ledger_entries": 637,
+      "live_target": 36,
+      "mission": "active",
+      "msaa": 2,
+      "physics_steps": 540,
+      "renderer": "forward_plus",
+      "sampled_events": 498,
+      "screen_refresh": 143.91200256347656,
+      "screen_scale": 1.0,
+      "shield_count": 2,
+      "texture": [
+        1920,
+        1080
+      ],
+      "tier": 0,
+      "vsync_mode": 0,
+      "warmup": 120
+    },
+    "fps": 750.6855172140989,
+    "draw_us": {
+      "count": 6756,
+      "mean": 1332.115748963884,
+      "p50": 1234,
+      "p95": 1802,
+      "p99": 2207,
+      "max": 83121
+    },
+    "over_16670_us": 1,
+    "over_25000_us": 1,
+    "within_D02_p95_p99": true,
+    "checks": {
+      "D02_mode": true,
+      "motion": true,
+      "mixed": true,
+      "infection_and_mission": true,
+      "black_white_contacts": true,
+      "account": true
+    },
+    "ticks": {
+      "live": {
+        "count": 540,
+        "mean": 35.99444444444445,
+        "p50": 36.0,
+        "p95": 37.0,
+        "p99": 38.0,
+        "max": 38.0
+      },
+      "speed": {
+        "count": 540,
+        "mean": 6.593333357186229,
+        "p50": 7.5,
+        "p95": 7.5,
+        "p99": 20.0,
+        "max": 20.0
+      },
+      "geometry_queries": {
+        "count": 540,
+        "mean": 1.5555555555555556,
+        "p50": 2.0,
+        "p95": 4.0,
+        "p99": 6.0,
+        "max": 7.0
+      },
+      "graze_queries": {
+        "count": 540,
+        "mean": 1.4462962962962962,
+        "p50": 1.0,
+        "p95": 4.0,
+        "p99": 4.0,
+        "max": 5.0
+      },
+      "parts_queries": {
+        "count": 540,
+        "mean": 1.288888888888889,
+        "p50": 2.0,
+        "p95": 4.0,
+        "p99": 4.0,
+        "max": 4.0
+      },
+      "parts_us": {
+        "count": 540,
+        "mean": 53.41111111111111,
+        "p50": 8.0,
+        "p95": 526.0,
+        "p99": 1167.0,
+        "max": 1309.0
+      },
+      "combat_us": {
+        "count": 540,
+        "mean": 451.9092592592593,
+        "p50": 392.0,
+        "p95": 1045.0,
+        "p99": 1678.0,
+        "max": 1815.0
+      },
+      "view_us": {
+        "count": 540,
+        "mean": 45.94259259259259,
+        "p50": 43.0,
+        "p95": 54.0,
+        "p99": 139.0,
+        "max": 275.0
+      }
+    },
+    "grid_change_view_us": [
+      190,
+      121,
+      206,
+      119,
+      235,
+      115,
+      275
+    ],
+    "event_counts": {
+      "reinfection": 5,
+      "contact": 101,
+      "exit": 144,
+      "shot": 144,
+      "graze_enter": 33,
+      "graze_reward": 30,
+      "target_hit": 30,
+      "infection_pulse": 3,
+      "pulse": 3,
+      "graze_rejected": 2,
+      "cancel": 3
+    },
+    "part_hits": {
+      "rotating_0/white": 7,
+      "rotating_1/black": 4,
+      "rotating_1/white": 10,
+      "rotating_0/black": 9
+    },
+    "ledger_kinds": {
+      "natural": 570,
+      "graze": 30,
+      "shot": 33,
+      "pulse": 3,
+      "dash": 1
+    },
+    "releases": []
+  },
+  "reference-cap60": {
+    "config": {
+      "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cap": 60,
+      "client": [
+        1920,
+        1080
+      ],
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "headless": false,
+      "hp": 5,
+      "ledger_entries": 637,
+      "live_target": 36,
+      "mission": "active",
+      "msaa": 2,
+      "physics_steps": 540,
+      "renderer": "forward_plus",
+      "sampled_events": 498,
+      "screen_refresh": 143.91200256347656,
+      "screen_scale": 1.0,
+      "shield_count": 2,
+      "texture": [
+        1920,
+        1080
+      ],
+      "tier": 0,
+      "vsync_mode": 0,
+      "warmup": 120
+    },
+    "fps": 60.001852376296,
+    "draw_us": {
+      "count": 539,
+      "mean": 16666.152133580705,
+      "p50": 16667,
+      "p95": 17305,
+      "p99": 17968,
+      "max": 34827
+    },
+    "over_16670_us": 265,
+    "over_25000_us": 1,
+    "within_D02_p95_p99": false,
+    "checks": {
+      "D02_mode": true,
+      "motion": true,
+      "mixed": true,
+      "infection_and_mission": true,
+      "black_white_contacts": true,
+      "account": true
+    },
+    "ticks": {
+      "live": {
+        "count": 540,
+        "mean": 35.99444444444445,
+        "p50": 36.0,
+        "p95": 37.0,
+        "p99": 38.0,
+        "max": 38.0
+      },
+      "speed": {
+        "count": 540,
+        "mean": 6.593333357186229,
+        "p50": 7.5,
+        "p95": 7.5,
+        "p99": 20.0,
+        "max": 20.0
+      },
+      "geometry_queries": {
+        "count": 540,
+        "mean": 1.5555555555555556,
+        "p50": 2.0,
+        "p95": 4.0,
+        "p99": 6.0,
+        "max": 7.0
+      },
+      "graze_queries": {
+        "count": 540,
+        "mean": 1.4462962962962962,
+        "p50": 1.0,
+        "p95": 4.0,
+        "p99": 4.0,
+        "max": 5.0
+      },
+      "parts_queries": {
+        "count": 540,
+        "mean": 1.288888888888889,
+        "p50": 2.0,
+        "p95": 4.0,
+        "p99": 4.0,
+        "max": 4.0
+      },
+      "parts_us": {
+        "count": 540,
+        "mean": 55.425925925925924,
+        "p50": 8.0,
+        "p95": 573.0,
+        "p99": 1219.0,
+        "max": 1310.0
+      },
+      "combat_us": {
+        "count": 540,
+        "mean": 471.6166666666667,
+        "p50": 407.0,
+        "p95": 1116.0,
+        "p99": 1802.0,
+        "max": 1905.0
+      },
+      "view_us": {
+        "count": 540,
+        "mean": 49.42777777777778,
+        "p50": 46.0,
+        "p95": 61.0,
+        "p99": 181.0,
+        "max": 237.0
+      }
+    },
+    "grid_change_view_us": [
+      214,
+      124,
+      237,
+      172,
+      233,
+      131,
+      218
+    ],
+    "event_counts": {
+      "reinfection": 5,
+      "contact": 101,
+      "exit": 144,
+      "shot": 144,
+      "graze_enter": 33,
+      "graze_reward": 30,
+      "target_hit": 30,
+      "infection_pulse": 3,
+      "pulse": 3,
+      "graze_rejected": 2,
+      "cancel": 3
+    },
+    "part_hits": {
+      "rotating_0/white": 7,
+      "rotating_1/black": 4,
+      "rotating_1/white": 10,
+      "rotating_0/black": 9
+    },
+    "ledger_kinds": {
+      "natural": 570,
+      "graze": 30,
+      "shot": 33,
+      "pulse": 3,
+      "dash": 1
+    },
+    "releases": []
+  },
+  "mixed-cap0": {
+    "config": {
+      "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cap": 0,
+      "client": [
+        1920,
+        1080
+      ],
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "headless": false,
+      "hp": 5,
+      "ledger_entries": 711,
+      "live_target": 72,
+      "mission": "active",
+      "msaa": 2,
+      "physics_steps": 540,
+      "renderer": "forward_plus",
+      "sampled_events": 886,
+      "screen_refresh": 143.91200256347656,
+      "screen_scale": 1.0,
+      "shield_count": 4,
+      "texture": [
+        1920,
+        1080
+      ],
+      "tier": 1,
+      "vsync_mode": 0,
+      "warmup": 120
+    },
+    "fps": 714.5188906136534,
+    "draw_us": {
+      "count": 6435,
+      "mean": 1399.5431235431236,
+      "p50": 1289,
+      "p95": 1924,
+      "p99": 2295,
+      "max": 20050
+    },
+    "over_16670_us": 1,
+    "over_25000_us": 0,
+    "within_D02_p95_p99": true,
+    "checks": {
+      "D02_mode": true,
+      "motion": true,
+      "mixed": true,
+      "infection_and_mission": true,
+      "black_white_contacts": true,
+      "account": true
+    },
+    "ticks": {
+      "live": {
+        "count": 540,
+        "mean": 71.73518518518519,
+        "p50": 72.0,
+        "p95": 73.0,
+        "p99": 73.0,
+        "max": 74.0
+      },
+      "speed": {
+        "count": 540,
+        "mean": 6.593333357186229,
+        "p50": 7.5,
+        "p95": 7.5,
+        "p99": 20.0,
+        "max": 20.0
+      },
+      "geometry_queries": {
+        "count": 540,
+        "mean": 4.538888888888889,
+        "p50": 4.0,
+        "p95": 12.0,
+        "p99": 14.0,
+        "max": 17.0
+      },
+      "graze_queries": {
+        "count": 540,
+        "mean": 3.27037037037037,
+        "p50": 3.0,
+        "p95": 8.0,
+        "p99": 9.0,
+        "max": 10.0
+      },
+      "parts_queries": {
+        "count": 540,
+        "mean": 4.044444444444444,
+        "p50": 4.0,
+        "p95": 12.0,
+        "p99": 12.0,
+        "max": 16.0
+      },
+      "parts_us": {
+        "count": 540,
+        "mean": 63.38703703703704,
+        "p50": 13.0,
+        "p95": 541.0,
+        "p99": 1019.0,
+        "max": 4519.0
+      },
+      "combat_us": {
+        "count": 540,
+        "mean": 828.2037037037037,
+        "p50": 765.0,
+        "p95": 1412.0,
+        "p99": 2066.0,
+        "max": 5540.0
+      },
+      "view_us": {
+        "count": 540,
+        "mean": 48.43333333333333,
+        "p50": 44.0,
+        "p95": 61.0,
+        "p99": 179.0,
+        "max": 317.0
+      }
+    },
+    "grid_change_view_us": [
+      190,
+      123,
+      277,
+      126,
+      190,
+      131,
+      193
+    ],
+    "event_counts": {
+      "reinfection": 5,
+      "graze_enter": 71,
+      "contact": 200,
+      "exit": 251,
+      "shot": 251,
+      "graze_reward": 67,
+      "target_hit": 28,
+      "infection_pulse": 3,
+      "pulse": 3,
+      "cancel": 5,
+      "graze_rejected": 2
+    },
+    "part_hits": {
+      "rotating_0/white": 3,
+      "rotating_1/black": 1,
+      "rotating_1/white": 4,
+      "rotating_2/black": 6,
+      "rotating_3/black": 3,
+      "rotating_2/white": 5,
+      "rotating_3/white": 4,
+      "rotating_0/black": 2
+    },
+    "ledger_kinds": {
+      "natural": 607,
+      "graze": 67,
+      "shot": 33,
+      "pulse": 3,
+      "dash": 1
+    },
+    "releases": [
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 1,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86403355
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 2,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86405087
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 3,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86406739
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 4,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86408415
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 5,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86410115
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 6,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86411767
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 7,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86413491
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 8,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86415143
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 9,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86421355
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 10,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86423103
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 11,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86424755
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 12,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86426407
+      }
+    ]
+  },
+  "mixed-cap60": {
+    "config": {
+      "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cap": 60,
+      "client": [
+        1920,
+        1080
+      ],
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "headless": false,
+      "hp": 5,
+      "ledger_entries": 711,
+      "live_target": 72,
+      "mission": "active",
+      "msaa": 2,
+      "physics_steps": 540,
+      "renderer": "forward_plus",
+      "sampled_events": 886,
+      "screen_refresh": 143.91200256347656,
+      "screen_scale": 1.0,
+      "shield_count": 4,
+      "texture": [
+        1920,
+        1080
+      ],
+      "tier": 1,
+      "vsync_mode": 0,
+      "warmup": 120
+    },
+    "fps": 60.00512548418793,
+    "draw_us": {
+      "count": 539,
+      "mean": 16665.243042671613,
+      "p50": 16672,
+      "p95": 17511,
+      "p99": 19604,
+      "max": 35716
+    },
+    "over_16670_us": 270,
+    "over_25000_us": 1,
+    "within_D02_p95_p99": false,
+    "checks": {
+      "D02_mode": true,
+      "motion": true,
+      "mixed": true,
+      "infection_and_mission": true,
+      "black_white_contacts": true,
+      "account": true
+    },
+    "ticks": {
+      "live": {
+        "count": 540,
+        "mean": 71.73518518518519,
+        "p50": 72.0,
+        "p95": 73.0,
+        "p99": 73.0,
+        "max": 74.0
+      },
+      "speed": {
+        "count": 540,
+        "mean": 6.593333357186229,
+        "p50": 7.5,
+        "p95": 7.5,
+        "p99": 20.0,
+        "max": 20.0
+      },
+      "geometry_queries": {
+        "count": 540,
+        "mean": 4.538888888888889,
+        "p50": 4.0,
+        "p95": 12.0,
+        "p99": 14.0,
+        "max": 17.0
+      },
+      "graze_queries": {
+        "count": 540,
+        "mean": 3.27037037037037,
+        "p50": 3.0,
+        "p95": 8.0,
+        "p99": 9.0,
+        "max": 10.0
+      },
+      "parts_queries": {
+        "count": 540,
+        "mean": 4.044444444444444,
+        "p50": 4.0,
+        "p95": 12.0,
+        "p99": 12.0,
+        "max": 16.0
+      },
+      "parts_us": {
+        "count": 540,
+        "mean": 64.87777777777778,
+        "p50": 14.0,
+        "p95": 552.0,
+        "p99": 1065.0,
+        "max": 4210.0
+      },
+      "combat_us": {
+        "count": 540,
+        "mean": 856.7703703703704,
+        "p50": 787.0,
+        "p95": 1549.0,
+        "p99": 2086.0,
+        "max": 5161.0
+      },
+      "view_us": {
+        "count": 540,
+        "mean": 50.757407407407406,
+        "p50": 47.0,
+        "p95": 62.0,
+        "p99": 193.0,
+        "max": 253.0
+      }
+    },
+    "grid_change_view_us": [
+      245,
+      131,
+      233,
+      126,
+      253,
+      143,
+      204
+    ],
+    "event_counts": {
+      "reinfection": 5,
+      "graze_enter": 71,
+      "contact": 200,
+      "exit": 251,
+      "shot": 251,
+      "graze_reward": 67,
+      "target_hit": 28,
+      "infection_pulse": 3,
+      "pulse": 3,
+      "cancel": 5,
+      "graze_rejected": 2
+    },
+    "part_hits": {
+      "rotating_0/white": 3,
+      "rotating_1/black": 1,
+      "rotating_1/white": 4,
+      "rotating_2/black": 6,
+      "rotating_3/black": 3,
+      "rotating_2/white": 5,
+      "rotating_3/white": 4,
+      "rotating_0/black": 2
+    },
+    "ledger_kinds": {
+      "natural": 607,
+      "graze": 67,
+      "shot": 33,
+      "pulse": 3,
+      "dash": 1
+    },
+    "releases": []
+  },
+  "excess-cap0": {
+    "config": {
+      "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cap": 0,
+      "client": [
+        1920,
+        1080
+      ],
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "headless": false,
+      "hp": 5,
+      "ledger_entries": 767,
+      "live_target": 108,
+      "mission": "active",
+      "msaa": 2,
+      "physics_steps": 540,
+      "renderer": "forward_plus",
+      "sampled_events": 1282,
+      "screen_refresh": 143.91200256347656,
+      "screen_scale": 1.0,
+      "shield_count": 6,
+      "texture": [
+        1920,
+        1080
+      ],
+      "tier": 2,
+      "vsync_mode": 0,
+      "warmup": 120
+    },
+    "fps": 691.3762454857998,
+    "draw_us": {
+      "count": 6221,
+      "mean": 1446.390451695869,
+      "p50": 1303,
+      "p95": 2109,
+      "p99": 2527,
+      "max": 21685
+    },
+    "over_16670_us": 1,
+    "over_25000_us": 0,
+    "within_D02_p95_p99": true,
+    "checks": {
+      "D02_mode": true,
+      "motion": true,
+      "mixed": true,
+      "infection_and_mission": true,
+      "black_white_contacts": true,
+      "account": true
+    },
+    "ticks": {
+      "live": {
+        "count": 540,
+        "mean": 107.47407407407407,
+        "p50": 108.0,
+        "p95": 109.0,
+        "p99": 109.0,
+        "max": 109.0
+      },
+      "speed": {
+        "count": 540,
+        "mean": 6.593333357186229,
+        "p50": 7.5,
+        "p95": 7.5,
+        "p99": 20.0,
+        "max": 20.0
+      },
+      "geometry_queries": {
+        "count": 540,
+        "mean": 5.305555555555555,
+        "p50": 6.0,
+        "p95": 18.0,
+        "p99": 20.0,
+        "max": 23.0
+      },
+      "graze_queries": {
+        "count": 540,
+        "mean": 4.566666666666666,
+        "p50": 5.0,
+        "p95": 9.0,
+        "p99": 11.0,
+        "max": 12.0
+      },
+      "parts_queries": {
+        "count": 540,
+        "mean": 4.511111111111111,
+        "p50": 6.0,
+        "p95": 18.0,
+        "p99": 18.0,
+        "max": 18.0
+      },
+      "parts_us": {
+        "count": 540,
+        "mean": 48.851851851851855,
+        "p50": 15.0,
+        "p95": 125.0,
+        "p99": 973.0,
+        "max": 1328.0
+      },
+      "combat_us": {
+        "count": 540,
+        "mean": 1108.737037037037,
+        "p50": 1055.0,
+        "p95": 1590.0,
+        "p99": 2402.0,
+        "max": 2681.0
+      },
+      "view_us": {
+        "count": 540,
+        "mean": 48.38703703703704,
+        "p50": 44.0,
+        "p95": 59.0,
+        "p99": 181.0,
+        "max": 211.0
+      }
+    },
+    "grid_change_view_us": [
+      200,
+      120,
+      211,
+      118,
+      181,
+      119,
+      185
+    ],
+    "event_counts": {
+      "reinfection": 5,
+      "contact": 303,
+      "exit": 365,
+      "shot": 365,
+      "graze_enter": 106,
+      "graze_reward": 95,
+      "target_hit": 21,
+      "cancel": 11,
+      "infection_pulse": 3,
+      "pulse": 3,
+      "graze_rejected": 5
+    },
+    "part_hits": {
+      "rotating_0/white": 2,
+      "rotating_5/white": 4,
+      "rotating_5/black": 1,
+      "rotating_0/black": 4,
+      "rotating_3/white": 3,
+      "rotating_4/black": 3,
+      "rotating_2/white": 2,
+      "rotating_3/black": 1,
+      "rotating_2/black": 1
+    },
+    "ledger_kinds": {
+      "natural": 635,
+      "graze": 95,
+      "shot": 33,
+      "pulse": 3,
+      "dash": 1
+    },
+    "releases": []
+  },
+  "excess-cap60": {
+    "config": {
+      "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cap": 60,
+      "client": [
+        1920,
+        1080
+      ],
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "headless": false,
+      "hp": 5,
+      "ledger_entries": 767,
+      "live_target": 108,
+      "mission": "active",
+      "msaa": 2,
+      "physics_steps": 540,
+      "renderer": "forward_plus",
+      "sampled_events": 1282,
+      "screen_refresh": 143.91200256347656,
+      "screen_scale": 1.0,
+      "shield_count": 6,
+      "texture": [
+        1920,
+        1080
+      ],
+      "tier": 2,
+      "vsync_mode": 0,
+      "warmup": 120
+    },
+    "fps": 60.00229990262706,
+    "draw_us": {
+      "count": 539,
+      "mean": 16666.027829313545,
+      "p50": 16663,
+      "p95": 17227,
+      "p99": 17805,
+      "max": 36644
+    },
+    "over_16670_us": 262,
+    "over_25000_us": 1,
+    "within_D02_p95_p99": false,
+    "checks": {
+      "D02_mode": true,
+      "motion": true,
+      "mixed": true,
+      "infection_and_mission": true,
+      "black_white_contacts": true,
+      "account": true
+    },
+    "ticks": {
+      "live": {
+        "count": 540,
+        "mean": 107.47407407407407,
+        "p50": 108.0,
+        "p95": 109.0,
+        "p99": 109.0,
+        "max": 109.0
+      },
+      "speed": {
+        "count": 540,
+        "mean": 6.593333357186229,
+        "p50": 7.5,
+        "p95": 7.5,
+        "p99": 20.0,
+        "max": 20.0
+      },
+      "geometry_queries": {
+        "count": 540,
+        "mean": 5.305555555555555,
+        "p50": 6.0,
+        "p95": 18.0,
+        "p99": 20.0,
+        "max": 23.0
+      },
+      "graze_queries": {
+        "count": 540,
+        "mean": 4.566666666666666,
+        "p50": 5.0,
+        "p95": 9.0,
+        "p99": 11.0,
+        "max": 12.0
+      },
+      "parts_queries": {
+        "count": 540,
+        "mean": 4.511111111111111,
+        "p50": 6.0,
+        "p95": 18.0,
+        "p99": 18.0,
+        "max": 18.0
+      },
+      "parts_us": {
+        "count": 540,
+        "mean": 49.20740740740741,
+        "p50": 14.0,
+        "p95": 117.0,
+        "p99": 982.0,
+        "max": 1485.0
+      },
+      "combat_us": {
+        "count": 540,
+        "mean": 1115.6444444444444,
+        "p50": 1060.0,
+        "p95": 1564.0,
+        "p99": 2479.0,
+        "max": 2828.0
+      },
+      "view_us": {
+        "count": 540,
+        "mean": 48.11851851851852,
+        "p50": 46.0,
+        "p95": 58.0,
+        "p99": 177.0,
+        "max": 250.0
+      }
+    },
+    "grid_change_view_us": [
+      211,
+      177,
+      201,
+      138,
+      202,
+      126,
+      250
+    ],
+    "event_counts": {
+      "reinfection": 5,
+      "contact": 303,
+      "exit": 365,
+      "shot": 365,
+      "graze_enter": 106,
+      "graze_reward": 95,
+      "target_hit": 21,
+      "cancel": 11,
+      "infection_pulse": 3,
+      "pulse": 3,
+      "graze_rejected": 5
+    },
+    "part_hits": {
+      "rotating_0/white": 2,
+      "rotating_5/white": 4,
+      "rotating_5/black": 1,
+      "rotating_0/black": 4,
+      "rotating_3/white": 3,
+      "rotating_4/black": 3,
+      "rotating_2/white": 2,
+      "rotating_3/black": 1,
+      "rotating_2/black": 1
+    },
+    "ledger_kinds": {
+      "natural": 635,
+      "graze": 95,
+      "shot": 33,
+      "pulse": 3,
+      "dash": 1
+    },
+    "releases": []
+  }
+}

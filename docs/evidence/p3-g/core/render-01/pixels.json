@@ -1,0 +1,86 @@
+{
+  "120-front": {
+    "player": {
+      "baseline_pixels": 538,
+      "visible_pixels": 448,
+      "visible_ratio": 0.8327137546468402,
+      "occluded_ratio": 0.16728624535315983
+    },
+    "hazard": {
+      "baseline_pixels": 837,
+      "visible_pixels": 525,
+      "visible_ratio": 0.6272401433691757,
+      "occluded_ratio": 0.37275985663082434
+    }
+  },
+  "120-rear": {
+    "player": {
+      "baseline_pixels": 522,
+      "visible_pixels": 0,
+      "visible_ratio": 0.0,
+      "occluded_ratio": 1.0
+    },
+    "hazard": {
+      "baseline_pixels": 805,
+      "visible_pixels": 232,
+      "visible_ratio": 0.28819875776397513,
+      "occluded_ratio": 0.7118012422360249
+    }
+  },
+  "120-rear-far": {
+    "player": {
+      "baseline_pixels": 493,
+      "visible_pixels": 493,
+      "visible_ratio": 1.0,
+      "occluded_ratio": 0.0
+    },
+    "hazard": {
+      "baseline_pixels": 776,
+      "visible_pixels": 776,
+      "visible_ratio": 1.0,
+      "occluded_ratio": 0.0
+    }
+  },
+  "150-front": {
+    "player": {
+      "baseline_pixels": 533,
+      "visible_pixels": 504,
+      "visible_ratio": 0.9455909943714822,
+      "occluded_ratio": 0.054409005628517804
+    },
+    "hazard": {
+      "baseline_pixels": 844,
+      "visible_pixels": 748,
+      "visible_ratio": 0.8862559241706162,
+      "occluded_ratio": 0.11374407582938384
+    }
+  },
+  "150-rear": {
+    "player": {
+      "baseline_pixels": 520,
+      "visible_pixels": 0,
+      "visible_ratio": 0.0,
+      "occluded_ratio": 1.0
+    },
+    "hazard": {
+      "baseline_pixels": 799,
+      "visible_pixels": 500,
+      "visible_ratio": 0.6257822277847309,
+      "occluded_ratio": 0.3742177722152691
+    }
+  },
+  "150-rear-far": {
+    "player": {
+      "baseline_pixels": 494,
+      "visible_pixels": 494,
+      "visible_ratio": 1.0,
+      "occluded_ratio": 0.0
+    },
+    "hazard": {
+      "baseline_pixels": 775,
+      "visible_pixels": 775,
+      "visible_ratio": 1.0,
+      "occluded_ratio": 0.0
+    }
+  }
+}

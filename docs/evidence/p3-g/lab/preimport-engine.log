@@ -1,0 +1,10 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Cannot open file 'res://.godot/imported/panda_core.glb-9cebb668cf3b9ba351790786a1392de8.scn'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+ERROR: Failed loading resource: res://.godot/imported/panda_core.glb-9cebb668cf3b9ba351790786a1392de8.scn.
+   at: _load (core/io/resource_loader.cpp:317)
+ERROR: Failed loading resource: res://assets/boss/panda_core.glb.
+   at: _load (core/io/resource_loader.cpp:317)
+ERROR: res://assets/boss/panda_core.tscn:20 - Parse Error: [ext_resource] referenced non-existent resource at: res://assets/boss/panda_core.glb.
+   at: _printerr (scene/resources/resource_format_text.cpp:41)

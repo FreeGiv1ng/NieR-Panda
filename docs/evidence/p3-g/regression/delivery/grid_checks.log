@@ -1,0 +1,66 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+{"assertion":"template_5","observed":5,"pass":true}
+{"assertion":"template_13","observed":13,"pass":true}
+{"assertion":"template_21","observed":21,"pass":true}
+{"assertion":"template_29","observed":29,"pass":true}
+{"assertion":"template_37","observed":37,"pass":true}
+{"assertion":"frozen_room_R1","observed":[3,15],"pass":true}
+{"assertion":"frozen_room_R2","observed":[2,50],"pass":true}
+{"assertion":"frozen_room_R3","observed":[5,81],"pass":true}
+{"assertion":"frozen_room_R6","observed":[1,21],"pass":true}
+{"assertion":"frozen_room_B","observed":[2,58],"pass":true}
+{"assertion":"13_zones_225_cells","observed":{"B":[2,58],"R1":[3,15],"R2":[2,50],"R3":[5,81],"R6":[1,21]},"pass":true}
+{"assertion":"function_catalog","observed":["R1.A","R1.B","R1.C","F","Capacity","H-01","H-02","H-03","CP-01","CP-02","CP-03","CP-BOSS","R5","P-01","P-02","P-03"],"pass":true}
+{"assertion":"edge_only_outside_center","observed":{"changed":[],"direct":[],"removed":{},"visited":[]},"pass":true}
+{"assertion":"center_tangent_removes_one","observed":{"changed":["R1.A"],"direct":[],"removed":{"R1.A":["(0, 1)"]},"visited":[]},"pass":true}
+{"assertion":"same_named_other_room_untouched","observed":"partial","pass":true}
+{"assertion":"center_implies_whole","observed":{"changed":["R1.A"],"direct":["R1.A"],"removed":{"R1.A":["(0, -1)","(-1, 0)","(0, 0)","(1, 0)"]},"visited":["R1.A"]},"pass":true}
+{"assertion":"repeat_side_effect_free","observed":null,"pass":true}
+{"assertion":"multi_anchor","observed":{"changed":["R2.A","R2.B"],"direct":["R2.A","R2.B"],"removed":{"R2.A":["(0, -3)","(-2, -2)","(-1, -2)","(0, -2)","(1, -2)","(2, -2)","(-2, -1)","(-1, -1)","(0, -1)","(1, -1)","(2, -1)","(-3, 0)","(-2, 0)","(-1, 0)","(0, 0)","(1, 0)","(2, 0)","(3, 0)","(-2, 1)","(-1, 1)","(0, 1)","(1, 1)","(2, 1)","(-2, 2)","(-1, 2)","(0, 2)","(1, 2)","(2, 2)","(0, 3)"],"R2.B":["(-1, -2)","(0, -2)","(1, -2)","(-2, -1)","(-1, -1)","(0, -1)","(1, -1)","(2, -1)","(-2, 0)","(-1, 0)","(0, 0)","(1, 0)","(2, 0)","(-2, 1)","(-1, 1)","(0, 1)","(1, 1)","(2, 1)","(-1, 2)","(0, 2)","(1, 2)"]},"visited":["R2.A","R2.B"]},"pass":true}
+{"assertion":"snapshot_does_not_alias","observed":null,"pass":true}
+{"assertion":"bad_snapshot_refused_atomically","observed":null,"pass":true}
+{"assertion":"single_parent_sufficient","observed":{"changed":["R3.A","R3.C"],"direct":["R3.A"],"removed":{"R3.A":["(-1, -2)","(0, -2)","(1, -2)","(-2, -1)","(-1, -1)","(0, -1)","(1, -1)","(2, -1)","(-2, 0)","(-1, 0)","(0, 0)","(1, 0)","(2, 0)","(-2, 1)","(-1, 1)","(0, 1)","(1, 1)","(2, 1)","(-1, 2)","(0, 2)","(1, 2)"],"R3.C":["(0, -2)","(-1, -1)","(0, -1)","(1, -1)","(-2, 0)","(-1, 0)","(0, 0)","(1, 0)","(2, 0)","(-1, 1)","(0, 1)","(1, 1)","(0, 2)"]},"visited":["R3.A","R3.C"]},"pass":true}
+{"assertion":"whole_templates_restored","observed":{"changed":["R3.A","R3.B","R3.C"],"restored":{"R3.A":21,"R3.B":1,"R3.C":13}},"pass":true}
+{"assertion":"diamond_each_node_once","observed":{"changed":["R3.S","R3.A","R3.B","R3.C"],"direct":["R3.S"],"removed":{"R3.A":["(-1, -2)","(0, -2)","(1, -2)","(-2, -1)","(-1, -1)","(0, -1)","(1, -1)","(2, -1)","(-2, 0)","(-1, 0)","(0, 0)","(1, 0)","(2, 0)","(-2, 1)","(-1, 1)","(0, 1)","(1, 1)","(2, 1)","(-1, 2)","(0, 2)","(1, 2)"],"R3.B":["(-1, -2)","(0, -2)","(1, -2)","(-2, -1)","(-1, -1)","(0, -1)","(1, -1)","(2, -1)","(-2, 0)","(-1, 0)","(0, 0)","(1, 0)","(2, 0)","(-2, 1)","(-1, 1)","(0, 1)","(1, 1)","(2, 1)","(-1, 2)","(0, 2)","(1, 2)"],"R3.C":["(0, -2)","(-1, -1)","(0, -1)","(1, -1)","(-2, 0)","(-1, 0)","(0, 0)","(1, 0)","(2, 0)","(-1, 1)","(0, 1)","(1, 1)","(0, 2)"],"R3.S":[]},"visited":["R3.S","R3.A","R3.B","R3.C"]},"pass":true}
+{"assertion":"source_cleansed_stops_spread","observed":null,"pass":true}
+{"assertion":"duplicate_refused","observed":"duplicate identity R1.A","pass":true}
+{"assertion":"cycle_refused","observed":"cycle in infection dependencies","pass":true}
+{"assertion":"unknown_refused","observed":"unknown child R1.X","pass":true}
+{"assertion":"unknown_parent_refused","observed":"unknown parent R1.X","pass":true}
+{"assertion":"boss_root_cannot_be_indirect_pulse_target","observed":"boss root cannot be a child","pass":true}
+{"assertion":"local_route_reaches_80","observed":null,"pass":true}
+{"assertion":"score_can_regress_static_not_reinfected","observed":null,"pass":true}
+{"assertion":"source_clears_current_descendants","observed":null,"pass":true}
+{"assertion":"cross_closed_wall_to_unloaded_repair","observed":{"changed":["R1.C","LINK-02.H-01"],"direct":["LINK-02.H-01"],"removed":{"LINK-02.H-01":[],"R1.C":["(0, -1)"]},"visited":["LINK-02.H-01"]},"pass":true}
+{"assertion":"typed_snapshot_roundtrip","observed":3328,"pass":true}
+{"assertion":"unloaded_h_model_instantiated_from_state","observed":null,"pass":true}
+{"assertion":"previous_success_independent","observed":null,"pass":true}
+{"assertion":"reenter_keeps_state","observed":null,"pass":true}
+{"assertion":"distinct_frame_partial_cross_room","observed":{"changed":["R2.Entry","LINK-02.H-01"],"direct":["LINK-02.H-01"],"removed":{"LINK-02.H-01":[],"R2.Entry":["(0, 1)"]},"visited":["LINK-02.H-01"]},"pass":true}
+{"assertion":"partial_view_matches_authority","observed":null,"pass":true}
+{"assertion":"ordinary_pulse_cannot_release_root","observed":null,"pass":true}
+{"assertion":"F_unlock_separate_no_claim","observed":null,"pass":true}
+{"assertion":"restore_external_flags","observed":null,"pass":true}
+{"assertion":"R6_and_B_require_checkpoint_qualification","observed":null,"pass":true}
+{"assertion":"R6_and_B_ready_after_required_actions","observed":null,"pass":true}
+{"assertion":"global_traversal_unloaded","observed":["B.ROOT","R1.A","R1.B","R2.A","R2.B","R3.S","R3.D","R3.E","R6.A","LINK-02.H-01","LINK-03.H-02","LINK-04.H-03","REST.F","B.A","B.B","R1.C","R3.A","R3.B","R3.C"],"pass":true}
+{"assertion":"root_and_repeat_keep_spent_flags","observed":{"Capacity":true,"H-01":true},"pass":true}
+{"assertion":"already_clean_parent_reaches_reinfected_child","observed":{"changed":["R3.C"],"direct":["R3.D"],"removed":{"R3.C":["(0, -2)","(-1, -1)","(0, -1)","(1, -1)","(-2, 0)","(-1, 0)","(0, 0)","(1, 0)","(2, 0)","(-1, 1)","(0, 1)","(1, 1)","(0, 2)"]},"visited":["R3.D","R3.C"]},"pass":true}
+{"assertion":"flat_edge_inclusive","observed":null,"pass":true}
+{"assertion":"corner_inclusive_and_outside","observed":null,"pass":true}
+{"assertion":"fast_transit_interval","observed":["(0.125, 0.475)"],"pass":true}
+{"assertion":"corner_only_instant","observed":"(0.5, 0.5)","pass":true}
+{"assertion":"single_cell_hazard_disappears","observed":null,"pass":true}
+{"assertion":"success_removes_effect_not_tiles","observed":null,"pass":true}
+{"assertion":"same_kind_union_both_types_compose","observed":null,"pass":true}
+{"assertion":"visual_initial_damage_ink","observed":null,"pass":true}
+{"assertion":"terminal_neutral_ink_keeps_cells","observed":null,"pass":true}
+{"assertion":"four_supply_marks_true_center","observed":null,"pass":true}
+{"assertion":"center_inside_without_grant_no_marks","observed":null,"pass":true}
+{"assertion":"guardian_segments_and_destruction","observed":null,"pass":true}
+{"assertion":"terminal_supply_field_removed","observed":null,"pass":true}
+{"assertion":"region_mesh_matches_0","observed":{"changed":["R3.C","R3.A"],"direct":["R3.A"],"removed":{"R3.A":["(-1, -2)","(0, -2)","(1, -2)","(-2, -1)","(-1, -1)","(0, -1)","(1, -1)","(2, -1)","(-2, 0)","(-1, 0)","(0, 0)","(1, 0)","(2, 0)","(-2, 1)","(-1, 1)","(0, 1)","(1, 1)","(2, 1)","(-1, 2)","(0, 2)","(1, 2)"],"R3.C":["(0, -2)","(-1, -1)","(0, -1)","(1, -1)","(-2, 0)","(-1, 0)","(0, 0)","(1, 0)","(2, 0)","(-1, 1)","(0, 1)","(1, 1)","(0, 2)"]},"visited":["R3.A","R3.C"]},"pass":true}
+{"assertion":"region_mesh_matches_1","observed":{"changed":["R3.A","R3.C"],"restored":{"R3.A":21,"R3.C":13}},"pass":true}
+{"engine":"headless","fixture":"R3_120_alternating_grid_method_and_restore","mutation_us":[53,34,107,13,73,12,65,13,66,12,68,11,64,11,66,11,66,11,65,11,60,12,88,12,64,11,67,28,120,8,41,7,35,6,34,6,35,6,36,6,37,7,36,7,39,7,36,6,37,7,36,6,38,6,36,6,35,6,34,6,34,6,34,6,35,6,35,7,34,7,33,6,33,6,34,6,34,6,34,6,33,6,32,6,34,5,33,6,32,5,32,6,33,6,33,6,34,6,33,6,34,5,34,7,33,5,34,6,39,6,34,6,33,6,33,6,33,6,33,6],"view_sync_us":[80,289,187,226,175,225,174,216,173,218,153,210,148,201,150,203,154,215,152,203,149,354,167,221,152,215,183,246,114,126,63,97,64,98,62,100,66,100,69,106,67,104,66,128,68,103,65,101,69,102,67,104,70,103,66,100,64,97,64,98,63,95,71,99,63,96,63,95,62,95,62,94,62,95,61,103,63,98,63,93,61,93,70,95,61,94,60,93,62,94,63,93,63,94,64,99,60,94,61,94,60,95,67,95,61,93,63,94,63,105,61,93,62,95,62,92,62,93,61,93]}
+{"assertions":62,"failed":0}

@@ -143,9 +143,9 @@ class RecoveryTrial(AbilityTrial):
                    and resumed["room"] == "STORY" and resumed["position"] == [0,0,1.5] and resumed["hp"] == 5 and resumed["energy"] == 100)
 
 
-def prepare(work, output):
+def prepare(work, output, extra_files=()):
     project, hashes = store.prepare(work, False)
-    for relative in list((ROOT / "tools/p3_f").glob("*.gd")) + [ROOT/"tools/p3_f/lab.tscn", ROOT/"tools/p3_b/native_probe.gd"]:
+    for relative in list((ROOT / "tools/p3_f").glob("*.gd")) + [ROOT/"tools/p3_f/lab.tscn", ROOT/"tools/p3_b/native_probe.gd", *extra_files]:
         name = relative.relative_to(ROOT)
         dest = project / name
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -159,11 +159,11 @@ def prepare(work, output):
     return project, env
 
 
-def run(engine, out):
+def run(engine, out, trial_type=RecoveryTrial, script="res://tools/p3_f/native_probe.gd", extra_files=()):
     out.mkdir(parents=True, exist_ok=False)
     (ROOT/"build").mkdir(exist_ok=True)
     work = Path(tempfile.mkdtemp(prefix="recovery-win-", dir=ROOT/"build"))
-    project, env = prepare(work, out)
+    project, env = prepare(work, out, extra_files)
     cmd = [str(engine), "--path", str(project)]
     with (work/"import.txt").open("wb") as log:
         subprocess.run(cmd+["--headless","--import","--log-file",str(work/"import-engine.txt")], env=env,
@@ -181,9 +181,9 @@ def run(engine, out):
             exchange.mkdir()
             with (work/(label+".txt")).open("wb") as log:
                 proc = subprocess.Popen(cmd+["--resolution","1280x720","--rendering-driver","vulkan",
-                    "--script","res://tools/p3_f/native_probe.gd","--log-file",str(work/(label+"-engine.txt")),
+                    "--script",script,"--log-file",str(work/(label+"-engine.txt")),
                     "--",str(exchange),str(work/"slot")],env=env,stdout=log,stderr=subprocess.STDOUT)
-                trial = RecoveryTrial(proc,exchange,out,report)
+                trial = trial_type(proc,exchange,out,report)
                 try:
                     (trial.run if label=="probe" else trial.restart)()
                 finally:

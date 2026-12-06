@@ -1,0 +1,290 @@
+{
+	"checks": [
+		[
+			"continuous zero-graze start",
+			"CP-01 legal proximity",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"CP-01 preview",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"CP-01 committed",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"transition R1",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"inherited life/energy R1",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"cancel in same room as rotating real target",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"paid shots struck rotating white",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"paid shots struck rotating black",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"true target death before files",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"two incoming shots, one applied damage under protection",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"dash ended at zero release velocity",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"zero-graze combat, dash and three paid pulses complete goals",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"transition LINK-02",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"inherited life/energy LINK-02",
+			true
+		],
+		[
+			"continuous zero-graze start",
+			"H restored one of two lost HP",
+			true
+		],
+		[
+			"hazards and D04",
+			"transition R2",
+			true
+		],
+		[
+			"hazards and D04",
+			"inherited life/energy R2",
+			true
+		],
+		[
+			"hazards and D04",
+			"continuous entry caused actual ground injury",
+			true
+		],
+		[
+			"hazards and D04",
+			"inertia cell sampled by real motion",
+			true
+		],
+		[
+			"hazards and D04",
+			"paid pulse restores same-step response",
+			true
+		],
+		[
+			"hazards and D04",
+			"success stops surviving damage cells",
+			true
+		],
+		[
+			"hazards and D04",
+			"transition LINK-03",
+			true
+		],
+		[
+			"hazards and D04",
+			"inherited life/energy LINK-03",
+			true
+		],
+		[
+			"hazards and D04",
+			"transition R3",
+			true
+		],
+		[
+			"hazards and D04",
+			"inherited life/energy R3",
+			true
+		],
+		[
+			"hazards and D04",
+			"D04 spread then cleanse then terminal",
+			true
+		],
+		[
+			"hazards and D04",
+			"four of five true at lock, source remains infected",
+			true
+		],
+		[
+			"hazards and D04",
+			"transition REST",
+			true
+		],
+		[
+			"hazards and D04",
+			"inherited life/energy REST",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"CP-02 legal proximity",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"CP-02 preview",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"CP-02 committed",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"F only cleans file",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"independent crystal taken",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"transition R4",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"inherited life/energy R4",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"transition LINK-04",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"inherited life/energy LINK-04",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"transition R5",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"inherited life/energy R5",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"living guardian takes qualified orb",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"a different pass earns once",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"resource supply coexists with attack",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"guardian deadline closes supply and projectiles",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"transition LINK-05",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"inherited life/energy LINK-05",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"CP-03 legal proximity",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"CP-03 preview",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"skip CP03 keeps CP02 by fingerprint",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"transition R6",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"inherited life/energy R6",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"active retry restores previous cutoff",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"F capacity, pickup and file roll back together",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"new generation has correct H, balance and no old dash/shot",
+			true
+		],
+		[
+			"resource checkpoint and recovery",
+			"old account closed",
+			true
+		]
+	],
+	"display_frames": 7695,
+	"failures": [],
+	"steps": 3207,
+	"totals": {
+		"exits": 22,
+		"grazes": 1,
+		"node_hits": 1,
+		"paid": 26,
+		"shots": 22,
+		"terminals": 5
+	}
+}

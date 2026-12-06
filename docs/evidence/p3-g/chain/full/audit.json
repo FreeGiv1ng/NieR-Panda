@@ -1,0 +1,75 @@
+{
+  "checks": "passed",
+  "steps": 3208,
+  "path_segments": 3210,
+  "room_sequence": [
+    "STORY",
+    "R1",
+    "LINK-02",
+    "R2",
+    "R3",
+    "REST",
+    "R4",
+    "R5",
+    "LINK-05",
+    "R6",
+    "REST"
+  ],
+  "first_awarded_graze": "R5",
+  "paid": 26,
+  "resource_rows": 5039,
+  "supply": {
+    "nominal": 1949.9999999999802,
+    "actual": 24.166666666666913,
+    "overflow": 1925.8333333333117
+  },
+  "event_counts": {
+    "ledger/natural": 3210,
+    "event/shot": 22,
+    "ledger/shot": 16,
+    "paid/shot": 16,
+    "event/cancel": 2,
+    "event/exit": 22,
+    "event/target_hit": 6,
+    "event/target_death": 1,
+    "event/contact": 83,
+    "event/graze_enter": 3,
+    "event/damage": 3,
+    "event/graze_rejected": 2,
+    "event/immune": 73,
+    "ledger/dash": 2,
+    "paid/dash": 2,
+    "ledger/pulse": 8,
+    "paid/pulse": 8,
+    "event/infection_pulse": 8,
+    "event/pulse": 8,
+    "event/mission_terminal": 5,
+    "event/function_claimed": 2,
+    "event/reinfection": 1,
+    "event/node_hit": 1,
+    "event/supply": 2,
+    "ledger/supply": 1802,
+    "ledger/graze": 1,
+    "event/graze_reward": 1
+  },
+  "checkpoint_events": [
+    [
+      "checkpoint_committed",
+      "CP-01"
+    ],
+    [
+      "checkpoint_committed",
+      "CP-02"
+    ],
+    [
+      "checkpoint_skipped",
+      "CP-03"
+    ],
+    [
+      "checkpoint_restored",
+      "CP-02"
+    ]
+  ],
+  "all_shots_retired": 22,
+  "sha256": "84e85b50c4f75707a9b34e9ce7739ff1b8235f0408ac3230a9bd44d8e09d7b87"
+}

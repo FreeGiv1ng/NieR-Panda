@@ -36,6 +36,9 @@ var _pulse_sequence := 0
 var immunity_intervals: Array[Vector2] = []
 var last_checks := 0
 var last_step_usec := 0
+var measure_parts := false
+var last_parts_queries := 0
+var last_parts_usec := 0
 var _next_id := 1
 var _start := 0.0
 var _duration := 0.0
@@ -196,6 +199,8 @@ func step(start: float, dt: float, player_path: Array) -> void:
 	# The previous tick may have left its right-boundary contact group here.
 	last_checks = 0
 	last_graze_queries = 0
+	last_parts_queries = 0
+	last_parts_usec = 0
 	if dash_from == start and dash_until > start:
 		_extend_graze_coverage(start)
 	if mission != null and mission.status == "active":
@@ -285,7 +290,11 @@ func _target_contacts(s: Dictionary, begin: float, end: float) -> void:
 				contact_time = lerpf(begin,end,entry)
 				parts = ["black"]
 		else:
+			var start_usec := Time.get_ticks_usec() if measure_parts else 0
 			var hits := Parts.contacts(a.parts,first,last,p,d,_xz(s.dir),s.origin.y)
+			if measure_parts:
+				last_parts_queries += 1
+				last_parts_usec += Time.get_ticks_usec() - start_usec
 			for hit: Dictionary in hits:
 				contact_time = minf(contact_time,lerpf(begin,end,hit.t))
 			for hit: Dictionary in hits:

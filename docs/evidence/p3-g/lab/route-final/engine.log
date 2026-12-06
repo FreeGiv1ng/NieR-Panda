@@ -1,0 +1,124 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Cannot open file 'res://.godot/imported/panda_core.glb-9cebb668cf3b9ba351790786a1392de8.scn'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+ERROR: Failed loading resource: res://.godot/imported/panda_core.glb-9cebb668cf3b9ba351790786a1392de8.scn.
+   at: _load (core/io/resource_loader.cpp:317)
+ERROR: Failed loading resource: res://assets/boss/panda_core.glb.
+   at: _load (core/io/resource_loader.cpp:317)
+ERROR: res://assets/boss/panda_core.tscn:20 - Parse Error: [ext_resource] referenced non-existent resource at: res://assets/boss/panda_core.glb.
+   at: _printerr (scene/resources/resource_format_text.cpp:41)
+WARNING: Node './Model' was modified from inside an instance, but it has vanished.
+   at: instantiate (scene/resources/packed_scene.cpp:312)
+   GDScript backtrace (most recent call first):
+       [0] spawn (res://scripts/world/core_body.gd:27)
+       [1] _ready_room (res://tools/p3_g/lab.gd:134)
+       [2] _publish (res://scripts/core/game_session.gd:286)
+       [3] _begin (res://scripts/core/game_session.gd:165)
+       [4] start (res://scripts/core/game_session.gd:74)
+       [5] set_mode (res://tools/p3_g/lab.gd:107)
+       [6] _unhandled_key_input (res://tools/p3_g/lab.gd:220)
+       [7] key (res://tools/p3_g/playable.gd:82)
+       [8] run (res://tools/p3_g/playable.gd:155)
+ERROR: Node not found: "Model" (relative to "/root/CorePlayLab/@Node3D@146/@Node3D@147/Room/CoreBody/PandaCore").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://assets/boss/panda_core.gd:20)
+       [1] spawn (res://scripts/world/core_body.gd:37)
+       [2] _ready_room (res://tools/p3_g/lab.gd:134)
+       [3] _publish (res://scripts/core/game_session.gd:286)
+       [4] _begin (res://scripts/core/game_session.gd:165)
+       [5] start (res://scripts/core/game_session.gd:74)
+       [6] set_mode (res://tools/p3_g/lab.gd:107)
+       [7] _unhandled_key_input (res://tools/p3_g/lab.gd:220)
+       [8] key (res://tools/p3_g/playable.gd:82)
+       [9] run (res://tools/p3_g/playable.gd:155)
+SCRIPT ERROR: Cannot call method 'find_child' on a null value.
+   at: _ready (res://assets/boss/panda_core.gd:20)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://assets/boss/panda_core.gd:20)
+       [1] spawn (res://scripts/world/core_body.gd:37)
+       [2] _ready_room (res://tools/p3_g/lab.gd:134)
+       [3] _publish (res://scripts/core/game_session.gd:286)
+       [4] _begin (res://scripts/core/game_session.gd:165)
+       [5] start (res://scripts/core/game_session.gd:74)
+       [6] set_mode (res://tools/p3_g/lab.gd:107)
+       [7] _unhandled_key_input (res://tools/p3_g/lab.gd:220)
+       [8] key (res://tools/p3_g/playable.gd:82)
+       [9] run (res://tools/p3_g/playable.gd:155)
+WARNING: Node './Model' was modified from inside an instance, but it has vanished.
+   at: instantiate (scene/resources/packed_scene.cpp:312)
+   GDScript backtrace (most recent call first):
+       [0] spawn (res://scripts/world/core_body.gd:27)
+       [1] _ready_room (res://tools/p3_g/lab.gd:134)
+       [2] _publish (res://scripts/core/game_session.gd:286)
+       [3] _begin (res://scripts/core/game_session.gd:165)
+       [4] start (res://scripts/core/game_session.gd:74)
+       [5] set_mode (res://tools/p3_g/lab.gd:107)
+       [6] _unhandled_key_input (res://tools/p3_g/lab.gd:232)
+       [7] key (res://tools/p3_g/playable.gd:82)
+       [8] run (res://tools/p3_g/playable.gd:158)
+ERROR: Node not found: "Model" (relative to "/root/CorePlayLab/@Node3D@149/@Node3D@150/Room/CoreBody/PandaCore").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://assets/boss/panda_core.gd:20)
+       [1] spawn (res://scripts/world/core_body.gd:37)
+       [2] _ready_room (res://tools/p3_g/lab.gd:134)
+       [3] _publish (res://scripts/core/game_session.gd:286)
+       [4] _begin (res://scripts/core/game_session.gd:165)
+       [5] start (res://scripts/core/game_session.gd:74)
+       [6] set_mode (res://tools/p3_g/lab.gd:107)
+       [7] _unhandled_key_input (res://tools/p3_g/lab.gd:232)
+       [8] key (res://tools/p3_g/playable.gd:82)
+       [9] run (res://tools/p3_g/playable.gd:158)
+SCRIPT ERROR: Cannot call method 'find_child' on a null value.
+   at: _ready (res://assets/boss/panda_core.gd:20)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://assets/boss/panda_core.gd:20)
+       [1] spawn (res://scripts/world/core_body.gd:37)
+       [2] _ready_room (res://tools/p3_g/lab.gd:134)
+       [3] _publish (res://scripts/core/game_session.gd:286)
+       [4] _begin (res://scripts/core/game_session.gd:165)
+       [5] start (res://scripts/core/game_session.gd:74)
+       [6] set_mode (res://tools/p3_g/lab.gd:107)
+       [7] _unhandled_key_input (res://tools/p3_g/lab.gd:232)
+       [8] key (res://tools/p3_g/playable.gd:82)
+       [9] run (res://tools/p3_g/playable.gd:158)
+WARNING: Node './Model' was modified from inside an instance, but it has vanished.
+   at: instantiate (scene/resources/packed_scene.cpp:312)
+   GDScript backtrace (most recent call first):
+       [0] spawn (res://scripts/world/core_body.gd:27)
+       [1] _ready_room (res://tools/p3_g/lab.gd:134)
+       [2] _publish (res://scripts/core/game_session.gd:286)
+       [3] _begin (res://scripts/core/game_session.gd:165)
+       [4] start (res://scripts/core/game_session.gd:74)
+       [5] set_mode (res://tools/p3_g/lab.gd:107)
+       [6] _unhandled_key_input (res://tools/p3_g/lab.gd:232)
+       [7] key (res://tools/p3_g/playable.gd:82)
+       [8] run (res://tools/p3_g/playable.gd:160)
+ERROR: Node not found: "Model" (relative to "/root/CorePlayLab/@Node3D@152/@Node3D@153/Room/CoreBody/PandaCore").
+   at: get_node (scene/main/node.cpp:1975)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://assets/boss/panda_core.gd:20)
+       [1] spawn (res://scripts/world/core_body.gd:37)
+       [2] _ready_room (res://tools/p3_g/lab.gd:134)
+       [3] _publish (res://scripts/core/game_session.gd:286)
+       [4] _begin (res://scripts/core/game_session.gd:165)
+       [5] start (res://scripts/core/game_session.gd:74)
+       [6] set_mode (res://tools/p3_g/lab.gd:107)
+       [7] _unhandled_key_input (res://tools/p3_g/lab.gd:232)
+       [8] key (res://tools/p3_g/playable.gd:82)
+       [9] run (res://tools/p3_g/playable.gd:160)
+SCRIPT ERROR: Cannot call method 'find_child' on a null value.
+   at: _ready (res://assets/boss/panda_core.gd:20)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://assets/boss/panda_core.gd:20)
+       [1] spawn (res://scripts/world/core_body.gd:37)
+       [2] _ready_room (res://tools/p3_g/lab.gd:134)
+       [3] _publish (res://scripts/core/game_session.gd:286)
+       [4] _begin (res://scripts/core/game_session.gd:165)
+       [5] start (res://scripts/core/game_session.gd:74)
+       [6] set_mode (res://tools/p3_g/lab.gd:107)
+       [7] _unhandled_key_input (res://tools/p3_g/lab.gd:232)
+       [8] key (res://tools/p3_g/playable.gd:82)
+       [9] run (res://tools/p3_g/playable.gd:160)

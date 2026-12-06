@@ -1,0 +1,261 @@
+{
+  "checks": [
+    [
+      "R1 cannot advance before real goals",
+      true
+    ],
+    [
+      "actual white shots killed R1 target",
+      true
+    ],
+    [
+      "R1 files and empty required live roster succeeded",
+      true
+    ],
+    [
+      "G2 V carries actual world and balance into R2",
+      true
+    ],
+    [
+      "R2 active dangerous position took damage",
+      true
+    ],
+    [
+      "entered inertia while task still active",
+      true
+    ],
+    [
+      "actual white shots killed R2 target",
+      true
+    ],
+    [
+      "R2 becomes safe after defeat",
+      true
+    ],
+    [
+      "G2 entered R3 with prior world",
+      true
+    ],
+    [
+      "actual white shots killed R3 target",
+      true
+    ],
+    [
+      "R3 >=80% under accepted D04 A",
+      true
+    ],
+    [
+      "G6 mixed option binds actual R5 guard and four rotating targets",
+      true
+    ],
+    [
+      "actual motion sampled both floor bits and damage",
+      true
+    ],
+    [
+      "declared local supply deposited and active shots settled",
+      true
+    ],
+    [
+      "paid pulse cleans mixed cells",
+      true
+    ],
+    [
+      "mixed paid shots and safe graze exit credited on real account",
+      true
+    ],
+    [
+      "unintercepted R5 attacks can fail node with player alive",
+      true
+    ]
+  ],
+  "errors": [],
+  "states": [
+    {
+      "card": "R1",
+      "clock": 4.183333333333324,
+      "count": {
+        "natural": 251,
+        "pulse": 2,
+        "shot": 5
+      },
+      "energy": 70.26666666666665,
+      "floor": 0,
+      "generation": 1,
+      "hp": 5,
+      "live": 0,
+      "max_floor": 0,
+      "min_hp": 5,
+      "mode": 2,
+      "name": "R1 success",
+      "position": "(5.300206, 0.0, -3.111945)",
+      "receipt": {
+        "natural": 251.0,
+        "pulse": 2.0,
+        "shot": 5.0
+      },
+      "status": "success",
+      "targets": 1
+    },
+    {
+      "card": "R2",
+      "clock": 5.666666666666652,
+      "count": {
+        "natural": 340,
+        "pulse": 2,
+        "shot": 4
+      },
+      "energy": 59.33333333333319,
+      "floor": 0,
+      "generation": 2,
+      "hp": 3,
+      "live": 0,
+      "max_floor": 2,
+      "min_hp": 3,
+      "mode": 2,
+      "name": "R2 success",
+      "position": "(4.891848, 0.0, 1.141933)",
+      "receipt": {
+        "natural": 340.0,
+        "pulse": 2.0,
+        "shot": 4.0
+      },
+      "status": "success",
+      "targets": 1
+    },
+    {
+      "card": "R3",
+      "clock": 5.249999999999987,
+      "count": {
+        "natural": 315,
+        "pulse": 2,
+        "shot": 6
+      },
+      "energy": 55.59999999999924,
+      "floor": 0,
+      "generation": 3,
+      "hp": 3,
+      "live": 0,
+      "max_floor": 2,
+      "min_hp": 3,
+      "mode": 2,
+      "name": "R3 success",
+      "position": "(6.520802, 0.0, 3.753587)",
+      "receipt": {
+        "natural": 315.0,
+        "pulse": 2.0,
+        "shot": 6.0
+      },
+      "status": "success",
+      "targets": 1
+    },
+    {
+      "card": "R5",
+      "clock": 1.3833333333333333,
+      "count": {
+        "natural": 83,
+        "shot": 5,
+        "supply": 83
+      },
+      "energy": 100.0,
+      "floor": 3,
+      "generation": 1,
+      "hp": 3,
+      "live": 72,
+      "max_floor": 3,
+      "min_hp": 3,
+      "mode": 6,
+      "name": "mixed supply and terrain",
+      "position": "(4.053714, 0.0, 3.937493)",
+      "receipt": {
+        "natural": 83.0,
+        "shot": 5.0,
+        "supply": 17.3333333333332
+      },
+      "status": "active",
+      "targets": 4
+    },
+    {
+      "card": "R5",
+      "clock": 1.4166666666666665,
+      "count": {
+        "natural": 85,
+        "pulse": 1,
+        "shot": 5,
+        "supply": 85
+      },
+      "energy": 72.43333333333332,
+      "floor": 0,
+      "generation": 1,
+      "hp": 3,
+      "live": 72,
+      "max_floor": 3,
+      "min_hp": 3,
+      "mode": 6,
+      "name": "mixed pulse",
+      "position": "(3.925189, 0.0, 3.83226)",
+      "receipt": {
+        "natural": 85.0,
+        "pulse": 1.0,
+        "shot": 5.0,
+        "supply": 19.499999999999858
+      },
+      "status": "active",
+      "targets": 4
+    },
+    {
+      "card": "R5",
+      "clock": 2.416666666666663,
+      "count": {
+        "graze": 4,
+        "natural": 149,
+        "pulse": 1,
+        "shot": 11,
+        "supply": 149
+      },
+      "energy": 100.0,
+      "floor": 0,
+      "generation": 1,
+      "hp": 3,
+      "live": 72,
+      "max_floor": 3,
+      "min_hp": 3,
+      "mode": 6,
+      "name": "mixed graze",
+      "position": "(3.812571, 0.0, 3.740051)",
+      "receipt": {
+        "graze": 1.1182267686407386,
+        "natural": 149.0,
+        "pulse": 1.0,
+        "shot": 11.0,
+        "supply": 64.29929579961174
+      },
+      "status": "active",
+      "targets": 4
+    },
+    {
+      "card": "R5",
+      "clock": 20.91074213146723,
+      "count": {
+        "natural": 1255,
+        "supply": 1255
+      },
+      "energy": 100.0,
+      "floor": 0,
+      "generation": 1,
+      "hp": 5,
+      "live": 0,
+      "max_floor": 0,
+      "min_hp": 5,
+      "mode": 3,
+      "name": "standalone G3 node terminal",
+      "position": "(-2.0, 0.0, 6.0)",
+      "receipt": {
+        "natural": 1255.0,
+        "supply": 0.0
+      },
+      "status": "failure",
+      "targets": 0
+    }
+  ]
+}

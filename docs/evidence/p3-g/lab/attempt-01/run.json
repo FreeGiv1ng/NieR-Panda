@@ -1,0 +1,4163 @@
+{
+  "method": "Win32 SendInput to owned foreground process, two fresh engine processes",
+  "samples": [
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        -0.306512981653214,
+        0.0,
+        -0.951866447925568
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.0,
+      "core": false,
+      "driver": "vulkan",
+      "energy": 100.0,
+      "engine": "4.7.2-stable (official)",
+      "focus": true,
+      "generation": 1,
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "hp": 5,
+      "hwnd": 35458060,
+      "live": 0,
+      "mode": 1,
+      "msaa": 2,
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "renderer": "forward_plus",
+      "room": "R1",
+      "targets": 2,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "isolated recovery scene ready",
+      "command": {
+        "id": 1,
+        "op": "config"
+      },
+      "host_start_ns": 47416757708800,
+      "host_end_ns": 47418651380200
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        -0.638070821762085,
+        0.0,
+        -0.769977688789368
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 1.31666666666667,
+      "core": false,
+      "energy": 100.0,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 1,
+      "mode": 1,
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "room": "R1",
+      "targets": 2,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "16:9 client",
+      "command": {
+        "id": 2,
+        "op": "sample"
+      },
+      "host_start_ns": 47420220416900,
+      "host_end_ns": 47420239627300,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 3
+      },
+      "aim": [
+        0.401536703109741,
+        0.0,
+        -0.915842950344086
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 1.71666666666667,
+      "core": false,
+      "energy": 41.0666666666667,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 5,
+      "mode": 1,
+      "pointer_valid": true,
+      "position": [
+        3.59953331947327,
+        0.0,
+        6.0
+      ],
+      "primary_held": true,
+      "room": "R1",
+      "targets": 2,
+      "velocity": [
+        7.49999952316284,
+        0.0,
+        0.0
+      ],
+      "label": "native battle inputs in G1",
+      "command": {
+        "id": 3,
+        "op": "sample"
+      },
+      "host_start_ns": 47420633033500,
+      "host_end_ns": 47420650944400,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 1,
+        "shot": 3
+      },
+      "aim": [
+        0.380374044179916,
+        0.0,
+        -0.924832761287689
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 1.73333333333333,
+      "core": false,
+      "energy": 41.2,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 5,
+      "mode": 1,
+      "png_error": 0,
+      "pointer_valid": true,
+      "position": [
+        3.72453331947327,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "room": "R1",
+      "targets": 2,
+      "velocity": [
+        7.49999952316284,
+        0.0,
+        0.0
+      ],
+      "label": "draw G1",
+      "command": {
+        "id": 4,
+        "op": "shot",
+        "name": "G1"
+      },
+      "host_start_ns": 47420652091800,
+      "host_end_ns": 47420734191400,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        0.820858478546143,
+        0.0,
+        -0.571131527423859
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.333333333333333,
+      "core": false,
+      "energy": 100.0,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 0,
+      "mode": 2,
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "room": "R1",
+      "targets": 1,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "selected G2",
+      "command": {
+        "id": 5,
+        "op": "sample"
+      },
+      "host_start_ns": 47421071807200,
+      "host_end_ns": 47421090108000,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        0.820858478546143,
+        0.0,
+        -0.571131527423859
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.366666666666667,
+      "core": false,
+      "energy": 100.0,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 0,
+      "mode": 2,
+      "png_error": 0,
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "room": "R1",
+      "targets": 1,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "draw G2",
+      "command": {
+        "id": 6,
+        "op": "shot",
+        "name": "G2"
+      },
+      "host_start_ns": 47421090139100,
+      "host_end_ns": 47421173533100,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        0.855809390544891,
+        0.0,
+        -0.517291247844696
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.333333333333333,
+      "core": false,
+      "energy": 100.0,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 0,
+      "mode": 3,
+      "pointer_valid": true,
+      "position": [
+        -2.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "room": "R5",
+      "targets": 0,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "selected G3",
+      "command": {
+        "id": 7,
+        "op": "sample"
+      },
+      "host_start_ns": 47421510214300,
+      "host_end_ns": 47421529613500,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        0.855809390544891,
+        0.0,
+        -0.517291247844696
+      ],
+      "blocking": true,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.116666666666667,
+      "core": false,
+      "energy": 100.0,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 0,
+      "mode": 3,
+      "pointer_valid": true,
+      "position": [
+        -2.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "room": "R5",
+      "targets": 0,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "G3 B",
+      "command": {
+        "id": 8,
+        "op": "sample"
+      },
+      "host_start_ns": 47421623594700,
+      "host_end_ns": 47421641256600,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        0.855809390544891,
+        0.0,
+        -0.517291247844696
+      ],
+      "blocking": true,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.233333333333333,
+      "core": false,
+      "energy": 100.0,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 1,
+      "mode": 3,
+      "png_error": 0,
+      "pointer_valid": true,
+      "position": [
+        -2.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "room": "R5",
+      "targets": 0,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "draw G3",
+      "command": {
+        "id": 9,
+        "op": "shot",
+        "name": "G3"
+      },
+      "host_start_ns": 47421736308100,
+      "host_end_ns": 47421820043600,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        0.692916929721832,
+        0.0,
+        -0.721017420291901
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.333333333333333,
+      "core": true,
+      "energy": 34.6666666666667,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 0,
+      "mode": 5,
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "primary_held": false,
+      "room": "B",
+      "targets": 0,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "selected G5",
+      "command": {
+        "id": 10,
+        "op": "sample"
+      },
+      "host_start_ns": 47422159132200,
+      "host_end_ns": 47422177262500,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        0.692916929721832,
+        0.0,
+        -0.721017420291901
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.35,
+      "core": true,
+      "energy": 34.8,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 0,
+      "mode": 5,
+      "png_error": 0,
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "primary_held": false,
+      "room": "B",
+      "targets": 0,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "draw G5",
+      "command": {
+        "id": 11,
+        "op": "shot",
+        "name": "G5"
+      },
+      "host_start_ns": 47422177288900,
+      "host_end_ns": 47422260753700,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        0.725811719894409,
+        0.0,
+        -0.687893450260162
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.35,
+      "core": false,
+      "energy": 100.0,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 72,
+      "mode": 6,
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        8.0
+      ],
+      "primary_held": false,
+      "room": "R3",
+      "targets": 4,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "selected G6",
+      "command": {
+        "id": 12,
+        "op": "sample"
+      },
+      "host_start_ns": 47422594218100,
+      "host_end_ns": 47422612844100,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        0.725811719894409,
+        0.0,
+        -0.687893450260162
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.366666666666667,
+      "core": false,
+      "energy": 100.0,
+      "focus": true,
+      "generation": 1,
+      "hp": 5,
+      "live": 72,
+      "mode": 6,
+      "png_error": 0,
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        8.0
+      ],
+      "primary_held": false,
+      "room": "R3",
+      "targets": 4,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "draw G6",
+      "command": {
+        "id": 13,
+        "op": "shot",
+        "name": "G6"
+      },
+      "host_start_ns": 47422612868700,
+      "host_end_ns": 47422712840400,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        1320.0,
+        510.0
+      ],
+      "aim": [
+        0.900655686855316,
+        0.0,
+        -0.434533357620239
+      ],
+      "aim_point": [
+        4.64564418792725,
+        0.0,
+        0.758646965026855
+      ],
+      "app_events": [],
+      "blocking": false,
+      "buttons": [],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.366666666666667,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 146.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        1320.0,
+        510.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 22,
+      "targets": 0,
+      "us": 6749648,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "selected G4",
+      "command": {
+        "id": 14,
+        "op": "sample"
+      },
+      "host_start_ns": 47423517564500,
+      "host_end_ns": 47423537594200,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        1320.0,
+        510.0
+      ],
+      "aim": [
+        0.900655686855316,
+        0.0,
+        -0.434533357620239
+      ],
+      "aim_point": [
+        4.64564418792725,
+        0.0,
+        0.758646965026855
+      ],
+      "app_events": [],
+      "blocking": false,
+      "buttons": [],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.383333333333333,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 146.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        1320.0,
+        510.0
+      ],
+      "png_error": 0,
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 23,
+      "targets": 0,
+      "us": 6770357,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "draw G4",
+      "command": {
+        "id": 15,
+        "op": "shot",
+        "name": "G4"
+      },
+      "host_start_ns": 47423537628900,
+      "host_end_ns": 47423622207900,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        900.0,
+        -130.0
+      ],
+      "aim": [
+        0.900655686855316,
+        0.0,
+        -0.434533357620239
+      ],
+      "aim_point": [
+        4.64564418792725,
+        0.0,
+        0.758646965026855
+      ],
+      "app_events": [],
+      "blocking": false,
+      "buttons": [],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.583333333333333,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 146.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        900.0,
+        -130.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 35,
+      "targets": 0,
+      "us": 6979219,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "bar",
+      "command": {
+        "id": 16,
+        "op": "sample"
+      },
+      "host_start_ns": 47423746042900,
+      "host_end_ns": 47423763806400,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "aim": [
+        0.898622691631317,
+        0.0,
+        -0.438722312450409
+      ],
+      "aim_point": [
+        5.45822715759277,
+        0.0,
+        0.335204124450684
+      ],
+      "app_events": [],
+      "blocking": false,
+      "buttons": [],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.733333333333334,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 146.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 44,
+      "targets": 0,
+      "us": 7124691,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "held re-entry",
+      "command": {
+        "id": 17,
+        "op": "sample"
+      },
+      "host_start_ns": 47423895030600,
+      "host_end_ns": 47423912801100,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 1
+      },
+      "actual_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "aim": [
+        0.871390163898468,
+        0.0,
+        -0.4905906021595
+      ],
+      "aim_point": [
+        5.45822715759277,
+        0.0,
+        0.335204124450684
+      ],
+      "app_events": [],
+      "blocking": false,
+      "buttons": [],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 1.08333333333333,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 97.2,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 1,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 150.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        0.725000083446503,
+        0.0,
+        3.0
+      ],
+      "primary_held": true,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 65,
+      "targets": 0,
+      "us": 7465565,
+      "velocity": [
+        7.49999952316284,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "moving and firing before Alt+Tab",
+      "command": {
+        "id": 18,
+        "op": "sample"
+      },
+      "host_start_ns": 47424235917700,
+      "host_end_ns": 47424253261900,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 1
+      },
+      "actual_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "aim": [
+        0.865680694580078,
+        0.0,
+        -0.500596463680267
+      ],
+      "aim_point": [
+        5.45822715759277,
+        0.0,
+        0.335204124450684
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        }
+      ],
+      "blocking": false,
+      "buttons": [],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 1.55,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": false,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": false,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 146.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.850000083446503,
+        0.0,
+        3.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 93,
+      "targets": 0,
+      "us": 7937907,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        }
+      ],
+      "window_mode": 0,
+      "label": "focus lost while held",
+      "command": {
+        "id": 19,
+        "op": "sample"
+      },
+      "host_start_ns": 47424707707900,
+      "host_end_ns": 47424725668900,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": false
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 1
+      },
+      "actual_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "aim": [
+        0.999633550643921,
+        0.0,
+        -0.0270712710916996
+      ],
+      "aim_point": [
+        5.45822715759277,
+        0.0,
+        0.335204124450684
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 2.25,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "CP-01",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 146.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        0.850000083446503,
+        0.0,
+        0.460000425577164
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 135,
+      "targets": 0,
+      "us": 8639650,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "walked to checkpoint",
+      "command": {
+        "id": 20,
+        "op": "sample"
+      },
+      "host_start_ns": 47425410654000,
+      "host_end_ns": 47425428732700,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 1
+      },
+      "actual_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "aim": [
+        0.999633550643921,
+        0.0,
+        -0.0270712710916996
+      ],
+      "aim_point": [
+        5.45822715759277,
+        0.0,
+        0.335204124450684
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            395.5,
+            407.75
+          ],
+          "label": "修复并记录"
+        },
+        {
+          "client_center": [
+            445.0,
+            407.75
+          ],
+          "label": "取消"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 2.26666666666666,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "checkpoint",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "checkpoint",
+      "player_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.850000083446503,
+        0.0,
+        0.460000425577164
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 136,
+      "targets": 0,
+      "us": 8758371,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "checkpoint modal",
+      "command": {
+        "id": 21,
+        "op": "sample"
+      },
+      "host_start_ns": 47425523752000,
+      "host_end_ns": 47425544015600,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 1
+      },
+      "actual_pointer_logical": [
+        120.0,
+        860.0
+      ],
+      "aim": [
+        0.999633550643921,
+        0.0,
+        -0.0270712710916996
+      ],
+      "aim_point": [
+        5.45822715759277,
+        0.0,
+        0.335204124450684
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            395.5,
+            407.75
+          ],
+          "label": "修复并记录"
+        },
+        {
+          "client_center": [
+            445.0,
+            407.75
+          ],
+          "label": "取消"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 2.26666666666666,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "checkpoint",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "checkpoint",
+      "player_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.850000083446503,
+        0.0,
+        0.460000425577164
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 136,
+      "targets": 0,
+      "us": 9189031,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "held combat inputs during confirmation",
+      "command": {
+        "id": 22,
+        "op": "sample"
+      },
+      "host_start_ns": 47425954650300,
+      "host_end_ns": 47425972385500,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 1
+      },
+      "actual_pointer_logical": [
+        120.0,
+        860.0
+      ],
+      "aim": [
+        -0.913748562335968,
+        0.0,
+        0.406280070543289
+      ],
+      "aim_point": [
+        -10.0194158554077,
+        0.0,
+        5.29286956787109
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            395.5,
+            407.75
+          ],
+          "label": "修复并记录"
+        },
+        {
+          "client_center": [
+            445.0,
+            407.75
+          ],
+          "label": "取消"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 2.55,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "CP-01",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        120.0,
+        860.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        0.850000083446503,
+        0.0,
+        0.460000425577164
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 153,
+      "targets": 0,
+      "us": 9481136,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "cancel while combat inputs held",
+      "command": {
+        "id": 23,
+        "op": "sample"
+      },
+      "host_start_ns": 47426247287600,
+      "host_end_ns": 47426264722400,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 1
+      },
+      "actual_pointer_logical": [
+        120.0,
+        860.0
+      ],
+      "aim": [
+        -0.913748562335968,
+        0.0,
+        0.406280070543289
+      ],
+      "aim_point": [
+        -10.0194158554077,
+        0.0,
+        5.29286956787109
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            395.5,
+            407.75
+          ],
+          "label": "修复并记录"
+        },
+        {
+          "client_center": [
+            445.0,
+            407.75
+          ],
+          "label": "取消"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 2.65,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "checkpoint",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "checkpoint",
+      "player_pointer_logical": [
+        120.0,
+        860.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.850000083446503,
+        0.0,
+        0.460000425577164
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 159,
+      "targets": 0,
+      "us": 9682186,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "buttons for 修复并记录",
+      "command": {
+        "id": 24,
+        "op": "sample"
+      },
+      "host_start_ns": 47426451724800,
+      "host_end_ns": 47426469907500,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 1
+      },
+      "actual_pointer_logical": [
+        792.0,
+        636.0
+      ],
+      "aim": [
+        -0.913748562335968,
+        0.0,
+        0.406280070543289
+      ],
+      "aim_point": [
+        -10.0194158554077,
+        0.0,
+        5.29286956787109
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            395.5,
+            419.25
+          ],
+          "label": "修复并记录"
+        },
+        {
+          "client_center": [
+            445.0,
+            419.25
+          ],
+          "label": "取消"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 2.65,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "操作未完成  ·  open_candidate",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "checkpoint",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "checkpoint",
+      "player_pointer_logical": [
+        120.0,
+        860.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.850000083446503,
+        0.0,
+        0.460000425577164
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 159,
+      "targets": 0,
+      "us": 9953359,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "修复并记录",
+      "command": {
+        "id": 25,
+        "op": "sample"
+      },
+      "host_start_ns": 47426721430500,
+      "host_end_ns": 47426739351300,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 1
+      },
+      "actual_pointer_logical": [
+        792.0,
+        636.0
+      ],
+      "aim": [
+        -0.913748562335968,
+        0.0,
+        0.406280070543289
+      ],
+      "aim_point": [
+        -10.0194158554077,
+        0.0,
+        5.29286956787109
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            395.5,
+            419.25
+          ],
+          "label": "修复并记录"
+        },
+        {
+          "client_center": [
+            445.0,
+            419.25
+          ],
+          "label": "取消"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 2.65,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "操作未完成  ·  open_candidate",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "checkpoint",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "checkpoint",
+      "player_pointer_logical": [
+        120.0,
+        860.0
+      ],
+      "png_error": 0,
+      "pointer_valid": false,
+      "position": [
+        0.850000083446503,
+        0.0,
+        0.460000425577164
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 159,
+      "targets": 0,
+      "us": 9974687,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "checkpoint failure screenshot",
+      "command": {
+        "id": 26,
+        "op": "shot",
+        "name": "checkpoint"
+      },
+      "host_start_ns": 47426739376600,
+      "host_end_ns": 47426822653400,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 1
+      },
+      "actual_pointer_logical": [
+        792.0,
+        636.0
+      ],
+      "aim": [
+        -0.913748562335968,
+        0.0,
+        0.406280070543289
+      ],
+      "aim_point": [
+        -10.0194158554077,
+        0.0,
+        5.29286956787109
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            395.5,
+            419.25
+          ],
+          "label": "修复并记录"
+        },
+        {
+          "client_center": [
+            445.0,
+            419.25
+          ],
+          "label": "取消"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 2.65,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "操作未完成  ·  open_candidate",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "checkpoint",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "checkpoint",
+      "player_pointer_logical": [
+        120.0,
+        860.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.850000083446503,
+        0.0,
+        0.460000425577164
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 159,
+      "targets": 0,
+      "us": 10052342,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "buttons for 修复并记录",
+      "command": {
+        "id": 27,
+        "op": "sample"
+      },
+      "host_start_ns": 47426823500700,
+      "host_end_ns": 47426840803400,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 1
+      },
+      "actual_pointer_logical": [
+        792.0,
+        658.0
+      ],
+      "aim": [
+        -0.787706732749939,
+        0.0,
+        0.616050362586975
+      ],
+      "aim_point": [
+        -2.09541416168213,
+        0.0,
+        2.76355266571045
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            395.5,
+            419.25
+          ],
+          "label": "修复并记录"
+        },
+        {
+          "client_center": [
+            445.0,
+            419.25
+          ],
+          "label": "取消"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 2.79999999999999,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "操作未完成  ·  open_candidate",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        792.0,
+        658.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        0.850000083446503,
+        0.0,
+        0.460000425577164
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 168,
+      "targets": 0,
+      "us": 10328695,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "修复并记录",
+      "command": {
+        "id": 28,
+        "op": "sample"
+      },
+      "host_start_ns": 47427093798800,
+      "host_end_ns": 47427112384600,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        792.0,
+        658.0
+      ],
+      "aim": [
+        -0.840753316879272,
+        0.0,
+        -0.541418313980103
+      ],
+      "aim_point": [
+        -3.38489937782288,
+        0.0,
+        4.46420097351074
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            395.5,
+            419.25
+          ],
+          "label": "修复并记录"
+        },
+        {
+          "client_center": [
+            445.0,
+            419.25
+          ],
+          "label": "取消"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.133333333333333,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "操作未完成  ·  open_candidate",
+      "focus": true,
+      "generation": 2,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 225.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        792.0,
+        658.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "R1",
+      "step": 8,
+      "targets": 0,
+      "us": 10439911,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "entered DATA",
+      "command": {
+        "id": 29,
+        "op": "sample"
+      },
+      "host_start_ns": 47427204766500,
+      "host_end_ns": 47427222460000,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        792.0,
+        658.0
+      ],
+      "aim": [
+        -0.840753316879272,
+        0.0,
+        -0.541418313980103
+      ],
+      "aim_point": [
+        -3.38489937782288,
+        0.0,
+        4.46420097351074
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            414.0,
+            389.25
+          ],
+          "label": "返回游戏"
+        },
+        {
+          "client_center": [
+            485.5,
+            389.25
+          ],
+          "label": "加载最近检查点"
+        },
+        {
+          "client_center": [
+            551.5,
+            389.25
+          ],
+          "label": "新游戏"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.133333333333333,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 2,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "pause",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 226.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "pause",
+      "player_pointer_logical": [
+        792.0,
+        658.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "R1",
+      "step": 8,
+      "targets": 0,
+      "us": 10550917,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "buttons for 加载最近检查点",
+      "command": {
+        "id": 30,
+        "op": "sample"
+      },
+      "host_start_ns": 47427316266200,
+      "host_end_ns": 47427334702100,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        972.0,
+        598.0
+      ],
+      "aim": [
+        -0.840753316879272,
+        0.0,
+        -0.541418313980103
+      ],
+      "aim_point": [
+        -3.38489937782288,
+        0.0,
+        4.46420097351074
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            378.0,
+            398.25
+          ],
+          "label": "确认加载"
+        },
+        {
+          "client_center": [
+            422.0,
+            398.25
+          ],
+          "label": "返回"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.133333333333333,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 2,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "pause",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 225.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "retry_confirm",
+      "player_pointer_logical": [
+        792.0,
+        658.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "R1",
+      "step": 8,
+      "targets": 0,
+      "us": 10819834,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "加载最近检查点",
+      "command": {
+        "id": 31,
+        "op": "sample"
+      },
+      "host_start_ns": 47427588181800,
+      "host_end_ns": 47427605615900,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        972.0,
+        598.0
+      ],
+      "aim": [
+        -0.840753316879272,
+        0.0,
+        -0.541418313980103
+      ],
+      "aim_point": [
+        -3.38489937782288,
+        0.0,
+        4.46420097351074
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            378.0,
+            398.25
+          ],
+          "label": "确认加载"
+        },
+        {
+          "client_center": [
+            422.0,
+            398.25
+          ],
+          "label": "返回"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.133333333333333,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 2,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "pause",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 225.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "retry_confirm",
+      "player_pointer_logical": [
+        792.0,
+        658.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "R1",
+      "step": 8,
+      "targets": 0,
+      "us": 10835814,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "buttons for 确认加载",
+      "command": {
+        "id": 32,
+        "op": "sample"
+      },
+      "host_start_ns": 47427605638000,
+      "host_end_ns": 47427622907600,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "aim": [
+        -0.964019477367401,
+        0.0,
+        0.265831530094147
+      ],
+      "aim_point": [
+        -2.56882739067078,
+        0.0,
+        2.2083625793457
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            378.0,
+            398.25
+          ],
+          "label": "确认加载"
+        },
+        {
+          "client_center": [
+            422.0,
+            398.25
+          ],
+          "label": "返回"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.166666666666667,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 3,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {
+        "confirm_us": 10967914,
+        "control_us": 10977858,
+        "draw_us": 10981475,
+        "generation": 3,
+        "phases": {
+          "control_us": 9847,
+          "prepare_us": 211,
+          "read_validate_us": 943,
+          "rebuild_us": 5514
+        }
+      },
+      "room": "STORY",
+      "step": 10,
+      "targets": 0,
+      "us": 11113589,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "确认加载",
+      "command": {
+        "id": 33,
+        "op": "sample"
+      },
+      "host_start_ns": 47427878637100,
+      "host_end_ns": 47427896110200,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "aim": [
+        -0.964019477367401,
+        0.0,
+        0.265831530094147
+      ],
+      "aim_point": [
+        -2.56882739067078,
+        0.0,
+        2.2083625793457
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            378.0,
+            398.25
+          ],
+          "label": "确认加载"
+        },
+        {
+          "client_center": [
+            422.0,
+            398.25
+          ],
+          "label": "返回"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.4,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 3,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {
+        "confirm_us": 10967914,
+        "control_us": 10977858,
+        "draw_us": 10981475,
+        "generation": 3,
+        "phases": {
+          "control_us": 9847,
+          "prepare_us": 211,
+          "read_validate_us": 943,
+          "rebuild_us": 5514
+        }
+      },
+      "room": "STORY",
+      "step": 24,
+      "targets": 0,
+      "us": 11350034,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "physical S still held",
+      "command": {
+        "id": 34,
+        "op": "sample"
+      },
+      "host_start_ns": 47428120999600,
+      "host_end_ns": 47428138485900,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "aim": [
+        -0.964019477367401,
+        0.0,
+        0.265831530094147
+      ],
+      "aim_point": [
+        -2.56882739067078,
+        0.0,
+        2.2083625793457
+      ],
+      "app_events": [
+        {
+          "focus": false,
+          "us": 7486296
+        },
+        {
+          "focus": true,
+          "us": 7959311
+        }
+      ],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            378.0,
+            398.25
+          ],
+          "label": "确认加载"
+        },
+        {
+          "client_center": [
+            422.0,
+            398.25
+          ],
+          "label": "返回"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.416666666666667,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 3,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "png_error": 0,
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {
+        "confirm_us": 10967914,
+        "control_us": 10977858,
+        "draw_us": 10981475,
+        "generation": 3,
+        "phases": {
+          "control_us": 9847,
+          "prepare_us": 211,
+          "read_validate_us": 943,
+          "rebuild_us": 5514
+        }
+      },
+      "room": "STORY",
+      "step": 25,
+      "targets": 0,
+      "us": 11372313,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [
+        {
+          "focus": false,
+          "us": 7499906
+        },
+        {
+          "focus": true,
+          "us": 7962154
+        }
+      ],
+      "window_mode": 0,
+      "label": "restored engine screenshot",
+      "command": {
+        "id": 35,
+        "op": "shot",
+        "name": "restored"
+      },
+      "host_start_ns": 47428140216500,
+      "host_end_ns": 47428224124500,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "aim": [
+        -0.823908925056458,
+        0.0,
+        -0.566722214221954
+      ],
+      "blocking": false,
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.0,
+      "core": false,
+      "driver": "vulkan",
+      "energy": 100.0,
+      "engine": "4.7.2-stable (official)",
+      "focus": true,
+      "generation": 1,
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "hp": 5,
+      "hwnd": 29297698,
+      "live": 0,
+      "mode": 1,
+      "msaa": 2,
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "renderer": "forward_plus",
+      "room": "R1",
+      "targets": 2,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "label": "isolated recovery scene ready",
+      "command": {
+        "id": 1,
+        "op": "config"
+      },
+      "host_start_ns": 47428632899700,
+      "host_end_ns": 47430121177200
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "aim": [
+        -0.955650389194489,
+        0.0,
+        -0.294503480195999
+      ],
+      "aim_point": [
+        -2.56882739067078,
+        0.0,
+        2.2083625793457
+      ],
+      "app_events": [],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            415.5,
+            389.25
+          ],
+          "label": "继续游戏"
+        },
+        {
+          "client_center": [
+            465.0,
+            389.25
+          ],
+          "label": "新游戏"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.0,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "pause",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "startup",
+      "player_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 0,
+      "targets": 0,
+      "us": 2558057,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "selected G4",
+      "command": {
+        "id": 2,
+        "op": "sample"
+      },
+      "host_start_ns": 47431198850000,
+      "host_end_ns": 47431219290600,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "aim": [
+        -0.955650389194489,
+        0.0,
+        -0.294503480195999
+      ],
+      "aim_point": [
+        -2.56882739067078,
+        0.0,
+        2.2083625793457
+      ],
+      "app_events": [],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            415.5,
+            389.25
+          ],
+          "label": "继续游戏"
+        },
+        {
+          "client_center": [
+            465.0,
+            389.25
+          ],
+          "label": "新游戏"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.0,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "pause",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "startup",
+      "player_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 0,
+      "targets": 0,
+      "us": 2572038,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "new process presents committed slot",
+      "command": {
+        "id": 3,
+        "op": "sample"
+      },
+      "host_start_ns": 47431219310000,
+      "host_end_ns": 47431236776400,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "aim": [
+        -0.955650389194489,
+        0.0,
+        -0.294503480195999
+      ],
+      "aim_point": [
+        -2.56882739067078,
+        0.0,
+        2.2083625793457
+      ],
+      "app_events": [],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            415.5,
+            389.25
+          ],
+          "label": "继续游戏"
+        },
+        {
+          "client_center": [
+            465.0,
+            389.25
+          ],
+          "label": "新游戏"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.0,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "pause",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "startup",
+      "player_pointer_logical": [
+        756.0,
+        616.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 0,
+      "targets": 0,
+      "us": 2592895,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "buttons for 继续游戏",
+      "command": {
+        "id": 4,
+        "op": "sample"
+      },
+      "host_start_ns": 47431236798100,
+      "host_end_ns": 47431254277100,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        832.0,
+        598.0
+      ],
+      "aim": [
+        -0.960778474807739,
+        0.0,
+        0.277316898107529
+      ],
+      "aim_point": [
+        -1.61846399307251,
+        0.0,
+        1.96714973449707
+      ],
+      "app_events": [],
+      "blocking": false,
+      "buttons": [
+        {
+          "client_center": [
+            415.5,
+            389.25
+          ],
+          "label": "继续游戏"
+        },
+        {
+          "client_center": [
+            465.0,
+            389.25
+          ],
+          "label": "新游戏"
+        }
+      ],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 0.15,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "core": false,
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 2,
+      "hint": "",
+      "hp": 5,
+      "latest": "checkpoint",
+      "live": 0,
+      "max_hp": 5,
+      "modal": "",
+      "mode": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 148.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        832.0,
+        598.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "primary_held": false,
+      "resources": 175.0,
+      "restore": {
+        "confirm_us": 2725003,
+        "control_us": 2732652,
+        "draw_us": 2734358,
+        "generation": 2,
+        "phases": {
+          "control_us": 7594,
+          "prepare_us": 180,
+          "read_validate_us": 793,
+          "rebuild_us": 4657
+        }
+      },
+      "room": "STORY",
+      "step": 9,
+      "targets": 0,
+      "us": 2871161,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "继续游戏",
+      "command": {
+        "id": 5,
+        "op": "sample"
+      },
+      "host_start_ns": 47431515424500,
+      "host_end_ns": 47431533107500,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    }
+  ],
+  "assertions": [
+    {
+      "label": "own game before native inputs",
+      "pass": true
+    },
+    {
+      "label": "16:9 verified",
+      "pass": true
+    },
+    {
+      "label": "key 68 free before injection",
+      "pass": true
+    },
+    {
+      "label": "key 32 free before injection",
+      "pass": true
+    },
+    {
+      "label": "right free before injection",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "real dash, pulse, shot on G1",
+      "pass": true
+    },
+    {
+      "label": "drawn scene G1",
+      "pass": true
+    },
+    {
+      "label": "key 50 free before injection",
+      "pass": true
+    },
+    {
+      "label": "expected integrated room",
+      "pass": true
+    },
+    {
+      "label": "drawn scene G2",
+      "pass": true
+    },
+    {
+      "label": "key 51 free before injection",
+      "pass": true
+    },
+    {
+      "label": "expected integrated room",
+      "pass": true
+    },
+    {
+      "label": "key 81 free before injection",
+      "pass": true
+    },
+    {
+      "label": "D05 blocking counterpart",
+      "pass": true
+    },
+    {
+      "label": "key 75 free before injection",
+      "pass": true
+    },
+    {
+      "label": "drawn scene G3",
+      "pass": true
+    },
+    {
+      "label": "key 53 free before injection",
+      "pass": true
+    },
+    {
+      "label": "expected integrated room",
+      "pass": true
+    },
+    {
+      "label": "actual boss body and low energy",
+      "pass": true
+    },
+    {
+      "label": "drawn scene G5",
+      "pass": true
+    },
+    {
+      "label": "key 54 free before injection",
+      "pass": true
+    },
+    {
+      "label": "expected integrated room",
+      "pass": true
+    },
+    {
+      "label": "real rotating targets and bullets",
+      "pass": true
+    },
+    {
+      "label": "drawn scene G6",
+      "pass": true
+    },
+    {
+      "label": "key 52 free before injection",
+      "pass": true
+    },
+    {
+      "label": "expected integrated room",
+      "pass": true
+    },
+    {
+      "label": "drawn scene G4",
+      "pass": true
+    },
+    {
+      "label": "4:3 black bar invalid",
+      "pass": true
+    },
+    {
+      "label": "right free before injection",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "bar press cannot fire or cleanse",
+      "pass": true
+    },
+    {
+      "label": "owned focus helper",
+      "pass": true
+    },
+    {
+      "label": "key 68 free before injection",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "paid fire during real movement",
+      "pass": true
+    },
+    {
+      "label": "Alt+Tab reached owned normal window",
+      "pass": true
+    },
+    {
+      "label": "focus loss stops movement and fire",
+      "pass": true
+    },
+    {
+      "label": "key 87 free before injection",
+      "pass": true
+    },
+    {
+      "label": "STORY active interaction",
+      "pass": true
+    },
+    {
+      "label": "key 69 free before injection",
+      "pass": true
+    },
+    {
+      "label": "required point has confirm and cancel only",
+      "pass": true
+    },
+    {
+      "label": "key 65 free before injection",
+      "pass": true
+    },
+    {
+      "label": "key 32 free before injection",
+      "pass": true
+    },
+    {
+      "label": "right free before injection",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "all logic including recovery paused",
+      "pass": true
+    },
+    {
+      "label": "key 27 free before injection",
+      "pass": true
+    },
+    {
+      "label": "cancel and no latent presses",
+      "pass": true
+    },
+    {
+      "label": "key 89 free before injection",
+      "pass": true
+    },
+    {
+      "label": "key 69 free before injection",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "actual candidate open error shown without commit",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "retry same point commits once",
+      "pass": true
+    },
+    {
+      "label": "key 86 free before injection",
+      "pass": true
+    },
+    {
+      "label": "real inter-room entry",
+      "pass": true
+    },
+    {
+      "label": "key 83 free before injection",
+      "pass": true
+    },
+    {
+      "label": "key 27 free before injection",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "unified actual load and no stale movement",
+      "pass": true
+    },
+    {
+      "label": "new control plus first drawn frame under 3 seconds",
+      "pass": true
+    },
+    {
+      "label": "own game before native inputs",
+      "pass": true
+    },
+    {
+      "label": "key 52 free before injection",
+      "pass": true
+    },
+    {
+      "label": "expected integrated room",
+      "pass": true
+    },
+    {
+      "label": "restart waits for actual continue",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "reopened slot at saved position, full life and resource",
+      "pass": true
+    }
+  ],
+  "monitors": [
+    {
+      "rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "effective_dpi": [
+        120,
+        120
+      ],
+      "hresult": 0
+    }
+  ],
+  "screens_done": true,
+  "manual_restore_us": {
+    "confirm_us": 10967914,
+    "control_us": 10977858,
+    "draw_us": 10981475,
+    "generation": 3,
+    "phases": {
+      "control_us": 9847,
+      "prepare_us": 211,
+      "read_validate_us": 943,
+      "rebuild_us": 5514
+    }
+  },
+  "probe_exit": 0,
+  "probe_clean": true,
+  "restart_exit": 0,
+  "restart_clean": true
+}

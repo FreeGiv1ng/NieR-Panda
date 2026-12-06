@@ -1,0 +1,609 @@
+{
+  "mixed-cap60": {
+    "config": {
+      "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cap": 60,
+      "client": [
+        1920,
+        1080
+      ],
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "headless": false,
+      "hp": 5,
+      "ledger_entries": 711,
+      "live_target": 72,
+      "mission": "active",
+      "msaa": 2,
+      "physics_steps": 540,
+      "renderer": "forward_plus",
+      "sampled_events": 886,
+      "screen_refresh": 143.91200256347656,
+      "screen_scale": 1.0,
+      "shield_count": 4,
+      "texture": [
+        1920,
+        1080
+      ],
+      "tier": 1,
+      "vsync_mode": 0,
+      "warmup": 120
+    },
+    "fps": 59.6592366801015,
+    "draw_us": {
+      "count": 536,
+      "mean": 16761.863805970148,
+      "p50": 16655,
+      "p95": 17443,
+      "p99": 18146,
+      "max": 99348
+    },
+    "over_16670_us": 258,
+    "over_25000_us": 1,
+    "within_D02_p95_p99": false,
+    "checks": {
+      "D02_mode": true,
+      "motion": true,
+      "mixed": true,
+      "infection_and_mission": true,
+      "black_white_contacts": true,
+      "account": true
+    },
+    "ticks": {
+      "live": {
+        "count": 540,
+        "mean": 71.73518518518519,
+        "p50": 72.0,
+        "p95": 73.0,
+        "p99": 73.0,
+        "max": 74.0
+      },
+      "speed": {
+        "count": 540,
+        "mean": 6.593333357186229,
+        "p50": 7.5,
+        "p95": 7.5,
+        "p99": 20.0,
+        "max": 20.0
+      },
+      "geometry_queries": {
+        "count": 540,
+        "mean": 4.538888888888889,
+        "p50": 4.0,
+        "p95": 12.0,
+        "p99": 14.0,
+        "max": 17.0
+      },
+      "graze_queries": {
+        "count": 540,
+        "mean": 3.27037037037037,
+        "p50": 3.0,
+        "p95": 8.0,
+        "p99": 9.0,
+        "max": 10.0
+      },
+      "parts_queries": {
+        "count": 540,
+        "mean": 4.044444444444444,
+        "p50": 4.0,
+        "p95": 12.0,
+        "p99": 12.0,
+        "max": 16.0
+      },
+      "parts_us": {
+        "count": 540,
+        "mean": 60.71111111111111,
+        "p50": 12.0,
+        "p95": 542.0,
+        "p99": 1049.0,
+        "max": 4107.0
+      },
+      "combat_us": {
+        "count": 540,
+        "mean": 898.0444444444445,
+        "p50": 732.0,
+        "p95": 1410.0,
+        "p99": 2157.0,
+        "max": 53718.0
+      },
+      "view_us": {
+        "count": 540,
+        "mean": 47.63148148148148,
+        "p50": 41.0,
+        "p95": 58.0,
+        "p99": 233.0,
+        "max": 645.0
+      }
+    },
+    "grid_change_view_us": [
+      210,
+      410,
+      377,
+      116,
+      189,
+      130,
+      184
+    ],
+    "event_counts": {
+      "reinfection": 5,
+      "graze_enter": 71,
+      "contact": 200,
+      "exit": 251,
+      "shot": 251,
+      "graze_reward": 67,
+      "target_hit": 28,
+      "infection_pulse": 3,
+      "pulse": 3,
+      "cancel": 5,
+      "graze_rejected": 2
+    },
+    "part_hits": {
+      "rotating_0/white": 3,
+      "rotating_1/black": 1,
+      "rotating_1/white": 4,
+      "rotating_2/black": 6,
+      "rotating_3/black": 3,
+      "rotating_2/white": 5,
+      "rotating_3/white": 4,
+      "rotating_0/black": 2
+    },
+    "ledger_kinds": {
+      "natural": 607,
+      "graze": 67,
+      "shot": 33,
+      "pulse": 3,
+      "dash": 1
+    },
+    "releases": [],
+    "frame_segments_us": {
+      "all": {
+        "previous_post_to_process": {
+          "count": 536,
+          "mean": 15820.097014925374,
+          "p50": 15773,
+          "p95": 16462,
+          "p99": 17251,
+          "max": 70040
+        },
+        "process_to_pre_draw": {
+          "count": 536,
+          "mean": 75.74067164179104,
+          "p50": 72,
+          "p95": 104,
+          "p99": 171,
+          "max": 205
+        },
+        "pre_to_post_draw": {
+          "count": 536,
+          "mean": 866.026119402985,
+          "p50": 796,
+          "p95": 1013,
+          "p99": 1258,
+          "max": 29192
+        }
+      },
+      "over_budget": {
+        "previous_post_to_process": {
+          "count": 258,
+          "mean": 16265.10465116279,
+          "p50": 15944,
+          "p95": 16976,
+          "p99": 17292,
+          "max": 70040
+        },
+        "process_to_pre_draw": {
+          "count": 258,
+          "mean": 79.81395348837209,
+          "p50": 75,
+          "p95": 114,
+          "p99": 186,
+          "max": 205
+        },
+        "pre_to_post_draw": {
+          "count": 258,
+          "mean": 961.6899224806201,
+          "p50": 825,
+          "p95": 1116,
+          "p99": 1276,
+          "max": 29192
+        }
+      },
+      "within_budget": {
+        "previous_post_to_process": {
+          "count": 278,
+          "mean": 15407.104316546762,
+          "p50": 15656,
+          "p95": 15842,
+          "p99": 15882,
+          "max": 15892
+        },
+        "process_to_pre_draw": {
+          "count": 278,
+          "mean": 71.96043165467626,
+          "p50": 70,
+          "p95": 93,
+          "p99": 138,
+          "max": 173
+        },
+        "pre_to_post_draw": {
+          "count": 278,
+          "mean": 777.2446043165468,
+          "p50": 773,
+          "p95": 908,
+          "p99": 1004,
+          "max": 1279
+        }
+      }
+    }
+  },
+  "mixed-cap0-vsync": {
+    "config": {
+      "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cap": 0,
+      "client": [
+        1920,
+        1080
+      ],
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "headless": false,
+      "hp": 5,
+      "ledger_entries": 711,
+      "live_target": 72,
+      "mission": "active",
+      "msaa": 2,
+      "physics_steps": 540,
+      "renderer": "forward_plus",
+      "sampled_events": 886,
+      "screen_refresh": 143.91200256347656,
+      "screen_scale": 1.0,
+      "shield_count": 4,
+      "texture": [
+        1920,
+        1080
+      ],
+      "tier": 1,
+      "vsync_mode": 1,
+      "warmup": 120
+    },
+    "fps": 143.8997888098231,
+    "draw_us": {
+      "count": 1294,
+      "mean": 6949.280525502319,
+      "p50": 6957,
+      "p95": 8677,
+      "p99": 10345,
+      "max": 21949
+    },
+    "over_16670_us": 1,
+    "over_25000_us": 0,
+    "within_D02_p95_p99": true,
+    "checks": {
+      "D02_mode": true,
+      "motion": true,
+      "mixed": true,
+      "infection_and_mission": true,
+      "black_white_contacts": true,
+      "account": true
+    },
+    "ticks": {
+      "live": {
+        "count": 540,
+        "mean": 71.73518518518519,
+        "p50": 72.0,
+        "p95": 73.0,
+        "p99": 73.0,
+        "max": 74.0
+      },
+      "speed": {
+        "count": 540,
+        "mean": 6.593333357186229,
+        "p50": 7.5,
+        "p95": 7.5,
+        "p99": 20.0,
+        "max": 20.0
+      },
+      "geometry_queries": {
+        "count": 540,
+        "mean": 4.538888888888889,
+        "p50": 4.0,
+        "p95": 12.0,
+        "p99": 14.0,
+        "max": 17.0
+      },
+      "graze_queries": {
+        "count": 540,
+        "mean": 3.27037037037037,
+        "p50": 3.0,
+        "p95": 8.0,
+        "p99": 9.0,
+        "max": 10.0
+      },
+      "parts_queries": {
+        "count": 540,
+        "mean": 4.044444444444444,
+        "p50": 4.0,
+        "p95": 12.0,
+        "p99": 12.0,
+        "max": 16.0
+      },
+      "parts_us": {
+        "count": 540,
+        "mean": 59.922222222222224,
+        "p50": 12.0,
+        "p95": 546.0,
+        "p99": 1073.0,
+        "max": 3991.0
+      },
+      "combat_us": {
+        "count": 540,
+        "mean": 786.9296296296296,
+        "p50": 727.0,
+        "p95": 1393.0,
+        "p99": 2034.0,
+        "max": 5039.0
+      },
+      "view_us": {
+        "count": 540,
+        "mean": 43.92962962962963,
+        "p50": 41.0,
+        "p95": 55.0,
+        "p99": 141.0,
+        "max": 217.0
+      }
+    },
+    "grid_change_view_us": [
+      217,
+      173,
+      184,
+      113,
+      177,
+      121,
+      173
+    ],
+    "event_counts": {
+      "reinfection": 5,
+      "graze_enter": 71,
+      "contact": 200,
+      "exit": 251,
+      "shot": 251,
+      "graze_reward": 67,
+      "target_hit": 28,
+      "infection_pulse": 3,
+      "pulse": 3,
+      "cancel": 5,
+      "graze_rejected": 2
+    },
+    "part_hits": {
+      "rotating_0/white": 3,
+      "rotating_1/black": 1,
+      "rotating_1/white": 4,
+      "rotating_2/black": 6,
+      "rotating_3/black": 3,
+      "rotating_2/white": 5,
+      "rotating_3/white": 4,
+      "rotating_0/black": 2
+    },
+    "ledger_kinds": {
+      "natural": 607,
+      "graze": 67,
+      "shot": 33,
+      "pulse": 3,
+      "dash": 1
+    },
+    "releases": [
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 1,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86651338
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 2,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86653070
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 3,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86654722
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 4,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86656398
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 5,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86658098
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 6,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86659750
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 7,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86661474
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 8,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86663126
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 9,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86669338
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 10,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86671086
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 11,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86672738
+      },
+      {
+        "account_closed": true,
+        "combat_gone": true,
+        "cycle": 12,
+        "nodes": 1,
+        "old_room_gone": true,
+        "orphans": 0,
+        "resources": 94,
+        "shield_gone": true,
+        "static_bytes": 86674390
+      }
+    ],
+    "frame_segments_us": {
+      "all": {
+        "previous_post_to_process": {
+          "count": 1294,
+          "mean": 509.8593508500773,
+          "p50": 70,
+          "p95": 1330,
+          "p99": 2153,
+          "max": 17272
+        },
+        "process_to_pre_draw": {
+          "count": 1294,
+          "mean": 67.69706336939721,
+          "p50": 60,
+          "p95": 117,
+          "p99": 220,
+          "max": 356
+        },
+        "pre_to_post_draw": {
+          "count": 1294,
+          "mean": 6371.724111282844,
+          "p50": 6543,
+          "p95": 8199,
+          "p99": 9753,
+          "max": 11842
+        }
+      },
+      "over_budget": {
+        "previous_post_to_process": {
+          "count": 1,
+          "mean": 17272.0,
+          "p50": 17272,
+          "p95": 17272,
+          "p99": 17272,
+          "max": 17272
+        },
+        "process_to_pre_draw": {
+          "count": 1,
+          "mean": 94.0,
+          "p50": 94,
+          "p95": 94,
+          "p99": 94,
+          "max": 94
+        },
+        "pre_to_post_draw": {
+          "count": 1,
+          "mean": 4583.0,
+          "p50": 4583,
+          "p95": 4583,
+          "p99": 4583,
+          "max": 4583
+        }
+      },
+      "within_budget": {
+        "previous_post_to_process": {
+          "count": 1293,
+          "mean": 496.8955916473318,
+          "p50": 70,
+          "p95": 1326,
+          "p99": 2147,
+          "max": 5574
+        },
+        "process_to_pre_draw": {
+          "count": 1293,
+          "mean": 67.67672080433101,
+          "p50": 60,
+          "p95": 117,
+          "p99": 220,
+          "max": 356
+        },
+        "pre_to_post_draw": {
+          "count": 1293,
+          "mean": 6373.107501933488,
+          "p50": 6543,
+          "p95": 8199,
+          "p99": 9753,
+          "max": 11842
+        }
+      }
+    }
+  }
+}

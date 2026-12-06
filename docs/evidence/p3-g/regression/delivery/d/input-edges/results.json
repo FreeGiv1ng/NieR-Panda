@@ -1,0 +1,48 @@
+[
+  {
+    "at_tick": "(-1.0, 0.0, -0.0)",
+    "case": "right_pressed_then_released",
+    "dash_direction": "(1.0, 0.0, 0.0)",
+    "ledger": [
+      {
+        "accepted": true,
+        "actual": -20.0,
+        "balance": 80.0,
+        "before": 100.0,
+        "generation": 2,
+        "kind": "dash",
+        "nominal": 20.0,
+        "overflow": 0.0,
+        "reason": "",
+        "sequence": 1,
+        "session_id": 43603985887,
+        "time": 0.0
+      }
+    ],
+    "on_press": "(1.0, 0.0, 0.0)",
+    "passed": true
+  },
+  {
+    "at_tick": "(-1.0, 0.0, -0.0)",
+    "case": "invalid_then_valid_pointer",
+    "dash_direction": "(0.0, 0.0, 0.0)",
+    "ledger": [
+      {
+        "accepted": false,
+        "actual": 0.0,
+        "balance": 100.0,
+        "before": 100.0,
+        "generation": 3,
+        "kind": "dash",
+        "nominal": 20.0,
+        "overflow": 0.0,
+        "reason": "direction",
+        "sequence": 1,
+        "session_id": 43603985887,
+        "time": 0.0
+      }
+    ],
+    "on_press": "(0.0, 0.0, 0.0)",
+    "passed": true
+  }
+]

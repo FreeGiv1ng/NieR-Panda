@@ -1,0 +1,38 @@
+{
+  "30": {
+    "frames": 840,
+    "physics_steps": 1672,
+    "assertions": 32,
+    "sha256": "ab0c5a26309eb7d81291906d5546f31431e116654a0afb87116108162ebd086e"
+  },
+  "144": {
+    "frames": 4030,
+    "physics_steps": 1672,
+    "assertions": 32,
+    "sha256": "ab0c5a26309eb7d81291906d5546f31431e116654a0afb87116108162ebd086e"
+  },
+  "1.2": {
+    "center_gap_min": 1.630737066268921,
+    "contact_steps": 109,
+    "longest_contact_steps": 25,
+    "paid_dashes": [
+      1.8833333333333315,
+      4.4499999999999895,
+      6.3166666666666496,
+      7.583333333333312
+    ],
+    "min_hp": 5
+  },
+  "1.5": {
+    "center_gap_min": 1.9309990406036377,
+    "contact_steps": 112,
+    "longest_contact_steps": 26,
+    "paid_dashes": [
+      1.8499999999999983,
+      4.866666666666655,
+      6.6999999999999815,
+      7.949999999999977
+    ],
+    "min_hp": 5
+  }
+}

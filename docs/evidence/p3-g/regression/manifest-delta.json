@@ -1,0 +1,130 @@
+{
+  "prepare-01": {
+    "count": 463,
+    "p2_unchanged": 56,
+    "changed_since_previous": []
+  },
+  "final": {
+    "count": 473,
+    "p2_unchanged": 56,
+    "changed_since_previous": [
+      {
+        "path": "scripts/world/core_body.gd.uid",
+        "from": null,
+        "to": "94665ec9a3b48c65a9e950c689bb432111b89117"
+      },
+      {
+        "path": "tools/p3_f/native_probe.gd",
+        "from": "59dc2d9f60d94fa2f09cb081231f1145341115b5",
+        "to": "b0ce508954a3c02e7a23d6def07342c3bc218033"
+      },
+      {
+        "path": "tools/p3_g/bench.gd",
+        "from": "0031e3dc68823b84608af3ea8cdfa8e3c0ce3878",
+        "to": "d68a6b91ac9651c022d7bd4047856a4e8c1851b2"
+      },
+      {
+        "path": "tools/p3_g/bench_run.py",
+        "from": "5cab2320e18b2915f65ff7cc7a7b0e72da2c8f08",
+        "to": "8046585c1f3e8f01450fcc8a5ea20a7bc87651b1"
+      },
+      {
+        "path": "tools/p3_g/core_compare.py",
+        "from": null,
+        "to": "fe10c6aae975560072cd290f8a55a1e396055e93"
+      },
+      {
+        "path": "tools/p3_g/core_fire.gd",
+        "from": null,
+        "to": "46c66d7295c6bfc0f3e7f8a83d89e603c15f8950"
+      },
+      {
+        "path": "tools/p3_g/core_fire.gd.uid",
+        "from": null,
+        "to": "2f9d581d416447b3bb83a9b4e29b0e55f27ce042"
+      },
+      {
+        "path": "tools/p3_g/core_pixels.py",
+        "from": "fc77241c022185410da22ef5c0c90e1da313abe2",
+        "to": "aa8c863f5240fcbea10de07bdccd58096c518c46"
+      },
+      {
+        "path": "tools/p3_g/core_probe.gd",
+        "from": "9e6d55f440c9e3ae5d8d1195edb6a535b7b707e0",
+        "to": "a1f503123b9bd2cfcf8c2fcec37320bade71512c"
+      },
+      {
+        "path": "tools/p3_g/core_probe.gd.uid",
+        "from": null,
+        "to": "1431f718a1fd26be3cb21d0bf09ec43c51a5691f"
+      },
+      {
+        "path": "tools/p3_g/core_run.py",
+        "from": "14ebdb03651ca0be9dda7a4eaffb0013403230d9",
+        "to": "38787ca3b04daca08318d3dd1925621631612cdb"
+      },
+      {
+        "path": "tools/p3_g/integration.gd.uid",
+        "from": null,
+        "to": "af96bcb74e460ee4f4edb9eb296a7cef87e48ce8"
+      },
+      {
+        "path": "tools/p3_g/lab.gd",
+        "from": "2fc12b75ea633e1cc18357688a085b98c1897a30",
+        "to": "f75aaaccb48d90ffaccc85fc0bdb76607c9b7e92"
+      },
+      {
+        "path": "tools/p3_g/lab.gd.uid",
+        "from": null,
+        "to": "446b8a9d942e795c5732ae9ec6f218bc70f784cb"
+      },
+      {
+        "path": "tools/p3_g/native_integration.py",
+        "from": "e7adc948abb8da7174b736f9451fbf6e0c0714f8",
+        "to": "5736cddb498ff99891ae55631e4ba7c319f16033"
+      },
+      {
+        "path": "tools/p3_g/native_probe.gd.uid",
+        "from": null,
+        "to": "08e9cf1337c8b199522c5882fdb7ad387c169437"
+      },
+      {
+        "path": "tools/p3_g/playable.gd",
+        "from": "8d7be8ed3cf8878b999b8988a6e842d0dcebca05",
+        "to": "7a956c4f8f5990fc7926cbabd87e8e636976b3c0"
+      },
+      {
+        "path": "tools/p3_g/playable.gd.uid",
+        "from": null,
+        "to": "8b1eeed4a29d2c88c5d2675b4c0cbb33457088fe"
+      },
+      {
+        "path": "tools/p3_g/recovery_regression.py",
+        "from": null,
+        "to": "d2c9003ad92767bc2652d267b2113107a0052911"
+      }
+    ]
+  },
+  "delivery": {
+    "count": 473,
+    "p2_unchanged": 56,
+    "changed_since_previous": [
+      {
+        "path": "tools/p3_g/core_probe.gd",
+        "from": "a1f503123b9bd2cfcf8c2fcec37320bade71512c",
+        "to": "90c1a4c057ab373294f8f083484737814ec1c31d"
+      }
+    ]
+  },
+  "fixed-inputs": {
+    "count": 473,
+    "p2_unchanged": 56,
+    "changed_since_previous": [
+      {
+        "path": "tools/p3_g/playable.gd",
+        "from": "7a956c4f8f5990fc7926cbabd87e8e636976b3c0",
+        "to": "9982722523b8c6cfa0b2ac6bd9838ba4663f33af"
+      }
+    ]
+  }
+}
