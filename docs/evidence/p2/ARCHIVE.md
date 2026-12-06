@@ -1,6 +1,6 @@
 # P2 三维视觉原型 · 最终验收索引
 
-2026-12-06。P2 主体工作完成。F.1～F.5 已完成对应材料、技术与用户人工验收。F.3 原 P95 指标未达标，用户接受已知风险。F.6 最终归档完成，固定提交独立复审待执行。GDD v1.0 继续约束后续工程，P3 待另行授权。[F.6 归档](../p2-f/ARCHIVE.md) · [RVT-01～06](../p2-f/RVT.md) · [用户验收单](../p2-f/USER_REVIEW.md)
+2026-12-06。**P2 正式结项。** P2-A～F 全部完成相应验收及固定提交独立复审。ChatGPT 通过 P2-F.6 最终固定提交，零阻塞项、零必要修订项。该提交为 P2 最终工程归档基线。GDD v1.0 继续冻结，P2 结项后，用户已授权 P3 启动及 P3-A 工程批次。[F.6 归档](../p2-f/ARCHIVE.md) · [RVT-01～06](../p2-f/RVT.md) · [用户验收单](../p2-f/USER_REVIEW.md)
 
 ## 各批固定版本与验收来源
 
@@ -11,11 +11,11 @@
 | [C · CLEANER、敌人与弹丸](../p2-c/ARCHIVE.md) | [c41bb66a6e0f8cd96a4fdd1929f2f7704a72f324](https://github.com/FreeGiv1ng/NieR-Panda/commit/c41bb66a6e0f8cd96a4fdd1929f2f7704a72f324) | 干净导入、模型与分件、三弹改灯和原速近墙对照。 | 第三轮接受 CLEANER、三大模型族、N04-S 分件、R2 三弹和近墙结果。 | 三轮材料已审；固定提交通过。 |
 | [D · 动态特效](../p2-d/ARCHIVE.md) | [88aedfc13d9c575946beecfa29f545acfca1da6e](https://github.com/FreeGiv1ng/NieR-Panda/commit/88aedfc13d9c575946beecfa29f545acfca1da6e) | 四类动态效果、CLEANER 专项、有限并发及释放。 | 首轮实际艺术验收通过。 | 首轮材料已审；用户确认原固定提交于 2026-12-05 UTC 通过，无必改项。 |
 | [E · 四房、Boss、感染、功能实体与九房组合](../p2-e/PHASE_REVIEW.md) | [1e2497c73dec7cf669f8b125503c1c05658010b1](https://github.com/FreeGiv1ng/NieR-Panda/commit/1e2497c73dec7cf669f8b125503c1c05658010b1)（E.6） | E.6 从 E.5 导出 206 件运行文件并复测 38 项；各批几何、状态、交互、空间和媒体见 E 矩阵。 | E.1～E.5 当批实看；E.1-R1 尺度由用户授权、画面由 Codex 实测，E.2-R1 三格 Boss 由用户实看。E.6 汇总上述结果。 | 各批材料及 E.1～E.6 固定提交独立复审通过。 |
-| [F · 综合视觉、性能、输入与音频](../p2-f/ARCHIVE.md) | 首次加入本索引的 F.6 提交，定位命令见下文。 | 首轮原速、事件、目标机采样及有限回收，输入、音频和前序回归；R1 共 18 试次，按原始微秒复算。 | 用户确认 V1～V6、M1～M6、A1～A7 全部通过，依 DEC-114 接受当前原型限 60 时的 P95 偏差。 | 首轮 247 件送验材料已核；R1、366 件准备包与 F.6 固定提交的独立复审尚无结论。 |
+| [F · 综合视觉、性能、输入与音频](../p2-f/ARCHIVE.md) | [179aabf07e2377d2dc8e31219a9c37fba470a415](https://github.com/FreeGiv1ng/NieR-Panda/commit/179aabf07e2377d2dc8e31219a9c37fba470a415) | 首轮原速、事件、目标机采样及有限回收，输入、音频和前序回归；R1 共 18 试次，按原始微秒复算。 | 用户确认 V1～V6、M1～M6、A1～A7 全部通过，依 DEC-114 接受当前原型限 60 时的 P95 偏差。 | 固定提交通过。复审重新核验首轮 247 件原包，直接从受审提交读取 R1 的 18 份 CSV 和 18 份元数据，两轮合计独立复算 57 个试次、1,221,812 个帧间隔。 |
 
 E.1～E.5 的正式归档依次为[四房与敌弹](../p2-e/ARCHIVE.md)、[PANDA CORE](../p2-e/boss/ARCHIVE.md)、[感染](../p2-e/infection/ARCHIVE.md)、[功能实体](../p2-e/functions/ARCHIVE.md)、[九房组合](../p2-e/composition/ARCHIVE.md)。五批固定版本依次为 `dde97ca900a9733c5ef41a96f514feb0445c4b1f`、`b87d9a6905d10149e7090b3e7ad5e27513a5fe8b`、`095f7fc93b6ed8279debe5ba6e27017bca079527`、`ac1256f393e3428952bc35eff481106732f31fa4`、`861605169e832e5f0d4b4a63a4f570442d0046d7`。E.6 以 E.5 为唯一父提交。后续 E 复审补记 `b6dd82c5567a3b735a500474c667ea1585a0b0dc` 是 F 的开工基线。
 
-在包含本次归档的正式仓库运行 `git log -1 --diff-filter=A --format=%H -- docs/evidence/p2/ARCHIVE.md`，可从提交历史取得 F.6 的完整 SHA。按该 SHA 打开 [F 首轮](../p2-f/FIRST_LOOK.md)、[帧时间与回收](../p2-f/PERFORMANCE.md)、[R1 报告](../p2-f/r1/REPORT.md)与[用户结论](../p2-f/USER_REVIEW.md)，即可区分首轮送验、专项及最终归档三个时间点。
+F.6 受审版本以 `b6dd82c5567a3b735a500474c667ea1585a0b0dc` 为唯一父提交。38 项引擎回归由 Codex 在首轮执行，19 项实看、物理操作及试听由用户确认。ChatGPT 复核了固定版本中的工程记录、帧数据和媒体，未取得全部仓外原件、106 件 R1 原包及 366 件人工验收准备原包。[F 首轮](../p2-f/FIRST_LOOK.md) · [帧时间与回收](../p2-f/PERFORMANCE.md) · [R1 报告](../p2-f/r1/REPORT.md) · [用户结论](../p2-f/USER_REVIEW.md)
 
 ## 可继承的资产与试件
 
