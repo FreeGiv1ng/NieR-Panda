@@ -1,0 +1,31 @@
+clean-import 0 []
+world 0 []
+logic-30 0 []
+logic-144 0 []
+room-review 0 []
+fire 0 []
+geometry 0 []
+combat-30 0 []
+combat-144 0 []
+formal-entry 0 []
+viewport 0 []
+C-wall 0 []
+B-room 0 []
+E1-rooms 0 []
+E2-stage 0 []
+E3-stage 0 []
+E4-check_stage 0 []
+Traceback (most recent call last):
+  File "<local>\tools\p3_a\verify.py", line 186, in <module>
+    raise SystemExit(run())
+                     ~~~^^
+  File "<local>\tools\p3_a\verify.py", line 128, in run
+    row["matches_p2_report"] = json.loads(fixed.read_bytes()) == data
+                                          ~~~~~~~~~~~~~~~~^^
+  File "<python>\Lib\pathlib\__init__.py", line 777, in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<local>\\build\\public-regression-gc6zlwvi\\TEMP\\panda-p3a-3x9ss1ul\\project\\docs\\evidence\\p2-e\\composition\\layout.json'

@@ -1,0 +1,428 @@
+{
+	"checks": [
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			"install",
+			true
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			"existing white takes lethal runner",
+			true
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			"cycle emitter fires after runner dies",
+			true
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			"independent white meets actual remote Y",
+			false
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			"remote recipient keeps life",
+			false
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			"only associated Y remains",
+			false
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			"player survives and task stays active",
+			true
+		]
+	],
+	"events": [
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.608,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-2.55, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.608,
+				"faction": "player",
+				"id": 2,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(3.45, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			{
+				"amount": 1,
+				"id": 0,
+				"initial_overlap_or_touch": true,
+				"part": "player_hurt",
+				"position": "(-1.33, 0.0, -2.0)",
+				"relative_velocity": "(2.999997, 0.0, 0.0)",
+				"source_center": "(-2.15, 0.0, -2.0)",
+				"target": "a_runner",
+				"time": 0.0,
+				"type": "contact",
+				"witness_xz": "(-1.63, -2.0)"
+			}
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			{
+				"amount": 1,
+				"id": 0,
+				"initial_overlap_or_touch": true,
+				"part": "player_hurt",
+				"position": "(-1.33, 0.0, -2.0)",
+				"relative_velocity": "(2.999997, 0.0, 0.0)",
+				"source_center": "(-2.15, 0.0, -2.0)",
+				"target": "a_runner",
+				"time": 0.0,
+				"type": "immune",
+				"witness_xz": "(-1.63, -2.0)"
+			}
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-2.55, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(13.0, 0.0, 15.45662)"
+				},
+				"root_relative_velocity": "(13.0, 0.0, 0.0)",
+				"target": "a_runner",
+				"target_angular_velocity": "(0.0, -94.24778, 0.0)",
+				"target_pose": "[X: (0.728969, 0.0, 0.684547), Y: (0.0, 1.0, 0.0), Z: (-0.684547, 0.0, 0.728969), O: (-2.126, 0.0, -2.0)]",
+				"time": 0.008,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-2.29, -2.0)"
+				}
+			}
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-2.55, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.008,
+				"type": "exit"
+			}
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			{
+				"target": "a_runner",
+				"time": 0.008,
+				"type": "target_death"
+			}
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 7,
+				"id": 2,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(3.45, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "b_target",
+				"target_angular_velocity": "(0.0, 0.0, 0.0)",
+				"target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (3.8, 0.0, -2.0)]",
+				"time": 0.008,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(3.71, -2.0)"
+				}
+			}
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			{
+				"id": 2,
+				"kind": "player",
+				"position": "(3.45, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.008,
+				"type": "exit"
+			}
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 3,
+				"interceptable": true,
+				"kind": "y",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 5.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			{
+				"damage": 1,
+				"direction": "(-1.0, 0.0, 0.0)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 4,
+				"interceptable": true,
+				"kind": "y",
+				"position": "(3.0, 0.58, -2.0)",
+				"speed": 5.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"teardown / one cycle plus independent emitter / 0.008000000000",
+			{
+				"id": 3,
+				"kind": "y",
+				"position": "(-2.956667, 0.58, -2.0)",
+				"reason": "session_exit",
+				"time": 0.016666666666666666,
+				"type": "exit"
+			}
+		],
+		[
+			"teardown / one cycle plus independent emitter / 0.008000000000",
+			{
+				"id": 4,
+				"kind": "y",
+				"position": "(2.956667, 0.58, -2.0)",
+				"reason": "session_exit",
+				"time": 0.016666666666666666,
+				"type": "exit"
+			}
+		]
+	],
+	"failed": [
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			"independent white meets actual remote Y",
+			false
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			"remote recipient keeps life",
+			false
+		],
+		[
+			"one cycle plus independent emitter / 0.008000000000",
+			"only associated Y remains",
+			false
+		]
+	],
+	"initial": [
+		{
+			"dash_until": -1e99999,
+			"hp": 1,
+			"mission": "active",
+			"player_point": "(-1.33, 0.0, -2.0)",
+			"protected_until": 0.008,
+			"required": [
+				"source",
+				"a_runner",
+				"remote",
+				"b_target"
+			],
+			"room": "R4",
+			"scenario": "one cycle plus independent emitter / 0.008000000000",
+			"shots": {
+				"1": {
+					"born": 0.008,
+					"damage": 1,
+					"dir": "(1.0, 0.0, 0.0)",
+					"expires": 1.608,
+					"faction": "player",
+					"graze_state": "disabled",
+					"id": 1,
+					"intended_target": "aim",
+					"interceptable": false,
+					"kind": "player",
+					"node_damage_allowed": false,
+					"origin": "(-2.55, 0.58, -2.0)",
+					"pos": "(-2.55, 0.58, -2.0)",
+					"speed": 16.0
+				},
+				"2": {
+					"born": 0.008,
+					"damage": 1,
+					"dir": "(1.0, 0.0, 0.0)",
+					"expires": 1.608,
+					"faction": "player",
+					"graze_state": "disabled",
+					"id": 2,
+					"intended_target": "aim",
+					"interceptable": false,
+					"kind": "player",
+					"node_damage_allowed": false,
+					"origin": "(3.45, 0.58, -2.0)",
+					"pos": "(3.45, 0.58, -2.0)",
+					"speed": 16.0
+				}
+			},
+			"targets": {
+				"a_runner": {
+					"config": {
+						"hp": 1,
+						"model": "(res://assets/models/p2_c/block_black.tscn):<PackedScene#-9223372000280443392>",
+						"move_speed": 3.0,
+						"radius": 0.55,
+						"safety_radius": 0.76,
+						"yaw_degrees": 0.0
+					},
+					"due": 1e99999,
+					"hp": 1,
+					"kind": "N04",
+					"point": "(-2.15, 0.0, -2.0)",
+					"pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-2.15, 0.0, -2.0)]",
+					"protection": "",
+					"protector": ""
+				},
+				"b_target": {
+					"config": {
+						"hp": 8,
+						"model": "(res://assets/models/p2_c/sphere.tscn):<PackedScene#-9223371999307364845>",
+						"radius": 0.59,
+						"safety_radius": 0.6,
+						"yaw_degrees": 0.0
+					},
+					"due": 1e99999,
+					"hp": 8,
+					"kind": "S-V02",
+					"point": "(3.8, 0.0, -2.0)",
+					"pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (3.8, 0.0, -2.0)]",
+					"protection": "",
+					"protector": ""
+				},
+				"remote": {
+					"config": {
+						"aim": "player",
+						"count": 1,
+						"first": 0.008,
+						"hp": 2,
+						"intended_target": "player",
+						"model": "(res://assets/models/p2_c/block_black.tscn):<PackedScene#-9223372000280443392>",
+						"node_damage_allowed": false,
+						"pattern": "Y",
+						"period": 1.55,
+						"radius": 0.55,
+						"safety_radius": 0.76,
+						"yaw_degrees": 0.0
+					},
+					"due": 0.008,
+					"hp": 2,
+					"kind": "N01",
+					"point": "(3.0, 0.0, -2.0)",
+					"pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (3.0, 0.0, -2.0)]",
+					"protection": "",
+					"protector": ""
+				},
+				"source": {
+					"config": {
+						"aim": "player",
+						"count": 1,
+						"first": 0.008,
+						"hp": 2,
+						"intended_target": "player",
+						"model": "(res://assets/models/p2_c/block_black.tscn):<PackedScene#-9223372000280443392>",
+						"node_damage_allowed": false,
+						"pattern": "Y",
+						"period": 1.55,
+						"radius": 0.55,
+						"safety_radius": 0.76,
+						"yaw_degrees": 0.0
+					},
+					"due": 0.008,
+					"hp": 2,
+					"kind": "N01",
+					"point": "(-3.0, 0.0, -2.0)",
+					"pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-3.0, 0.0, -2.0)]",
+					"protection": "",
+					"protector": ""
+				}
+			},
+			"time": 0.0
+		}
+	],
+	"observations": [
+		{
+			"dash_until": -1e99999,
+			"hp": 1,
+			"protected_until": 0.008,
+			"required": [
+				"source",
+				"a_runner",
+				"remote",
+				"b_target"
+			],
+			"scenario": "one cycle plus independent emitter / 0.008000000000",
+			"shots": {
+				"3": {
+					"born": 0.008,
+					"kind": "y",
+					"source": "source"
+				},
+				"4": {
+					"born": 0.008,
+					"kind": "y",
+					"source": "remote"
+				}
+			},
+			"status": "active",
+			"targets": {
+				"a_runner": 0,
+				"b_target": 7,
+				"remote": 2,
+				"source": 2
+			}
+		}
+	]
+}

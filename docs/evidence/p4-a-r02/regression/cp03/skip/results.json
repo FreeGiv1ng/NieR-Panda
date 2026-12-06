@@ -1,0 +1,333 @@
+{
+  "checks": [
+    [
+      "skip",
+      "legitimate story",
+      true
+    ],
+    [
+      "skip",
+      "CP-01 legal proximity",
+      true
+    ],
+    [
+      "skip",
+      "CP-01 preview",
+      true
+    ],
+    [
+      "skip",
+      "CP-01 committed",
+      true
+    ],
+    [
+      "skip",
+      "transition R1",
+      true
+    ],
+    [
+      "skip",
+      "inherited life/energy R1",
+      true
+    ],
+    [
+      "skip",
+      "cross-wall H conditional",
+      true
+    ],
+    [
+      "skip",
+      "R1 terminal opens H",
+      true
+    ],
+    [
+      "skip",
+      "transition LINK-02",
+      true
+    ],
+    [
+      "skip",
+      "inherited life/energy LINK-02",
+      true
+    ],
+    [
+      "skip",
+      "real damage and H claim",
+      true
+    ],
+    [
+      "skip",
+      "transition R2",
+      true
+    ],
+    [
+      "skip",
+      "inherited life/energy R2",
+      true
+    ],
+    [
+      "skip",
+      "transition LINK-03",
+      true
+    ],
+    [
+      "skip",
+      "inherited life/energy LINK-03",
+      true
+    ],
+    [
+      "skip",
+      "transition R3",
+      true
+    ],
+    [
+      "skip",
+      "inherited life/energy R3",
+      true
+    ],
+    [
+      "skip",
+      "R3 met required percentage",
+      true
+    ],
+    [
+      "skip",
+      "transition REST",
+      true
+    ],
+    [
+      "skip",
+      "inherited life/energy REST",
+      true
+    ],
+    [
+      "skip",
+      "CP-02 legal proximity",
+      true
+    ],
+    [
+      "skip",
+      "CP-02 preview",
+      true
+    ],
+    [
+      "skip",
+      "CP-02 committed",
+      true
+    ],
+    [
+      "skip",
+      "F only cleans file",
+      true
+    ],
+    [
+      "skip",
+      "independent crystal taken",
+      true
+    ],
+    [
+      "skip",
+      "transition R4",
+      true
+    ],
+    [
+      "skip",
+      "inherited life/energy R4",
+      true
+    ],
+    [
+      "skip",
+      "transition LINK-04",
+      true
+    ],
+    [
+      "skip",
+      "inherited life/energy LINK-04",
+      true
+    ],
+    [
+      "skip",
+      "transition R5",
+      true
+    ],
+    [
+      "skip",
+      "inherited life/energy R5",
+      true
+    ],
+    [
+      "skip",
+      "transition LINK-05",
+      true
+    ],
+    [
+      "skip",
+      "inherited life/energy LINK-05",
+      true
+    ],
+    [
+      "skip",
+      "CP-03 legal proximity",
+      true
+    ],
+    [
+      "skip",
+      "CP-03 preview",
+      true
+    ],
+    [
+      "skip",
+      "live CP-03 with earned crystal and old 3/5 CP-02",
+      true
+    ],
+    [
+      "skip",
+      "host locked candidate and actual publication failed",
+      true
+    ],
+    [
+      "skip",
+      "failure stage, Godot Error, source and target captured",
+      true
+    ],
+    [
+      "skip",
+      "slot identity before/after and cleanup results captured",
+      true
+    ],
+    [
+      "skip",
+      "all live and disk fields including modal unchanged",
+      true
+    ],
+    [
+      "skip",
+      "failure emitted no repair, resource or recovery event",
+      true
+    ],
+    [
+      "skip",
+      "skip available after failed publication",
+      true
+    ],
+    [
+      "skip",
+      "skip opens only live gate with old disk and balance",
+      true
+    ]
+  ],
+  "combat_events": [],
+  "events": [
+    {
+      "detail": {
+        "id": "CP-03",
+        "latest": "CP-02"
+      },
+      "generation": 11,
+      "kind": "checkpoint_skipped",
+      "time": 0.2833333333333333
+    }
+  ],
+  "failures": [],
+  "observations": [
+    {
+      "before": {
+        "at": 0.2833333333333333,
+        "capacity": "spent",
+        "card": "LINK-05",
+        "choice_valid": true,
+        "cp03": "ready",
+        "disk": {
+          "checkpoint": "CP-02",
+          "energy": 100.0,
+          "fingerprint": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+          "generation": 2,
+          "hp": 3,
+          "max_hp": 5
+        },
+        "energy": 72.26666666666678,
+        "file_infected": false,
+        "gen": 11,
+        "hp": 4,
+        "max_hp": 6,
+        "modal": "checkpoint",
+        "r6_open": false
+      }
+    },
+    {
+      "after": {
+        "at": 0.2833333333333333,
+        "capacity": "spent",
+        "card": "LINK-05",
+        "choice_valid": true,
+        "cp03": "ready",
+        "disk": {
+          "checkpoint": "CP-02",
+          "energy": 100.0,
+          "fingerprint": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+          "generation": 2,
+          "hp": 3,
+          "max_hp": 5
+        },
+        "energy": 72.26666666666678,
+        "file_infected": false,
+        "gen": 11,
+        "hp": 4,
+        "max_hp": 6,
+        "modal": "checkpoint",
+        "r6_open": false
+      },
+      "diagnostic": {
+        "after": {
+          "error": "",
+          "fingerprint": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+          "generation": 2,
+          "state": "checkpoint"
+        },
+        "before": {
+          "error": "",
+          "fingerprint": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+          "generation": 2,
+          "state": "checkpoint"
+        },
+        "cleanup": {
+          "directory_error": 1,
+          "record_error": 0,
+          "source_remains": true
+        },
+        "expected_generation": 3,
+        "godot_error": 1,
+        "source_exists": true,
+        "stage": "publish_candidate",
+        "target_exists": false
+      },
+      "failed_attempt": 1
+    },
+    {
+      "final": {
+        "at": 0.2833333333333333,
+        "capacity": "spent",
+        "card": "LINK-05",
+        "choice_valid": false,
+        "cp03": "skipped",
+        "disk": {
+          "checkpoint": "CP-02",
+          "energy": 100.0,
+          "fingerprint": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+          "generation": 2,
+          "hp": 3,
+          "max_hp": 5
+        },
+        "energy": 72.26666666666678,
+        "file_infected": false,
+        "gen": 11,
+        "hp": 4,
+        "max_hp": 6,
+        "modal": "",
+        "r6_open": true
+      }
+    }
+  ],
+  "physics_steps": 2767,
+  "resource_events": []
+}

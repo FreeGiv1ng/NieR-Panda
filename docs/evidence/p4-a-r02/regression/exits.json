@@ -1,0 +1,23 @@
+{
+  "first": {
+    "abcde": 1,
+    "cp03": 0,
+    "p4-dual": 0,
+    "f-chain": 0,
+    "f-edges": 0,
+    "f-dash-independent": 0,
+    "g-chain": 0,
+    "g-audit": 0
+  },
+  "supplemental": [
+    {
+      "command": "tools/p3_f/regression.py --suite abc",
+      "exit": 0
+    }
+  ],
+  "missing_host_inputs_restored_from": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+  "reference_files": {
+    "docs/evidence/p2-e/composition/layout.json": "2be833771f02c405d3e546184d822b9c7319b238",
+    "docs/evidence/p2-e/composition/viewer.json": "cb8a3f230881ade6cd4df050974d83873e5cef7d"
+  }
+}

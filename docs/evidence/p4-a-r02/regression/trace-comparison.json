@@ -1,0 +1,821 @@
+{
+  "mode": "Complete raw bytes after CRC-checked decompression; original ordering and all fields.",
+  "traces": [
+    {
+      "archive": "abc/motion/30/trace.csv.gz",
+      "raw_bytes": 455312,
+      "raw_lines": 2748,
+      "sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/abc/motion/30/trace.csv.gz",
+          "bytes": 455312,
+          "lines": 2748,
+          "sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/abc/motion/30/trace.csv",
+          "bytes": 455312,
+          "lines": 2748,
+          "sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/abc/motion/30/trace.csv",
+          "bytes": 455312,
+          "lines": 2748,
+          "sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "abc/motion/144/trace.csv.gz",
+      "raw_bytes": 455312,
+      "raw_lines": 2748,
+      "sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/abc/motion/144/trace.csv.gz",
+          "bytes": 455312,
+          "lines": 2748,
+          "sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/abc/motion/144/trace.csv",
+          "bytes": 455312,
+          "lines": 2748,
+          "sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/abc/motion/144/trace.csv",
+          "bytes": 455312,
+          "lines": 2748,
+          "sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "abc/combat-30/trace.jsonl.gz",
+      "raw_bytes": 292860,
+      "raw_lines": 1093,
+      "sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/abc/combat-30/trace.jsonl.gz",
+          "bytes": 292860,
+          "lines": 1093,
+          "sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/abc/combat-30/trace.jsonl",
+          "bytes": 292860,
+          "lines": 1093,
+          "sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/abc/combat-30/trace.jsonl",
+          "bytes": 292860,
+          "lines": 1093,
+          "sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "abc/combat-144/trace.jsonl.gz",
+      "raw_bytes": 292860,
+      "raw_lines": 1093,
+      "sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/abc/combat-144/trace.jsonl.gz",
+          "bytes": 292860,
+          "lines": 1093,
+          "sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/abc/combat-144/trace.jsonl",
+          "bytes": 292860,
+          "lines": 1093,
+          "sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/abc/combat-144/trace.jsonl",
+          "bytes": 292860,
+          "lines": 1093,
+          "sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "d/30/trace.jsonl.gz",
+      "raw_bytes": 769716,
+      "raw_lines": 502,
+      "sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/d/30/trace.jsonl.gz",
+          "bytes": 769716,
+          "lines": 502,
+          "sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/d/30/trace.jsonl",
+          "bytes": 769716,
+          "lines": 502,
+          "sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/d/30/trace.jsonl",
+          "bytes": 769716,
+          "lines": 502,
+          "sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "d/144/trace.jsonl.gz",
+      "raw_bytes": 769716,
+      "raw_lines": 502,
+      "sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/d/144/trace.jsonl.gz",
+          "bytes": 769716,
+          "lines": 502,
+          "sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/d/144/trace.jsonl",
+          "bytes": 769716,
+          "lines": 502,
+          "sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/d/144/trace.jsonl",
+          "bytes": 769716,
+          "lines": 502,
+          "sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "d/dash-30/curves.jsonl.gz",
+      "raw_bytes": 225293,
+      "raw_lines": 607,
+      "sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/d/dash-30/curves.jsonl.gz",
+          "bytes": 225293,
+          "lines": 607,
+          "sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/d/dash-30/curves.jsonl",
+          "bytes": 225293,
+          "lines": 607,
+          "sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/d/dash-30/curves.jsonl",
+          "bytes": 225293,
+          "lines": 607,
+          "sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "d/dash-144/curves.jsonl.gz",
+      "raw_bytes": 225293,
+      "raw_lines": 607,
+      "sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/d/dash-144/curves.jsonl.gz",
+          "bytes": 225293,
+          "lines": 607,
+          "sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/d/dash-144/curves.jsonl",
+          "bytes": 225293,
+          "lines": 607,
+          "sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/d/dash-144/curves.jsonl",
+          "bytes": 225293,
+          "lines": 607,
+          "sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "e/30/trace.jsonl.gz",
+      "raw_bytes": 13744703,
+      "raw_lines": 13830,
+      "sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/e/30/trace.jsonl.gz",
+          "bytes": 13744703,
+          "lines": 13830,
+          "sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/e/30/trace.jsonl.gz",
+          "bytes": 13744703,
+          "lines": 13830,
+          "sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/e/30/trace.jsonl.gz",
+          "bytes": 13744703,
+          "lines": 13830,
+          "sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "e/144/trace.jsonl.gz",
+      "raw_bytes": 13744703,
+      "raw_lines": 13830,
+      "sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/e/144/trace.jsonl.gz",
+          "bytes": 13744703,
+          "lines": 13830,
+          "sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/e/144/trace.jsonl.gz",
+          "bytes": 13744703,
+          "lines": 13830,
+          "sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/e/144/trace.jsonl.gz",
+          "bytes": 13744703,
+          "lines": 13830,
+          "sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "f-chain/30/trace.jsonl.gz",
+      "raw_bytes": 4417587,
+      "raw_lines": 4731,
+      "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/f-chain/30/trace.jsonl.gz",
+          "bytes": 4417587,
+          "lines": 4731,
+          "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/f-chain/30/trace.jsonl.gz",
+          "bytes": 4417587,
+          "lines": 4731,
+          "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/f-chain/30/trace.jsonl.gz",
+          "bytes": 4417587,
+          "lines": 4731,
+          "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "f-chain/144/trace.jsonl.gz",
+      "raw_bytes": 4417587,
+      "raw_lines": 4731,
+      "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/f-chain/144/trace.jsonl.gz",
+          "bytes": 4417587,
+          "lines": 4731,
+          "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/f-chain/144/trace.jsonl.gz",
+          "bytes": 4417587,
+          "lines": 4731,
+          "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/f-chain/144/trace.jsonl.gz",
+          "bytes": 4417587,
+          "lines": 4731,
+          "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "f-edges/30/trace.jsonl.gz",
+      "raw_bytes": 5493220,
+      "raw_lines": 6373,
+      "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/f-edges/30/trace.jsonl.gz",
+          "bytes": 5493220,
+          "lines": 6373,
+          "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/f-edges/30/trace.jsonl.gz",
+          "bytes": 5493220,
+          "lines": 6373,
+          "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/f-edges/30/trace.jsonl.gz",
+          "bytes": 5493220,
+          "lines": 6373,
+          "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "f-edges/144/trace.jsonl.gz",
+      "raw_bytes": 5493220,
+      "raw_lines": 6373,
+      "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/f-edges/144/trace.jsonl.gz",
+          "bytes": 5493220,
+          "lines": 6373,
+          "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/f-edges/144/trace.jsonl.gz",
+          "bytes": 5493220,
+          "lines": 6373,
+          "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/f-edges/144/trace.jsonl.gz",
+          "bytes": 5493220,
+          "lines": 6373,
+          "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "f-dash-independent/30/trace.jsonl.gz",
+      "raw_bytes": 2368776,
+      "raw_lines": 2629,
+      "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/f-dash-independent/30/trace.jsonl.gz",
+          "bytes": 2368776,
+          "lines": 2629,
+          "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/f-dash-independent/30/trace.jsonl.gz",
+          "bytes": 2368776,
+          "lines": 2629,
+          "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/f-dash/30/trace.jsonl.gz",
+          "bytes": 2368776,
+          "lines": 2629,
+          "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "f-dash-independent/144/trace.jsonl.gz",
+      "raw_bytes": 2368776,
+      "raw_lines": 2629,
+      "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/f-dash-independent/144/trace.jsonl.gz",
+          "bytes": 2368776,
+          "lines": 2629,
+          "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/f-dash-independent/144/trace.jsonl.gz",
+          "bytes": 2368776,
+          "lines": 2629,
+          "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/f-dash/144/trace.jsonl.gz",
+          "bytes": 2368776,
+          "lines": 2629,
+          "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "g-chain/30/trace.jsonl.gz",
+      "raw_bytes": 4177912,
+      "raw_lines": 3233,
+      "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/g-chain/30/trace.jsonl.gz",
+          "bytes": 4177912,
+          "lines": 3233,
+          "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/g-chain/30/trace.jsonl.gz",
+          "bytes": 4177912,
+          "lines": 3233,
+          "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/g-chain/30/trace.jsonl.gz",
+          "bytes": 4177912,
+          "lines": 3233,
+          "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "g-chain/144/trace.jsonl.gz",
+      "raw_bytes": 4177912,
+      "raw_lines": 3233,
+      "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/g-chain/144/trace.jsonl.gz",
+          "bytes": 4177912,
+          "lines": 3233,
+          "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/g-chain/144/trace.jsonl.gz",
+          "bytes": 4177912,
+          "lines": 3233,
+          "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/regression/g-chain/144/trace.jsonl.gz",
+          "bytes": 4177912,
+          "lines": 3233,
+          "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "cp03/cancel/trace.jsonl.gz",
+      "raw_bytes": 2442642,
+      "raw_lines": 2772,
+      "sha256": "5353c64e541f834f7fe0ef25dc92583941df9fa3f27a5dedb56f63544bcd0a6c",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/cp03/cancel/trace.jsonl.gz",
+          "bytes": 2442642,
+          "lines": 2772,
+          "sha256": "5353c64e541f834f7fe0ef25dc92583941df9fa3f27a5dedb56f63544bcd0a6c",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/cp03/cancel/trace.jsonl.gz",
+          "bytes": 2442642,
+          "lines": 2772,
+          "sha256": "5353c64e541f834f7fe0ef25dc92583941df9fa3f27a5dedb56f63544bcd0a6c",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/cp03/final/cancel/trace.jsonl.gz",
+          "bytes": 2442642,
+          "lines": 2772,
+          "sha256": "5353c64e541f834f7fe0ef25dc92583941df9fa3f27a5dedb56f63544bcd0a6c",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "cp03/confirm/trace.jsonl.gz",
+      "raw_bytes": 2445414,
+      "raw_lines": 2772,
+      "sha256": "0fa4c5b15b7a773052015e4fba356a73cd64851ca7bc9070bf6cef8098204030",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/cp03/confirm/trace.jsonl.gz",
+          "bytes": 2445414,
+          "lines": 2772,
+          "sha256": "0fa4c5b15b7a773052015e4fba356a73cd64851ca7bc9070bf6cef8098204030",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/cp03/confirm/trace.jsonl.gz",
+          "bytes": 2445414,
+          "lines": 2772,
+          "sha256": "0fa4c5b15b7a773052015e4fba356a73cd64851ca7bc9070bf6cef8098204030",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/cp03/final/confirm/trace.jsonl.gz",
+          "bytes": 2445414,
+          "lines": 2772,
+          "sha256": "0fa4c5b15b7a773052015e4fba356a73cd64851ca7bc9070bf6cef8098204030",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "cp03/restart-cancel/trace.jsonl.gz",
+      "raw_bytes": 0,
+      "raw_lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/cp03/restart-cancel/trace.jsonl.gz",
+          "bytes": 0,
+          "lines": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/cp03/restart-cancel/trace.jsonl.gz",
+          "bytes": 0,
+          "lines": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/cp03/final/restart-cancel/trace.jsonl.gz",
+          "bytes": 0,
+          "lines": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "cp03/restart-confirm/trace.jsonl.gz",
+      "raw_bytes": 0,
+      "raw_lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/cp03/restart-confirm/trace.jsonl.gz",
+          "bytes": 0,
+          "lines": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/cp03/restart-confirm/trace.jsonl.gz",
+          "bytes": 0,
+          "lines": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/cp03/final/restart-confirm/trace.jsonl.gz",
+          "bytes": 0,
+          "lines": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "cp03/restart-skip/trace.jsonl.gz",
+      "raw_bytes": 0,
+      "raw_lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/cp03/restart-skip/trace.jsonl.gz",
+          "bytes": 0,
+          "lines": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/cp03/restart-skip/trace.jsonl.gz",
+          "bytes": 0,
+          "lines": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/cp03/final/restart-skip/trace.jsonl.gz",
+          "bytes": 0,
+          "lines": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "cp03/skip/trace.jsonl.gz",
+      "raw_bytes": 2437098,
+      "raw_lines": 2772,
+      "sha256": "d148d8c44d5526191ecf75a3e3b96cc9c326b798a40836b28e608d42ac207ad1",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/cp03/skip/trace.jsonl.gz",
+          "bytes": 2437098,
+          "lines": 2772,
+          "sha256": "d148d8c44d5526191ecf75a3e3b96cc9c326b798a40836b28e608d42ac207ad1",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/regression/cp03/skip/trace.jsonl.gz",
+          "bytes": 2437098,
+          "lines": 2772,
+          "sha256": "d148d8c44d5526191ecf75a3e3b96cc9c326b798a40836b28e608d42ac207ad1",
+          "equal": true
+        },
+        {
+          "commit": "220674ba51c773b30781164c752be778a74ea6dd",
+          "path": "docs/evidence/p3-final/cp03/final/skip/trace.jsonl.gz",
+          "bytes": 2437098,
+          "lines": 2772,
+          "sha256": "d148d8c44d5526191ecf75a3e3b96cc9c326b798a40836b28e608d42ac207ad1",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "p4-dual/30/trace.jsonl.gz",
+      "raw_bytes": 24381807,
+      "raw_lines": 10626,
+      "sha256": "ad1c1dc342e9a8b2d367683f73e5b4469bfc68b1e2708905d0d52eac95b41aaa",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/p4-dual/30/trace.jsonl.gz",
+          "bytes": 24381807,
+          "lines": 10626,
+          "sha256": "ad1c1dc342e9a8b2d367683f73e5b4469bfc68b1e2708905d0d52eac95b41aaa",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/fixture/replay-07/30/trace.jsonl.gz",
+          "bytes": 24381807,
+          "lines": 10626,
+          "sha256": "ad1c1dc342e9a8b2d367683f73e5b4469bfc68b1e2708905d0d52eac95b41aaa",
+          "equal": true
+        }
+      ]
+    },
+    {
+      "archive": "p4-dual/144/trace.jsonl.gz",
+      "raw_bytes": 24381807,
+      "raw_lines": 10626,
+      "sha256": "ad1c1dc342e9a8b2d367683f73e5b4469bfc68b1e2708905d0d52eac95b41aaa",
+      "historical": [
+        {
+          "commit": "c3f1d91c4f5080b364cd35caffe518eeba8dfe8b",
+          "path": "docs/evidence/p4-a-final/regression/p4-dual/144/trace.jsonl.gz",
+          "bytes": 24381807,
+          "lines": 10626,
+          "sha256": "ad1c1dc342e9a8b2d367683f73e5b4469bfc68b1e2708905d0d52eac95b41aaa",
+          "equal": true
+        },
+        {
+          "commit": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+          "path": "docs/evidence/p4-a/fixture/replay-07/144/trace.jsonl.gz",
+          "bytes": 24381807,
+          "lines": 10626,
+          "sha256": "ad1c1dc342e9a8b2d367683f73e5b4469bfc68b1e2708905d0d52eac95b41aaa",
+          "equal": true
+        }
+      ]
+    }
+  ]
+}

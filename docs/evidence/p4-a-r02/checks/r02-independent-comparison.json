@@ -1,0 +1,604 @@
+{
+  "first_sha256": "d214baa199b5350d9b6f994b1f6f2b392cb58cec6f44f12e98aaa30e17df2885",
+  "second_sha256": "1eacc48f2166b99e18c18669479e353d7bc0d1cf5d46afa1c9833b1cb841ce12",
+  "differences": [
+    {
+      "path": [
+        "resource_events",
+        0,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / single / reverse false / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        1,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "conditional terminal / N / immune to 0.008 / fire offset 0.000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        2,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "conditional terminal / N / immune to 0.500 / fire offset 0.000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        3,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "conditional terminal / Y / immune to 0.008 / fire offset 0.000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        4,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "conditional terminal / Y / immune to 0.500 / fire offset 0.000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        5,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "conditional terminal / Y / immune to 0.008 / fire offset -0.001",
+      "time": 0.008,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        6,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "conditional terminal / Y / immune to 0.008 / fire offset 0.001",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        7,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / single / reverse true / 0.016666666667",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        8,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / single / reverse true / 0.016666666667",
+      "time": 0.03333333333333333,
+      "sequence": 2
+    },
+    {
+      "path": [
+        "resource_events",
+        9,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "overlap with earlier independent contest / reverse false",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        10,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "saturated ordinary core / reverse false",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        11,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "cross-round coalition / protected false / reverse false",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        12,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "cross-round coalition / protected true / reverse false",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        13,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "overlap with earlier independent contest / reverse true",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        14,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "saturated ordinary core / reverse true",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        15,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "cross-round coalition / protected false / reverse true",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        16,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "cross-round coalition / protected true / reverse true",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        17,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / multiple / reverse false / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        18,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / multiple / reverse true / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        19,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / chain / reverse false / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        20,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / chain / reverse true / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        21,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / competition / reverse false / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        22,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / competition / reverse true / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        23,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / joint / reverse false / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        24,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / joint / reverse true / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        25,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / substitute / reverse false / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        26,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / substitute / reverse true / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        27,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / only one / reverse false / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        28,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / only one / reverse true / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        29,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / core / reverse false / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        30,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / core / reverse true / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        31,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / protected remote / reverse false / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        32,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / protected remote / reverse true / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        33,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / pulse / reverse false / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        34,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / pulse / reverse true / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        35,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / miss / reverse false / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        36,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "local / miss / reverse true / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        37,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "surviving emitter / hurt protection / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        38,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "surviving emitter / dash / 0.008000000000",
+      "time": 0.0,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        39,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "surviving emitter / dash / 0.008000000000",
+      "time": 0.016666666666666666,
+      "sequence": 2
+    },
+    {
+      "path": [
+        "resource_events",
+        40,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "newborn Y / hp 1 / 0.016666666667",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        41,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "newborn Y / hp 1 / 0.016666666667",
+      "time": 0.03333333333333333,
+      "sequence": 2
+    },
+    {
+      "path": [
+        "resource_events",
+        42,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "newborn Y / hp 2 / 0.016666666667",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        43,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "newborn Y / hp 2 / 0.016666666667",
+      "time": 0.03333333333333333,
+      "sequence": 2
+    },
+    {
+      "path": [
+        "resource_events",
+        44,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "actual death offset 0.000000000000 / 0.016666666667",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    },
+    {
+      "path": [
+        "resource_events",
+        45,
+        1,
+        "session_id"
+      ],
+      "first": 46741325251,
+      "second": 46758102467,
+      "scenario": "last required dies / clean R1 / last pulse 0.0080",
+      "time": 0.016666666666666666,
+      "sequence": 1
+    }
+  ]
+}

@@ -42,3 +42,7 @@ docs/evidence/p4-a-final/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blan
 docs/evidence/p4-a-final/**/*.csv -text whitespace=cr-at-eol
 docs/evidence/p4-a-final/**/*.json -text whitespace=cr-at-eol
 docs/evidence/p4-a-final/**/*.jsonl -text whitespace=cr-at-eol
+docs/evidence/p4-a-r02/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+docs/evidence/p4-a-r02/**/*.csv -text whitespace=cr-at-eol
+docs/evidence/p4-a-r02/**/*.json -text whitespace=cr-at-eol
+docs/evidence/p4-a-r02/**/*.jsonl -text whitespace=cr-at-eol

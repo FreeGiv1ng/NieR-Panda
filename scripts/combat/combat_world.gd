@@ -336,7 +336,8 @@ func _collect_volley(first_id: int) -> void:
 # Pulse and spread have already changed the grid. Read the outcome of the
 # currently present contacts without paying damage or consuming projectiles.
 # New Y identities follow all existing opponents in each white shot's contest.
-func _collect_surviving_emitters(group: Array[Dictionary], at: float, group_end: float, pulses: Array[Dictionary]) -> void:
+func _collect_surviving_emitters(group: Array[Dictionary], at: float, group_end: float,
+		pulses: Array[Dictionary], deferred: Dictionary) -> void:
 	if enemy_clock == null or failed or mission.status != "active":
 		return
 	var hp_after := {}
@@ -369,14 +370,13 @@ func _collect_surviving_emitters(group: Array[Dictionary], at: float, group_end:
 	var emitters: Array = enemy_clock.surviving_emitters(at, hp_after)
 	var point := _player_at(at)
 	if not conditional_bodies.is_empty() and not emitters.is_empty():
-		# A volley could save the body whose contact would kill the player.
-		# Keep that circular case on the existing settle-then-dispatch path.
-		var with_volley := _hp_with_volley(group, emitters, at, point, group_end, pulses)
-		for key: String in conditional_bodies:
-			if with_volley.get(key, targets[key].hp) > 0:
-				return
+		# Replan before committing: withholding a volley may change who can
+		# fire in each round, and hence the relative order of real shot IDs.
+		while _defer_terminal_cycles(group, at, point, group_end, pulses, hp_after, conditional_bodies, deferred):
+			pass
 	for actor in emitters:
-		actor.fire(at, point)
+		if not deferred.has(actor.key):
+			actor.fire(at, point)
 
 
 func _project_hits(group: Array[Dictionary], hp_after: Dictionary, proposed_y: Dictionary = {}) -> Dictionary:
@@ -389,42 +389,143 @@ func _project_hits(group: Array[Dictionary], hp_after: Dictionary, proposed_y: D
 	return spent
 
 
-# Only a potentially lethal body that would already die requires this
-# counterfactual. It allocates no shot IDs, nodes, events or actor time.
-func _hp_with_volley(group: Array[Dictionary], emitters: Array, at: float, point: Vector3,
-		group_end: float, pulses: Array[Dictionary]) -> Dictionary:
+# DEC-119. Follow the same survival rounds and relative volley slots as real
+# dispatch. Only an interception by a Y can change a white shot's recipient.
+# This projection never advances an actor's clock or allocates a real shot.
+func _defer_terminal_cycles(group: Array[Dictionary], at: float, point: Vector3, group_end: float,
+		pulses: Array[Dictionary], base_hp: Dictionary, bodies: Dictionary, deferred: Dictionary) -> bool:
 	var contacts := group.duplicate()
+	var hp_after := base_hp
 	var proposed_y := {}
+	var visited := deferred.duplicate()
+	var rounds: Array[Dictionary] = []
+	var graph := {}
 	var next_id := _next_id
-	for actor in emitters:
-		for shot: Dictionary in actor.volley_plan(at, point):
-			var id := next_id
-			next_id += 1
-			if shot.kind != "y":
+	while true:
+		var round_slots := {}
+		for actor in enemy_clock.surviving_emitters(at, hp_after):
+			if visited.has(actor.key):
 				continue
-			var orb := {"id":id,"origin":shot.origin,"born":at,"dir":Vector3(shot.dir).normalized(),
-					"speed":T.ENEMY_SPEED,"expires":at+T.ENEMY_LIFE}
-			if pulses.any(func(p): return _pulse_hits(p,orb)):
-				continue
-			proposed_y[orb.id] = true
-			for white: Dictionary in shots.values():
-				if white.kind != "player":
+			visited[actor.key] = true
+			for shot: Dictionary in actor.volley_plan(at, point):
+				var id := next_id
+				next_id += 1
+				if shot.kind != "y":
 					continue
-				var contact := _intercept_contact(white, orb)
-				if not contact.is_empty() and contact.at <= group_end:
+				var orb := {"id":id,"origin":shot.origin,"born":at,"dir":Vector3(shot.dir).normalized(),
+						"speed":T.ENEMY_SPEED,"expires":at+T.ENEMY_LIFE}
+				if pulses.any(func(p): return _pulse_hits(p,orb)):
+					continue
+				for white: Dictionary in shots.values():
+					if white.kind != "player":
+						continue
+					var contact := _intercept_contact(white, orb)
+					if contact.is_empty() or contact.at > group_end:
+						continue
 					contacts.append(contact)
-	contacts.sort_custom(_identity_order)
-	var hp_after := {}
-	_project_hits(contacts, hp_after, proposed_y)
-	return hp_after
+					proposed_y[id] = true
+					round_slots.get_or_add(actor.key, {})[id] = true
+					_connect_projection(graph, actor.key, white.id)
+		if round_slots.is_empty():
+			return false
+		rounds.append(round_slots)
+		contacts.sort_custom(_identity_order)
+		hp_after = {}
+		_project_hits(contacts, hp_after, proposed_y)
+		var rescued := bodies.keys().filter(func(key): return hp_after.get(key, targets[key].hp) > 0)
+		if rescued.is_empty():
+			continue
+		var prior_count := deferred.size()
+		# Geometry bounds the search. A candidate link alone never blocks fire.
+		for e in group:
+			if e.kind == "target" and base_hp.get(e.target, -1) == 0:
+				_connect_projection(graph, e.target, e.id)
+				var body: Dictionary = targets[e.target]
+				if body.protection == "ordinary":
+					_connect_projection(graph, e.target, body.protector)
+		for key: String in rescued:
+			_mark_cycle_sources(key, graph, rounds, contacts, base_hp, deferred)
+		return deferred.size() > prior_count
+	return false
+
+
+func _connect_projection(graph: Dictionary, a: Variant, b: Variant) -> void:
+	graph.get_or_add(a, {})[b] = true
+	graph.get_or_add(b, {})[a] = true
+
+
+# Trace each actual causal alternative, including joint rescues and a second
+# Y that could replace the first winner. Never choose one sufficient subset
+# by actor order. Each unexplored alternative omits a member of this witness.
+func _mark_cycle_sources(body: String, graph: Dictionary, rounds: Array[Dictionary],
+		contacts: Array[Dictionary], base_hp: Dictionary, deferred: Dictionary) -> void:
+	var connected := {body:true}
+	var frontier := [body]
+	while not frontier.is_empty():
+		for other in graph.get(frontier.pop_back(), {}):
+			if not connected.has(other):
+				connected[other] = true
+				frontier.append(other)
+	var sources := []
+	for slots in rounds:
+		for key: String in slots:
+			if connected.has(key):
+				sources.append(key)
+	var pending := [sources]
+	var seen := {}
+	var cache := {}
+	while not pending.is_empty():
+		var pool: Array = pending.pop_back()
+		if seen.has(pool) or pool.all(func(key): return deferred.has(key)):
+			continue
+		seen[pool] = true
+		if not _rescues_body(body, pool, rounds, contacts, base_hp, cache):
+			continue
+		var witness := pool.duplicate()
+		for key: String in pool:
+			var without := witness.duplicate()
+			without.erase(key)
+			if _rescues_body(body, without, rounds, contacts, base_hp, cache):
+				witness = without
+		for key: String in witness:
+			deferred[key] = true
+			var alternative := pool.duplicate()
+			alternative.erase(key)
+			pending.append(alternative)
+
+
+# Within this recorded order, adding Y slots can only remove white hits or
+# preserve an ordinary protector. A later-round shooter must still survive
+# its own incoming hits using the selected earlier rounds.
+func _rescues_body(body: String, sources: Array, rounds: Array[Dictionary],
+		contacts: Array[Dictionary], base_hp: Dictionary, cache: Dictionary) -> bool:
+	if cache.has(sources):
+		return cache[sources]
+	var allowed_y := {}
+	var hp_after := base_hp
+	for slots in rounds:
+		var before := allowed_y.size()
+		for key: String in sources:
+			if slots.has(key) and hp_after.get(key, targets[key].hp) > 0:
+				allowed_y.merge(slots[key])
+		if allowed_y.size() == before:
+			break
+		hp_after = {}
+		_project_hits(contacts, hp_after, allowed_y)
+		if hp_after.get(body, targets[body].hp) > 0:
+			cache[sources] = true
+			return true
+	cache[sources] = false
+	return false
 
 
 func _expand_due_group(group: Array[Dictionary], at: float, group_end: float, pulses: Array[Dictionary]) -> void:
 	# Each pass advances real shooters' individual clocks. A newly resolved
 	# interception may allow a second shooter to survive an independent hit.
+	var deferred := {}
 	while true:
 		var first_id := _next_id
-		_collect_surviving_emitters(group, at, group_end, pulses)
+		_collect_surviving_emitters(group, at, group_end, pulses, deferred)
 		if first_id == _next_id:
 			return
 		_collect_volley(first_id)

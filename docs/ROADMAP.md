@@ -175,7 +175,9 @@ P3-D 对 PV-RISK-007/010 增测真实 3.6 格闪避、闭门与斜向滑墙、�
 
 ### P4 敌人、关卡与 Boss · 8 批
 
-2026-12-06，P3 最终验收完成。八种敌人和统一部署已接入正式会话，通过隔离 F6 阵容验证。ChatGPT 对 P4-A 主体固定提交的独立复审提出 R01 必要修订。修订已进入技术复核，用户六组实玩、精确同刻终态循环的策划取舍及修订提交独立复审待完成。P4-B 的正式房卡、门禁及衔接待后续授权。[P3 最终复审](evidence/p3-final/review.md) · [P4-A 主体](evidence/p4-a/README.md) · [R01 复核入口](evidence/p4-a-final/README.md)
+2026-12-06，P3 最终验收完成。八种敌人和统一部署已接入正式会话，通过隔离 F6 阵容验证。ChatGPT 对 P4-A 主体固定提交的独立复审提出 R01 必要修订，并在 R01 固定提交 `c3f1d91c4f5080b364cd35caffe518eeba8dfe8b` 上确认原免伤反例已修复，接受 CP-01 有限诊断。[P3 最终复审](evidence/p3-final/review.md) · [P4-A 主体](evidence/p4-a/README.md) · [R01 归档](evidence/p4-a-final/README.md)
+
+用户已按 DEC-119 裁决精确同刻终态循环，授权 R02 在真实因果关联范围内回退并复验。P4-A 尚待用户六组实际试玩及 ChatGPT 对 R02 固定提交的独立复审。P4-B 的正式房卡、门禁及衔接尚未授权。[正式裁决](DECISIONS.md#dec-119) · [R02 工程证据与 D02 风险](evidence/p4-a-r02/README.md)
 
 | 主批次 | 输入与依赖 | 职责、交付物与验收 |
 | --- | --- | --- |
