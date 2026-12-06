@@ -1,0 +1,441 @@
+{
+  "checks": [
+    {
+      "check": "R2 inherits exact E.1 camera transform and FOV",
+      "passed": true
+    },
+    {
+      "check": "R2 room dimensions",
+      "passed": true
+    },
+    {
+      "check": "R2 fifty rendered cells",
+      "passed": true
+    },
+    {
+      "check": "R3 inherits exact E.1 camera transform and FOV",
+      "passed": true
+    },
+    {
+      "check": "R3 room dimensions",
+      "passed": true
+    },
+    {
+      "check": "B inherits exact E.1 camera transform and FOV",
+      "passed": true
+    },
+    {
+      "check": "B room dimensions",
+      "passed": true
+    },
+    {
+      "check": "Boss room uses archived three-cell model",
+      "passed": true
+    },
+    {
+      "check": "before boundary case 0",
+      "passed": true
+    },
+    {
+      "check": "immediate logical and rendered state 0",
+      "passed": true
+    },
+    {
+      "check": "full 4.5 radius on actual release XZ 0",
+      "passed": true
+    },
+    {
+      "check": "fixed release and decreasing opacity 0",
+      "passed": true
+    },
+    {
+      "check": "release field clears 0",
+      "passed": true
+    },
+    {
+      "check": "before boundary case 1",
+      "passed": true
+    },
+    {
+      "check": "immediate logical and rendered state 1",
+      "passed": true
+    },
+    {
+      "check": "full 4.5 radius on actual release XZ 1",
+      "passed": true
+    },
+    {
+      "check": "fixed release and decreasing opacity 1",
+      "passed": true
+    },
+    {
+      "check": "release field clears 1",
+      "passed": true
+    },
+    {
+      "check": "before boundary case 2",
+      "passed": true
+    },
+    {
+      "check": "immediate logical and rendered state 2",
+      "passed": true
+    },
+    {
+      "check": "full 4.5 radius on actual release XZ 2",
+      "passed": true
+    },
+    {
+      "check": "fixed release and decreasing opacity 2",
+      "passed": true
+    },
+    {
+      "check": "release field clears 2",
+      "passed": true
+    },
+    {
+      "check": "before boundary case 3",
+      "passed": true
+    },
+    {
+      "check": "immediate logical and rendered state 3",
+      "passed": true
+    },
+    {
+      "check": "full 4.5 radius on actual release XZ 3",
+      "passed": true
+    },
+    {
+      "check": "fixed release and decreasing opacity 3",
+      "passed": true
+    },
+    {
+      "check": "release field clears 3",
+      "passed": true
+    },
+    {
+      "check": "two anchor renderers clear together",
+      "passed": true
+    },
+    {
+      "check": "only A perimeter changes",
+      "passed": true
+    },
+    {
+      "check": "A/C removed instantly",
+      "passed": true
+    },
+    {
+      "check": "B receives a separate perimeter pulse",
+      "passed": true
+    },
+    {
+      "check": "restore true template and anchor in same frame",
+      "passed": true
+    },
+    {
+      "check": "S/A/B/C inactive; D/E survive",
+      "passed": true
+    },
+    {
+      "check": "no source or visual propagation after source-off cue",
+      "passed": true
+    },
+    {
+      "check": "packet height on S to A at child 0",
+      "passed": true
+    },
+    {
+      "check": "packet height on S to A at child 1",
+      "passed": true
+    },
+    {
+      "check": "packet height on S to A at child 2",
+      "passed": true
+    },
+    {
+      "check": "packet height on S to A at child 3",
+      "passed": true
+    },
+    {
+      "check": "packet height on S to A at child 4",
+      "passed": true
+    },
+    {
+      "check": "packet height on S to B at child 0",
+      "passed": true
+    },
+    {
+      "check": "packet height on S to B at child 1",
+      "passed": true
+    },
+    {
+      "check": "packet height on S to B at child 2",
+      "passed": true
+    },
+    {
+      "check": "packet height on S to B at child 3",
+      "passed": true
+    },
+    {
+      "check": "packet height on S to B at child 4",
+      "passed": true
+    },
+    {
+      "check": "packet height on A to C at child 0",
+      "passed": true
+    },
+    {
+      "check": "packet height on A to C at child 1",
+      "passed": true
+    },
+    {
+      "check": "packet height on A to C at child 2",
+      "passed": true
+    },
+    {
+      "check": "packet height on A to C at child 3",
+      "passed": true
+    },
+    {
+      "check": "all three real links carry floor marks",
+      "passed": true
+    },
+    {
+      "check": "end of recursive clip clears links",
+      "passed": true
+    },
+    {
+      "check": "sixteen replays and cancels restore initial renderers and node count",
+      "passed": true
+    },
+    {
+      "check": "pause holds sample time",
+      "passed": true
+    },
+    {
+      "check": "resume advances same clock",
+      "passed": true
+    },
+    {
+      "check": "changing exhibit frees old room",
+      "passed": true
+    },
+    {
+      "check": "region-wide chip toggle",
+      "passed": true
+    },
+    {
+      "check": "comparison actors toggle together",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "trace": {
+    "links_at_1_25_seconds": {
+      "edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ],
+        [
+          "A",
+          "C"
+        ]
+      ],
+      "max_distance_from_segments": 0.000000476837158203125,
+      "visible_pieces": [
+        5,
+        5,
+        4
+      ]
+    },
+    "reinfection": {
+      "0.0": {
+        "A": [
+          21,
+          true
+        ],
+        "B": [
+          21,
+          true
+        ],
+        "C": [
+          13,
+          true
+        ],
+        "D": [
+          21,
+          true
+        ],
+        "E": [
+          5,
+          true
+        ],
+        "S": [
+          0,
+          true
+        ]
+      },
+      "0.6": {
+        "A": [
+          13,
+          true
+        ],
+        "B": [
+          21,
+          true
+        ],
+        "C": [
+          13,
+          true
+        ],
+        "D": [
+          21,
+          true
+        ],
+        "E": [
+          5,
+          true
+        ],
+        "S": [
+          0,
+          true
+        ]
+      },
+      "1.35": {
+        "A": [
+          0,
+          false
+        ],
+        "B": [
+          21,
+          true
+        ],
+        "C": [
+          0,
+          false
+        ],
+        "D": [
+          21,
+          true
+        ],
+        "E": [
+          5,
+          true
+        ],
+        "S": [
+          0,
+          true
+        ]
+      },
+      "1.95": {
+        "A": [
+          0,
+          false
+        ],
+        "B": [
+          13,
+          true
+        ],
+        "C": [
+          0,
+          false
+        ],
+        "D": [
+          21,
+          true
+        ],
+        "E": [
+          5,
+          true
+        ],
+        "S": [
+          0,
+          true
+        ]
+      },
+      "2.5": {
+        "A": [
+          21,
+          true
+        ],
+        "B": [
+          21,
+          true
+        ],
+        "C": [
+          13,
+          true
+        ],
+        "D": [
+          21,
+          true
+        ],
+        "E": [
+          5,
+          true
+        ],
+        "S": [
+          0,
+          true
+        ]
+      },
+      "3.65": {
+        "A": [
+          0,
+          false
+        ],
+        "B": [
+          0,
+          false
+        ],
+        "C": [
+          0,
+          false
+        ],
+        "D": [
+          21,
+          true
+        ],
+        "E": [
+          5,
+          true
+        ],
+        "S": [
+          0,
+          false
+        ]
+      },
+      "4.85": {
+        "A": [
+          0,
+          false
+        ],
+        "B": [
+          0,
+          false
+        ],
+        "C": [
+          0,
+          false
+        ],
+        "D": [
+          21,
+          true
+        ],
+        "E": [
+          5,
+          true
+        ],
+        "S": [
+          0,
+          false
+        ]
+      }
+    }
+  }
+}

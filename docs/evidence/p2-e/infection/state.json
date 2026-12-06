@@ -1,0 +1,382 @@
+{
+  "cases": [
+    {
+      "case": "edge only",
+      "infected_anchor": true,
+      "release_xz": [
+        6.0,
+        0
+      ],
+      "remaining": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "case": "peripheral centre",
+      "infected_anchor": true,
+      "release_xz": [
+        5.3,
+        0
+      ],
+      "remaining": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "case": "exact circumference",
+      "infected_anchor": true,
+      "release_xz": [
+        5.5,
+        0
+      ],
+      "remaining": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "case": "just outside centre",
+      "infected_anchor": true,
+      "release_xz": [
+        5.5001,
+        0
+      ],
+      "remaining": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "case": "anchor",
+      "infected_anchor": false,
+      "release_xz": [
+        0.0,
+        0
+      ],
+      "remaining": []
+    },
+    {
+      "case": "R2 midpoint",
+      "direct": [
+        "A",
+        "B"
+      ],
+      "release_xz": [
+        0,
+        0.5
+      ],
+      "removed_cells": 50
+    },
+    {
+      "case": "R3 peripheral only",
+      "changed": [
+        "A"
+      ],
+      "complete_A_to_E": [],
+      "direct": [],
+      "edges": [],
+      "infected_anchors": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true,
+        "S": true
+      },
+      "remaining_counts": {
+        "A": 18,
+        "B": 21,
+        "C": 13,
+        "D": 21,
+        "E": 5,
+        "S": 0
+      }
+    },
+    {
+      "case": "restore partial template",
+      "changed": [
+        "A"
+      ],
+      "complete_A_to_E": [],
+      "direct": [],
+      "edges": [
+        [
+          "S",
+          "A"
+        ]
+      ],
+      "infected_anchors": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true,
+        "S": true
+      },
+      "remaining_counts": {
+        "A": 21,
+        "B": 21,
+        "C": 13,
+        "D": 21,
+        "E": 5,
+        "S": 0
+      }
+    },
+    {
+      "case": "direct A",
+      "changed": [
+        "A",
+        "C"
+      ],
+      "complete_A_to_E": [
+        "A",
+        "C"
+      ],
+      "direct": [
+        "A"
+      ],
+      "edges": [
+        [
+          "A",
+          "C"
+        ]
+      ],
+      "infected_anchors": {
+        "A": false,
+        "B": true,
+        "C": false,
+        "D": true,
+        "E": true,
+        "S": true
+      },
+      "remaining_counts": {
+        "A": 0,
+        "B": 21,
+        "C": 0,
+        "D": 21,
+        "E": 5,
+        "S": 0
+      }
+    },
+    {
+      "case": "direct source-to-C injection",
+      "changed": [
+        "C"
+      ],
+      "complete_A_to_E": [
+        "A"
+      ],
+      "direct": [],
+      "edges": [
+        [
+          "S",
+          "C"
+        ]
+      ],
+      "infected_anchors": {
+        "A": false,
+        "B": true,
+        "C": true,
+        "D": true,
+        "E": true,
+        "S": true
+      },
+      "remaining_counts": {
+        "A": 0,
+        "B": 21,
+        "C": 13,
+        "D": 21,
+        "E": 5,
+        "S": 0
+      }
+    },
+    {
+      "case": "source restores A/B/C only",
+      "changed": [
+        "A",
+        "B",
+        "C"
+      ],
+      "complete_A_to_E": [
+        "D",
+        "E"
+      ],
+      "direct": [],
+      "edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ],
+        [
+          "S",
+          "C"
+        ]
+      ],
+      "infected_anchors": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": false,
+        "S": true
+      },
+      "remaining_counts": {
+        "A": 21,
+        "B": 21,
+        "C": 13,
+        "D": 0,
+        "E": 0,
+        "S": 0
+      }
+    },
+    {
+      "case": "source clear, independent D and E",
+      "changed": [
+        "A",
+        "B",
+        "C",
+        "S"
+      ],
+      "complete_A_to_E": [
+        "A",
+        "B",
+        "C"
+      ],
+      "direct": [
+        "S"
+      ],
+      "edges": [
+        [
+          "S",
+          "A"
+        ],
+        [
+          "S",
+          "B"
+        ],
+        [
+          "A",
+          "C"
+        ]
+      ],
+      "infected_anchors": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true,
+        "E": true,
+        "S": false
+      },
+      "remaining_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 21,
+        "E": 5,
+        "S": 0
+      }
+    },
+    {
+      "case": "injection cue after source disabled",
+      "changed": [],
+      "complete_A_to_E": [
+        "A",
+        "B",
+        "C"
+      ],
+      "direct": [],
+      "edges": [],
+      "infected_anchors": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": true,
+        "E": true,
+        "S": false
+      },
+      "remaining_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 21,
+        "E": 5,
+        "S": 0
+      }
+    }
+  ],
+  "failures": [],
+  "pulse_reference_radius": 4.5,
+  "scope": "Independent full-cell row footprints and local preview events. No gameplay or collision simulation.",
+  "state_checks": 49,
+  "total_checks_including_geometry": 93
+}

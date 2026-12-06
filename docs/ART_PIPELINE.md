@@ -135,3 +135,9 @@ foreach ($step in 'build','export') {
 Godot 包装同步设置保护罩中心与半径、受击参考点和独立飞行平面上的试件前伸。III 的两处静态顶点错位和裂纹在球核专用材质中完成。首轮技术记录及启动副本保留原版。R1 在相同 XL 下实拍新旧尺寸、旧材质 3 格控制、增强失稳、三香和后方遮挡。[运行与重采](evidence/p2-e/boss/r1/REVIEW.md)
 
 2026-12-05 最终归档采用上表 R1 GLB 及 Godot 包装。可编辑模型和建模脚本按既有美术工作根保存，仓内保留运行资产、导出参数、文件散列、场景与检测脚本。首轮四格和 3.6 格对照仍可按首轮记录查看。[AS-C05 正式归档](evidence/p2-e/boss/ARCHIVE.md)
+
+## P2-E.3 · 感染地面与预设事件
+
+每个区域使用程序化网格。在 XZ 平面以整数格心到区域中心的距离生成原始成员，以仍受感染的成员构造 1×1 四边形，高出原地板 0.006 格。三类地面共用空间 Shader 与材质，由实例参数选择纹样。碎片沿用 P2-D 的几何与材质，每区以一个 MultiMesh 管理最多八枚。单菱形和双层菱形与区域锚点同位，S 的外圈只在活动时脉动。[区域资产](../assets/infection/region.gd) · [地面材质](../assets/infection/ground.gdshader)
+
+按 F6 运行感染查看器。外部预设驱动完整净化圆、格心及锚点状态、沿配置边的贴地传输与源头回染。在同一释放时刻取地面结果，再取淡出的圆及沿边移动的碎片，避免以装饰效果的播放进度判断格子是否净化。近地短片与 P2-D 的空中保护传输分别复核。采集使用归档的四房机位及原有战斗实体，1080p、Vulkan Forward+、4× MSAA。逐帧以 60 Hz 采样并以 60 fps 编码，核对完整解码帧数。复现命令、原像素对照及原速影片见送验记录。[场景](../scenes/visual_tests/p2_e/infection/inspection.tscn) · [采集与复现](evidence/p2-e/infection/FIRST_LOOK.md) · [验收与边界](evidence/p2-e/infection/ARCHIVE.md)

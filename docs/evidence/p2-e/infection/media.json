@@ -1,0 +1,194 @@
+{
+  "entity_order": [
+    "CLEANER",
+    "sphere",
+    "player shot",
+    "Y",
+    "N"
+  ],
+  "lineup_rgb8_max_diff_ge_24_pixels": {
+    "line-2-0": [
+      532,
+      1645,
+      256,
+      1257,
+      1085
+    ],
+    "line-2-1": [
+      621,
+      1914,
+      390,
+      1205,
+      1132
+    ],
+    "line-2-2": [
+      614,
+      1904,
+      403,
+      1245,
+      1026
+    ],
+    "line-3-0": [
+      430,
+      1203,
+      191,
+      935,
+      805
+    ],
+    "line-3-1": [
+      496,
+      1471,
+      309,
+      893,
+      837
+    ],
+    "line-3-2": [
+      491,
+      1461,
+      324,
+      919,
+      755
+    ]
+  },
+  "lineup_method": "Same clock and camera with/without actors. Counts use separate non-overlapping screen strips around each projected position and include shadows.",
+  "crops": "1 source pixel = 1 output pixel",
+  "clips": {
+    "recursive": {
+      "frames_captured": 138,
+      "frames_decoded": 138,
+      "fps": 60,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "duration_seconds": 2.3,
+      "subtitle_track": "switchable Chinese event labels",
+      "preview_cues": [
+        [
+          0,
+          0.8,
+          "R3 · A、B、C 仍感染"
+        ],
+        [
+          0.8,
+          1.58,
+          "直接净化 S · A、B、C 同步恢复"
+        ],
+        [
+          1.58,
+          2.3,
+          "贴地显示 A → C · D、E 独立"
+        ]
+      ]
+    },
+    "reinfection": {
+      "frames_captured": 336,
+      "frames_decoded": 336,
+      "fps": 60,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "duration_seconds": 5.6,
+      "subtitle_track": "switchable Chinese event labels",
+      "preview_cues": [
+        [
+          0,
+          0.6,
+          "R3 · 活动源 S"
+        ],
+        [
+          0.6,
+          1.35,
+          "A 外围恢复 8 格"
+        ],
+        [
+          1.35,
+          1.95,
+          "直接净化 A · C 随之恢复"
+        ],
+        [
+          1.95,
+          2.5,
+          "B 外围恢复 8 格"
+        ],
+        [
+          2.5,
+          3.65,
+          "S 直接再感染 A、B、C"
+        ],
+        [
+          3.65,
+          4.85,
+          "净化 S · A、B、C 递归恢复"
+        ],
+        [
+          4.85,
+          5.6,
+          "预设再次尝试传播 · 源已停用"
+        ]
+      ]
+    },
+    "whole": {
+      "frames_captured": 108,
+      "frames_decoded": 108,
+      "fps": 60,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "duration_seconds": 1.8,
+      "subtitle_track": "switchable Chinese event labels",
+      "preview_cues": [
+        [
+          0,
+          0.8,
+          "R2 · 两个独立感染区"
+        ],
+        [
+          0.8,
+          1.8,
+          "中点释放 · 同时净化两个锚点"
+        ]
+      ]
+    }
+  },
+  "keyframes": [
+    {
+      "clip": "recursive",
+      "frame_0_based": 75,
+      "mean_abs_RGB8_codec_error": [
+        1.021833526234568,
+        1.2871793016975308,
+        1.9358362268518519
+      ]
+    },
+    {
+      "clip": "reinfection",
+      "frame_0_based": 121,
+      "mean_abs_RGB8_codec_error": [
+        1.0100766782407407,
+        1.2678327546296295,
+        1.9482166280864197
+      ]
+    },
+    {
+      "clip": "reinfection",
+      "frame_0_based": 154,
+      "mean_abs_RGB8_codec_error": [
+        0.9858945794753087,
+        1.271391300154321,
+        1.9151359953703704
+      ]
+    },
+    {
+      "clip": "reinfection",
+      "frame_0_based": 301,
+      "mean_abs_RGB8_codec_error": [
+        0.9963083526234567,
+        1.2730594135802469,
+        1.9243701774691357
+      ]
+    }
+  ]
+}

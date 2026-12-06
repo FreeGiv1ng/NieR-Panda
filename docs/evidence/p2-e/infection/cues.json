@@ -1,0 +1,125 @@
+{
+  "size": [
+    706,
+    652
+  ],
+  "source_size": [
+    1920,
+    1080
+  ],
+  "resampled": false,
+  "sources_sha256": {
+    "docs/evidence/p2-e/boss/r1/b05.mp4": "ea4f32fd5cb1ab1747858db1bc60da86734a7bd042991d051c2d6e18a5175f52",
+    "R2.png": "e87a912b855bf9426e7353eaabbe5905067518be3ea17521ae5a4aa6c5885a4b",
+    "line-2-0.png": "22cd2dc035012c9339cf75192c98677b20c5f5379abb6eb45682cf09cb926bf9",
+    "line-2-1.png": "9835bc1178bc836fea82cc68a4d5a33ec41f6d499983ad537ae33daee2f18615",
+    "line-2-2.png": "7badd7bd7e982a57dceb7fdbd8cb0f9cded75169eac69874090864b001550c42"
+  },
+  "panels": [
+    {
+      "label": "伤害感染  ·  每格独立交叉",
+      "source": "R2.png",
+      "crop_ltrb": [
+        610,
+        378,
+        940,
+        502
+      ],
+      "sheet_top_left_px": [
+        16,
+        81
+      ]
+    },
+    {
+      "label": "门禁  ·  白色门槛上的红斜纹",
+      "source": "R2.png",
+      "crop_ltrb": [
+        795,
+        25,
+        1125,
+        149
+      ],
+      "sheet_top_left_px": [
+        360,
+        81
+      ]
+    },
+    {
+      "label": "暖橙 Y 弹  ·  与白弹、深冷紫 N 同排",
+      "source": "line-2-1.png",
+      "crop_ltrb": [
+        797,
+        422,
+        1127,
+        546
+      ],
+      "sheet_top_left_px": [
+        16,
+        244
+      ]
+    },
+    {
+      "label": "B05  ·  橙色单虚线与紫色双虚线",
+      "source": "docs/evidence/p2-e/boss/r1/b05.mp4",
+      "crop_ltrb": [
+        795,
+        536,
+        1125,
+        660
+      ],
+      "sheet_top_left_px": [
+        360,
+        244
+      ]
+    },
+    {
+      "label": "普通",
+      "source": "line-2-0.png",
+      "crop_ltrb": [
+        871,
+        390,
+        1085,
+        545
+      ],
+      "sheet_top_left_px": [
+        16,
+        462
+      ]
+    },
+    {
+      "label": "伤害",
+      "source": "line-2-1.png",
+      "crop_ltrb": [
+        871,
+        390,
+        1085,
+        545
+      ],
+      "sheet_top_left_px": [
+        246,
+        462
+      ]
+    },
+    {
+      "label": "惯性",
+      "source": "line-2-2.png",
+      "crop_ltrb": [
+        871,
+        390,
+        1085,
+        545
+      ],
+      "sheet_top_left_px": [
+        476,
+        462
+      ]
+    }
+  ],
+  "b05": {
+    "source_commit": "b87d9a6905d10149e7090b3e7ad5e27513a5fe8b",
+    "seconds": 0.9,
+    "frame_zero_based": 54,
+    "fps": 60,
+    "source": "docs/evidence/p2-e/boss/r1/b05.mp4"
+  }
+}
