@@ -1,0 +1,772 @@
+{
+  "checks": [
+    {
+      "check": "R1.A builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "R1.B builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "R1.C builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "F builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "Capacity builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "H-01 builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "H-02 builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "H-03 builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "CP-01 builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "CP-02 builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "CP-03 builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "CP-BOSS builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "R5 builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "P-01 builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "P-02 builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "P-03 builds a populated instance",
+      "passed": true
+    },
+    {
+      "check": "six roles / sixteen identities",
+      "passed": true
+    },
+    {
+      "check": "fourteen Must / two adopted Should",
+      "passed": true
+    },
+    {
+      "check": "P-01 gate external samples",
+      "passed": true
+    },
+    {
+      "check": "P-02 active or deliberately skipped",
+      "passed": true
+    },
+    {
+      "check": "P-03 only after R6 success",
+      "passed": true
+    },
+    {
+      "check": "gallery releases previous room immediately",
+      "passed": true
+    },
+    {
+      "check": "gallery inherits archived camera and dimensions",
+      "passed": true
+    },
+    {
+      "check": "gallery cue 0 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r1 releases previous room immediately",
+      "passed": true
+    },
+    {
+      "check": "r1 inherits archived camera and dimensions",
+      "passed": true
+    },
+    {
+      "check": "r1 cue 0 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r1 cue 1 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r1 cue 2 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r1 cue 3 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "repair releases previous room immediately",
+      "passed": true
+    },
+    {
+      "check": "repair cue 0 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "repair cue 1 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "repair cue 2 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "repair cue 3 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "repair cue 4 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "repair cue 5 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "repair actual main floor is three wide",
+      "passed": true
+    },
+    {
+      "check": "repair actual length includes thresholds",
+      "passed": true
+    },
+    {
+      "check": "repair walls outside main three-wide prism",
+      "passed": true
+    },
+    {
+      "check": "repair working model geometry stays outside walking lane",
+      "passed": true
+    },
+    {
+      "check": "repair function props add no colliders",
+      "passed": true
+    },
+    {
+      "check": "3x3 left bay adjoins main lane",
+      "passed": true
+    },
+    {
+      "check": "H-01 center and reference proximity",
+      "passed": true
+    },
+    {
+      "check": "checkpoint releases previous room immediately",
+      "passed": true
+    },
+    {
+      "check": "checkpoint cue 0 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "checkpoint cue 1 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "checkpoint cue 2 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "checkpoint cue 3 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "checkpoint cue 4 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "checkpoint cue 5 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "checkpoint actual main floor is three wide",
+      "passed": true
+    },
+    {
+      "check": "checkpoint actual length includes thresholds",
+      "passed": true
+    },
+    {
+      "check": "checkpoint walls outside main three-wide prism",
+      "passed": true
+    },
+    {
+      "check": "checkpoint working model geometry stays outside walking lane",
+      "passed": true
+    },
+    {
+      "check": "checkpoint function props add no colliders",
+      "passed": true
+    },
+    {
+      "check": "CP-03 logical center and wall-mounted compact variant",
+      "passed": true
+    },
+    {
+      "check": "discovery inlay reaches center",
+      "passed": true
+    },
+    {
+      "check": "rest releases previous room immediately",
+      "passed": true
+    },
+    {
+      "check": "rest inherits archived camera and dimensions",
+      "passed": true
+    },
+    {
+      "check": "rest cue 0 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "rest cue 1 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "rest cue 2 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "rest cue 3 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "rest cue 4 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "rest cue 5 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "rest cue 6 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "rest four independent objects",
+      "passed": true
+    },
+    {
+      "check": "r5 releases previous room immediately",
+      "passed": true
+    },
+    {
+      "check": "r5 inherits archived camera and dimensions",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 0 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 1 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 2 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 3 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 4 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 5 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 6 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 7 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 8 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 9 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 10 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "r5 cue 11 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "core releases previous room immediately",
+      "passed": true
+    },
+    {
+      "check": "core cue 0 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "core cue 1 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "core cue 2 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "13x11 / checkpoint and one-way landing",
+      "passed": true
+    },
+    {
+      "check": "transport releases previous room immediately",
+      "passed": true
+    },
+    {
+      "check": "transport inherits archived camera and dimensions",
+      "passed": true
+    },
+    {
+      "check": "transport cue 0 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "transport cue 1 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "transport cue 2 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "transport cue 3 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "transport cue 4 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "transport cue 5 externally reachable",
+      "passed": true
+    },
+    {
+      "check": "occlusion releases previous room immediately",
+      "passed": true
+    },
+    {
+      "check": "occlusion inherits archived camera and dimensions",
+      "passed": true
+    },
+    {
+      "check": "rear / front / near wall samples under real occluders",
+      "passed": true
+    },
+    {
+      "check": "number and right arrow select repair and its condition cue",
+      "passed": true
+    },
+    {
+      "check": "space resumes",
+      "passed": true
+    },
+    {
+      "check": "space pauses",
+      "passed": true
+    },
+    {
+      "check": "R replays from zero",
+      "passed": true
+    },
+    {
+      "check": "Escape resets and pauses",
+      "passed": true
+    },
+    {
+      "check": "F1 hides instructions",
+      "passed": true
+    },
+    {
+      "check": "F1 restores instructions",
+      "passed": true
+    },
+    {
+      "check": "keyboard scene 1",
+      "passed": true
+    },
+    {
+      "check": "keyboard scene 2",
+      "passed": true
+    },
+    {
+      "check": "keyboard scene 3",
+      "passed": true
+    },
+    {
+      "check": "keyboard scene 4",
+      "passed": true
+    },
+    {
+      "check": "keyboard scene 5",
+      "passed": true
+    },
+    {
+      "check": "keyboard scene 6",
+      "passed": true
+    },
+    {
+      "check": "keyboard scene 7",
+      "passed": true
+    },
+    {
+      "check": "keyboard scene 8",
+      "passed": true
+    },
+    {
+      "check": "keyboard scene 9",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "samples": {
+    "catalog_counts": {
+      "checkpoint": 4,
+      "crystal": 1,
+      "file": 4,
+      "guardian": 1,
+      "portal": 3,
+      "repair": 3
+    },
+    "checkpoint": {
+      "camera_fov": 34.5,
+      "camera_xyz": [
+        0.0,
+        16.6893100738525,
+        -3.75708055496216
+      ],
+      "entities": {
+        "CP-03": [
+          -2.20000004768372,
+          1.0,
+          -10.0
+        ]
+      },
+      "room_xz": [
+        3,
+        4
+      ]
+    },
+    "checkpoint_bounds": {
+      "functional_center": [
+        0.0,
+        -10.0
+      ],
+      "main_floor": [
+        [
+          -1.5,
+          0.0,
+          -12.5
+        ],
+        [
+          1.5,
+          0.0,
+          -8.5
+        ]
+      ],
+      "model_root": [
+        -2.20000004768372,
+        1.0,
+        -10.0
+      ],
+      "visible_entity_union": [
+        [
+          -2.80542135238647,
+          1.0,
+          -10.4724998474121
+        ],
+        [
+          -1.59901857376099,
+          1.17024004459381,
+          -9.52750015258789
+        ]
+      ]
+    },
+    "core": {
+      "camera_fov": 34.5,
+      "camera_xyz": [
+        0.0,
+        23.8418712615967,
+        10.9898834228516
+      ],
+      "entities": {
+        "CP-BOSS": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "room_xz": [
+        13,
+        11
+      ]
+    },
+    "gallery": {
+      "camera_fov": 34.5,
+      "camera_xyz": [
+        0.0,
+        27.020788192749,
+        12.4552011489868
+      ],
+      "entities": {
+        "CP-01": [
+          4.0,
+          0.0,
+          -2.0
+        ],
+        "Capacity": [
+          -4.0,
+          0.0,
+          2.0
+        ],
+        "H-01": [
+          0.0,
+          0.0,
+          -2.0
+        ],
+        "P-01": [
+          4.0,
+          0.0,
+          2.0
+        ],
+        "R1.A": [
+          -4.0,
+          0.0,
+          -2.0
+        ],
+        "R5": [
+          0.0,
+          0.0,
+          2.0
+        ]
+      },
+      "room_xz": [
+        15,
+        13
+      ]
+    },
+    "occlusion": {
+      "camera_fov": 34.5,
+      "camera_xyz": [
+        0.0,
+        46.0942840576172,
+        21.247106552124
+      ],
+      "entities": {
+        "Front": [
+          0.0,
+          0.0,
+          0.300000011920929
+        ],
+        "Rear": [
+          0.0,
+          0.0,
+          -4.05000019073486
+        ],
+        "Wall": [
+          2.0,
+          0.0,
+          11.960000038147
+        ]
+      },
+      "room_xz": [
+        29,
+        25
+      ]
+    },
+    "r1": {
+      "camera_fov": 34.5,
+      "camera_xyz": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "entities": {
+        "R1.A": [
+          -4.0,
+          0.0,
+          1.0
+        ],
+        "R1.B": [
+          5.0,
+          0.0,
+          -3.0
+        ],
+        "R1.C": [
+          -5.0,
+          0.0,
+          -3.0
+        ]
+      },
+      "room_xz": [
+        21,
+        17
+      ]
+    },
+    "r5": {
+      "camera_fov": 34.5,
+      "camera_xyz": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "entities": {
+        "R5": [
+          0.0,
+          0.0,
+          4.0
+        ]
+      },
+      "room_xz": [
+        21,
+        17
+      ]
+    },
+    "repair": {
+      "camera_fov": 34.5,
+      "camera_xyz": [
+        -1.0,
+        16.6893100738525,
+        -3.75708055496216
+      ],
+      "entities": {
+        "H-01": [
+          -3.0,
+          0.0,
+          -11.0
+        ]
+      },
+      "room_xz": [
+        3,
+        5
+      ]
+    },
+    "repair_bounds": {
+      "functional_center": [
+        -3.0,
+        -11.0
+      ],
+      "main_floor": [
+        [
+          -1.5,
+          0.0,
+          -13.5
+        ],
+        [
+          1.5,
+          0.0,
+          -8.5
+        ]
+      ],
+      "model_root": [
+        -3.0,
+        0.0,
+        -11.0
+      ],
+      "visible_entity_union": [
+        [
+          -4.07999992370605,
+          0.0,
+          -11.835000038147
+        ],
+        [
+          -1.92000007629395,
+          0.587999999523163,
+          -10.164999961853
+        ]
+      ]
+    },
+    "rest": {
+      "camera_fov": 34.5,
+      "camera_xyz": [
+        0.0,
+        27.020788192749,
+        12.4552011489868
+      ],
+      "entities": {
+        "CP-02": [
+          0.0,
+          0.0,
+          -2.0
+        ],
+        "Capacity": [
+          3.0,
+          0.0,
+          0.0
+        ],
+        "F": [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        "P-02": [
+          0.0,
+          0.0,
+          -4.0
+        ]
+      },
+      "room_xz": [
+        15,
+        13
+      ]
+    },
+    "transport": {
+      "camera_fov": 34.5,
+      "camera_xyz": [
+        0.0,
+        27.020788192749,
+        12.4552011489868
+      ],
+      "entities": {
+        "P-03": [
+          -3.0,
+          0.0,
+          0.0
+        ]
+      },
+      "room_xz": [
+        15,
+        13
+      ]
+    }
+  }
+}

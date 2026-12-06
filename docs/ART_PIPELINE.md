@@ -141,3 +141,11 @@ Godot 包装同步设置保护罩中心与半径、受击参考点和独立飞�
 每个区域使用程序化网格。在 XZ 平面以整数格心到区域中心的距离生成原始成员，以仍受感染的成员构造 1×1 四边形，高出原地板 0.006 格。三类地面共用空间 Shader 与材质，由实例参数选择纹样。碎片沿用 P2-D 的几何与材质，每区以一个 MultiMesh 管理最多八枚。单菱形和双层菱形与区域锚点同位，S 的外圈只在活动时脉动。[区域资产](../assets/infection/region.gd) · [地面材质](../assets/infection/ground.gdshader)
 
 按 F6 运行感染查看器。外部预设驱动完整净化圆、格心及锚点状态、沿配置边的贴地传输与源头回染。在同一释放时刻取地面结果，再取淡出的圆及沿边移动的碎片，避免以装饰效果的播放进度判断格子是否净化。近地短片与 P2-D 的空中保护传输分别复核。采集使用归档的四房机位及原有战斗实体，1080p、Vulkan Forward+、4× MSAA。逐帧以 60 Hz 采样并以 60 fps 编码，核对完整解码帧数。复现命令、原像素对照及原速影片见送验记录。[场景](../scenes/visual_tests/p2_e/infection/inspection.tscn) · [采集与复现](evidence/p2-e/infection/FIRST_LOOK.md) · [验收与边界](evidence/p2-e/infection/ARCHIVE.md)
+
+## P2-E.4 · 功能实体与供能范围
+
+AS-F01～06 采用工程内可编辑的 Godot 程序化几何。模型共用浅色面板、石墨灰基座及功能标识材质，通过类型配置组合薄板、切角平台、快照堆栈、八面体、六段圆柱或方向平台。外部状态和事件时钟控制活动分件；单一完整度参数驱动六段。紧凑 CP-03 复用快照模型，按实际安装后的世界包络核对三格通路。文件污染复用 E.3 材质，离场与抵达复用 P2-D 的网格遮罩、抽离、传输与重组。[模型与共用几何](../assets/functions/) · [布局与事件脚本](../scenes/visual_tests/p2_e/functions/)
+
+R5 的 AS-S07 矩形采用贴地薄层、低透明淡青绿填充与内收直边，四个局部接收标记跟随 CLEANER。用同一 M 房机位比较供能区与 E.3 灰蓝惯性纹样。取样覆盖矩形内外、四条边与角点，以及守护结束撤销。正式能量与任务结算留待相应玩法阶段。[连续供能试件](../scenes/visual_tests/p2_e/functions/supply.gd) · [状态样片](evidence/p2-e/functions/supply-states.png)
+
+按 F6 打开功能实体查看器，数字键 1～9 切换场景，方向键逐状态查看，空格暂停，R 重播，Esc 复位。运行 `check_models.gd`、`check_stage.gd`、`check_layout.gd` 可分别重核实际网格、事件及空间。用 `capture.gd` 在 1920×1080、Forward+、4× MSAA 下生成原始帧，然后用 `review_functions.py` 输出原像素裁片、六段 60 fps 影片及解码记录。私有逐帧输出、工具安装与本机工作副本留在本地。[查看器](../scenes/visual_tests/p2_e/functions/inspection.tscn) · [采集参数](evidence/p2-e/functions/FIRST_LOOK.md) · [整理工具](../tools/p2_e/review_functions.py) · [验收与复审入口](evidence/p2-e/functions/ARCHIVE.md)

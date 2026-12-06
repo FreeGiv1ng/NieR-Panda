@@ -1,0 +1,836 @@
+{
+  "checks": [
+    {
+      "check": "instantiate R1.A",
+      "passed": true
+    },
+    {
+      "check": "instantiate R1.B",
+      "passed": true
+    },
+    {
+      "check": "instantiate R1.C",
+      "passed": true
+    },
+    {
+      "check": "instantiate F",
+      "passed": true
+    },
+    {
+      "check": "instantiate Capacity",
+      "passed": true
+    },
+    {
+      "check": "instantiate H-01",
+      "passed": true
+    },
+    {
+      "check": "instantiate H-02",
+      "passed": true
+    },
+    {
+      "check": "instantiate H-03",
+      "passed": true
+    },
+    {
+      "check": "instantiate CP-01",
+      "passed": true
+    },
+    {
+      "check": "instantiate CP-02",
+      "passed": true
+    },
+    {
+      "check": "instantiate CP-03",
+      "passed": true
+    },
+    {
+      "check": "instantiate CP-BOSS",
+      "passed": true
+    },
+    {
+      "check": "instantiate R5",
+      "passed": true
+    },
+    {
+      "check": "instantiate P-01",
+      "passed": true
+    },
+    {
+      "check": "instantiate P-02",
+      "passed": true
+    },
+    {
+      "check": "instantiate P-03",
+      "passed": true
+    },
+    {
+      "check": "16 identities, 14 Must and admitted file F + Capacity Should",
+      "passed": true
+    },
+    {
+      "check": "six reusable model responsibilities",
+      "passed": true
+    },
+    {
+      "check": "P-01 requires both story and active CP-01",
+      "passed": true
+    },
+    {
+      "check": "P-02 supports explicit skip and success, rejects failure",
+      "passed": true
+    },
+    {
+      "check": "P-03 requires R6 success",
+      "passed": true
+    },
+    {
+      "check": "fixed E.1 framing gallery",
+      "passed": true
+    },
+    {
+      "check": "fixed E.1 framing r1",
+      "passed": true
+    },
+    {
+      "check": "fixed E.1 framing rest",
+      "passed": true
+    },
+    {
+      "check": "fixed E.1 framing r5",
+      "passed": true
+    },
+    {
+      "check": "fixed E.1 framing transport",
+      "passed": true
+    },
+    {
+      "check": "fixed E.1 framing occlusion",
+      "passed": true
+    },
+    {
+      "check": "R1 real tiles and persistent files at 0.00",
+      "passed": true
+    },
+    {
+      "check": "R1 real tiles and persistent files at 1.03",
+      "passed": true
+    },
+    {
+      "check": "R1 real tiles and persistent files at 1.70",
+      "passed": true
+    },
+    {
+      "check": "R1 real tiles and persistent files at 2.10",
+      "passed": true
+    },
+    {
+      "check": "R1 real tiles and persistent files at 2.70",
+      "passed": true
+    },
+    {
+      "check": "R1 real tiles and persistent files at 3.40",
+      "passed": true
+    },
+    {
+      "check": "only the real B to C link carries the recursive flow",
+      "passed": true
+    },
+    {
+      "check": "rewind restores E.3 state and clears the pulse",
+      "passed": true
+    },
+    {
+      "check": "actual LINK-02 floor is three wide by five long",
+      "passed": true
+    },
+    {
+      "check": "actual 3x3 side bay touches west side of main strip",
+      "passed": true
+    },
+    {
+      "check": "repair center and reference reach",
+      "passed": true
+    },
+    {
+      "check": "bay and repair have no movement blocker",
+      "passed": true
+    },
+    {
+      "check": "repair infected",
+      "passed": true
+    },
+    {
+      "check": "repair conditional",
+      "passed": true
+    },
+    {
+      "check": "repair ready",
+      "passed": true
+    },
+    {
+      "check": "repair full",
+      "passed": true
+    },
+    {
+      "check": "near repair while full",
+      "passed": true
+    },
+    {
+      "check": "repair success",
+      "passed": true
+    },
+    {
+      "check": "near repair while success",
+      "passed": true
+    },
+    {
+      "check": "repair spent",
+      "passed": true
+    },
+    {
+      "check": "LINK-05 has 3x4 through floor, no collision object",
+      "passed": true
+    },
+    {
+      "check": "CP-03 compact with logical center (0,-10)",
+      "passed": true
+    },
+    {
+      "check": "compact mesh stays west of the entire three-unit passage",
+      "passed": true
+    },
+    {
+      "check": "CP-03 example 0 ready",
+      "passed": true
+    },
+    {
+      "check": "CP-03 example 1 skipped",
+      "passed": true
+    },
+    {
+      "check": "CP-03 example 2 ready",
+      "passed": true
+    },
+    {
+      "check": "CP-03 example 3 failed",
+      "passed": true
+    },
+    {
+      "check": "CP-03 example 4 success",
+      "passed": true
+    },
+    {
+      "check": "CP-03 example 5 active",
+      "passed": true
+    },
+    {
+      "check": "rest position F",
+      "passed": true
+    },
+    {
+      "check": "rest position Capacity",
+      "passed": true
+    },
+    {
+      "check": "rest position CP-02",
+      "passed": true
+    },
+    {
+      "check": "rest position P-02",
+      "passed": true
+    },
+    {
+      "check": "file and crystal are separate rendered entities",
+      "passed": true
+    },
+    {
+      "check": "file, crystal and portal cue 0",
+      "passed": true
+    },
+    {
+      "check": "file, crystal and portal cue 1",
+      "passed": true
+    },
+    {
+      "check": "file, crystal and portal cue 2",
+      "passed": true
+    },
+    {
+      "check": "file, crystal and portal cue 3",
+      "passed": true
+    },
+    {
+      "check": "file, crystal and portal cue 4",
+      "passed": true
+    },
+    {
+      "check": "file, crystal and portal cue 5",
+      "passed": true
+    },
+    {
+      "check": "file, crystal and portal cue 6",
+      "passed": true
+    },
+    {
+      "check": "CORE ACCESS 13x11, established arrival and CP",
+      "passed": true
+    },
+    {
+      "check": "CP-BOSS success opens only the combat exit 0",
+      "passed": true
+    },
+    {
+      "check": "CP-BOSS success opens only the combat exit 1",
+      "passed": true
+    },
+    {
+      "check": "CP-BOSS success opens only the combat exit 2",
+      "passed": true
+    },
+    {
+      "check": "continuous fill covers x[-6,6] z[1,7]",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 0",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 1",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 2",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 3",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 4",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 5",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 6",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 7",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 8",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 9",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 10",
+      "passed": true
+    },
+    {
+      "check": "R5 actual lit segments and local receiver 11",
+      "passed": true
+    },
+    {
+      "check": "inclusive supply centre (-6.0, 0.0, 1.0)",
+      "passed": true
+    },
+    {
+      "check": "inclusive supply centre (6.0, 0.0, 7.0)",
+      "passed": true
+    },
+    {
+      "check": "inclusive supply centre (0.0, 0.0, 4.0)",
+      "passed": true
+    },
+    {
+      "check": "inclusive supply centre (6.0001, 0.0, 7.0)",
+      "passed": true
+    },
+    {
+      "check": "inclusive supply centre (0.0, 0.0, 0.9999)",
+      "passed": true
+    },
+    {
+      "check": "node destruction leaves CLEANER intact",
+      "passed": true
+    },
+    {
+      "check": "successful example retains 3 segments and withdraws supply",
+      "passed": true
+    },
+    {
+      "check": "P2-D timed batch at 0.20",
+      "passed": true
+    },
+    {
+      "check": "CLEANER position and grid removal at 0.20",
+      "passed": true
+    },
+    {
+      "check": "P2-D timed batch at 0.90",
+      "passed": true
+    },
+    {
+      "check": "CLEANER position and grid removal at 0.90",
+      "passed": true
+    },
+    {
+      "check": "P2-D timed batch at 1.55",
+      "passed": true
+    },
+    {
+      "check": "CLEANER position and grid removal at 1.55",
+      "passed": true
+    },
+    {
+      "check": "P2-D timed batch at 2.18",
+      "passed": true
+    },
+    {
+      "check": "CLEANER position and grid removal at 2.18",
+      "passed": true
+    },
+    {
+      "check": "P2-D timed batch at 2.84",
+      "passed": true
+    },
+    {
+      "check": "CLEANER position and grid removal at 2.84",
+      "passed": true
+    },
+    {
+      "check": "P2-D timed batch at 3.64",
+      "passed": true
+    },
+    {
+      "check": "CLEANER position and grid removal at 3.64",
+      "passed": true
+    },
+    {
+      "check": "24 cancel/replay cycles retain node count and restore materials",
+      "passed": true
+    },
+    {
+      "check": "restored all original CLEANER mesh overrides",
+      "passed": true
+    },
+    {
+      "check": "pause holds frame",
+      "passed": true
+    },
+    {
+      "check": "resume advances clock",
+      "passed": true
+    },
+    {
+      "check": "changing exhibit releases all previous effects",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "trace": {
+    "catalog": {
+      "CP-01": {
+        "category": "checkpoint",
+        "compact": false,
+        "placement": "系统异常剧情区"
+      },
+      "CP-02": {
+        "category": "checkpoint",
+        "compact": false,
+        "placement": "中段休整区"
+      },
+      "CP-03": {
+        "category": "checkpoint",
+        "compact": true,
+        "placement": "LINK-05"
+      },
+      "CP-BOSS": {
+        "category": "checkpoint",
+        "compact": false,
+        "placement": "CORE ACCESS"
+      },
+      "Capacity": {
+        "category": "crystal",
+        "compact": false,
+        "placement": "中段休整区"
+      },
+      "F": {
+        "category": "file",
+        "compact": false,
+        "placement": "中段休整区"
+      },
+      "H-01": {
+        "category": "repair",
+        "compact": false,
+        "placement": "LINK-02"
+      },
+      "H-02": {
+        "category": "repair",
+        "compact": false,
+        "placement": "LINK-03"
+      },
+      "H-03": {
+        "category": "repair",
+        "compact": false,
+        "placement": "LINK-04"
+      },
+      "P-01": {
+        "category": "portal",
+        "compact": false,
+        "placement": "系统异常剧情区"
+      },
+      "P-02": {
+        "category": "portal",
+        "compact": false,
+        "placement": "中段休整区"
+      },
+      "P-03": {
+        "category": "portal",
+        "compact": false,
+        "placement": "R6 出口"
+      },
+      "R1.A": {
+        "category": "file",
+        "compact": false,
+        "placement": "R1"
+      },
+      "R1.B": {
+        "category": "file",
+        "compact": false,
+        "placement": "R1"
+      },
+      "R1.C": {
+        "category": "file",
+        "compact": false,
+        "placement": "R1"
+      },
+      "R5": {
+        "category": "guardian",
+        "compact": false,
+        "placement": "R5"
+      }
+    },
+    "halls": {
+      "cp03_floor": [
+        3,
+        4
+      ],
+      "cp03_mesh_max_x": -1.61540007591248,
+      "cp03_west_wall_inner_x": -1.5,
+      "repair_annex": [
+        3,
+        3
+      ],
+      "repair_floor": [
+        3,
+        5
+      ],
+      "repair_reach": 1.1
+    },
+    "r1": [
+      {
+        "models": [
+          "infected",
+          "infected",
+          "infected"
+        ],
+        "seconds": 0.0,
+        "submitted_cells": [
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "models": [
+          "partial",
+          "infected",
+          "infected"
+        ],
+        "seconds": 1.03,
+        "submitted_cells": [
+          4,
+          5,
+          5
+        ]
+      },
+      {
+        "models": [
+          "cleansed",
+          "infected",
+          "infected"
+        ],
+        "seconds": 1.7,
+        "submitted_cells": [
+          0,
+          5,
+          5
+        ]
+      },
+      {
+        "models": [
+          "restored",
+          "infected",
+          "infected"
+        ],
+        "seconds": 2.1,
+        "submitted_cells": [
+          0,
+          5,
+          5
+        ]
+      },
+      {
+        "models": [
+          "restored",
+          "cleansed",
+          "cleansed"
+        ],
+        "seconds": 2.7,
+        "submitted_cells": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "models": [
+          "restored",
+          "restored",
+          "restored"
+        ],
+        "seconds": 3.4,
+        "submitted_cells": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "r5": [
+      {
+        "cue": 0,
+        "field": false,
+        "lit": 6,
+        "player_xz": [
+          -2.0,
+          6.0
+        ],
+        "receiver": false,
+        "state": "intact"
+      },
+      {
+        "cue": 1,
+        "field": true,
+        "lit": 6,
+        "player_xz": [
+          -6.90000009536743,
+          5.80000019073486
+        ],
+        "receiver": false,
+        "state": "intact"
+      },
+      {
+        "cue": 2,
+        "field": true,
+        "lit": 6,
+        "player_xz": [
+          -6.0,
+          5.80000019073486
+        ],
+        "receiver": true,
+        "state": "intact"
+      },
+      {
+        "cue": 3,
+        "field": true,
+        "lit": 6,
+        "player_xz": [
+          -2.0,
+          6.0
+        ],
+        "receiver": true,
+        "state": "intact"
+      },
+      {
+        "cue": 4,
+        "field": true,
+        "lit": 5,
+        "player_xz": [
+          -2.0,
+          6.0
+        ],
+        "receiver": true,
+        "state": "hit"
+      },
+      {
+        "cue": 5,
+        "field": true,
+        "lit": 4,
+        "player_xz": [
+          -2.0,
+          6.0
+        ],
+        "receiver": true,
+        "state": "hit"
+      },
+      {
+        "cue": 6,
+        "field": true,
+        "lit": 3,
+        "player_xz": [
+          -2.0,
+          6.0
+        ],
+        "receiver": true,
+        "state": "hit"
+      },
+      {
+        "cue": 7,
+        "field": true,
+        "lit": 2,
+        "player_xz": [
+          -2.0,
+          6.0
+        ],
+        "receiver": true,
+        "state": "low"
+      },
+      {
+        "cue": 8,
+        "field": true,
+        "lit": 1,
+        "player_xz": [
+          -2.0,
+          6.0
+        ],
+        "receiver": true,
+        "state": "low"
+      },
+      {
+        "cue": 9,
+        "field": false,
+        "lit": 0,
+        "player_xz": [
+          -2.0,
+          6.0
+        ],
+        "receiver": false,
+        "state": "destroyed"
+      },
+      {
+        "cue": 10,
+        "field": true,
+        "lit": 3,
+        "player_xz": [
+          -2.0,
+          6.0
+        ],
+        "receiver": true,
+        "state": "hit"
+      },
+      {
+        "cue": 11,
+        "field": false,
+        "lit": 3,
+        "player_xz": [
+          -2.0,
+          6.0
+        ],
+        "receiver": false,
+        "state": "stable"
+      }
+    ],
+    "transport": [
+      {
+        "cleaner_removed": 0.0,
+        "extract_transfer_reconstruct": [
+          0,
+          0,
+          0
+        ],
+        "player_xz": [
+          -3.0,
+          0.0
+        ],
+        "seconds": 0.2
+      },
+      {
+        "cleaner_removed": 0.0,
+        "extract_transfer_reconstruct": [
+          0,
+          0,
+          0
+        ],
+        "player_xz": [
+          -3.0,
+          0.0
+        ],
+        "seconds": 0.9
+      },
+      {
+        "cleaner_removed": 0.450074074074074,
+        "extract_transfer_reconstruct": [
+          36,
+          0,
+          0
+        ],
+        "player_xz": [
+          -3.0,
+          0.0
+        ],
+        "seconds": 1.55
+      },
+      {
+        "cleaner_removed": 1.0,
+        "extract_transfer_reconstruct": [
+          0,
+          20,
+          0
+        ],
+        "player_xz": [
+          -3.0,
+          0.0
+        ],
+        "seconds": 2.18
+      },
+      {
+        "cleaner_removed": 0.518746093750001,
+        "extract_transfer_reconstruct": [
+          0,
+          0,
+          36
+        ],
+        "player_xz": [
+          3.0,
+          0.0
+        ],
+        "seconds": 2.84
+      },
+      {
+        "cleaner_removed": 0.0,
+        "extract_transfer_reconstruct": [
+          0,
+          0,
+          0
+        ],
+        "player_xz": [
+          3.0,
+          0.0
+        ],
+        "seconds": 3.64
+      }
+    ]
+  }
+}

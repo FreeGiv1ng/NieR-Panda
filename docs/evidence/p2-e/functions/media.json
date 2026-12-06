@@ -1,0 +1,246 @@
+{
+  "clips": {
+    "checkpoint": {
+      "decoded_frames": 252,
+      "decoded_duration_seconds": 4.2,
+      "fps": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "decoder_exit": 0,
+      "samples": [
+        {
+          "frame": 52,
+          "seconds": 0.8666666666666667,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.7608010223765432,
+            1.1470543981481482,
+            1.9292751736111111
+          ]
+        },
+        {
+          "frame": 137,
+          "seconds": 2.283333333333333,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.7646894290123457,
+            1.1504335455246915,
+            1.9295090663580248
+          ]
+        },
+        {
+          "frame": 183,
+          "seconds": 3.05,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.7643653549382716,
+            1.150267650462963,
+            1.9278255208333333
+          ]
+        }
+      ],
+      "sha256": "5c87daae7eda3c8b5dfd2c04a488a6f81b88eb9213d833c00abf99401193ea92"
+    },
+    "r1": {
+      "decoded_frames": 216,
+      "decoded_duration_seconds": 3.6,
+      "fps": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "decoder_exit": 0,
+      "samples": [
+        {
+          "frame": 54,
+          "seconds": 0.9,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.9939236111111112,
+            1.1601982060185185,
+            1.8894921875
+          ]
+        },
+        {
+          "frame": 107,
+          "seconds": 1.7833333333333334,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.9746074459876544,
+            1.2618436535493827,
+            1.876250964506173
+          ]
+        },
+        {
+          "frame": 167,
+          "seconds": 2.783333333333333,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.9461906828703703,
+            1.2136082175925926,
+            1.8801003086419754
+          ]
+        }
+      ],
+      "sha256": "31f3b702f344421bca974197bf41f39ca03988faa84cc8e9564a26a344a18bd7"
+    },
+    "r5": {
+      "decoded_frames": 330,
+      "decoded_duration_seconds": 5.5,
+      "fps": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "decoder_exit": 0,
+      "samples": [
+        {
+          "frame": 173,
+          "seconds": 2.8833333333333333,
+          "mean_abs_rgb8_difference_vs_source": [
+            1.0006828703703703,
+            1.2661998456790124,
+            1.951306423611111
+          ]
+        },
+        {
+          "frame": 223,
+          "seconds": 3.716666666666667,
+          "mean_abs_rgb8_difference_vs_source": [
+            1.0336916473765432,
+            1.2555406057098766,
+            1.929330150462963
+          ]
+        },
+        {
+          "frame": 307,
+          "seconds": 5.116666666666666,
+          "mean_abs_rgb8_difference_vs_source": [
+            1.023891300154321,
+            1.2492201967592593,
+            1.9095085841049382
+          ]
+        }
+      ],
+      "sha256": "1787bd719873b4786d7d9cba13a9e73349b0aa5dea9572bd7cbd4ef753f78839"
+    },
+    "repair": {
+      "decoded_frames": 246,
+      "decoded_duration_seconds": 4.1,
+      "fps": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "decoder_exit": 0,
+      "samples": [
+        {
+          "frame": 93,
+          "seconds": 1.55,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.8223080632716049,
+            1.1595799575617285,
+            1.9042679398148148
+          ]
+        },
+        {
+          "frame": 136,
+          "seconds": 2.2666666666666666,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.8228988233024691,
+            1.1598644868827162,
+            1.9040735918209877
+          ]
+        },
+        {
+          "frame": 182,
+          "seconds": 3.033333333333333,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.8283863811728395,
+            1.1634891010802468,
+            1.9062181712962962
+          ]
+        }
+      ],
+      "sha256": "1b26310ef19a423662de1acf4cb8aa2c0a190365b41eb6785ec011104863b273"
+    },
+    "rest": {
+      "decoded_frames": 312,
+      "decoded_duration_seconds": 5.2,
+      "fps": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "decoder_exit": 0,
+      "samples": [
+        {
+          "frame": 58,
+          "seconds": 0.9666666666666667,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.9537331211419753,
+            1.1897145061728396,
+            1.95155574845679
+          ]
+        },
+        {
+          "frame": 160,
+          "seconds": 2.6666666666666665,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.9523779899691358,
+            1.1885816936728395,
+            1.9508830054012345
+          ]
+        },
+        {
+          "frame": 206,
+          "seconds": 3.433333333333333,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.9503631365740741,
+            1.1883849344135802,
+            1.9499112654320987
+          ]
+        }
+      ],
+      "sha256": "2d8a5356c385d3b5658123080a623866fc1b3b2df07e4230072662812ceb8735"
+    },
+    "transport": {
+      "decoded_frames": 231,
+      "decoded_duration_seconds": 3.85,
+      "fps": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "decoder_exit": 0,
+      "samples": [
+        {
+          "frame": 94,
+          "seconds": 1.5666666666666667,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.9309866898148148,
+            1.186016589506173,
+            1.9333203125
+          ]
+        },
+        {
+          "frame": 132,
+          "seconds": 2.2,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.9334384645061728,
+            1.1862707368827161,
+            1.9360942322530865
+          ]
+        },
+        {
+          "frame": 169,
+          "seconds": 2.816666666666667,
+          "mean_abs_rgb8_difference_vs_source": [
+            0.9366073495370371,
+            1.1895775462962963,
+            1.9383854166666667
+          ]
+        }
+      ],
+      "sha256": "94e06811fe4badb1af25f346f9cc634c3d3d93e1ec81115a81813a78f605b3d4"
+    }
+  },
+  "total_frames": 1587,
+  "event_clock_hz": 60
+}

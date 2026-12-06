@@ -1,0 +1,725 @@
+{
+  "bounds_xyz": {
+    "CLEANER_reference": {
+      "max": [
+        0.47,
+        0.24,
+        0.49
+      ],
+      "min": [
+        -0.47,
+        0.0,
+        -0.49
+      ],
+      "size": [
+        0.94,
+        0.24,
+        0.98
+      ],
+      "visible_surfaces": 6,
+      "visible_vertices": 440
+    },
+    "CP-03_compact_ready": {
+      "max": [
+        0.5846,
+        0.15708,
+        0.4725
+      ],
+      "min": [
+        -0.5846,
+        0.0,
+        -0.4725
+      ],
+      "size": [
+        1.1692,
+        0.15708,
+        0.945
+      ],
+      "visible_surfaces": 13,
+      "visible_vertices": 1716
+    },
+    "checkpoint": {
+      "active": {
+        "max": [
+          0.79,
+          0.561,
+          0.675
+        ],
+        "min": [
+          -0.79,
+          0.0,
+          -0.675
+        ],
+        "size": [
+          1.58,
+          0.561,
+          1.35
+        ],
+        "visible_surfaces": 13,
+        "visible_vertices": 1716
+      },
+      "failed": {
+        "max": [
+          0.84262,
+          0.563,
+          0.675
+        ],
+        "min": [
+          -0.80162,
+          0.0,
+          -0.675
+        ],
+        "size": [
+          1.64425,
+          0.563,
+          1.35
+        ],
+        "visible_surfaces": 13,
+        "visible_vertices": 1716
+      },
+      "ready": {
+        "max": [
+          0.79,
+          0.561,
+          0.675
+        ],
+        "min": [
+          -0.79,
+          0.0,
+          -0.675
+        ],
+        "size": [
+          1.58,
+          0.561,
+          1.35
+        ],
+        "visible_surfaces": 13,
+        "visible_vertices": 1716
+      },
+      "skipped": {
+        "max": [
+          0.79,
+          0.561,
+          0.675
+        ],
+        "min": [
+          -0.79,
+          0.0,
+          -0.675
+        ],
+        "size": [
+          1.58,
+          0.561,
+          1.35
+        ],
+        "visible_surfaces": 12,
+        "visible_vertices": 1584
+      },
+      "success": {
+        "max": [
+          0.85885,
+          0.608,
+          0.675
+        ],
+        "min": [
+          -0.86485,
+          0.0,
+          -0.675
+        ],
+        "size": [
+          1.7237,
+          0.608,
+          1.35
+        ],
+        "visible_surfaces": 14,
+        "visible_vertices": 1848
+      }
+    },
+    "crystal": {
+      "locked": {
+        "max": [
+          0.54,
+          1.32,
+          0.54
+        ],
+        "min": [
+          -0.54,
+          0.0,
+          -0.54
+        ],
+        "size": [
+          1.08,
+          1.32,
+          1.08
+        ],
+        "visible_surfaces": 8,
+        "visible_vertices": 652
+      },
+      "ready": {
+        "max": [
+          0.54,
+          1.70917,
+          0.54
+        ],
+        "min": [
+          -0.54,
+          0.0,
+          -0.54
+        ],
+        "size": [
+          1.08,
+          1.70917,
+          1.08
+        ],
+        "visible_surfaces": 8,
+        "visible_vertices": 652
+      },
+      "spent": {
+        "max": [
+          0.54,
+          0.23,
+          0.54
+        ],
+        "min": [
+          -0.54,
+          0.0,
+          -0.54
+        ],
+        "size": [
+          1.08,
+          0.23,
+          1.08
+        ],
+        "visible_surfaces": 6,
+        "visible_vertices": 604
+      },
+      "success": {
+        "max": [
+          0.65798,
+          1.63051,
+          0.65798
+        ],
+        "min": [
+          -0.65798,
+          0.0,
+          -0.65798
+        ],
+        "size": [
+          1.31596,
+          1.63051,
+          1.31596
+        ],
+        "visible_surfaces": 12,
+        "visible_vertices": 1180
+      },
+      "unlocked": {
+        "max": [
+          0.65798,
+          1.70917,
+          0.65798
+        ],
+        "min": [
+          -0.65798,
+          0.0,
+          -0.65798
+        ],
+        "size": [
+          1.31596,
+          1.70917,
+          1.31596
+        ],
+        "visible_surfaces": 12,
+        "visible_vertices": 1180
+      }
+    },
+    "file": {
+      "cleansed": {
+        "max": [
+          0.58501,
+          0.9401,
+          0.75895
+        ],
+        "min": [
+          -0.64167,
+          0.21611,
+          -0.73115
+        ],
+        "size": [
+          1.22668,
+          0.724,
+          1.49011
+        ],
+        "visible_surfaces": 11,
+        "visible_vertices": 1290
+      },
+      "infected": {
+        "max": [
+          0.58501,
+          0.9401,
+          0.75895
+        ],
+        "min": [
+          -0.64167,
+          0.21611,
+          -0.73115
+        ],
+        "size": [
+          1.22668,
+          0.724,
+          1.49011
+        ],
+        "visible_surfaces": 9,
+        "visible_vertices": 990
+      },
+      "partial": {
+        "max": [
+          0.58501,
+          0.9401,
+          0.75895
+        ],
+        "min": [
+          -0.64167,
+          0.21611,
+          -0.73115
+        ],
+        "size": [
+          1.22668,
+          0.724,
+          1.49011
+        ],
+        "visible_surfaces": 9,
+        "visible_vertices": 990
+      },
+      "restored": {
+        "max": [
+          0.58501,
+          0.9401,
+          0.75895
+        ],
+        "min": [
+          -0.64167,
+          0.21611,
+          -0.73115
+        ],
+        "size": [
+          1.22668,
+          0.724,
+          1.49011
+        ],
+        "visible_surfaces": 8,
+        "visible_vertices": 894
+      }
+    },
+    "guardian": {
+      "destroyed": {
+        "max": [
+          0.74,
+          0.81292,
+          0.74
+        ],
+        "min": [
+          -0.74,
+          0.0,
+          -0.74
+        ],
+        "size": [
+          1.48,
+          0.81292,
+          1.48
+        ],
+        "visible_surfaces": 27,
+        "visible_vertices": 2996
+      },
+      "hit": {
+        "max": [
+          0.74,
+          1.51,
+          0.74
+        ],
+        "min": [
+          -0.74,
+          0.0,
+          -0.74
+        ],
+        "size": [
+          1.48,
+          1.51,
+          1.48
+        ],
+        "visible_surfaces": 21,
+        "visible_vertices": 2204
+      },
+      "intact": {
+        "max": [
+          0.74,
+          1.51,
+          0.74
+        ],
+        "min": [
+          -0.74,
+          0.0,
+          -0.74
+        ],
+        "size": [
+          1.48,
+          1.51,
+          1.48
+        ],
+        "visible_surfaces": 21,
+        "visible_vertices": 2204
+      },
+      "low": {
+        "max": [
+          0.74,
+          1.51,
+          0.74
+        ],
+        "min": [
+          -0.74,
+          0.0,
+          -0.74
+        ],
+        "size": [
+          1.48,
+          1.51,
+          1.48
+        ],
+        "visible_surfaces": 21,
+        "visible_vertices": 2204
+      },
+      "stable": {
+        "max": [
+          0.74,
+          1.38,
+          0.74
+        ],
+        "min": [
+          -0.74,
+          0.0,
+          -0.74
+        ],
+        "size": [
+          1.48,
+          1.38,
+          1.48
+        ],
+        "visible_surfaces": 23,
+        "visible_vertices": 2468
+      }
+    },
+    "portal": {
+      "arrived": {
+        "max": [
+          1.185,
+          0.87,
+          1.06
+        ],
+        "min": [
+          -1.185,
+          0.0,
+          -1.06
+        ],
+        "size": [
+          2.37,
+          0.87,
+          2.12
+        ],
+        "visible_surfaces": 25,
+        "visible_vertices": 3300
+      },
+      "locked": {
+        "max": [
+          1.185,
+          0.87,
+          1.06
+        ],
+        "min": [
+          -1.185,
+          0.0,
+          -1.06
+        ],
+        "size": [
+          2.37,
+          0.87,
+          2.12
+        ],
+        "visible_surfaces": 15,
+        "visible_vertices": 1980
+      },
+      "ready": {
+        "max": [
+          1.185,
+          0.87,
+          1.06
+        ],
+        "min": [
+          -1.185,
+          0.0,
+          -1.06
+        ],
+        "size": [
+          2.37,
+          0.87,
+          2.12
+        ],
+        "visible_surfaces": 19,
+        "visible_vertices": 2508
+      },
+      "transit": {
+        "max": [
+          1.185,
+          0.87,
+          1.06
+        ],
+        "min": [
+          -1.185,
+          0.0,
+          -1.06
+        ],
+        "size": [
+          2.37,
+          0.87,
+          2.12
+        ],
+        "visible_surfaces": 25,
+        "visible_vertices": 3300
+      }
+    },
+    "repair": {
+      "conditional": {
+        "max": [
+          1.08,
+          0.588,
+          0.835
+        ],
+        "min": [
+          -1.08,
+          0.0,
+          -0.835
+        ],
+        "size": [
+          2.16,
+          0.588,
+          1.67
+        ],
+        "visible_surfaces": 12,
+        "visible_vertices": 1584
+      },
+      "full": {
+        "max": [
+          1.08,
+          0.588,
+          0.835
+        ],
+        "min": [
+          -1.08,
+          0.0,
+          -0.835
+        ],
+        "size": [
+          2.16,
+          0.588,
+          1.67
+        ],
+        "visible_surfaces": 15,
+        "visible_vertices": 1980
+      },
+      "infected": {
+        "max": [
+          1.08,
+          0.588,
+          0.835
+        ],
+        "min": [
+          -1.08,
+          0.0,
+          -0.835
+        ],
+        "size": [
+          2.16,
+          0.588,
+          1.67
+        ],
+        "visible_surfaces": 12,
+        "visible_vertices": 1584
+      },
+      "ready": {
+        "max": [
+          1.08,
+          0.588,
+          0.835
+        ],
+        "min": [
+          -1.08,
+          0.0,
+          -0.835
+        ],
+        "size": [
+          2.16,
+          0.588,
+          1.67
+        ],
+        "visible_surfaces": 12,
+        "visible_vertices": 1584
+      },
+      "spent": {
+        "max": [
+          1.08,
+          0.588,
+          0.835
+        ],
+        "min": [
+          -1.08,
+          0.0,
+          -0.835
+        ],
+        "size": [
+          2.16,
+          0.588,
+          1.67
+        ],
+        "visible_surfaces": 11,
+        "visible_vertices": 1452
+      },
+      "success": {
+        "max": [
+          1.08,
+          0.7723,
+          0.835
+        ],
+        "min": [
+          -1.08,
+          0.0,
+          -0.835
+        ],
+        "size": [
+          2.16,
+          0.7723,
+          1.67
+        ],
+        "visible_surfaces": 16,
+        "visible_vertices": 2112
+      }
+    }
+  },
+  "checks": {
+    "checkpoint/active/rejected": true,
+    "checkpoint/active/skipped": true,
+    "checkpoint/active/verified": true,
+    "checkpoint/active/visible_geometry": true,
+    "checkpoint/active/write_fx": true,
+    "checkpoint/deterministic_reset": true,
+    "checkpoint/failed/rejected": true,
+    "checkpoint/failed/skipped": true,
+    "checkpoint/failed/verified": true,
+    "checkpoint/failed/visible_geometry": true,
+    "checkpoint/failed/write_fx": true,
+    "checkpoint/no_collision_nodes": true,
+    "checkpoint/ready/rejected": true,
+    "checkpoint/ready/skipped": true,
+    "checkpoint/ready/verified": true,
+    "checkpoint/ready/visible_geometry": true,
+    "checkpoint/ready/write_fx": true,
+    "checkpoint/reuse": true,
+    "checkpoint/skipped/rejected": true,
+    "checkpoint/skipped/skipped": true,
+    "checkpoint/skipped/verified": true,
+    "checkpoint/skipped/visible_geometry": true,
+    "checkpoint/skipped/write_fx": true,
+    "checkpoint/success/rejected": true,
+    "checkpoint/success/skipped": true,
+    "checkpoint/success/verified": true,
+    "checkpoint/success/visible_geometry": true,
+    "checkpoint/success/write_fx": true,
+    "compact/low_profile": true,
+    "compact/no_collision": true,
+    "crystal/deterministic_reset": true,
+    "crystal/locked/octahedron": true,
+    "crystal/locked/visible_geometry": true,
+    "crystal/no_collision_nodes": true,
+    "crystal/ready/octahedron": true,
+    "crystal/ready/visible_geometry": true,
+    "crystal/reuse": true,
+    "crystal/spent/octahedron": true,
+    "crystal/spent/visible_geometry": true,
+    "crystal/success/octahedron": true,
+    "crystal/success/visible_geometry": true,
+    "crystal/unlocked/octahedron": true,
+    "crystal/unlocked/visible_geometry": true,
+    "file/cleansed/surface": true,
+    "file/cleansed/visible_geometry": true,
+    "file/deterministic_reset": true,
+    "file/infected/surface": true,
+    "file/infected/visible_geometry": true,
+    "file/no_collision_nodes": true,
+    "file/partial/surface": true,
+    "file/partial/visible_geometry": true,
+    "file/restored/surface": true,
+    "file/restored/visible_geometry": true,
+    "file/reuse": true,
+    "guardian/destroyed/count": true,
+    "guardian/destroyed/seated_core": true,
+    "guardian/destroyed/visible_geometry": true,
+    "guardian/deterministic_reset": true,
+    "guardian/hit/count": true,
+    "guardian/hit/seated_core": true,
+    "guardian/hit/visible_geometry": true,
+    "guardian/input_0": true,
+    "guardian/input_1": true,
+    "guardian/input_2": true,
+    "guardian/input_3": true,
+    "guardian/input_4": true,
+    "guardian/input_5": true,
+    "guardian/input_6": true,
+    "guardian/intact/count": true,
+    "guardian/intact/seated_core": true,
+    "guardian/intact/visible_geometry": true,
+    "guardian/low/count": true,
+    "guardian/low/seated_core": true,
+    "guardian/low/visible_geometry": true,
+    "guardian/no_collision_nodes": true,
+    "guardian/reuse": true,
+    "guardian/stable/count": true,
+    "guardian/stable/seated_core": true,
+    "guardian/stable/visible_geometry": true,
+    "portal/arrived/direction": true,
+    "portal/arrived/rails": true,
+    "portal/arrived/visible_geometry": true,
+    "portal/deterministic_reset": true,
+    "portal/locked/direction": true,
+    "portal/locked/rails": true,
+    "portal/locked/visible_geometry": true,
+    "portal/no_collision_nodes": true,
+    "portal/ready/direction": true,
+    "portal/ready/rails": true,
+    "portal/ready/visible_geometry": true,
+    "portal/reuse": true,
+    "portal/transit/direction": true,
+    "portal/transit/rails": true,
+    "portal/transit/visible_geometry": true,
+    "repair/conditional/reward_fx": true,
+    "repair/conditional/surface": true,
+    "repair/conditional/visible_geometry": true,
+    "repair/deterministic_reset": true,
+    "repair/full/reward_fx": true,
+    "repair/full/surface": true,
+    "repair/full/visible_geometry": true,
+    "repair/infected/reward_fx": true,
+    "repair/infected/surface": true,
+    "repair/infected/visible_geometry": true,
+    "repair/no_collision_nodes": true,
+    "repair/ready/reward_fx": true,
+    "repair/ready/surface": true,
+    "repair/ready/visible_geometry": true,
+    "repair/reuse": true,
+    "repair/spent/reward_fx": true,
+    "repair/spent/surface": true,
+    "repair/spent/visible_geometry": true,
+    "repair/success/reward_fx": true,
+    "repair/success/surface": true,
+    "repair/success/visible_geometry": true
+  },
+  "count": 115,
+  "failures": [],
+  "method": "World vertices of every visible surface at t=0.35 s; local test origin (0,0,0). Compact CP and CLEANER sampled at rest. Zero collision shapes attached to models."
+}
