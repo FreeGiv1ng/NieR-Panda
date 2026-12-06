@@ -1,6 +1,6 @@
 # P2-E 阶段综合验收与复审入口
 
-2026-12-06。E.1～E.5 的用户艺术验收已齐，五个批次均有独立正式归档。E.1～E.4 固定提交已通过 ChatGPT 独立复审；E.5 已同步，待固定提交独立复审。E.6 以 E.5 正式提交为输入，核对工程继承、干净导入、各查看器与历史证据。E.6 本身也待 ChatGPT 固定提交独立复审。下表中的工程测试是各批当时的 Codex 实测，本次重新执行的项目另列于后文。[冻结基线与资产清单](phase/ASSETS.md) · [风险、RVT 与 P2-F 交接](phase/RISKS_AND_HANDOFF.md)
+2026-12-06。E.1～E.5 的用户艺术验收已齐，五个批次均有独立正式归档。E.1～E.6 固定提交均已通过 ChatGPT 独立复审。E.6 以 E.5 正式提交为输入，核对工程继承、干净导入、各查看器与历史证据。E.6 已获接受为阶段综合归档基线。下表中的工程测试是各批当时的 Codex 实测，本次重新执行的项目另列于后文。[冻结基线与资产清单](phase/ASSETS.md) · [风险、RVT 与 P2-F 交接](phase/RISKS_AND_HANDOFF.md)
 
 ## 批次验收矩阵
 
@@ -10,7 +10,7 @@
 | [E.2 PANDA CORE](boss/ARCHIVE.md) · DEC-074、109、110 | [三格模型](../../../assets/boss/panda_core.glb)、[包装](../../../assets/boss/panda_core.tscn)、[三香扫描](../../../scenes/visual_tests/p2_e/boss/scan.gd)；[XL Boss 查看器](../../../scenes/visual_tests/p2_e/boss/inspection.tscn) | R1 有 18 项回归、78 项 GPU 舞台检查，核对 29 个表面及 6,301 个顶点。[回归](boss/r1/regression.json) · [五态与几何](boss/r1/stage.json) | 首轮接受主体造型、保护、B05 和后方盲区；R1 实看接受三格与增强 III。 | 首轮提出修订，R1 复核通过；复算 285 个差异像素并完整解码 B05 的 204 帧。 | **通过**。1.50 格为诊断半径；高密失稳及锁线留 P2-F，后方合法移动留 P3。 |
 | [E.3 感染与净化](infection/ARCHIVE.md) · DEC-070、076、111 | [感染区域](../../../assets/infection/region.gd)、[模板及房间依赖](../../../scenes/visual_tests/p2_e/infection/presets.gd)；[感染查看器](../../../scenes/visual_tests/p2_e/infection/inspection.tscn) | 几何 44、状态 49、查看器 57 项，干净回归 21 项。[几何](infection/geometry.json) · [状态](infection/state.json) · [回归](infection/regression.json) | 材质、锚点与源、逐格与整区、递归与回染、Boss 同场五项通过。 | 通过。复算五模板、13 区 225 格与源边关系，完整解码 582 帧。 | **通过**。固定版本再次完整解码 582 帧。P2-F 复验贴地传输、远处停源和惯性地面上的 N 弹。 |
 | [E.4 六类功能实体](functions/ARCHIVE.md) · DEC-112 | [共享功能模型](../../../assets/functions/entity.gd)、[布局](../../../scenes/visual_tests/p2_e/functions/layout.gd)、[供能矩形](../../../scenes/visual_tests/p2_e/functions/supply.gd)；[功能查看器](../../../scenes/visual_tests/p2_e/functions/inspection.tscn) | 模型 115、状态 109、布局 114 项，干净回归 25 项。[布局](functions/layout.json) · [回归](functions/regression.json) | 五项通过，含 F 与扩展、六段守护、单向传输与空间遮挡。 | 通过。核验六片哈希并完整解码 1,587 帧。 | **通过**。37 件原件对应固定 blob，33 件字节一致、4 件仅换行不同；独立复算通路退距及供能面积。满血保留、CP-03、六段及供能标记留 P2-F。 |
-| [E.5 九房空间组合](composition/ARCHIVE.md) · DEC-108～113 | [九房卡](../../../scenes/visual_tests/p2_e/composition/cards.gd)、[空间](../../../scenes/visual_tests/p2_e/composition/space.gd)、[事件](../../../scenes/visual_tests/p2_e/composition/events.gd)；[十四空间查看器](../../../scenes/visual_tests/p2_e/composition/inspection.tscn) | 布局 472、事件 71、Boss 与遮挡 253、查看器 226 项，工程回归 31 项。[逐房测量](composition/layout.json) · [回归](composition/regression.json) | 九房、病毒网络、R5 守护、Boss 战场、连接空间五项通过，无须 R1。 | 通过。解压 43 件送验包，复算九房及感染集合，完整解码四片 1,251 帧并审阅 24 个关键时刻。 | **待执行**。P2-F 复验高密叠加和远距信号；P3 复验真实移动与危险。STORY 的 CP-01/P-01、R6 的 P-03 为示意安装位置。 |
+| [E.5 九房空间组合](composition/ARCHIVE.md) · DEC-108～113 | [九房卡](../../../scenes/visual_tests/p2_e/composition/cards.gd)、[空间](../../../scenes/visual_tests/p2_e/composition/space.gd)、[事件](../../../scenes/visual_tests/p2_e/composition/events.gd)；[十四空间查看器](../../../scenes/visual_tests/p2_e/composition/inspection.tscn) | 布局 472、事件 71、Boss 与遮挡 253、查看器 226 项，工程回归 31 项。[逐房测量](composition/layout.json) · [回归](composition/regression.json) | 九房、病毒网络、R5 守护、Boss 战场、连接空间五项通过，无须 R1。 | 通过。解压 43 件送验包，复算九房及感染集合，完整解码四片 1,251 帧并审阅 24 个关键时刻。 | **通过**。43 件对应固定 blob，四片完整解码，七个 B03 时刻复算一致。P2-F 复验高密叠加和远距信号；P3 复验真实移动与危险。STORY 的 CP-01/P-01、R6 的 P-03 为示意安装位置。 |
 
 E.5 的九房净面积为 3,593 平方格。R4 仅保护 N01，R6 仅保护 S-V01。R5 使用正式黑色长方体 N01，六段守护节点和 12×6 连续供能区同时显示。连接空间保留三格主通路、修复侧舱、紧凑 CP-03 与单向抵达标记。各片段按外部时钟切换事件，正式任务、九房连续游玩、AI、受击、存档及区域加载仍由后续批次接入。[九房组合原件](composition/FIRST_LOOK.md) · [正式房卡](../../LEVEL_DESIGN.md)
 
@@ -43,9 +43,12 @@ Codex 从 E.5 固定提交导出 206 个运行文件，使用正式 `project.god
 
 本轮重跑的是入口、资源、几何、交互和事件专项。艺术结论沿用对应用户实看，图像及原速媒体沿用各批原件。A 部分重新完整解码 E.5 四段媒体，B 部分使用既有画面解释空间与风险。上述 Vulkan 启动和专项渲染只证明此版本的运行与检测结果。高密叠加的主观可读性、实机完整流程及正式性能仍待相应阶段验收。
 
-## 后续独立复审与责任
+## 2026-12-06 · 最终固定提交复审与交接
 
-1. **E.5 固定提交**。从上表 E.5 相对 E.4 的 85 路径差异进入 DEC-113 与组合归档，核验运行资源引用、43 件送验材料、逐房布置与有限事件时序。用户实看与材料初审均已有记录，固定版本结论由 ChatGPT 独立给出。
-2. **E.6 阶段归档**。核对本页、资产清单、同批回归记录、RVT 覆盖与待验清单。历史 GPU 画面仍可从五份单项归档追溯。待 E.5 和 E.6 都取得真实独立结论后再补记 P2-E 全阶段复审状态。
-3. **P2-D 追溯**。P2-D 用户艺术验收及工程归档已完成，其原固定提交的独立复审仍待自身可追溯的结论。列为 P2 最终结项前待办，E.1～E.5 独立复审与本次回归各自保留原归属。[P2-D 归档](../p2-d/ARCHIVE.md)
-4. **P2-F 交接**。RVT-01～05 有分项覆盖，RVT-06 的目标机高密与综合性能仍待授权实测。P3 承接合法移动、碰撞、公平性、拦截和伤害；P6-C 承接完整流程负载与长期回收。P2 继续进行中。[RVT 矩阵与建议场景](phase/RISKS_AND_HANDOFF.md) · [开发路线](../../ROADMAP.md)
+E.5 固定提交 [861605169e832e5f0d4b4a63a4f570442d0046d7](https://github.com/FreeGiv1ng/NieR-Panda/commit/861605169e832e5f0d4b4a63a4f570442d0046d7) 通过，零阻塞、零必要修订，无须 R1。逐项结论、43 件文件核对与四片解码记录见[组合归档](composition/ARCHIVE.md)。
+
+E.6 固定提交 [1e2497c73dec7cf669f8b125503c1c05658010b1](https://github.com/FreeGiv1ng/NieR-Panda/commit/1e2497c73dec7cf669f8b125503c1c05658010b1) 的唯一父提交为 `861605169e832e5f0d4b4a63a4f570442d0046d7`。ChatGPT 确认 13 个变更路径符合阶段归档范围，E.1～E.6 连续单父，五批验收来源区分正确。通过各批完整 Git 文件树核对，194 件历史证据在 E.5 与 E.6 中路径、blob 均一致，206 件正式运行文件也全部一致。独立核对 11 个组合目录文件及 25 个直接跨目录共享依赖，均存在且未改变。
+
+38 项 Codex 回归记录完整，29 项 Vulkan、9 项 headless，无失败记录。E.5 四份重跑报告与原始报告 SHA-256 一致。RVT 覆盖、后续责任与 P2-D 待办均获确认。此次独立复审未重跑 Godot 或 Blender，未访问仓外 Blender 可编辑源，也未完成全部 61 个静态可达文件的独立递归读取，完整资源图计数部分依据 Codex 记录。未重新解码全部历史媒体。E.5 四片已在同轮 E.5 固定版本复审中独立解码一次。**E.6 固定提交独立复审通过，零阻塞项、零必要修订项。接受该提交为 P2-E 阶段综合归档基线。P2-E 全阶段独立复审完成。**
+
+P2-D 原固定提交 `88aedfc13d9c575946beecfa29f545acfca1da6e` 仍待用户另行组织可追溯的独立复审。P2-F 已获授权完成 F.1～F.5 首轮验证及本地送验，F.6 待用户实看与 ChatGPT 材料复核。P2 仍进行中。P3 的移动、碰撞与公平性及 P6-C 的完整流程性能仍归各自阶段。[P2-D 归档](../p2-d/ARCHIVE.md) · [RVT 与风险](phase/RISKS_AND_HANDOFF.md)

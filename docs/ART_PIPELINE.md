@@ -163,3 +163,5 @@ R5 的 AS-S07 矩形采用贴地薄层、低透明淡青绿填充与内收直边
 ```powershell
 python tools/p2_e/review_phase.py --godot godot --output build/e6-local-regression.json
 ```
+
+E.6 阶段综合归档基线为 [1e2497c73dec7cf669f8b125503c1c05658010b1](https://github.com/FreeGiv1ng/NieR-Panda/commit/1e2497c73dec7cf669f8b125503c1c05658010b1)。ChatGPT 已独立核对 E.5、E.6 固定文件树与回归记录，工程实测、用户艺术验收和固定版本复审的范围见[阶段矩阵](evidence/p2-e/PHASE_REVIEW.md)。

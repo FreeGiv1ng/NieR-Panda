@@ -414,7 +414,7 @@ P2-A 采用 Blender 5.3.0 与 mcp-for-blender 2.5.0、插件协议 18，使用 R
 | P2-B | 已在 M 型测试房确认地板、墙块、门禁、场外几何、材质、光照、相机与基础 HUD。 |
 | P2-C | 用户已实际验收 CLEANER、三大普通敌人模型族、N04-S 分件及 R2 三类弹丸。固定提交已通过 ChatGPT 最终远程独立复审。 |
 | P2-D | 用户首轮实看通过四类特效及 CLEANER 闪避、专属死亡两项视觉试件。采用 DEC-107，原固定提交独立复审结论待可追溯来源补记。[正式归档](evidence/p2-d/ARCHIVE.md) |
-| P2-E | E.1 四房型与 R1 敌弹尺度、E.2 三格 PANDA CORE 与增强失稳、E.3 感染视觉及 E.4 六类功能实体均通过固定提交独立复审。DEC-113 确认 E.5 的九房构图、特殊病毒与感染网络、R5 守护与供能、Boss 综合战场及连接空间。E.5 用户首轮五项艺术验收与 ChatGPT 独立材料初审通过，无须 R1，固定提交独立复审待执行。[四房型归档](evidence/p2-e/ARCHIVE.md) · [Boss 归档](evidence/p2-e/boss/ARCHIVE.md) · [感染视觉归档](evidence/p2-e/infection/ARCHIVE.md) · [功能实体归档](evidence/p2-e/functions/ARCHIVE.md) · [空间组合归档](evidence/p2-e/composition/ARCHIVE.md) |
+| P2-E | E.1 四房型与 R1 敌弹尺度、E.2 三格 PANDA CORE 与增强失稳、E.3 感染视觉及 E.4 六类功能实体均通过固定提交独立复审。DEC-113 确认 E.5 的九房构图、特殊病毒与感染网络、R5 守护与供能、Boss 综合战场及连接空间。E.5 用户首轮五项艺术验收与 ChatGPT 独立材料初审通过，无须 R1。E.5、E.6 固定提交已通过独立复审，五批艺术结论归属见[阶段矩阵](evidence/p2-e/PHASE_REVIEW.md)。[四房型归档](evidence/p2-e/ARCHIVE.md) · [Boss 归档](evidence/p2-e/boss/ARCHIVE.md) · [感染视觉归档](evidence/p2-e/infection/ARCHIVE.md) · [功能实体归档](evidence/p2-e/functions/ARCHIVE.md) · [空间组合归档](evidence/p2-e/composition/ARCHIVE.md) |
 | P2-F | RVT-01～06 的综合视觉与压力验证。 |
 
 P2 先做代表性资产，WB、RVT 与阶段批次分别管理。F、CLEANER 专属死亡解体、最终逐级视觉净化均进入首版并独立验收。可评估的六项条件增强为 Boss 额外攻击变化、Boss 专属镜头、CLEANER 外观、环境、感染及综合视听细化。须先确认收益与成本、保障 Must 进度及验收、独立登记验收要求并取得用户授权。有共享技术或资产收益时可同批。S-V03 延期。S-V02、有限复制与 R6 基准组合按 Must 制作。[条件增强门禁与批次](ROADMAP.md)
