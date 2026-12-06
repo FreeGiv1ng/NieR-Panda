@@ -1,0 +1,84 @@
+{
+  "source": "Controller replay in real Godot physics ticks",
+  "runs": [
+    {
+      "fixed_fps": 30,
+      "command_args": [
+        "--headless",
+        "--resolution",
+        "1152x648",
+        "--fixed-fps",
+        "30",
+        "--script",
+        "res://tools/p3_b/motion.gd",
+        "--",
+        "OUTPUT/30"
+      ],
+      "exit": 1,
+      "failures": [
+        "detach_T1 / All path centers remain within legal radius inset",
+        "detach_R1 / All path centers remain within legal radius inset",
+        "detach_R3 / All path centers remain within legal radius inset"
+      ],
+      "display_frames": 1373,
+      "steps": 2747,
+      "assertions": 197,
+      "issues": [],
+      "trace_rows": 2747,
+      "trace_sha256": "7af87de236d5e5efd198091050f87029ecc701f598047c5378a2205b46a17dc2"
+    },
+    {
+      "fixed_fps": 144,
+      "command_args": [
+        "--headless",
+        "--resolution",
+        "1152x648",
+        "--fixed-fps",
+        "144",
+        "--script",
+        "res://tools/p3_b/motion.gd",
+        "--",
+        "OUTPUT/144"
+      ],
+      "exit": 1,
+      "failures": [
+        "detach_R1 / All path centers remain within legal radius inset",
+        "detach_R3 / All path centers remain within legal radius inset"
+      ],
+      "display_frames": 6593,
+      "steps": 2747,
+      "assertions": 197,
+      "issues": [],
+      "trace_rows": 2747,
+      "trace_sha256": "1a9223e6efac001ba7fd0f29f1f3627ee314d5e860fcb6a047cc80e93952b580"
+    }
+  ],
+  "identical_trace_bytes": false,
+  "comparison": {
+    "limits_abs": {
+      "x": 0.002,
+      "y": 0.002,
+      "z": 0.002,
+      "aim_x": 0.002,
+      "aim_z": 0.002,
+      "model_yaw": 0.002,
+      "real_vx": 0.12,
+      "real_vz": 0.12
+    },
+    "max_abs_difference": {
+      "x": 0.009998320999999422,
+      "y": 0.0,
+      "z": 0.08068156299999973,
+      "aim_x": 0.0030748250000000033,
+      "aim_z": 0.008003729000000001,
+      "model_yaw": 0.00800371199999983,
+      "real_vx": 0.945510834,
+      "real_vz": 4.959353954
+    },
+    "different_discrete_fields": {
+      "slides": 43
+    },
+    "passed": false
+  },
+  "passed": false
+}

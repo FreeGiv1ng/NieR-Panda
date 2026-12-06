@@ -46,13 +46,20 @@ func run() -> void:
 	check(session.room.has_node("Cleaner") and session.room.has_node("Camera3D"),
 			"07 expected formal visual roots")
 	var unexpected: Array[String] = []
+	var player := session.room.get_node("Cleaner") as CharacterBody3D
+	var reticle := player.get_node("AimReticle")
+	var bodies := [player, session.room.get_node("WallBarrier"), session.room.get_node("GateBarrier")]
+	check(bodies[1] is StaticBody3D and bodies[2] is StaticBody3D,
+			"07 active player and static wall/gate bodies")
 	for node in main.find_children("*", "", true, false):
 		var script: Script = node.get_script()
-		if node is Control or node is CanvasLayer or node is Timer or node is CollisionObject3D:
+		if (node is Control or node is CanvasLayer) and node != reticle and not reticle.is_ancestor_of(node):
+			unexpected.append(node.name)
+		if node is Timer or (node is CollisionObject3D and node not in bodies):
 			unexpected.append(node.name)
 		if script != null and "visual_tests" in script.resource_path:
 			unexpected.append(script.resource_path)
-	check(unexpected.is_empty(), "07 no running viewer scripts, HUD, timers or physics bodies")
+	check(unexpected.is_empty(), "07 only formal bodies and reticle, no viewer or combat HUD")
 	check(events.size() == 2 and matches_event(0, &"room_ready", 1, 1, 0)
 			and matches_event(1, &"session_ready", 1, 2, 0), "09 first generation event order")
 
@@ -109,15 +116,21 @@ func run() -> void:
 	trace.append({"step": session.physics_step, "elapsed": session.logic_seconds, "earlier": earlier,
 			"later": later, "card": session.card, "seed": session.initial_seed})
 
-	var cycle_checks := {"events": true, "nodes": true, "clock": true, "weak_rooms": true}
+	var cycle_checks := {"events": true, "nodes": true, "clock": true, "weak_rooms": true,
+			"weak_players": true, "fresh_input": true}
 	for index in 12:
 		var start_index := events.size()
 		var previous_step := session.physics_step
 		var previous_time := session.logic_seconds
 		var previous_generation := session.generation
 		held_room = weakref(session.room)
+		var held_player: WeakRef = weakref(session.room.get_node("Cleaner"))
 		var reset_ok := session.reset_for_test()
 		cycle_checks.weak_rooms = cycle_checks.weak_rooms and held_room.get_ref() == null
+		cycle_checks.weak_players = cycle_checks.weak_players and held_player.get_ref() == null
+		var next_player = session.room.get_node("Cleaner")
+		cycle_checks.fresh_input = cycle_checks.fresh_input and next_player.move_direction == Vector3.ZERO \
+				and next_player.motion_velocity == Vector3.ZERO and not next_player.primary_held
 		cycle_checks.clock = cycle_checks.clock and reset_ok and session.physics_step == 0 \
 				and session.logic_seconds == 0 and session.generation == previous_generation + 1 \
 				and session.card == &"R1" and session.initial_seed == 31415
@@ -135,16 +148,19 @@ func run() -> void:
 	check(cycle_checks.clock, "11 identical configuration, seed and reset input restart the same clock")
 	check(cycle_checks.nodes and cycle_checks.weak_rooms,
 			"12 twelve reconstructed rooms keep stable node counts and release every previous room")
+	check(cycle_checks.weak_players and cycle_checks.fresh_input,
+			"12 every previous player expired, each new player starts without movement or primary intent")
 	var own_id := session.get_instance_id()
 	var last_room: WeakRef = weakref(session.room)
+	var last_player: WeakRef = weakref(session.room.get_node("Cleaner"))
 	var last_session: WeakRef = weakref(session)
 	var before_free := events.size()
 	main.free()
 	check(events.size() == before_free + 1 and matches_event(before_free, &"cleanup_started", 13, 4, 0),
 			"09 normal tree exit publishes final cleanup once")
 	check(sources.all(func(id): return id == own_id), "09 observation identity matches sender throughout")
-	check(last_room.get_ref() == null and last_session.get_ref() == null,
-			"12 owner and active room are destroyed on exit")
+	check(last_room.get_ref() == null and last_session.get_ref() == null and last_player.get_ref() == null,
+			"12 owner, active room and player are destroyed on exit")
 	await process_frame
 	await process_frame
 	counts = {"nodes_before": baseline_nodes, "nodes_after": int(Performance.get_monitor(Performance.OBJECT_NODE_COUNT)),

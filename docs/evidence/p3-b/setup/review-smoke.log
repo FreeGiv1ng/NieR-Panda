@@ -1,0 +1,3 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+P3B_REVIEW {"checks":[{"assertion":"formal R1 ignores review room selection","passed":true},{"assertion":"Godot action injection alone has no player movement or primary intent","passed":true},{"assertion":"review starts in M","passed":true},{"assertion":"key 1 starts T1 and releases previous player","passed":true},{"assertion":"key 2 starts R1 and releases previous player","passed":true},{"assertion":"key 3 starts R3 and releases previous player","passed":true},{"assertion":"key 4 starts B and releases previous player","passed":true}],"failures":[]}

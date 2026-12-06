@@ -1,0 +1,430 @@
+{
+  "method": "Win32 SendInput to foreground child HWND and native owned helper focus change",
+  "monitors": [
+    {
+      "rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "effective_dpi": [
+        120,
+        120
+      ],
+      "hresult": 0
+    }
+  ],
+  "assertions": [
+    {
+      "label": "host owns game window",
+      "pass": true
+    },
+    {
+      "label": "native cursor/client, engine rect and validity",
+      "pass": true
+    },
+    {
+      "label": "logical pointer matches physical pixel",
+      "pass": true
+    },
+    {
+      "label": "ground ray within 0.09 world units",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "16:9 legal press",
+      "pass": true
+    },
+    {
+      "label": "16:9 release",
+      "pass": true
+    }
+  ],
+  "samples": [
+    {
+      "actual_pointer_logical": [
+        1643.99975585938,
+        986.999877929688
+      ],
+      "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "aim": [
+        0.941683650016785,
+        0.0,
+        0.336499482393265
+      ],
+      "aim_point": [
+        12.8271064758301,
+        0.0,
+        10.9409523010254
+      ],
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "content_size_px": [
+        1280.0,
+        720.0
+      ],
+      "dpi": 120,
+      "driver": "vulkan",
+      "engine": "4.7.2-stable (official)",
+      "focus": true,
+      "generation": 1,
+      "hwnd": 10292486,
+      "id": 1,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "msaa": 2,
+      "nodes": 201.0,
+      "origin_px": [
+        0.0,
+        0.0
+      ],
+      "orphans": 0.0,
+      "physics_hz": 60,
+      "player_pointer_logical": [
+        1643.99975585938,
+        986.999877929688
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "refresh": 143.912002563477,
+      "renderer": "forward_plus",
+      "resources": 37.0,
+      "screens": 1,
+      "step": 0,
+      "us": 1618989,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "viewport": [
+        1920.0,
+        1080.0
+      ],
+      "vsync": 1,
+      "window_mode": 0,
+      "label": "production entry ready",
+      "command": {
+        "id": 1,
+        "op": "config"
+      },
+      "host_start_ns": 33204474874900,
+      "host_end_ns": 33206118077000
+    },
+    {
+      "actual_pointer_logical": [
+        1643.99975585938,
+        920.999938964844
+      ],
+      "aim": [
+        0.966591596603394,
+        0.0,
+        0.256321460008621
+      ],
+      "aim_point": [
+        13.0077962875366,
+        0.0,
+        9.71459770202637
+      ],
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "content_size_px": [
+        1280.0,
+        720.0
+      ],
+      "focus": true,
+      "generation": 1,
+      "id": 2,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 201.0,
+      "origin_px": [
+        0.0,
+        0.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        1643.99987792969,
+        920.999938964844
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "resources": 37.0,
+      "step": 37,
+      "us": 2307230,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_mode": 0,
+      "label": "before cursor move",
+      "command": {
+        "id": 2,
+        "op": "sample"
+      },
+      "host_start_ns": 33206788233800,
+      "host_end_ns": 33206806464400,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actual_pointer_logical": [
+        959.999938964844,
+        539.999938964844
+      ],
+      "aim": [
+        0.236955732107162,
+        0.0,
+        -0.97152042388916
+      ],
+      "aim_point": [
+        -1.1844949767692e-06,
+        0.0,
+        1.89999675750732
+      ],
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "content_size_px": [
+        1280.0,
+        720.0
+      ],
+      "focus": true,
+      "generation": 1,
+      "id": 3,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 201.0,
+      "origin_px": [
+        0.0,
+        0.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        959.999938964844,
+        539.999938964844
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "resources": 37.0,
+      "step": 43,
+      "us": 2404612,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_mode": 0,
+      "label": "pointer 640,360",
+      "command": {
+        "id": 3,
+        "op": "sample"
+      },
+      "host_start_ns": 33206887642600,
+      "host_end_ns": 33206907085800,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true,
+      "intended_xy": [
+        640,
+        360
+      ],
+      "win32_observed_xy": [
+        640,
+        360
+      ],
+      "expected_ground": [
+        0.0,
+        0,
+        1.899999541840348
+      ]
+    },
+    {
+      "actual_pointer_logical": [
+        959.999938964844,
+        539.999938964844
+      ],
+      "aim": [
+        0.236955732107162,
+        0.0,
+        -0.97152042388916
+      ],
+      "aim_point": [
+        -1.1844949767692e-06,
+        0.0,
+        1.89999675750732
+      ],
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "content_size_px": [
+        1280.0,
+        720.0
+      ],
+      "focus": true,
+      "generation": 1,
+      "id": 4,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 201.0,
+      "origin_px": [
+        0.0,
+        0.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        959.999938964844,
+        539.999938964844
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": true,
+      "resources": 37.0,
+      "step": 49,
+      "us": 2494902,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_mode": 0,
+      "label": "valid held",
+      "command": {
+        "id": 4,
+        "op": "sample"
+      },
+      "host_start_ns": 33206978078100,
+      "host_end_ns": 33206995216900,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actual_pointer_logical": [
+        959.999938964844,
+        539.999938964844
+      ],
+      "aim": [
+        0.236955732107162,
+        0.0,
+        -0.97152042388916
+      ],
+      "aim_point": [
+        -1.1844949767692e-06,
+        0.0,
+        1.89999675750732
+      ],
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "content_size_px": [
+        1280.0,
+        720.0
+      ],
+      "focus": true,
+      "generation": 1,
+      "id": 5,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 201.0,
+      "origin_px": [
+        0.0,
+        0.0
+      ],
+      "orphans": 0.0,
+      "player_pointer_logical": [
+        959.999938964844,
+        539.999938964844
+      ],
+      "pointer_valid": true,
+      "position": [
+        -1.0,
+        0.0,
+        6.0
+      ],
+      "primary_held": false,
+      "resources": 37.0,
+      "step": 53,
+      "us": 2571990,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_mode": 0,
+      "label": "released",
+      "command": {
+        "id": 5,
+        "op": "sample"
+      },
+      "host_start_ns": 33207055871400,
+      "host_end_ns": 33207073564000,
+      "native_client": [
+        1280,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    }
+  ],
+  "failure": "No reply for before cursor move, exit=None",
+  "exit": 0,
+  "clean_log": false
+}

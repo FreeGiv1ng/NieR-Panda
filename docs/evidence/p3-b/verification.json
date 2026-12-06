@@ -1,0 +1,97 @@
+{
+  "p3a_parent": "4ba2b0d0e10300c31fa879be8163696eef6f0621",
+  "asset_tree": "ddc4bd6a802a91f5bf94eb60918501f5e8d3c395",
+  "asset_paths": 56,
+  "changed_assets": [],
+  "sources": [
+    {
+      "manifest": "checks/source-sha256.json",
+      "files": 326,
+      "identical_bytes": 326,
+      "only_crlf_to_lf": []
+    },
+    {
+      "manifest": "bench/sources.json",
+      "files": 243,
+      "identical_bytes": 225,
+      "only_crlf_to_lf": [
+        "assets/functions/entity.gd",
+        "assets/functions/geometry.gd",
+        "scenes/visual_tests/p2_b/room.tscn",
+        "scenes/visual_tests/p2_d/check_events.gd",
+        "scenes/visual_tests/p2_d/event_demo.gd",
+        "scenes/visual_tests/p2_e/capture.gd",
+        "scenes/visual_tests/p2_e/exhibits.gd",
+        "scenes/visual_tests/p2_e/functions/check_layout.gd",
+        "scenes/visual_tests/p2_e/functions/check_models.gd",
+        "scenes/visual_tests/p2_e/functions/check_stage.gd",
+        "scenes/visual_tests/p2_e/functions/events.gd",
+        "scenes/visual_tests/p2_e/functions/hall.gd",
+        "scenes/visual_tests/p2_e/functions/inspection.gd",
+        "scenes/visual_tests/p2_e/functions/inspection.tscn",
+        "scenes/visual_tests/p2_e/functions/layout.gd",
+        "scenes/visual_tests/p2_e/functions/supply.gd",
+        "scenes/visual_tests/p2_e/inspection.gd",
+        "scenes/visual_tests/p2_e/inspection.tscn"
+      ]
+    },
+    {
+      "manifest": "native/attempt-08/sources.json",
+      "files": 244,
+      "identical_bytes": 225,
+      "only_crlf_to_lf": [
+        "assets/functions/entity.gd",
+        "assets/functions/geometry.gd",
+        "scenes/visual_tests/p2_b/room.tscn",
+        "scenes/visual_tests/p2_d/check_events.gd",
+        "scenes/visual_tests/p2_d/event_demo.gd",
+        "scenes/visual_tests/p2_e/capture.gd",
+        "scenes/visual_tests/p2_e/exhibits.gd",
+        "scenes/visual_tests/p2_e/functions/check_layout.gd",
+        "scenes/visual_tests/p2_e/functions/check_models.gd",
+        "scenes/visual_tests/p2_e/functions/check_stage.gd",
+        "scenes/visual_tests/p2_e/functions/events.gd",
+        "scenes/visual_tests/p2_e/functions/hall.gd",
+        "scenes/visual_tests/p2_e/functions/inspection.gd",
+        "scenes/visual_tests/p2_e/functions/inspection.tscn",
+        "scenes/visual_tests/p2_e/functions/layout.gd",
+        "scenes/visual_tests/p2_e/functions/supply.gd",
+        "scenes/visual_tests/p2_e/inspection.gd",
+        "scenes/visual_tests/p2_e/inspection.tscn",
+        "tools/p3_b/native_probe.gd"
+      ]
+    }
+  ],
+  "four_motion_csv_sha256": [
+    "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+    "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+    "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+    "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d"
+  ],
+  "recomputed_frame_intervals": {
+    "empty": {
+      "intervals": 2159,
+      "p95_ms": 10.384,
+      "p99_ms": 11.498,
+      "mean_fps": 143.90141599926469
+    },
+    "M": {
+      "intervals": 2159,
+      "p95_ms": 10.064,
+      "p99_ms": 11.692,
+      "mean_fps": 143.90612548187556
+    },
+    "XL": {
+      "intervals": 2159,
+      "p95_ms": 10.34,
+      "p99_ms": 11.597,
+      "mean_fps": 143.89978549667455
+    },
+    "moving": {
+      "intervals": 153,
+      "p95_ms": 8.293,
+      "p99_ms": 11.949,
+      "mean_fps": 143.91250119927085
+    }
+  }
+}

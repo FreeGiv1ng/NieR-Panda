@@ -2,6 +2,7 @@ extends SceneTree
 
 const RoomSpec := preload("res://scripts/world/room_spec.gd")
 const WorldRoom := preload("res://scripts/world/world_room.gd")
+const P2Room := preload("res://scenes/visual_tests/p2_b/room.tscn")
 const BlockScene := preload("res://assets/models/visual_tests/p2_a/cube.glb")
 const FloorShader := preload("res://scenes/visual_tests/p2_b/materials/floor.gdshader")
 const GateShader := preload("res://scenes/visual_tests/p2_b/materials/gate.gdshader")
@@ -65,13 +66,14 @@ func run() -> void:
 		check(environment.ssao_enabled and is_equal_approx(environment.ambient_light_energy, 0.57),
 			"studio environment")
 		var cleaner: Node3D = room.get_node("Cleaner")
-		check(cleaner.scene_file_path == "res://assets/models/p2_c/cleaner.tscn"
-			and cleaner.get_node("Model").scene_file_path == "res://assets/models/p2_c/cleaner.glb",
+		var model := cleaner.get_node("Model") as Node3D
+		check(cleaner is CharacterBody3D and model.scene_file_path == "res://assets/models/p2_c/cleaner.tscn"
+			and model.get_node("Model").scene_file_path == "res://assets/models/p2_c/cleaner.glb",
 			"native CLEANER assembly")
 		check(cleaner.transform.is_equal_approx(Transform3D(Basis.IDENTITY, row[4])), "ground root and reference start")
-		check(cleaner.get_node("Center").position.is_equal_approx(Vector3(0, 0.12, 0))
-			and cleaner.get_node("Forward").position.is_equal_approx(Vector3(0, 0.12, -0.49))
-			and cleaner.get_node("Muzzle").position.is_equal_approx(Vector3(0, 0.12, -0.505)),
+		check(model.get_node("Center").position.is_equal_approx(Vector3(0, 0.12, 0))
+			and model.get_node("Forward").position.is_equal_approx(Vector3(0, 0.12, -0.49))
+			and model.get_node("Muzzle").position.is_equal_approx(Vector3(0, 0.12, -0.505)),
 			"original -Z markers")
 		check(not room.has_node("Diagnostics") and not room.has_method("set_gates_open"), "viewer isolation")
 		rows.append({"card": card, "clear_xz": [size.x, size.y],
@@ -79,6 +81,12 @@ func run() -> void:
 			"entry": row[2], "exit": row[3], "wall_cells": room.get_node("Walls").get_child_count(),
 			"gate_cells": room.get_node("Gates").get_child_count()})
 		room.free()
+
+	var viewer := P2Room.instantiate()
+	root.add_child(viewer)
+	card = "P2-B"
+	check(viewer.find_children("*", "CollisionObject3D", true, false).is_empty(), "visual viewer independent of formal barriers")
+	viewer.free()
 
 	var result := {"engine": Engine.get_version_info().string, "rooms": rows,
 		"assertions": assertions, "failures": failures}
@@ -97,6 +105,12 @@ func run() -> void:
 func check_ring(room: Node3D, size: Vector2i, entry: bool, exit_side: bool, mesh: Mesh) -> void:
 	var walls := room.get_node("Walls")
 	var gates := room.get_node("Gates")
+	var wall_body := room.get_node("WallBarrier") as StaticBody3D
+	var gate_body := room.get_node("GateBarrier") as StaticBody3D
+	var wall_cells := covered_cells(wall_body)
+	var gate_cells := covered_cells(gate_body)
+	check(wall_cells.size() == walls.get_child_count() and gate_cells.size() == gates.get_child_count(),
+			"physical wall and gate coverage equals visual cells")
 	var edge := (size + Vector2i.ONE) / 2
 	var expected_gates := 3 * (int(entry) + int(exit_side))
 	check(gates.get_child_count() == expected_gates, "three unit slots per connected end")
@@ -111,6 +125,8 @@ func check_ring(room: Node3D, size: Vector2i, entry: bool, exit_side: bool, mesh
 			check(block != null, cell + " connection placement")
 			if block == null:
 				continue
+			check((gate_cells if gate else wall_cells).has(Vector2i(x, z)),
+					cell + " visible cell occupied by corresponding physical wall or gate")
 			check(block.global_transform.is_equal_approx(Transform3D(Basis.IDENTITY, Vector3(x, 0, z)))
 				and block.mesh == mesh and block.mesh.get_aabb().size.is_equal_approx(Vector3.ONE),
 				cell + " inherited unit block")
@@ -128,3 +144,25 @@ func check_ring(room: Node3D, size: Vector2i, entry: bool, exit_side: bool, mesh
 		if threshold != null:
 			check(threshold.position == Vector3(0, 0, side * (size.y / 2.0 + 1.0))
 				and threshold.mesh.size == Vector2(3, 2), label + " three-unit width")
+
+
+func covered_cells(body: StaticBody3D) -> Dictionary:
+	var cells := {}
+	for child in body.get_children():
+		var shape := child as CollisionShape3D
+		check(shape != null and not shape.disabled and shape.shape is BoxShape3D, body.name + " enabled box")
+		if shape == null or not shape.shape is BoxShape3D:
+			continue
+		var size: Vector3 = shape.shape.size
+		var center := shape.global_position
+		var lo := center - size * 0.5
+		var hi := center + size * 0.5
+		var first := Vector2(lo.x + 0.5, lo.z + 0.5)
+		var last := Vector2(hi.x - 0.5, hi.z - 0.5)
+		check(is_zero_approx(lo.y) and is_equal_approx(hi.y, 1.0) and first.is_equal_approx(first.round())
+				and last.is_equal_approx(last.round()) and shape.global_basis.is_equal_approx(Basis.IDENTITY),
+				body.name + " full-height axis-aligned half-cell boundaries")
+		for x in range(roundi(first.x), roundi(last.x) + 1):
+			for z in range(roundi(first.y), roundi(last.y) + 1):
+				cells[Vector2i(x, z)] = true
+	return cells

@@ -12,3 +12,7 @@ docs/evidence/p3-a/checks/*.log -text whitespace=cr-at-eol,-blank-at-eof
 # Godot 导入进度行在分隔符后输出空格，复核时保留采集字节。
 docs/evidence/p3-a/bench/*/import.log whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
 docs/evidence/p3-a/checks/clean-import.log whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+# P3-B 保留引擎、实窗工具及逐步轨迹的采集字节。
+docs/evidence/p3-b/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+docs/evidence/p3-b/**/*.csv -text whitespace=cr-at-eol
+docs/evidence/p3-b/**/*.json -text whitespace=cr-at-eol

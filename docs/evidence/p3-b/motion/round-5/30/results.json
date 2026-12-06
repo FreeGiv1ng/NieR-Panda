@@ -1,0 +1,2886 @@
+{
+  "assertions": [
+    {
+      "case": "direction_0_-1",
+      "check": "Acceleration curve follows 48 units/s2 to 7.5 units/s",
+      "passed": true,
+      "step": 12
+    },
+    {
+      "case": "direction_0_-1",
+      "check": "Input normalized in XZ",
+      "passed": true,
+      "step": 12
+    },
+    {
+      "case": "direction_0_-1",
+      "check": "Release curve follows 56 units/s2 to rest",
+      "passed": true,
+      "step": 22
+    },
+    {
+      "case": "direction_0_1",
+      "check": "Acceleration curve follows 48 units/s2 to 7.5 units/s",
+      "passed": true,
+      "step": 34
+    },
+    {
+      "case": "direction_0_1",
+      "check": "Input normalized in XZ",
+      "passed": true,
+      "step": 34
+    },
+    {
+      "case": "direction_0_1",
+      "check": "Release curve follows 56 units/s2 to rest",
+      "passed": true,
+      "step": 44
+    },
+    {
+      "case": "direction_1_0",
+      "check": "Acceleration curve follows 48 units/s2 to 7.5 units/s",
+      "passed": true,
+      "step": 56
+    },
+    {
+      "case": "direction_1_0",
+      "check": "Input normalized in XZ",
+      "passed": true,
+      "step": 56
+    },
+    {
+      "case": "direction_1_0",
+      "check": "Release curve follows 56 units/s2 to rest",
+      "passed": true,
+      "step": 66
+    },
+    {
+      "case": "direction_-1_0",
+      "check": "Acceleration curve follows 48 units/s2 to 7.5 units/s",
+      "passed": true,
+      "step": 78
+    },
+    {
+      "case": "direction_-1_0",
+      "check": "Input normalized in XZ",
+      "passed": true,
+      "step": 78
+    },
+    {
+      "case": "direction_-1_0",
+      "check": "Release curve follows 56 units/s2 to rest",
+      "passed": true,
+      "step": 88
+    },
+    {
+      "case": "direction_-1_-1",
+      "check": "Acceleration curve follows 48 units/s2 to 7.5 units/s",
+      "passed": true,
+      "step": 100
+    },
+    {
+      "case": "direction_-1_-1",
+      "check": "Input normalized in XZ",
+      "passed": true,
+      "step": 100
+    },
+    {
+      "case": "direction_-1_-1",
+      "check": "Release curve follows 56 units/s2 to rest",
+      "passed": true,
+      "step": 110
+    },
+    {
+      "case": "direction_1_1",
+      "check": "Acceleration curve follows 48 units/s2 to 7.5 units/s",
+      "passed": true,
+      "step": 122
+    },
+    {
+      "case": "direction_1_1",
+      "check": "Input normalized in XZ",
+      "passed": true,
+      "step": 122
+    },
+    {
+      "case": "direction_1_1",
+      "check": "Release curve follows 56 units/s2 to rest",
+      "passed": true,
+      "step": 132
+    },
+    {
+      "case": "direction_1_-1",
+      "check": "Acceleration curve follows 48 units/s2 to 7.5 units/s",
+      "passed": true,
+      "step": 144
+    },
+    {
+      "case": "direction_1_-1",
+      "check": "Input normalized in XZ",
+      "passed": true,
+      "step": 144
+    },
+    {
+      "case": "direction_1_-1",
+      "check": "Release curve follows 56 units/s2 to rest",
+      "passed": true,
+      "step": 154
+    },
+    {
+      "case": "direction_-1_1",
+      "check": "Acceleration curve follows 48 units/s2 to 7.5 units/s",
+      "passed": true,
+      "step": 166
+    },
+    {
+      "case": "direction_-1_1",
+      "check": "Input normalized in XZ",
+      "passed": true,
+      "step": 166
+    },
+    {
+      "case": "direction_-1_1",
+      "check": "Release curve follows 56 units/s2 to rest",
+      "passed": true,
+      "step": 176
+    },
+    {
+      "case": "reverse",
+      "check": "Continuous reversal bounded at each tick and reaches opposite full speed",
+      "passed": true,
+      "step": 212
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 213
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 214
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 215
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 216
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 217
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 218
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 219
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 220
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 221
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 222
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 223
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 224
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 225
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 226
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 227
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 228
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 229
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 230
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 231
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 232
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 233
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 234
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 235
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 236
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 237
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 238
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 239
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 240
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 241
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 242
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 243
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 244
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 245
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 246
+    },
+    {
+      "case": "independent",
+      "check": "Stationary mouse uses current post-motion position",
+      "passed": true,
+      "step": 247
+    },
+    {
+      "case": "independent",
+      "check": "Opposite-side aim changes while travelling east at full speed",
+      "passed": true,
+      "step": 247
+    },
+    {
+      "case": "projection_T1",
+      "check": "Independent projection octant 0",
+      "passed": true,
+      "step": 248
+    },
+    {
+      "case": "projection_T1",
+      "check": "Floor intersection matches independent target 0",
+      "passed": true,
+      "step": 248
+    },
+    {
+      "case": "projection_T1",
+      "check": "Immediate aim changed before visible model finished turning",
+      "passed": true,
+      "step": 248
+    },
+    {
+      "case": "projection_T1",
+      "check": "Independent projection octant 1",
+      "passed": true,
+      "step": 249
+    },
+    {
+      "case": "projection_T1",
+      "check": "Floor intersection matches independent target 1",
+      "passed": true,
+      "step": 249
+    },
+    {
+      "case": "projection_T1",
+      "check": "Independent projection octant 2",
+      "passed": true,
+      "step": 250
+    },
+    {
+      "case": "projection_T1",
+      "check": "Floor intersection matches independent target 2",
+      "passed": true,
+      "step": 250
+    },
+    {
+      "case": "projection_T1",
+      "check": "Independent projection octant 3",
+      "passed": true,
+      "step": 251
+    },
+    {
+      "case": "projection_T1",
+      "check": "Floor intersection matches independent target 3",
+      "passed": true,
+      "step": 251
+    },
+    {
+      "case": "projection_T1",
+      "check": "Independent projection octant 4",
+      "passed": true,
+      "step": 252
+    },
+    {
+      "case": "projection_T1",
+      "check": "Floor intersection matches independent target 4",
+      "passed": true,
+      "step": 252
+    },
+    {
+      "case": "projection_T1",
+      "check": "Independent projection octant 5",
+      "passed": true,
+      "step": 253
+    },
+    {
+      "case": "projection_T1",
+      "check": "Floor intersection matches independent target 5",
+      "passed": true,
+      "step": 253
+    },
+    {
+      "case": "projection_T1",
+      "check": "Independent projection octant 6",
+      "passed": true,
+      "step": 254
+    },
+    {
+      "case": "projection_T1",
+      "check": "Floor intersection matches independent target 6",
+      "passed": true,
+      "step": 254
+    },
+    {
+      "case": "projection_T1",
+      "check": "Independent projection octant 7",
+      "passed": true,
+      "step": 255
+    },
+    {
+      "case": "projection_T1",
+      "check": "Floor intersection matches independent target 7",
+      "passed": true,
+      "step": 255
+    },
+    {
+      "case": "projection_T1",
+      "check": "Logical center keeps last aim and disables click",
+      "passed": true,
+      "step": 256
+    },
+    {
+      "case": "projection_T1",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 257
+    },
+    {
+      "case": "projection_T1",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 258
+    },
+    {
+      "case": "projection_T1",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 259
+    },
+    {
+      "case": "projection_T1",
+      "check": "Outside event cannot update aim",
+      "passed": true,
+      "step": 260
+    },
+    {
+      "case": "projection_T1",
+      "check": "Parallel center ray has no floor hit and keeps prior direction",
+      "passed": true,
+      "step": 261
+    },
+    {
+      "case": "projection_T1",
+      "check": "Valid mouse restores projection",
+      "passed": true,
+      "step": 262
+    },
+    {
+      "case": "projection_R1",
+      "check": "Independent projection octant 0",
+      "passed": true,
+      "step": 263
+    },
+    {
+      "case": "projection_R1",
+      "check": "Floor intersection matches independent target 0",
+      "passed": true,
+      "step": 263
+    },
+    {
+      "case": "projection_R1",
+      "check": "Immediate aim changed before visible model finished turning",
+      "passed": true,
+      "step": 263
+    },
+    {
+      "case": "projection_R1",
+      "check": "Independent projection octant 1",
+      "passed": true,
+      "step": 264
+    },
+    {
+      "case": "projection_R1",
+      "check": "Floor intersection matches independent target 1",
+      "passed": true,
+      "step": 264
+    },
+    {
+      "case": "projection_R1",
+      "check": "Independent projection octant 2",
+      "passed": true,
+      "step": 265
+    },
+    {
+      "case": "projection_R1",
+      "check": "Floor intersection matches independent target 2",
+      "passed": true,
+      "step": 265
+    },
+    {
+      "case": "projection_R1",
+      "check": "Independent projection octant 3",
+      "passed": true,
+      "step": 266
+    },
+    {
+      "case": "projection_R1",
+      "check": "Floor intersection matches independent target 3",
+      "passed": true,
+      "step": 266
+    },
+    {
+      "case": "projection_R1",
+      "check": "Independent projection octant 4",
+      "passed": true,
+      "step": 267
+    },
+    {
+      "case": "projection_R1",
+      "check": "Floor intersection matches independent target 4",
+      "passed": true,
+      "step": 267
+    },
+    {
+      "case": "projection_R1",
+      "check": "Independent projection octant 5",
+      "passed": true,
+      "step": 268
+    },
+    {
+      "case": "projection_R1",
+      "check": "Floor intersection matches independent target 5",
+      "passed": true,
+      "step": 268
+    },
+    {
+      "case": "projection_R1",
+      "check": "Independent projection octant 6",
+      "passed": true,
+      "step": 269
+    },
+    {
+      "case": "projection_R1",
+      "check": "Floor intersection matches independent target 6",
+      "passed": true,
+      "step": 269
+    },
+    {
+      "case": "projection_R1",
+      "check": "Independent projection octant 7",
+      "passed": true,
+      "step": 270
+    },
+    {
+      "case": "projection_R1",
+      "check": "Floor intersection matches independent target 7",
+      "passed": true,
+      "step": 270
+    },
+    {
+      "case": "projection_R1",
+      "check": "Logical center keeps last aim and disables click",
+      "passed": true,
+      "step": 271
+    },
+    {
+      "case": "projection_R1",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 272
+    },
+    {
+      "case": "projection_R1",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 273
+    },
+    {
+      "case": "projection_R1",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 274
+    },
+    {
+      "case": "projection_R1",
+      "check": "Outside event cannot update aim",
+      "passed": true,
+      "step": 275
+    },
+    {
+      "case": "projection_R1",
+      "check": "Parallel center ray has no floor hit and keeps prior direction",
+      "passed": true,
+      "step": 276
+    },
+    {
+      "case": "projection_R1",
+      "check": "Valid mouse restores projection",
+      "passed": true,
+      "step": 277
+    },
+    {
+      "case": "projection_R3",
+      "check": "Independent projection octant 0",
+      "passed": true,
+      "step": 278
+    },
+    {
+      "case": "projection_R3",
+      "check": "Floor intersection matches independent target 0",
+      "passed": true,
+      "step": 278
+    },
+    {
+      "case": "projection_R3",
+      "check": "Immediate aim changed before visible model finished turning",
+      "passed": true,
+      "step": 278
+    },
+    {
+      "case": "projection_R3",
+      "check": "Independent projection octant 1",
+      "passed": true,
+      "step": 279
+    },
+    {
+      "case": "projection_R3",
+      "check": "Floor intersection matches independent target 1",
+      "passed": true,
+      "step": 279
+    },
+    {
+      "case": "projection_R3",
+      "check": "Independent projection octant 2",
+      "passed": true,
+      "step": 280
+    },
+    {
+      "case": "projection_R3",
+      "check": "Floor intersection matches independent target 2",
+      "passed": true,
+      "step": 280
+    },
+    {
+      "case": "projection_R3",
+      "check": "Independent projection octant 3",
+      "passed": true,
+      "step": 281
+    },
+    {
+      "case": "projection_R3",
+      "check": "Floor intersection matches independent target 3",
+      "passed": true,
+      "step": 281
+    },
+    {
+      "case": "projection_R3",
+      "check": "Independent projection octant 4",
+      "passed": true,
+      "step": 282
+    },
+    {
+      "case": "projection_R3",
+      "check": "Floor intersection matches independent target 4",
+      "passed": true,
+      "step": 282
+    },
+    {
+      "case": "projection_R3",
+      "check": "Independent projection octant 5",
+      "passed": true,
+      "step": 283
+    },
+    {
+      "case": "projection_R3",
+      "check": "Floor intersection matches independent target 5",
+      "passed": true,
+      "step": 283
+    },
+    {
+      "case": "projection_R3",
+      "check": "Independent projection octant 6",
+      "passed": true,
+      "step": 284
+    },
+    {
+      "case": "projection_R3",
+      "check": "Floor intersection matches independent target 6",
+      "passed": true,
+      "step": 284
+    },
+    {
+      "case": "projection_R3",
+      "check": "Independent projection octant 7",
+      "passed": true,
+      "step": 285
+    },
+    {
+      "case": "projection_R3",
+      "check": "Floor intersection matches independent target 7",
+      "passed": true,
+      "step": 285
+    },
+    {
+      "case": "projection_R3",
+      "check": "Logical center keeps last aim and disables click",
+      "passed": true,
+      "step": 286
+    },
+    {
+      "case": "projection_R3",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 287
+    },
+    {
+      "case": "projection_R3",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 288
+    },
+    {
+      "case": "projection_R3",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 289
+    },
+    {
+      "case": "projection_R3",
+      "check": "Outside event cannot update aim",
+      "passed": true,
+      "step": 290
+    },
+    {
+      "case": "projection_R3",
+      "check": "Parallel center ray has no floor hit and keeps prior direction",
+      "passed": true,
+      "step": 291
+    },
+    {
+      "case": "projection_R3",
+      "check": "Valid mouse restores projection",
+      "passed": true,
+      "step": 292
+    },
+    {
+      "case": "projection_B",
+      "check": "Independent projection octant 0",
+      "passed": true,
+      "step": 293
+    },
+    {
+      "case": "projection_B",
+      "check": "Floor intersection matches independent target 0",
+      "passed": true,
+      "step": 293
+    },
+    {
+      "case": "projection_B",
+      "check": "Immediate aim changed before visible model finished turning",
+      "passed": true,
+      "step": 293
+    },
+    {
+      "case": "projection_B",
+      "check": "Independent projection octant 1",
+      "passed": true,
+      "step": 294
+    },
+    {
+      "case": "projection_B",
+      "check": "Floor intersection matches independent target 1",
+      "passed": true,
+      "step": 294
+    },
+    {
+      "case": "projection_B",
+      "check": "Independent projection octant 2",
+      "passed": true,
+      "step": 295
+    },
+    {
+      "case": "projection_B",
+      "check": "Floor intersection matches independent target 2",
+      "passed": true,
+      "step": 295
+    },
+    {
+      "case": "projection_B",
+      "check": "Independent projection octant 3",
+      "passed": true,
+      "step": 296
+    },
+    {
+      "case": "projection_B",
+      "check": "Floor intersection matches independent target 3",
+      "passed": true,
+      "step": 296
+    },
+    {
+      "case": "projection_B",
+      "check": "Independent projection octant 4",
+      "passed": true,
+      "step": 297
+    },
+    {
+      "case": "projection_B",
+      "check": "Floor intersection matches independent target 4",
+      "passed": true,
+      "step": 297
+    },
+    {
+      "case": "projection_B",
+      "check": "Independent projection octant 5",
+      "passed": true,
+      "step": 298
+    },
+    {
+      "case": "projection_B",
+      "check": "Floor intersection matches independent target 5",
+      "passed": true,
+      "step": 298
+    },
+    {
+      "case": "projection_B",
+      "check": "Independent projection octant 6",
+      "passed": true,
+      "step": 299
+    },
+    {
+      "case": "projection_B",
+      "check": "Floor intersection matches independent target 6",
+      "passed": true,
+      "step": 299
+    },
+    {
+      "case": "projection_B",
+      "check": "Independent projection octant 7",
+      "passed": true,
+      "step": 300
+    },
+    {
+      "case": "projection_B",
+      "check": "Floor intersection matches independent target 7",
+      "passed": true,
+      "step": 300
+    },
+    {
+      "case": "projection_B",
+      "check": "Logical center keeps last aim and disables click",
+      "passed": true,
+      "step": 301
+    },
+    {
+      "case": "projection_B",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 302
+    },
+    {
+      "case": "projection_B",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 303
+    },
+    {
+      "case": "projection_B",
+      "check": "Invalid projection preserves direction and rejects held input",
+      "passed": true,
+      "step": 304
+    },
+    {
+      "case": "projection_B",
+      "check": "Outside event cannot update aim",
+      "passed": true,
+      "step": 305
+    },
+    {
+      "case": "projection_B",
+      "check": "Parallel center ray has no floor hit and keeps prior direction",
+      "passed": true,
+      "step": 306
+    },
+    {
+      "case": "projection_B",
+      "check": "Valid mouse restores projection",
+      "passed": true,
+      "step": 307
+    },
+    {
+      "case": "closed_end_T1",
+      "check": "Closed gate stops at inner face plus radius",
+      "passed": true,
+      "step": 412
+    },
+    {
+      "case": "closed_end_T1",
+      "check": "Physical contact reported on connected gate cells",
+      "passed": true,
+      "step": 412
+    },
+    {
+      "case": "seams_corner_T1",
+      "check": "Tangential motion crosses seams under sustained normal input",
+      "passed": true,
+      "step": 457
+    },
+    {
+      "case": "seams_corner_T1",
+      "check": "Two-wall corner holds both coordinates",
+      "passed": true,
+      "step": 602
+    },
+    {
+      "case": "detach_T1",
+      "check": "Reversing off a wall recovers speed",
+      "passed": true,
+      "step": 624
+    },
+    {
+      "case": "detach_T1",
+      "check": "All path centers remain within legal radius inset",
+      "passed": false,
+      "step": 624
+    },
+    {
+      "case": "closed_end_R1",
+      "check": "Closed gate stops at inner face plus radius",
+      "passed": true,
+      "step": 761
+    },
+    {
+      "case": "closed_end_R1",
+      "check": "Physical contact reported on connected gate cells",
+      "passed": true,
+      "step": 761
+    },
+    {
+      "case": "seams_corner_R1",
+      "check": "Tangential motion crosses seams under sustained normal input",
+      "passed": true,
+      "step": 806
+    },
+    {
+      "case": "seams_corner_R1",
+      "check": "Two-wall corner holds both coordinates",
+      "passed": true,
+      "step": 987
+    },
+    {
+      "case": "perimeter_1_1",
+      "check": "Continuous input reaches next corner without leaking through boundary",
+      "passed": true,
+      "step": 1297
+    },
+    {
+      "case": "perimeter_-1_1",
+      "check": "Continuous input reaches next corner without leaking through boundary",
+      "passed": true,
+      "step": 1607
+    },
+    {
+      "case": "perimeter_-1_-1",
+      "check": "Continuous input reaches next corner without leaking through boundary",
+      "passed": true,
+      "step": 1917
+    },
+    {
+      "case": "detach_R1",
+      "check": "Reversing off a wall recovers speed",
+      "passed": true,
+      "step": 1939
+    },
+    {
+      "case": "detach_R1",
+      "check": "All path centers remain within legal radius inset",
+      "passed": false,
+      "step": 1939
+    },
+    {
+      "case": "closed_end_R3",
+      "check": "Closed gate stops at inner face plus radius",
+      "passed": true,
+      "step": 2108
+    },
+    {
+      "case": "closed_end_R3",
+      "check": "Physical contact reported on connected gate cells",
+      "passed": true,
+      "step": 2108
+    },
+    {
+      "case": "seams_corner_R3",
+      "check": "Tangential motion crosses seams under sustained normal input",
+      "passed": true,
+      "step": 2153
+    },
+    {
+      "case": "seams_corner_R3",
+      "check": "Two-wall corner holds both coordinates",
+      "passed": true,
+      "step": 2358
+    },
+    {
+      "case": "detach_R3",
+      "check": "Reversing off a wall recovers speed",
+      "passed": true,
+      "step": 2380
+    },
+    {
+      "case": "detach_R3",
+      "check": "All path centers remain within legal radius inset",
+      "passed": false,
+      "step": 2380
+    },
+    {
+      "case": "closed_end_B",
+      "check": "Closed gate stops at inner face plus radius",
+      "passed": true,
+      "step": 2421
+    },
+    {
+      "case": "closed_end_B",
+      "check": "Physical contact reported on connected gate cells",
+      "passed": true,
+      "step": 2421
+    },
+    {
+      "case": "seams_corner_B",
+      "check": "Tangential motion crosses seams under sustained normal input",
+      "passed": true,
+      "step": 2466
+    },
+    {
+      "case": "seams_corner_B",
+      "check": "Two-wall corner holds both coordinates",
+      "passed": true,
+      "step": 2695
+    },
+    {
+      "case": "detach_B",
+      "check": "Reversing off a wall recovers speed",
+      "passed": true,
+      "step": 2717
+    },
+    {
+      "case": "detach_B",
+      "check": "All path centers remain within legal radius inset",
+      "passed": false,
+      "step": 2717
+    },
+    {
+      "case": "thin_20_0",
+      "check": "Continuous approach hit 0.05-thick box on near face",
+      "passed": true,
+      "step": 2725
+    },
+    {
+      "case": "thin_20_0",
+      "check": "Measured incoming step at prescribed speed",
+      "passed": true,
+      "step": 2725
+    },
+    {
+      "case": "thin_20_25",
+      "check": "Continuous approach hit 0.05-thick box on near face",
+      "passed": true,
+      "step": 2733
+    },
+    {
+      "case": "thin_20_25",
+      "check": "Measured incoming step at prescribed speed",
+      "passed": true,
+      "step": 2733
+    },
+    {
+      "case": "thin_20_-40",
+      "check": "Continuous approach hit 0.05-thick box on near face",
+      "passed": true,
+      "step": 2741
+    },
+    {
+      "case": "thin_20_-40",
+      "check": "Measured incoming step at prescribed speed",
+      "passed": true,
+      "step": 2741
+    },
+    {
+      "case": "thin_120_0",
+      "check": "Continuous approach hit 0.05-thick box on near face",
+      "passed": true,
+      "step": 2743
+    },
+    {
+      "case": "thin_120_0",
+      "check": "Measured incoming step at prescribed speed",
+      "passed": true,
+      "step": 2743
+    },
+    {
+      "case": "thin_120_25",
+      "check": "Continuous approach hit 0.05-thick box on near face",
+      "passed": true,
+      "step": 2745
+    },
+    {
+      "case": "thin_120_25",
+      "check": "Measured incoming step at prescribed speed",
+      "passed": true,
+      "step": 2745
+    },
+    {
+      "case": "thin_120_-40",
+      "check": "Continuous approach hit 0.05-thick box on near face",
+      "passed": true,
+      "step": 2747
+    },
+    {
+      "case": "thin_120_-40",
+      "check": "Measured incoming step at prescribed speed",
+      "passed": true,
+      "step": 2747
+    },
+    {
+      "case": "all",
+      "check": "Every recorded controller step stays on Y=0",
+      "passed": true,
+      "step": 2747
+    }
+  ],
+  "contacts": [
+    {
+      "card": "T1",
+      "case": "closed_end_T1",
+      "hits": [
+        {
+          "body": "GateBarrier",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "point": [
+            0.0,
+            0.5,
+            -6.5
+          ]
+        }
+      ],
+      "player": [
+        0.0,
+        0.0,
+        -6.069918155670166
+      ],
+      "step": 412
+    },
+    {
+      "card": "T1",
+      "case": "seams_corner_T1",
+      "hits": [
+        {
+          "body": "WallBarrier",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "point": [
+            7.070037841796875,
+            0.5,
+            -6.5
+          ]
+        },
+        {
+          "body": "WallBarrier",
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "point": [
+            7.5,
+            0.5,
+            -6.0692057609558105
+          ]
+        }
+      ],
+      "player": [
+        7.07053804397583,
+        0.0,
+        -6.070250988006592
+      ],
+      "step": 602
+    },
+    {
+      "card": "R1",
+      "case": "closed_end_R1",
+      "hits": [
+        {
+          "body": "GateBarrier",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "point": [
+            -1.0,
+            0.5,
+            -8.5
+          ]
+        }
+      ],
+      "player": [
+        -1.0,
+        0.0,
+        -8.069923400878906
+      ],
+      "step": 761
+    },
+    {
+      "card": "R1",
+      "case": "seams_corner_R1",
+      "hits": [
+        {
+          "body": "WallBarrier",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "point": [
+            10.070647239685059,
+            0.5,
+            -8.5
+          ]
+        },
+        {
+          "body": "WallBarrier",
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "point": [
+            10.5,
+            0.5,
+            -8.069273948669434
+          ]
+        }
+      ],
+      "player": [
+        10.074075698852539,
+        0.0,
+        -8.069273948669434
+      ],
+      "step": 987
+    },
+    {
+      "card": "R1",
+      "case": "perimeter_1_1",
+      "hits": [
+        {
+          "body": "WallBarrier",
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "point": [
+            10.070650100708008,
+            0.5,
+            8.5
+          ]
+        },
+        {
+          "body": "WallBarrier",
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "point": [
+            10.5,
+            0.5,
+            8.069291114807129
+          ]
+        }
+      ],
+      "player": [
+        10.073861122131348,
+        0.0,
+        8.069291114807129
+      ],
+      "step": 1297
+    },
+    {
+      "card": "R1",
+      "case": "perimeter_-1_1",
+      "hits": [
+        {
+          "body": "WallBarrier",
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "point": [
+            -10.5,
+            0.5,
+            8.069948196411133
+          ]
+        },
+        {
+          "body": "WallBarrier",
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "point": [
+            -10.069239616394043,
+            0.5,
+            8.5
+          ]
+        }
+      ],
+      "player": [
+        -10.070508003234863,
+        0.0,
+        8.070910453796387
+      ],
+      "step": 1607
+    },
+    {
+      "card": "R1",
+      "case": "perimeter_-1_-1",
+      "hits": [
+        {
+          "body": "WallBarrier",
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "point": [
+            -10.5,
+            0.5,
+            -8.072897911071777
+          ]
+        },
+        {
+          "body": "WallBarrier",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "point": [
+            -10.069544792175293,
+            0.5,
+            -8.5
+          ]
+        }
+      ],
+      "player": [
+        -10.069544792175293,
+        0.0,
+        -8.073247909545898
+      ],
+      "step": 1917
+    },
+    {
+      "card": "R3",
+      "case": "closed_end_R3",
+      "hits": [
+        {
+          "body": "GateBarrier",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "point": [
+            0.0,
+            0.5,
+            -10.5
+          ]
+        }
+      ],
+      "player": [
+        0.0,
+        0.0,
+        -10.069917678833008
+      ],
+      "step": 2108
+    },
+    {
+      "card": "R3",
+      "case": "seams_corner_R3",
+      "hits": [
+        {
+          "body": "WallBarrier",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "point": [
+            12.070687294006348,
+            0.5,
+            -10.5
+          ]
+        },
+        {
+          "body": "WallBarrier",
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "point": [
+            12.5,
+            0.5,
+            -10.069291114807129
+          ]
+        }
+      ],
+      "player": [
+        12.070103645324707,
+        0.0,
+        -10.070911407470703
+      ],
+      "step": 2358
+    },
+    {
+      "card": "B",
+      "case": "closed_end_B",
+      "hits": [
+        {
+          "body": "GateBarrier",
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "point": [
+            0.0,
+            0.5,
+            12.5
+          ]
+        }
+      ],
+      "player": [
+        0.0,
+        0.0,
+        12.069917678833008
+      ],
+      "step": 2421
+    },
+    {
+      "card": "B",
+      "case": "seams_corner_B",
+      "hits": [
+        {
+          "body": "WallBarrier",
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "point": [
+            14.5,
+            0.5,
+            12.069985389709473
+          ]
+        },
+        {
+          "body": "WallBarrier",
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "point": [
+            14.06925106048584,
+            0.5,
+            12.5
+          ]
+        }
+      ],
+      "player": [
+        14.070601463317871,
+        0.0,
+        12.070000648498535
+      ],
+      "step": 2695
+    },
+    {
+      "card": "R1",
+      "case": "thin_20_0",
+      "hits": [
+        {
+          "body": "StressWall",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "point": [
+            -1.0,
+            0.5,
+            2.9250001907348633
+          ]
+        }
+      ],
+      "player": [
+        -1.0,
+        0.0,
+        3.354166030883789
+      ],
+      "step": 2725
+    },
+    {
+      "box_center": [
+        -1.0,
+        0.5,
+        2.9000000953674316
+      ],
+      "box_size": [
+        8.0,
+        1.0,
+        0.05000000074505806
+      ],
+      "case": "thin_20_0",
+      "dt": 0.016666666666666666,
+      "first_step_distance": 0.33333349227905273,
+      "min_signed_distance": 0.4541659355163574,
+      "speed": 20.0,
+      "step": 2725,
+      "yaw_deg": 0.0
+    },
+    {
+      "card": "R1",
+      "case": "thin_20_25",
+      "hits": [
+        {
+          "body": "StressWall",
+          "normal": [
+            0.42261824011802673,
+            0.0,
+            0.9063077569007874
+          ],
+          "point": [
+            -1.1813443899154663,
+            0.5,
+            3.0121467113494873
+          ]
+        }
+      ],
+      "player": [
+        -0.9733182191848755,
+        0.0,
+        3.390552282333374
+      ],
+      "step": 2733
+    },
+    {
+      "box_center": [
+        -1.0,
+        0.5,
+        2.9000000953674316
+      ],
+      "box_size": [
+        8.0,
+        1.0,
+        0.05000000074505806
+      ],
+      "case": "thin_20_25",
+      "dt": 0.016666666666666666,
+      "first_step_distance": 0.33333349227905273,
+      "min_signed_distance": 0.4558674693107605,
+      "speed": 20.0,
+      "step": 2733,
+      "yaw_deg": 25.0
+    },
+    {
+      "card": "R1",
+      "case": "thin_20_-40",
+      "hits": [
+        {
+          "body": "StressWall",
+          "normal": [
+            -0.642787516117096,
+            0.0,
+            0.7660444974899292
+          ],
+          "point": [
+            -0.723833441734314,
+            0.5,
+            3.1643664836883545
+          ]
+        }
+      ],
+      "player": [
+        -1.079502820968628,
+        0.0,
+        3.4280803203582764
+      ],
+      "step": 2741
+    },
+    {
+      "box_center": [
+        -1.0,
+        0.5,
+        2.9000000953674316
+      ],
+      "box_size": [
+        8.0,
+        1.0,
+        0.05000000074505806
+      ],
+      "case": "thin_20_-40",
+      "dt": 0.016666666666666666,
+      "first_step_distance": 0.33333349227905273,
+      "min_signed_distance": 0.45563632249832153,
+      "speed": 20.0,
+      "step": 2741,
+      "yaw_deg": -40.0
+    },
+    {
+      "card": "R1",
+      "case": "thin_120_0",
+      "hits": [
+        {
+          "body": "StressWall",
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "point": [
+            -1.0,
+            0.5,
+            2.9250001907348633
+          ]
+        }
+      ],
+      "player": [
+        -1.0,
+        0.0,
+        3.359375
+      ],
+      "step": 2743
+    },
+    {
+      "box_center": [
+        -1.0,
+        0.5,
+        2.9000000953674316
+      ],
+      "box_size": [
+        8.0,
+        1.0,
+        0.05000000074505806
+      ],
+      "case": "thin_120_0",
+      "dt": 0.016666666666666666,
+      "first_step_distance": 2.0,
+      "min_signed_distance": 0.45937490463256836,
+      "speed": 120.0,
+      "step": 2743,
+      "yaw_deg": 0.0
+    },
+    {
+      "card": "R1",
+      "case": "thin_120_25",
+      "hits": [
+        {
+          "body": "StressWall",
+          "normal": [
+            0.42261838912963867,
+            0.0,
+            0.9063077569007874
+          ],
+          "point": [
+            -1.180347204208374,
+            0.5,
+            3.0116817951202393
+          ]
+        }
+      ],
+      "player": [
+        -0.4613748788833618,
+        0.0,
+        3.1550850868225098
+      ],
+      "step": 2745
+    },
+    {
+      "box_center": [
+        -1.0,
+        0.5,
+        2.9000000953674316
+      ],
+      "box_size": [
+        8.0,
+        1.0,
+        0.05000000074505806
+      ],
+      "case": "thin_120_25",
+      "dt": 0.016666666666666666,
+      "first_step_distance": 2.0,
+      "min_signed_distance": 0.45881831645965576,
+      "speed": 120.0,
+      "step": 2745,
+      "yaw_deg": 25.0
+    },
+    {
+      "card": "R1",
+      "case": "thin_120_-40",
+      "hits": [
+        {
+          "body": "StressWall",
+          "normal": [
+            -0.6427876949310303,
+            0.0,
+            0.7660443782806396
+          ],
+          "point": [
+            -0.724474310874939,
+            0.5,
+            3.1638288497924805
+          ]
+        }
+      ],
+      "player": [
+        -1.7386058568954468,
+        0.0,
+        2.8802359104156494
+      ],
+      "step": 2747
+    },
+    {
+      "box_center": [
+        -1.0,
+        0.5,
+        2.9000000953674316
+      ],
+      "box_size": [
+        8.0,
+        1.0,
+        0.05000000074505806
+      ],
+      "case": "thin_120_-40",
+      "dt": 0.016666666666666666,
+      "first_step_distance": 2.0,
+      "min_signed_distance": 0.4596264362335205,
+      "speed": 120.0,
+      "step": 2747,
+      "yaw_deg": -40.0
+    }
+  ],
+  "display_frames": 1373,
+  "engine": "4.7.2-stable (official)",
+  "failures": [
+    "detach_T1 / All path centers remain within legal radius inset",
+    "detach_R1 / All path centers remain within legal radius inset",
+    "detach_R3 / All path centers remain within legal radius inset",
+    "detach_B / All path centers remain within legal radius inset"
+  ],
+  "physics_hz": 60,
+  "projections": [
+    {
+      "actual": [
+        1.0,
+        0.0,
+        -7.629395213371026e-07
+      ],
+      "actual_hit": [
+        2.499999761581421,
+        0.0,
+        3.999998092651367
+      ],
+      "card": "T1",
+      "expected": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "logical_pixel": [
+        1114.0615234375,
+        680.6666870117188
+      ],
+      "step": 248,
+      "visual_forward": [
+        0.19866932928562164,
+        0.0,
+        -0.9800665974617004
+      ],
+      "world_target": [
+        2.5,
+        0.0,
+        4.0
+      ]
+    },
+    {
+      "actual": [
+        0.7071071863174438,
+        0.0,
+        0.707106351852417
+      ],
+      "actual_hit": [
+        1.7677661180496216,
+        0.0,
+        5.767764091491699
+      ],
+      "card": "T1",
+      "expected": [
+        0.7071067690849304,
+        0.0,
+        0.7071067690849304
+      ],
+      "logical_pixel": [
+        1071.5556640625,
+        787.4794921875
+      ],
+      "step": 249,
+      "visual_forward": [
+        0.3894183337688446,
+        0.0,
+        -0.9210609793663025
+      ],
+      "world_target": [
+        1.7677669525146484,
+        0.0,
+        5.767766952514648
+      ]
+    },
+    {
+      "actual": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actual_hit": [
+        0.0,
+        0.0,
+        6.499996662139893
+      ],
+      "card": "T1",
+      "expected": [
+        6.123031769111886e-17,
+        0.0,
+        1.0
+      ],
+      "logical_pixel": [
+        960.0,
+        833.2413940429688
+      ],
+      "step": 250,
+      "visual_forward": [
+        0.5646424889564514,
+        0.0,
+        -0.8253356218338013
+      ],
+      "world_target": [
+        1.5307579422779716e-16,
+        0.0,
+        6.5
+      ]
+    },
+    {
+      "actual": [
+        -0.707107424736023,
+        0.0,
+        0.7071061730384827
+      ],
+      "actual_hit": [
+        -1.7677671909332275,
+        0.0,
+        5.767764091491699
+      ],
+      "card": "T1",
+      "expected": [
+        -0.7071067690849304,
+        0.0,
+        0.7071067690849304
+      ],
+      "logical_pixel": [
+        848.4443359375,
+        787.4794921875
+      ],
+      "step": 251,
+      "visual_forward": [
+        0.389418363571167,
+        0.0,
+        -0.9210609793663025
+      ],
+      "world_target": [
+        -1.7677669525146484,
+        0.0,
+        5.767766952514648
+      ]
+    },
+    {
+      "actual": [
+        -1.0,
+        0.0,
+        -7.629395213371026e-07
+      ],
+      "actual_hit": [
+        -2.499999761581421,
+        0.0,
+        3.999998092651367
+      ],
+      "card": "T1",
+      "expected": [
+        -1.0,
+        0.0,
+        1.2246063538223773e-16
+      ],
+      "logical_pixel": [
+        805.9384765625,
+        680.6666870117188
+      ],
+      "step": 252,
+      "visual_forward": [
+        0.19866935908794403,
+        0.0,
+        -0.9800665974617004
+      ],
+      "world_target": [
+        -2.5,
+        0.0,
+        4.0
+      ]
+    },
+    {
+      "actual": [
+        -0.7071061730384827,
+        0.0,
+        -0.7071073651313782
+      ],
+      "actual_hit": [
+        -1.7677667140960693,
+        0.0,
+        2.2322301864624023
+      ],
+      "card": "T1",
+      "expected": [
+        -0.7071067690849304,
+        0.0,
+        -0.7071067690849304
+      ],
+      "logical_pixel": [
+        853.5597534179688,
+        578.7518310546875
+      ],
+      "step": 253,
+      "visual_forward": [
+        3.278255533700758e-08,
+        0.0,
+        -1.0
+      ],
+      "world_target": [
+        -1.7677669525146484,
+        0.0,
+        2.2322330474853516
+      ]
+    },
+    {
+      "actual": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "actual_hit": [
+        0.0,
+        0.0,
+        1.4999980926513672
+      ],
+      "card": "T1",
+      "expected": [
+        -1.836909530733566e-16,
+        0.0,
+        -1.0
+      ],
+      "logical_pixel": [
+        960.0,
+        537.8932495117188
+      ],
+      "step": 254,
+      "visual_forward": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "world_target": [
+        -4.592273826833915e-16,
+        0.0,
+        1.5
+      ]
+    },
+    {
+      "actual": [
+        0.7071065306663513,
+        0.0,
+        -0.7071070075035095
+      ],
+      "actual_hit": [
+        1.7677686214447021,
+        0.0,
+        2.2322301864624023
+      ],
+      "card": "T1",
+      "expected": [
+        0.7071067690849304,
+        0.0,
+        -0.7071067690849304
+      ],
+      "logical_pixel": [
+        1066.4403076171875,
+        578.7518310546875
+      ],
+      "step": 255,
+      "visual_forward": [
+        0.19866932928562164,
+        0.0,
+        -0.9800665974617004
+      ],
+      "world_target": [
+        1.7677669525146484,
+        0.0,
+        2.2322330474853516
+      ]
+    },
+    {
+      "actual": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "actual_hit": [
+        1.4999979734420776,
+        0.0,
+        6.0
+      ],
+      "card": "R1",
+      "expected": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "logical_pixel": [
+        1035.6910400390625,
+        731.82421875
+      ],
+      "step": 263,
+      "visual_forward": [
+        0.19866932928562164,
+        0.0,
+        -0.9800665974617004
+      ],
+      "world_target": [
+        1.5,
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "actual": [
+        0.7071076035499573,
+        0.0,
+        0.7071059942245483
+      ],
+      "actual_hit": [
+        0.7677677273750305,
+        0.0,
+        7.767763614654541
+      ],
+      "card": "R1",
+      "expected": [
+        0.7071067690849304,
+        0.0,
+        0.7071067690849304
+      ],
+      "logical_pixel": [
+        999.5010986328125,
+        819.909912109375
+      ],
+      "step": 264,
+      "visual_forward": [
+        0.3894183337688446,
+        0.0,
+        -0.9210609793663025
+      ],
+      "world_target": [
+        0.7677669525146484,
+        0.0,
+        7.767766952514648
+      ]
+    },
+    {
+      "actual": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actual_hit": [
+        -1.0,
+        0.0,
+        8.499999046325684
+      ],
+      "card": "R1",
+      "expected": [
+        6.123031769111886e-17,
+        0.0,
+        1.0
+      ],
+      "logical_pixel": [
+        908.1297607421875,
+        857.4154663085938
+      ],
+      "step": 265,
+      "visual_forward": [
+        0.5646424889564514,
+        0.0,
+        -0.8253356218338013
+      ],
+      "world_target": [
+        -1.0,
+        0.0,
+        8.5
+      ]
+    },
+    {
+      "actual": [
+        -0.7071072459220886,
+        0.0,
+        0.7071064114570618
+      ],
+      "actual_hit": [
+        -2.767765760421753,
+        0.0,
+        7.767763614654541
+      ],
+      "card": "R1",
+      "expected": [
+        -0.7071067690849304,
+        0.0,
+        0.7071067690849304
+      ],
+      "logical_pixel": [
+        817.600341796875,
+        819.909912109375
+      ],
+      "step": 266,
+      "visual_forward": [
+        0.389418363571167,
+        0.0,
+        -0.9210609793663025
+      ],
+      "world_target": [
+        -2.7677669525146484,
+        0.0,
+        7.767766952514648
+      ]
+    },
+    {
+      "actual": [
+        -1.0,
+        0.0,
+        -7.629394644936838e-07
+      ],
+      "actual_hit": [
+        -3.5,
+        0.0,
+        5.999998092651367
+      ],
+      "card": "R1",
+      "expected": [
+        -1.0,
+        0.0,
+        1.2246063538223773e-16
+      ],
+      "logical_pixel": [
+        783.387451171875,
+        731.82421875
+      ],
+      "step": 267,
+      "visual_forward": [
+        0.19866935908794403,
+        0.0,
+        -0.9800665974617004
+      ],
+      "world_target": [
+        -3.5,
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "actual": [
+        -0.707106351852417,
+        0.0,
+        -0.7071071267127991
+      ],
+      "actual_hit": [
+        -2.7677669525146484,
+        0.0,
+        4.232231140136719
+      ],
+      "card": "R1",
+      "expected": [
+        -0.7071067690849304,
+        0.0,
+        -0.7071067690849304
+      ],
+      "logical_pixel": [
+        822.969482421875,
+        647.0596923828125
+      ],
+      "step": 268,
+      "visual_forward": [
+        3.278255533700758e-08,
+        0.0,
+        -1.0
+      ],
+      "world_target": [
+        -2.7677669525146484,
+        0.0,
+        4.232233047485352
+      ]
+    },
+    {
+      "actual": [
+        2.861019652300456e-07,
+        0.0,
+        -1.0
+      ],
+      "actual_hit": [
+        -0.9999992847442627,
+        0.0,
+        3.499997138977051
+      ],
+      "card": "R1",
+      "expected": [
+        -1.836909530733566e-16,
+        0.0,
+        -1.0
+      ],
+      "logical_pixel": [
+        910.8742065429688,
+        612.8778686523438
+      ],
+      "step": 269,
+      "visual_forward": [
+        2.861019652300456e-07,
+        0.0,
+        -1.0
+      ],
+      "world_target": [
+        -1.0,
+        0.0,
+        3.5
+      ]
+    },
+    {
+      "actual": [
+        0.7071062922477722,
+        0.0,
+        -0.7071072459220886
+      ],
+      "actual_hit": [
+        0.7677663564682007,
+        0.0,
+        4.232231140136719
+      ],
+      "card": "R1",
+      "expected": [
+        0.7071067690849304,
+        0.0,
+        -0.7071067690849304
+      ],
+      "logical_pixel": [
+        998.01171875,
+        647.0596923828125
+      ],
+      "step": 270,
+      "visual_forward": [
+        0.19866961240768433,
+        0.0,
+        -0.9800665378570557
+      ],
+      "world_target": [
+        0.7677669525146484,
+        0.0,
+        4.232233047485352
+      ]
+    },
+    {
+      "actual": [
+        1.0,
+        0.0,
+        -7.629395781805215e-07
+      ],
+      "actual_hit": [
+        2.499999523162842,
+        0.0,
+        7.999998092651367
+      ],
+      "card": "R3",
+      "expected": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "logical_pixel": [
+        1066.8033447265625,
+        767.2891845703125
+      ],
+      "step": 278,
+      "visual_forward": [
+        0.19866932928562164,
+        0.0,
+        -0.9800665974617004
+      ],
+      "world_target": [
+        2.5,
+        0.0,
+        8.0
+      ]
+    },
+    {
+      "actual": [
+        0.7071077227592468,
+        0.0,
+        0.7071059346199036
+      ],
+      "actual_hit": [
+        1.7677675485610962,
+        0.0,
+        9.767763137817383
+      ],
+      "card": "R3",
+      "expected": [
+        0.7071067690849304,
+        0.0,
+        0.7071067690849304
+      ],
+      "logical_pixel": [
+        1036.770263671875,
+        842.2279052734375
+      ],
+      "step": 279,
+      "visual_forward": [
+        0.3894183337688446,
+        0.0,
+        -0.9210609793663025
+      ],
+      "world_target": [
+        1.7677669525146484,
+        0.0,
+        9.767766952514648
+      ]
+    },
+    {
+      "actual": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actual_hit": [
+        0.0,
+        0.0,
+        10.5
+      ],
+      "card": "R3",
+      "expected": [
+        6.123031769111886e-17,
+        0.0,
+        1.0
+      ],
+      "logical_pixel": [
+        960.0,
+        873.99951171875
+      ],
+      "step": 280,
+      "visual_forward": [
+        0.5646424889564514,
+        0.0,
+        -0.8253356218338013
+      ],
+      "world_target": [
+        1.5307579422779716e-16,
+        0.0,
+        10.5
+      ]
+    },
+    {
+      "actual": [
+        -0.7071077227592468,
+        0.0,
+        0.7071059346199036
+      ],
+      "actual_hit": [
+        -1.7677675485610962,
+        0.0,
+        9.767763137817383
+      ],
+      "card": "R3",
+      "expected": [
+        -0.7071067690849304,
+        0.0,
+        0.7071067690849304
+      ],
+      "logical_pixel": [
+        883.229736328125,
+        842.2279052734375
+      ],
+      "step": 281,
+      "visual_forward": [
+        0.389418363571167,
+        0.0,
+        -0.9210609793663025
+      ],
+      "world_target": [
+        -1.7677669525146484,
+        0.0,
+        9.767766952514648
+      ]
+    },
+    {
+      "actual": [
+        -1.0,
+        0.0,
+        -7.629395781805215e-07
+      ],
+      "actual_hit": [
+        -2.499999523162842,
+        0.0,
+        7.999998092651367
+      ],
+      "card": "R3",
+      "expected": [
+        -1.0,
+        0.0,
+        1.2246063538223773e-16
+      ],
+      "logical_pixel": [
+        853.1966552734375,
+        767.2891845703125
+      ],
+      "step": 282,
+      "visual_forward": [
+        0.19866935908794403,
+        0.0,
+        -0.9800665974617004
+      ],
+      "world_target": [
+        -2.5,
+        0.0,
+        8.0
+      ]
+    },
+    {
+      "actual": [
+        -0.7071065902709961,
+        0.0,
+        -0.7071069478988647
+      ],
+      "actual_hit": [
+        -1.7677669525146484,
+        0.0,
+        6.232232093811035
+      ],
+      "card": "R3",
+      "expected": [
+        -0.7071067690849304,
+        0.0,
+        -0.7071067690849304
+      ],
+      "logical_pixel": [
+        885.6875,
+        694.7495727539063
+      ],
+      "step": 283,
+      "visual_forward": [
+        3.278255533700758e-08,
+        0.0,
+        -1.0
+      ],
+      "world_target": [
+        -1.7677669525146484,
+        0.0,
+        6.232233047485352
+      ]
+    },
+    {
+      "actual": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "actual_hit": [
+        0.0,
+        0.0,
+        5.5
+      ],
+      "card": "R3",
+      "expected": [
+        -1.836909530733566e-16,
+        0.0,
+        -1.0
+      ],
+      "logical_pixel": [
+        960.0,
+        665.37841796875
+      ],
+      "step": 284,
+      "visual_forward": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "world_target": [
+        -4.592273826833915e-16,
+        0.0,
+        5.5
+      ]
+    },
+    {
+      "actual": [
+        0.7071068286895752,
+        0.0,
+        -0.7071067690849304
+      ],
+      "actual_hit": [
+        1.767768144607544,
+        0.0,
+        6.232232093811035
+      ],
+      "card": "R3",
+      "expected": [
+        0.7071067690849304,
+        0.0,
+        -0.7071067690849304
+      ],
+      "logical_pixel": [
+        1034.3125,
+        694.7495727539063
+      ],
+      "step": 285,
+      "visual_forward": [
+        0.19866932928562164,
+        0.0,
+        -0.9800665974617004
+      ],
+      "world_target": [
+        1.7677669525146484,
+        0.0,
+        6.232233047485352
+      ]
+    },
+    {
+      "actual": [
+        1.0,
+        0.0,
+        -1.525879156361043e-06
+      ],
+      "actual_hit": [
+        2.499999523162842,
+        0.0,
+        9.999996185302734
+      ],
+      "card": "B",
+      "expected": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "logical_pixel": [
+        1052.600830078125,
+        793.3218994140625
+      ],
+      "step": 293,
+      "visual_forward": [
+        0.19866932928562164,
+        0.0,
+        -0.9800665974617004
+      ],
+      "world_target": [
+        2.5,
+        0.0,
+        10.0
+      ]
+    },
+    {
+      "actual": [
+        0.7071078419685364,
+        0.0,
+        0.7071057558059692
+      ],
+      "actual_hit": [
+        1.767768383026123,
+        0.0,
+        11.767763137817383
+      ],
+      "card": "B",
+      "expected": [
+        0.7071067690849304,
+        0.0,
+        0.7071067690849304
+      ],
+      "logical_pixel": [
+        1026.4154052734375,
+        858.5252685546875
+      ],
+      "step": 294,
+      "visual_forward": [
+        0.3894183337688446,
+        0.0,
+        -0.9210609793663025
+      ],
+      "world_target": [
+        1.7677669525146484,
+        0.0,
+        11.767766952514648
+      ]
+    },
+    {
+      "actual": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "actual_hit": [
+        0.0,
+        0.0,
+        12.499994277954102
+      ],
+      "card": "B",
+      "expected": [
+        6.123031769111886e-17,
+        0.0,
+        1.0
+      ],
+      "logical_pixel": [
+        960.0,
+        886.0830078125
+      ],
+      "step": 295,
+      "visual_forward": [
+        0.5646424889564514,
+        0.0,
+        -0.8253356218338013
+      ],
+      "world_target": [
+        1.5307579422779716e-16,
+        0.0,
+        12.5
+      ]
+    },
+    {
+      "actual": [
+        -0.7071075439453125,
+        0.0,
+        0.7071060538291931
+      ],
+      "actual_hit": [
+        -1.7677668333053589,
+        0.0,
+        11.767763137817383
+      ],
+      "card": "B",
+      "expected": [
+        -0.7071067690849304,
+        0.0,
+        0.7071067690849304
+      ],
+      "logical_pixel": [
+        893.5845947265625,
+        858.5252685546875
+      ],
+      "step": 296,
+      "visual_forward": [
+        0.389418363571167,
+        0.0,
+        -0.9210609793663025
+      ],
+      "world_target": [
+        -1.7677669525146484,
+        0.0,
+        11.767766952514648
+      ]
+    },
+    {
+      "actual": [
+        -1.0,
+        0.0,
+        -1.525879156361043e-06
+      ],
+      "actual_hit": [
+        -2.499999523162842,
+        0.0,
+        9.999996185302734
+      ],
+      "card": "B",
+      "expected": [
+        -1.0,
+        0.0,
+        1.2246063538223773e-16
+      ],
+      "logical_pixel": [
+        867.3992309570313,
+        793.3218994140625
+      ],
+      "step": 297,
+      "visual_forward": [
+        0.19866935908794403,
+        0.0,
+        -0.9800665974617004
+      ],
+      "world_target": [
+        -2.5,
+        0.0,
+        10.0
+      ]
+    },
+    {
+      "actual": [
+        -0.7071059346199036,
+        0.0,
+        -0.7071076035499573
+      ],
+      "actual_hit": [
+        -1.7677656412124634,
+        0.0,
+        8.232230186462402
+      ],
+      "card": "B",
+      "expected": [
+        -0.7071067690849304,
+        0.0,
+        -0.7071067690849304
+      ],
+      "logical_pixel": [
+        895.4320678710938,
+        729.9322509765625
+      ],
+      "step": 298,
+      "visual_forward": [
+        3.278255533700758e-08,
+        0.0,
+        -1.0
+      ],
+      "world_target": [
+        -1.7677669525146484,
+        0.0,
+        8.232233047485352
+      ]
+    },
+    {
+      "actual": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "actual_hit": [
+        0.0,
+        0.0,
+        7.499995231628418
+      ],
+      "card": "B",
+      "expected": [
+        -1.836909530733566e-16,
+        0.0,
+        -1.0
+      ],
+      "logical_pixel": [
+        960.0,
+        704.1889038085938
+      ],
+      "step": 299,
+      "visual_forward": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "world_target": [
+        -4.592273826833915e-16,
+        0.0,
+        7.5
+      ]
+    },
+    {
+      "actual": [
+        0.7071065902709961,
+        0.0,
+        -0.7071070075035095
+      ],
+      "actual_hit": [
+        1.7677688598632813,
+        0.0,
+        8.232230186462402
+      ],
+      "card": "B",
+      "expected": [
+        0.7071067690849304,
+        0.0,
+        -0.7071067690849304
+      ],
+      "logical_pixel": [
+        1024.5679931640625,
+        729.9322509765625
+      ],
+      "step": 300,
+      "visual_forward": [
+        0.19866932928562164,
+        0.0,
+        -0.9800665974617004
+      ],
+      "world_target": [
+        1.7677669525146484,
+        0.0,
+        8.232233047485352
+      ]
+    }
+  ],
+  "steps": 2747
+}

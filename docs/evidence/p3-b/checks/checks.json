@@ -1,0 +1,271 @@
+{
+  "p2_base": "179aabf07e2377d2dc8e31219a9c37fba470a415",
+  "source": "Public Git index, fresh full checkout-index and user directories",
+  "version": "4.7.2.stable.official.ed1daf0bf",
+  "asset_changes_from_p2": [],
+  "runs": [
+    {
+      "check": "clean-import",
+      "mode": "headless",
+      "args": [
+        "--import"
+      ],
+      "exit": 0,
+      "issues": [],
+      "motion_replay_exit": 0,
+      "motion_replay_passed": true
+    },
+    {
+      "check": "world",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://tools/p3_a/check_world.gd",
+        "--",
+        "OUT/world.json"
+      ],
+      "exit": 0,
+      "issues": [],
+      "json_reports": [
+        "world.json"
+      ]
+    },
+    {
+      "check": "logic-30",
+      "mode": "headless",
+      "args": [
+        "--fixed-fps",
+        "30",
+        "--script",
+        "res://tools/p3_a/check_session.gd"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "logic-144",
+      "mode": "headless",
+      "args": [
+        "--fixed-fps",
+        "144",
+        "--script",
+        "res://tools/p3_a/check_session.gd"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "room-review",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://tools/p3_b/check_review.gd"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "formal-entry",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "45"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "viewport",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://tools/p3_a/check_viewport.gd",
+        "--",
+        "OUT/viewport.json"
+      ],
+      "exit": 0,
+      "issues": [],
+      "json_reports": [
+        "viewport.json"
+      ]
+    },
+    {
+      "check": "C-wall",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_c/wall.tscn"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "B-room",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_b/check_room.gd"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "E1-rooms",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/check_rooms.gd"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "E2-stage",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/boss/check_stage.gd",
+        "--",
+        "REGRESSION_OUT/stage.json"
+      ],
+      "exit": 0,
+      "issues": [],
+      "json_reports": [
+        "stage.json"
+      ]
+    },
+    {
+      "check": "E3-stage",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/infection/check_view.gd",
+        "--",
+        "REGRESSION_OUT\\view.json"
+      ],
+      "exit": 0,
+      "issues": [],
+      "json_reports": [
+        "view.json"
+      ]
+    },
+    {
+      "check": "E4-check_stage",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/functions/check_stage.gd",
+        "--",
+        "REGRESSION_OUT\\state.json"
+      ],
+      "exit": 0,
+      "issues": [],
+      "json_reports": [
+        "state.json"
+      ]
+    },
+    {
+      "check": "E5-check_layout",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/composition/check_layout.gd",
+        "--",
+        "E5_EVIDENCE\\layout.json"
+      ],
+      "exit": 0,
+      "issues": [],
+      "matches_p2_report": true,
+      "json_reports": [
+        "layout.json"
+      ]
+    },
+    {
+      "check": "E5-check_view",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/composition/check_view.gd",
+        "--",
+        "E5_EVIDENCE\\viewer.json"
+      ],
+      "exit": 0,
+      "issues": [],
+      "matches_p2_report": true,
+      "json_reports": [
+        "viewer.json"
+      ]
+    },
+    {
+      "check": "B-display-input",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_b/check_display.gd"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "C-gallery-controls",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_gallery.gd"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "D-display-controls",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_display.gd",
+        "--",
+        "CHECK_OUT/depth.json"
+      ],
+      "exit": 0,
+      "issues": [],
+      "json_reports": [
+        "depth.json"
+      ]
+    },
+    {
+      "check": "E6-resource-graph-and-mixed-controls",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://tools/p2_e/check_phase_controls.gd"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "F-inspection",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "45",
+        "res://scenes/visual_tests/p2_f/inspection.tscn"
+      ],
+      "exit": 0,
+      "issues": []
+    },
+    {
+      "check": "F-concurrency",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "45",
+        "res://scenes/visual_tests/p2_f/concurrency.tscn"
+      ],
+      "exit": 0,
+      "issues": []
+    }
+  ],
+  "trace_equal": true,
+  "distinct_display_frame_counts": true,
+  "changed_source_after_checks": []
+}

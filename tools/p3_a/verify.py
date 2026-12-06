@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import sys
 import tempfile
 
 
@@ -67,6 +68,8 @@ def run():
         for fps in [30, 144]:
             checks.append((f"logic-{fps}", "headless",
                            ["--fixed-fps", str(fps), "--script", "res://tools/p3_a/check_session.gd"]))
+        checks.append(("room-review", "headless", ["--script", "res://tools/p3_b/check_review.gd"]))
+        checks.append(("formal-entry", "Vulkan", ["--quit-after", "45"]))
         checks.append(("viewport", "Vulkan", ["--script", "res://tools/p3_a/check_viewport.gd",
                                               "--", "OUT/viewport.json"]))
         catalog = json.loads((project / "docs/evidence/p2-f/regression.json").read_bytes())
@@ -125,6 +128,19 @@ def run():
             print(label, process.returncode, issues, flush=True)
             if process.returncode or issues:
                 return 1
+            if label == "clean-import":
+                replay = subprocess.run([sys.executable, str(project / "tools/p3_b/motion.py"),
+                                         "--godot", options.godot, "--project", str(project),
+                                         "--out", str(out / "motion")], cwd=project, env=env,
+                                        stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=300)
+                summary = out / "motion" / "comparison.json"
+                row["motion_replay_exit"] = replay.returncode
+                row["motion_replay_passed"] = (summary.is_file()
+                                               and json.loads(summary.read_bytes())["passed"])
+                write_json(out / "checks.json", result)
+                if replay.returncode or not row["motion_replay_passed"]:
+                    print(replay.stdout.decode("utf-8", "replace"), flush=True)
+                    return 1
         slow, fast = [json.loads((out / f"logic-{fps}.json").read_bytes()) for fps in (30, 144)]
         result["trace_equal"] = slow["trace"] == fast["trace"]
         result["distinct_display_frame_counts"] = slow["display_frames"] != fast["display_frames"]

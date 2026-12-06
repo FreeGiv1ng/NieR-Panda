@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/player/cleaner.gd" id="player"]
+[ext_resource type="PackedScene" path="res://assets/models/p2_c/cleaner.tscn" id="model"]
+[ext_resource type="Script" path="res://scripts/player/aim_reticle.gd" id="reticle"]
+
+[sub_resource type="SphereShape3D" id="movement"]
+resource_local_to_scene = true
+radius = 0.43
+
+[node name="Cleaner" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 1
+axis_lock_linear_y = true
+floor_snap_length = 0.0
+script = ExtResource("player")
+
+[node name="MovementShape" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.5, 0)
+shape = SubResource("movement")
+
+[node name="Model" parent="." instance=ExtResource("model")]
+
+[node name="AimReticle" type="Node2D" parent="."]
+visible = false
+script = ExtResource("reticle")

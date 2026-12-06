@@ -1,0 +1,231 @@
+extends CharacterBody3D
+
+# All movement units are world cells and seconds. The body retains its ground
+# root; only the original packaged model turns towards the logical direction.
+@export var max_speed := 7.5
+@export var acceleration := 48.0
+@export var deceleration := 56.0
+@export_range(0.05, 1.0) var movement_radius := 0.43:
+	set(value):
+		movement_radius = value
+		if is_node_ready():
+			($MovementShape.shape as SphereShape3D).radius = value
+
+var motion_velocity := Vector3.ZERO
+var move_direction := Vector3.ZERO
+var aim_direction := Vector3.FORWARD
+var aim_point := Vector3.ZERO
+var pointer_position := Vector2.ZERO
+var pointer_valid := false
+var primary_held := false
+var contacts: Array[KinematicCollision3D] = []
+
+const FLOOR_PLANE := Plane(Vector3.UP, 0.0)
+const MODEL_TURN_RATE := 12.0
+const CENTER_EPSILON := 0.0001
+
+var _keys := {}
+var _movement := Vector2.ZERO
+var _pointer_inside := false
+var _primary_down := false
+var _focused := false
+var _mouse_in_window := false
+var _replay := false
+var _hiding_cursor := false
+
+@onready var _model: Node3D = $Model
+@onready var _reticle: Node2D = $AimReticle
+
+
+func _ready() -> void:
+	($MovementShape.shape as SphereShape3D).radius = movement_radius
+	var window := get_window()
+	window.focus_exited.connect(_set_focus.bind(false))
+	window.focus_entered.connect(_set_focus.bind(true))
+	window.mouse_exited.connect(_leave_window)
+	window.mouse_entered.connect(_enter_window)
+	window.size_changed.connect(_sample_pointer)
+	_set_focus(window.has_focus())
+
+
+func _set_focus(focused: bool) -> void:
+	_focused = focused
+	if _replay:
+		return
+	if focused:
+		_sample_pointer()
+	else:
+		_clear_input()
+
+
+func _notification(what: int) -> void:
+	if not is_node_ready():
+		return
+	if what == NOTIFICATION_APPLICATION_FOCUS_OUT:
+		_set_focus(false)
+	elif what == NOTIFICATION_APPLICATION_FOCUS_IN:
+		_set_focus(get_window().has_focus())
+
+
+func _sample_pointer() -> void:
+	if not _replay and _focused:
+		var window := get_window()
+		var point := window.get_mouse_position()
+		var client_point := window.get_final_transform() * point
+		_mouse_in_window = Rect2(Vector2.ZERO, window.size).has_point(client_point)
+		_set_pointer(point, _mouse_in_window)
+
+
+func _enter_window() -> void:
+	_mouse_in_window = true
+	if not _replay and _focused:
+		_set_pointer(get_viewport().get_mouse_position(), true)
+
+
+func _leave_window() -> void:
+	_mouse_in_window = false
+	if not _replay:
+		_set_pointer(pointer_position, false)
+
+
+func _input(event: InputEvent) -> void:
+	if _replay or not _focused or not is_node_ready():
+		return
+	if event is InputEventKey and not event.echo:
+		var key: Key = event.physical_keycode if event.physical_keycode != KEY_NONE else event.keycode
+		if key in [KEY_A, KEY_D, KEY_W, KEY_S]:
+			if event.pressed:
+				_keys[key] = true
+			else:
+				_keys.erase(key)
+			_movement = Vector2(int(_keys.has(KEY_D)) - int(_keys.has(KEY_A)),
+					int(_keys.has(KEY_S)) - int(_keys.has(KEY_W)))
+	elif event is InputEventMouseMotion:
+		_set_pointer(event.position, _mouse_in_window)
+	elif event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+		_set_pointer(event.position, _mouse_in_window)
+		_set_primary(event.pressed)
+
+
+# The replay owns samples until explicitly disabled. It uses the same
+# projection, legal press transition and real physics tick as window input.
+func set_replay_enabled(enabled: bool) -> void:
+	_clear_input()
+	_replay = enabled
+	if not enabled:
+		_sample_pointer()
+
+
+func set_replay_input(move_xz: Vector2, pointer_logical: Vector2,
+		pointer_inside: bool = true, primary_down: bool = false) -> void:
+	if not _replay:
+		return
+	_movement = move_xz if move_xz.is_finite() else Vector2.ZERO
+	_set_pointer(pointer_logical, pointer_inside)
+	_set_primary(primary_down)
+
+
+func _set_primary(pressed: bool) -> void:
+	if pressed and not _primary_down:
+		primary_held = pointer_valid
+	elif not pressed:
+		primary_held = false
+	_primary_down = pressed
+
+
+func _clear_input() -> void:
+	_keys.clear()
+	_movement = Vector2.ZERO
+	move_direction = Vector3.ZERO
+	velocity = Vector3.ZERO
+	motion_velocity = Vector3.ZERO
+	_primary_down = false
+	primary_held = false
+	_set_pointer(pointer_position, false)
+
+
+func _physics_process(delta: float) -> void:
+	move_direction = Vector3(_movement.x, 0.0, _movement.y).normalized()
+	var rate := deceleration if move_direction == Vector3.ZERO else acceleration
+	velocity = velocity.move_toward(move_direction * max_speed, rate * delta)
+	_sweep(delta)
+	# A stationary mouse still describes a different direction after movement.
+	_update_aim()
+	var yaw := atan2(-aim_direction.x, -aim_direction.z)
+	_model.rotation.y = rotate_toward(_model.rotation.y, yaw, MODEL_TURN_RATE * delta)
+
+
+func _sweep(delta: float) -> void:
+	var start := global_position
+	var remaining := velocity * delta
+	contacts.clear()
+	for iteration in 4:
+		if remaining.length_squared() < 1e-12:
+			break
+		# The backend brackets a time of impact. Sample a little beyond the
+		# intended segment so a face at the very end is also returned. Only
+		# the requested displacement can be consumed below.
+		var hit := move_and_collide(remaining + remaining.normalized() * 0.02, true)
+		if hit == null:
+			global_position += remaining
+			break
+		var normal := hit.get_normal()
+		normal.y = 0.0
+		normal = normal.normalized()
+		var approach := -remaining.dot(normal)
+		if approach <= 0.0000001:
+			# A parallel or separating contact does not determine a plane
+			# crossing. Let the physics engine clip this exceptional segment.
+			move_and_collide(remaining)
+			break
+		var center: Vector3 = $MovementShape.global_position
+		var clearance := (center - hit.get_position()).dot(normal) - movement_radius - safe_margin
+		var fraction := clampf(clearance / approach, 0.0, 1.0)
+		global_position += remaining * fraction
+		if fraction >= 1.0:
+			break
+		contacts.append(hit)
+		if velocity.dot(normal) < 0.0:
+			velocity = velocity.slide(normal)
+		remaining = (remaining * (1.0 - fraction)).slide(normal)
+	motion_velocity = (global_position - start) / delta
+
+
+func _set_pointer(point: Vector2, inside: bool) -> void:
+	# Window stretch has already mapped events into viewport pixels, including
+	# positions outside the 16:9 rectangle. Camera3D uses those same pixels.
+	pointer_position = point
+	_pointer_inside = inside
+	_update_aim()
+
+
+func _update_aim() -> void:
+	pointer_valid = false
+	if not is_inside_tree() or _reticle == null:
+		return
+	if _pointer_inside and pointer_position.is_finite() and get_viewport().get_visible_rect().has_point(pointer_position):
+		var camera := get_viewport().get_camera_3d()
+		if camera != null:
+			var hit = FLOOR_PLANE.intersects_ray(camera.project_ray_origin(pointer_position),
+					camera.project_ray_normal(pointer_position))
+			if hit != null:
+				var direction: Vector3 = hit - global_position
+				direction.y = 0.0
+				if direction.is_finite() and direction.length_squared() > CENTER_EPSILON * CENTER_EPSILON:
+					aim_point = hit
+					aim_direction = direction.normalized()
+					pointer_valid = true
+	if not pointer_valid:
+		primary_held = false
+	_reticle.visible = pointer_valid
+	if pointer_valid:
+		_reticle.position = pointer_position.round()
+	var hide_cursor := pointer_valid and not _replay
+	if _hiding_cursor != hide_cursor:
+		Input.mouse_mode = Input.MOUSE_MODE_HIDDEN if hide_cursor else Input.MOUSE_MODE_VISIBLE
+		_hiding_cursor = hide_cursor
+
+
+func _exit_tree() -> void:
+	if _hiding_cursor:
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE

@@ -7,6 +7,7 @@ const GATE_SHADER := preload("res://scenes/visual_tests/p2_b/materials/gate.gdsh
 @export_range(3, 41, 2) var clear_rows: int = 17
 var entry_connected := true
 var exit_connected := true
+var block_movement := false
 @onready var camera: Camera3D = $Camera3D
 
 
@@ -28,6 +29,8 @@ func _build_ring() -> void:
 	gate.shader = GATE_SHADER
 	var end_x := floori(clear_columns * 0.5) + 1
 	var end_z := floori(clear_rows * 0.5) + 1
+	var wall_runs: Dictionary[String, AABB] = {}
+	var gate_runs: Dictionary[String, AABB] = {}
 	for z in range(-end_z, end_z + 1):
 		for x in range(-end_x, end_x + 1):
 			if absi(x) != end_x and absi(z) != end_z:
@@ -40,6 +43,37 @@ func _build_ring() -> void:
 			block.mesh = block_mesh
 			block.material_override = gate if is_gate else wall
 			($Gates if is_gate else $Walls).add_child(block)
+			if block_movement:
+				# Fuse touching boxes of the same wall segment. Seams remain visible,
+				# but a moving sphere meets a single flat face between corners.
+				var runs := gate_runs if is_gate else wall_runs
+				var segment := "East" if x == end_x else "West"
+				if absi(x) != end_x:
+					segment = "Entry" if z > 0 else "Exit"
+					if connected_end and not is_gate:
+						segment += "Right" if x > 0 else "Left"
+				var bounds: AABB = block.transform * block_mesh.get_aabb()
+				runs[segment] = runs[segment].merge(bounds) if runs.has(segment) else bounds
+	if block_movement:
+		_add_barrier("WallBarrier", wall_runs)
+		_add_barrier("GateBarrier", gate_runs)
+
+
+func _add_barrier(label: String, runs: Dictionary[String, AABB]) -> void:
+	var body := StaticBody3D.new()
+	body.name = label
+	body.collision_layer = 1
+	body.collision_mask = 0
+	add_child(body)
+	for segment in runs:
+		var bounds := runs[segment]
+		var box := BoxShape3D.new()
+		box.size = bounds.size
+		var shape := CollisionShape3D.new()
+		shape.name = segment
+		shape.shape = box
+		shape.position = bounds.get_center()
+		body.add_child(shape)
 
 
 func _build_surround() -> void:

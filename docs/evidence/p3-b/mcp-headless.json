@@ -1,0 +1,204 @@
+{
+  "mode": "Godot MCP headless, game_run(headless=true), main.tscn, 4.7.2.stable.official.ed1daf0bf",
+  "timestamps": "host epoch ms at each tool invocation",
+  "observations": [
+    {
+      "name": "initial",
+      "t_ms": 1796548341848,
+      "tool": "game_node_get",
+      "args": {
+        "node_path": "Session/Room/Cleaner",
+        "properties": [
+          "position",
+          "motion_velocity",
+          "move_direction",
+          "aim_direction",
+          "pointer_position",
+          "pointer_valid",
+          "primary_held",
+          "_focused"
+        ]
+      },
+      "result": {
+        "path": "Session/Room/Cleaner",
+        "properties": {
+          "_focused": true,
+          "aim_direction": "Vector3(-0.7720015, 0, -0.6356207)",
+          "motion_velocity": "Vector3(0, 0, 0)",
+          "move_direction": "Vector3(0, 0, 0)",
+          "pointer_position": "Vector2(0, 0)",
+          "pointer_valid": true,
+          "position": "Vector3(-1, 0, 6)",
+          "primary_held": false
+        },
+        "type": "CharacterBody3D"
+      }
+    },
+    {
+      "name": "D_down",
+      "t_ms": 1796548341871,
+      "tool": "game_input",
+      "args": {
+        "key": "D",
+        "pressed": true
+      },
+      "result": {
+        "sent": "D pressed"
+      }
+    },
+    {
+      "name": "after_D",
+      "t_ms": 1796548341888,
+      "tool": "game_node_get",
+      "args": {
+        "node_path": "Session/Room/Cleaner",
+        "properties": [
+          "position",
+          "motion_velocity",
+          "move_direction",
+          "aim_direction",
+          "pointer_position",
+          "pointer_valid",
+          "primary_held",
+          "_focused"
+        ]
+      },
+      "result": {
+        "path": "Session/Room/Cleaner",
+        "properties": {
+          "_focused": true,
+          "aim_direction": "Vector3(-0.7721929, 0, -0.63538826)",
+          "motion_velocity": "Vector3(0.7999992, 0, 0)",
+          "move_direction": "Vector3(1, 0, 0)",
+          "pointer_position": "Vector2(0, 0)",
+          "pointer_valid": true,
+          "position": "Vector3(-0.9866667, 0, 6)",
+          "primary_held": false
+        },
+        "type": "CharacterBody3D"
+      }
+    },
+    {
+      "name": "D_up",
+      "t_ms": 1796548341902,
+      "tool": "game_input",
+      "args": {
+        "key": "D",
+        "pressed": false
+      },
+      "result": {
+        "sent": "D released"
+      }
+    },
+    {
+      "name": "mouse",
+      "t_ms": 1796548341918,
+      "tool": "game_input",
+      "args": {
+        "position": [
+          640,
+          420
+        ]
+      },
+      "result": {
+        "sent": "mouse move to (640.0, 420.0)"
+      }
+    },
+    {
+      "name": "left_down",
+      "t_ms": 1796548341933,
+      "tool": "game_input",
+      "args": {
+        "mouse_button": "left",
+        "pressed": true,
+        "position": [
+          640,
+          420
+        ]
+      },
+      "result": {
+        "sent": "Left Mouse Button pressed"
+      }
+    },
+    {
+      "name": "after_left",
+      "t_ms": 1796548341950,
+      "tool": "game_node_get",
+      "args": {
+        "node_path": "Session/Room/Cleaner",
+        "properties": [
+          "position",
+          "motion_velocity",
+          "move_direction",
+          "aim_direction",
+          "pointer_position",
+          "pointer_valid",
+          "primary_held",
+          "_focused"
+        ]
+      },
+      "result": {
+        "path": "Session/Room/Cleaner",
+        "properties": {
+          "_focused": true,
+          "aim_direction": "Vector3(-0.65006876, 0, -0.7598753)",
+          "motion_velocity": "Vector3(0, 0, 0)",
+          "move_direction": "Vector3(0, 0, 0)",
+          "pointer_position": "Vector2(640, 420)",
+          "pointer_valid": true,
+          "position": "Vector3(-0.9488889, 0, 6)",
+          "primary_held": true
+        },
+        "type": "CharacterBody3D"
+      }
+    },
+    {
+      "name": "left_up",
+      "t_ms": 1796548341965,
+      "tool": "game_input",
+      "args": {
+        "mouse_button": "left",
+        "pressed": false,
+        "position": [
+          640,
+          420
+        ]
+      },
+      "result": {
+        "sent": "Left Mouse Button released"
+      }
+    },
+    {
+      "name": "final",
+      "t_ms": 1796548341980,
+      "tool": "game_node_get",
+      "args": {
+        "node_path": "Session/Room/Cleaner",
+        "properties": [
+          "position",
+          "motion_velocity",
+          "move_direction",
+          "aim_direction",
+          "pointer_position",
+          "pointer_valid",
+          "primary_held",
+          "_focused"
+        ]
+      },
+      "result": {
+        "path": "Session/Room/Cleaner",
+        "properties": {
+          "_focused": true,
+          "aim_direction": "Vector3(-0.65006876, 0, -0.7598753)",
+          "motion_velocity": "Vector3(0, 0, 0)",
+          "move_direction": "Vector3(0, 0, 0)",
+          "pointer_position": "Vector2(640, 420)",
+          "pointer_valid": true,
+          "position": "Vector3(-0.9488889, 0, 6)",
+          "primary_held": false
+        },
+        "type": "CharacterBody3D"
+      }
+    }
+  ]
+}

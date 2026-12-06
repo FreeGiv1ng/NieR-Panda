@@ -16,6 +16,7 @@ static func create(spec: RoomSpec) -> Node3D:
 	room.clear_rows = size.y
 	room.entry_connected = spec.has_entry()
 	room.exit_connected = spec.has_exit()
+	room.block_movement = true
 	var camera := room.get_node("Camera3D") as Camera3D
 	camera.position *= (size.y + 4.0) / 21.0
 	room.get_node("Cleaner").position = spec.start_position()

@@ -1,0 +1,85 @@
+{
+  "source": "Controller replay in real Godot physics ticks",
+  "runs": [
+    {
+      "fixed_fps": 30,
+      "command_args": [
+        "--headless",
+        "--resolution",
+        "1152x648",
+        "--fixed-fps",
+        "30",
+        "--script",
+        "res://tools/p3_b/motion.gd",
+        "--",
+        "OUTPUT/30"
+      ],
+      "exit": 1,
+      "failures": [
+        "detach_T1 / All path centers remain within legal radius inset",
+        "detach_R1 / All path centers remain within legal radius inset",
+        "detach_R3 / All path centers remain within legal radius inset",
+        "detach_B / All path centers remain within legal radius inset"
+      ],
+      "display_frames": 1373,
+      "steps": 2747,
+      "assertions": 197,
+      "issues": [],
+      "trace_rows": 2747,
+      "trace_sha256": "c49216d799ffbc510b771abcbcc281527f563d2aa23434f829bfaa56ca9029a9"
+    },
+    {
+      "fixed_fps": 144,
+      "command_args": [
+        "--headless",
+        "--resolution",
+        "1152x648",
+        "--fixed-fps",
+        "144",
+        "--script",
+        "res://tools/p3_b/motion.gd",
+        "--",
+        "OUTPUT/144"
+      ],
+      "exit": 1,
+      "failures": [
+        "detach_T1 / All path centers remain within legal radius inset",
+        "detach_R1 / All path centers remain within legal radius inset",
+        "detach_R3 / All path centers remain within legal radius inset",
+        "detach_B / All path centers remain within legal radius inset"
+      ],
+      "display_frames": 6593,
+      "steps": 2747,
+      "assertions": 197,
+      "issues": [],
+      "trace_rows": 2747,
+      "trace_sha256": "b721116efbc0ff3271111a61158ec51b3cf146073963433e09896b5d96d976de"
+    }
+  ],
+  "identical_trace_bytes": false,
+  "comparison": {
+    "limits_abs": {
+      "x": 0.002,
+      "y": 0.002,
+      "z": 0.002,
+      "aim_x": 0.002,
+      "aim_z": 0.002,
+      "model_yaw": 0.002,
+      "real_vx": 0.12,
+      "real_vz": 0.12
+    },
+    "max_abs_difference": {
+      "x": 0.004369734999999153,
+      "y": 0.0,
+      "z": 0.0047149660000016524,
+      "aim_x": 0.00020080799999999677,
+      "aim_z": 0.00029212199999995025,
+      "model_yaw": 0.0003423689999992874,
+      "real_vx": 0.271968814,
+      "real_vz": 0.290908784
+    },
+    "different_discrete_fields": {},
+    "passed": false
+  },
+  "passed": false
+}

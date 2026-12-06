@@ -1,0 +1,89 @@
+{
+  "started": "2026-12-06T17:20:09.581821+08:00",
+  "head": "4ba2b0d0e10300c31fa879be8163696eef6f0621",
+  "runner_sha256": "ca9e235abbf0b7e79c061c8b12b7dca737c0681351b09c162fb6aa45ab118be0",
+  "engine_sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+  "commands": {
+    "import": {
+      "exit_code": 0,
+      "clean_log": true
+    },
+    "entry": {
+      "exit_code": 0,
+      "clean_log": true
+    },
+    "capture": {
+      "exit_code": 0,
+      "clean_log": true
+    },
+    "probe": {
+      "exit_code": 0,
+      "clean_log": true
+    }
+  },
+  "adapter_driver_vram": "NVIDIA GeForce RTX 5060 Laptop GPU, 591.91, 8151 MiB",
+  "host": {
+    "cpu": "Intel(R) Core(TM) i7-14650HX",
+    "ram_bytes": 33943121920,
+    "os": "Microsoft Windows 11 专业版"
+  },
+  "entry": {
+    "visible_client": [
+      1152,
+      648
+    ],
+    "pid": 17404,
+    "first_visible_s": 0.553,
+    "image_pixels": [
+      1152,
+      648
+    ],
+    "win32_image_has_variation": false,
+    "action": "WM_CLOSE",
+    "exit_code": 0
+  },
+  "capture": {
+    "exit_code": 0,
+    "frames": 8,
+    "last_frame": "frame00000007.png",
+    "dimensions": [
+      1152,
+      648
+    ],
+    "rgb_stddev": [
+      38.968113205545265,
+      36.518876106311154,
+      33.13572315683378
+    ],
+    "usable": true
+  },
+  "frame_intervals": {
+    "empty": {
+      "frames": 2159,
+      "mean_fps": 143.90141599926469,
+      "p95_ms": 10.384,
+      "p99_ms": 11.498,
+      "max_ms": 12.398,
+      "over_16_67_ms": 0,
+      "over_25_ms": 0
+    },
+    "M": {
+      "frames": 2159,
+      "mean_fps": 143.90612548187556,
+      "p95_ms": 10.064,
+      "p99_ms": 11.692,
+      "max_ms": 12.488,
+      "over_16_67_ms": 0,
+      "over_25_ms": 0
+    },
+    "XL": {
+      "frames": 2159,
+      "mean_fps": 143.89978549667455,
+      "p95_ms": 10.34,
+      "p99_ms": 11.597,
+      "max_ms": 12.148,
+      "over_16_67_ms": 0,
+      "over_25_ms": 0
+    }
+  }
+}
