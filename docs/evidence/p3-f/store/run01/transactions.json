@@ -1,0 +1,380 @@
+{
+  "platform": "Windows x64",
+  "records": [
+    {
+      "action": "read",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "001-read.log",
+      "error": "",
+      "fingerprint": "",
+      "generation": 0,
+      "ok": true,
+      "prior": "",
+      "prior_state": "empty",
+      "round_trip": false,
+      "seed": -1,
+      "state": "empty"
+    },
+    {
+      "action": "write",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "002-write.log",
+      "error": "",
+      "fingerprint": "8062fcb0cb9fc871a87f23a2016ae34680f0f7dc125c8fbbd6e46621f3081520",
+      "generation": 1,
+      "ok": true,
+      "prior": "",
+      "prior_state": "empty",
+      "round_trip": true,
+      "seed": 9007199254740993,
+      "state": "checkpoint"
+    },
+    {
+      "action": "write",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "003-write.log",
+      "error": "",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": true,
+      "prior": "8062fcb0cb9fc871a87f23a2016ae34680f0f7dc125c8fbbd6e46621f3081520",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "read",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "004-read.log",
+      "error": "",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": true,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "create_failure",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "005-create_failure.log",
+      "error": "open_candidate",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": false,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "read",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "006-read.log",
+      "error": "",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": true,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "create_failure",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "007-create_failure.log",
+      "error": "open_candidate",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": false,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "read",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "008-read.log",
+      "error": "",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": true,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "write_failure",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "009-write_failure.log",
+      "error": "write_candidate",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": false,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "read",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "010-read.log",
+      "error": "",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": true,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "write_failure",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "011-write_failure.log",
+      "error": "write_candidate",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": false,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "read",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "012-read.log",
+      "error": "",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": true,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "verify_failure",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "013-verify_failure.log",
+      "error": "verify_candidate",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": false,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "read",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "014-read.log",
+      "error": "",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": true,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "verify_failure",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "015-verify_failure.log",
+      "error": "verify_candidate",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": false,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "read",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "016-read.log",
+      "error": "",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": true,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "publish_failure",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "017-publish_failure.log",
+      "error": "publish_candidate",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": false,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "read",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "018-read.log",
+      "error": "",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": true,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "publish_failure",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "019-publish_failure.log",
+      "error": "publish_candidate",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": false,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "read",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "020-read.log",
+      "error": "",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": true,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "stale",
+      "exit": 0,
+      "terminated_by_test": false,
+      "log": "021-stale.log",
+      "error": "slot_changed",
+      "fingerprint": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "generation": 2,
+      "ok": false,
+      "prior": "8b5d3142e74848b1d867bc806fabb18208afab757b0afb9853e3a39ae727cde6",
+      "prior_state": "checkpoint",
+      "round_trip": true,
+      "seed": 2,
+      "state": "checkpoint"
+    },
+    {
+      "action": "wait_prepared",
+      "exit": 1,
+      "terminated_by_test": true,
+      "log": "022-wait_prepared.log"
+    }
+  ],
+  "checks": [
+    {
+      "check": "no committed slot",
+      "passed": true
+    },
+    {
+      "check": "first commit/disk digest and 64-bit seed",
+      "passed": true
+    },
+    {
+      "check": "normal replace",
+      "passed": true
+    },
+    {
+      "check": "cross-process typed partial grid",
+      "passed": true
+    },
+    {
+      "check": "create_failure/1",
+      "passed": true
+    },
+    {
+      "check": "create_failure/2",
+      "passed": true
+    },
+    {
+      "check": "write_failure/1",
+      "passed": true
+    },
+    {
+      "check": "write_failure/2",
+      "passed": true
+    },
+    {
+      "check": "verify_failure/1",
+      "passed": true
+    },
+    {
+      "check": "verify_failure/2",
+      "passed": true
+    },
+    {
+      "check": "publish_failure/1",
+      "passed": true
+    },
+    {
+      "check": "publish_failure/2",
+      "passed": true
+    },
+    {
+      "check": "duplicate old transaction",
+      "passed": true
+    }
+  ]
+}

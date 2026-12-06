@@ -10,6 +10,8 @@ const ENEMY_LIFE := 4.8
 const ENEMY_RADIUS := 0.4425
 const HURT_RADIUS := 0.30
 const BASE_HP := 5
+const EXPANDED_HP := 6
+const CLAIM_RADIUS := 1.1
 const HURT_PROTECTION := 1.0
 const TIME_EPS := 0.0000001 # seconds, independent of render and physics rates
 

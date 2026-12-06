@@ -7,6 +7,7 @@ const GUARD_RADIUS := 0.75
 const SUPPLY := Rect2(-6, 1, 12, 6)
 const SUPPLY_RATE := 65.0
 const GUARD_DURATION := 30.0
+const Config := preload("res://scripts/world/infection_config.gd")
 
 var room: String
 var grid: RefCounted
@@ -19,7 +20,9 @@ var next_spread := INF
 var spread_period := 8.0 # First trial, no authored cadence in the room card.
 var spread_warning := 1.0
 var damage_cells: Array = []
-var d04 := "A"
+var d04 := "A" # DEC-117. Only historical comparison fixtures select B.
+var reward_id := ""
+var reward_center := Vector2.ZERO
 var node_first := false # Switchable same-contact trial, no final design choice.
 var supply_active := false
 var roster_sealed := false
@@ -29,6 +32,12 @@ var required := {}
 func _init(card: String, world_grid: RefCounted, start := 0.0) -> void:
 	room = card
 	grid = world_grid
+	for id: String in Config.FUNCTIONS:
+		var row: Array = Config.FUNCTIONS[id]
+		if row[1] == room and row[0] in ["repair", "crystal"]:
+			reward_id = id
+			reward_center = Vector2(grid.zones[row[2]].center) if row[2] is String else Vector2(row[2])
+			break
 	status = grid.room_terminal(room)
 	damage_cells = grid.floor_cells(room, 1, true)
 	if status != "active":
@@ -59,6 +68,17 @@ func gate_open() -> bool:
 	return status == "success"
 
 
+# These objectives remain true after success. Further cleansing is legal.
+func purification_goal_met() -> bool:
+	if room == "R1":
+		for id: String in ["A", "B", "C"]:
+			if not grid.is_clean(room, id):
+				return false
+	if room == "R3":
+		return progress() >= 80.0
+	return true
+
+
 func optional_state() -> Dictionary:
 	if room == "R2":
 		return {"damage_clean":grid.is_clean(room, "A"), "inertia_clean":grid.is_clean(room, "B")}
@@ -83,11 +103,7 @@ func decide(at: float, group_end: float, player_hp: int, targets: Dictionary) ->
 		for key: String in required:
 			if not targets.has(key) or targets[key].hp > 0:
 				return false
-		if room == "R1":
-			for file: String in ["A", "B", "C"]:
-				if not grid.is_clean(room, file):
-					return false
-		if room == "R3" and progress() < 80.0:
+		if not purification_goal_met():
 			return false
 		reason = "goals_completed"
 	status = "failure" if reason in ["player_dead", "node_destroyed"] else "success"

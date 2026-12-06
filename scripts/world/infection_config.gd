@@ -35,7 +35,7 @@ const FUNCTIONS := {
 	"R1.A":["file","R1","R1.A"], "R1.B":["file","R1","R1.B"], "R1.C":["file","R1","R1.C"],
 	"F":["file","REST","REST.F"], "Capacity":["crystal","REST",Vector2(3,0)],
 	"H-01":["repair","LINK-02","LINK-02.H-01"], "H-02":["repair","LINK-03","LINK-03.H-02"], "H-03":["repair","LINK-04","LINK-04.H-03"],
-	"CP-01":["checkpoint","STORY",null], "CP-02":["checkpoint","REST",Vector2(0,-2)],
+	"CP-01":["checkpoint","STORY",Vector2.ZERO], "CP-02":["checkpoint","REST",Vector2(0,-2)],
 	"CP-03":["checkpoint","LINK-05",Vector2.ZERO], "CP-BOSS":["checkpoint","ACCESS",Vector2.ZERO],
 	"R5":["guardian","R5",Vector2(0,4)], "P-01":["portal","STORY",null],
 	"P-02":["portal","REST",Vector2(0,-4)], "P-03":["portal","R6",null]

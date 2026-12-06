@@ -9,6 +9,7 @@ const ENERGY := Color("#88a99b")
 
 var session: Session
 var _hp := -1
+var _max_hp := -1
 var _energy := -1.0
 var _room := ""
 var _progress := -1.0
@@ -26,8 +27,9 @@ func _process(_delta: float) -> void:
 	if card == "R5" and is_finite(session.mission.deadline):
 		tenths = ceili(maxf(0.0, session.mission.deadline - session.logic_seconds) * 10)
 	var warning := card == "R3" and session.mission.status == "active" and session.grid.infected("R3.S") and session.mission.next_spread - session.logic_seconds <= session.mission.spread_warning
-	if _hp != session.combat.hp or _energy != session.resources.energy or card != _room or progress != _progress or tenths != _tenths or warning != _warning:
+	if _hp != session.combat.hp or _max_hp != session.combat.max_hp or _energy != session.resources.energy or card != _room or progress != _progress or tenths != _tenths or warning != _warning:
 		_hp = session.combat.hp
+		_max_hp = session.combat.max_hp
 		_energy = session.resources.energy
 		_room = card
 		_progress = progress
@@ -38,8 +40,9 @@ func _process(_delta: float) -> void:
 
 func _draw() -> void:
 	var bar := Rect2(size.x * 0.5 - 92.0, size.y - 48.0, 184.0, 8.0)
-	for slot in T.BASE_HP:
-		var cell := Rect2(bar.position + Vector2(slot * 38.0, -26.0), Vector2(32, 16))
+	var cells_left := (size.x - (38 * _max_hp - 6)) * 0.5
+	for slot in _max_hp:
+		var cell := Rect2(Vector2(cells_left + slot * 38.0, bar.position.y - 26.0), Vector2(32, 16))
 		draw_rect(cell, FRAME)
 		draw_rect(cell.grow(-2.0), FULL if slot < _hp else EMPTY)
 	draw_rect(bar, FRAME)

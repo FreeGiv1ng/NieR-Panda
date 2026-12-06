@@ -49,6 +49,9 @@ func run() -> void:
 	var player := session.room.get_node("Cleaner") as CharacterBody3D
 	var reticle := player.get_node("AimReticle")
 	var vitals := main.get_node("Vitals")
+	var recovery_ui := main.get_node("RecoveryUI")
+	check(recovery_ui.get_script() == preload("res://scripts/ui/recovery_ui.gd") and recovery_ui.flow.session == session,
+			"07 active recovery interface is bound to this session")
 	check(vitals.get_script() == preload("res://scripts/player/vitals.gd") and vitals.session == session,
 			"07 HUD reads the active session's actual health and energy")
 	var bodies := [player, session.room.get_node("WallBarrier"), session.room.get_node("GateBarrier")]
@@ -56,13 +59,13 @@ func run() -> void:
 			"07 active player and static wall/gate bodies")
 	for node in main.find_children("*", "", true, false):
 		var script: Script = node.get_script()
-		if (node is Control or node is CanvasLayer) and node != vitals and node != reticle and not reticle.is_ancestor_of(node):
+		if (node is Control or node is CanvasLayer) and node != vitals and node != reticle and not reticle.is_ancestor_of(node) and node != recovery_ui and not recovery_ui.is_ancestor_of(node):
 			unexpected.append(node.name)
 		if node is Timer or (node is CollisionObject3D and node not in bodies):
 			unexpected.append(node.name)
 		if script != null and "visual_tests" in script.resource_path:
 			unexpected.append(script.resource_path)
-	check(unexpected.is_empty(), "07 only formal bodies, reticle and live vitals, no viewer")
+	check(unexpected.is_empty(), "07 only formal bodies, reticle, live vitals and recovery interface, no viewer")
 	check(events.size() == 2 and matches_event(0, &"room_ready", 1, 1, 0)
 			and matches_event(1, &"session_ready", 1, 2, 0), "09 first generation event order")
 

@@ -53,6 +53,7 @@ var _mouse_in_window := false
 var _replay := false
 var _hiding_cursor := false
 var _defeated := false
+var _controls_suspended := false
 
 @onready var _model: Node3D = $Model
 @onready var _reticle: Node2D = $AimReticle
@@ -89,7 +90,7 @@ func _notification(what: int) -> void:
 
 
 func _sample_pointer() -> void:
-	if not _replay and _focused:
+	if not _controls_suspended and not _replay and _focused:
 		var window := get_window()
 		var point := window.get_mouse_position()
 		var client_point := window.get_final_transform() * point
@@ -99,7 +100,7 @@ func _sample_pointer() -> void:
 
 func _enter_window() -> void:
 	_mouse_in_window = true
-	if not _replay and _focused:
+	if not _controls_suspended and not _replay and _focused:
 		_set_pointer(get_viewport().get_mouse_position(), true)
 
 
@@ -110,7 +111,7 @@ func _leave_window() -> void:
 
 
 func _input(event: InputEvent) -> void:
-	if _replay or _defeated or not _focused or not is_node_ready():
+	if _controls_suspended or _replay or _defeated or not _focused or not is_node_ready():
 		return
 	if event is InputEventKey and not event.echo:
 		var key: Key = event.physical_keycode if event.physical_keycode != KEY_NONE else event.keycode
@@ -145,7 +146,7 @@ func set_replay_enabled(enabled: bool) -> void:
 func set_replay_input(move_xz: Vector2, pointer_logical: Vector2,
 		pointer_inside: bool = true, primary_down: bool = false,
 		dash_down: bool = false, pulse_down: bool = false) -> void:
-	if not _replay or _defeated:
+	if _controls_suspended or not _replay or _defeated:
 		return
 	_movement = move_xz if move_xz.is_finite() else Vector2.ZERO
 	_set_pointer(pointer_logical, pointer_inside)
@@ -202,6 +203,13 @@ func _set_primary(pressed: bool) -> void:
 	elif not pressed:
 		primary_held = false
 	_primary_down = pressed
+
+
+func suspend_controls(value: bool) -> void:
+	_controls_suspended = value
+	_clear_input()
+	if not value:
+		_sample_pointer()
 
 
 func _clear_input() -> void:

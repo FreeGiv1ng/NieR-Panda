@@ -12,7 +12,7 @@ var configuration_error := ""
 var _state := {} # stable ID -> remaining offsets and anchor flag
 var _children := {}
 var _terminals := {}
-var _spent := {} # P3-F imports committed rewards; pulses never write this set.
+var _spent := {}
 var _checkpoints := {}
 var _story_complete := false
 var _floor_cache := {}
@@ -278,6 +278,34 @@ func access_ready(destination: String) -> bool:
 		"R6": return room_terminal("R5") == "success" and function_state("CP-03") in ["active","skipped"]
 		"B": return function_state("CP-BOSS") == "active"
 	return false
+
+
+func spend_reward(id: String) -> bool:
+	if id not in ["H-01","H-02","H-03","Capacity"] or function_state(id) != "ready":
+		return false
+	_spent[id] = true
+	_changed()
+	return true
+
+
+func mark_story_complete() -> void:
+	if not _story_complete:
+		_story_complete = true
+		_changed()
+
+
+func story_complete() -> bool:
+	return _story_complete
+
+
+func mark_checkpoint(id: String, status: String) -> bool:
+	if not Config.FUNCTIONS.has(id) or Config.FUNCTIONS[id][0] != "checkpoint" or _checkpoints.has(id):
+		return false
+	if status != "active" and not (status == "skipped" and id in ["CP-02","CP-03"]):
+		return false
+	_checkpoints[id] = status
+	_changed()
+	return true
 
 
 func snapshot() -> Dictionary:

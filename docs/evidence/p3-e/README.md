@@ -1,6 +1,6 @@
 # P3-E 感染、任务及功能基础
 
-工程基线为 [P3-D c83a55c4a6d33282b7cd5fd4e77f6d8c9e2c3843](https://github.com/FreeGiv1ng/NieR-Panda/commit/c83a55c4a6d33282b7cd5fd4e77f6d8c9e2c3843)。Windows 4.7.2 Stable 技术自测完成。P3-E 用户集中试玩、ChatGPT 固定提交独立复审及 D04 最终裁决待办。D05 最迟在 P4-E 实际守护战验收前决定。[前序验收与授权](prior.md) · [工程接口](../../GAME_ARCHITECTURE.md)
+工程基线为 [P3-D c83a55c4a6d33282b7cd5fd4e77f6d8c9e2c3843](https://github.com/FreeGiv1ng/NieR-Panda/commit/c83a55c4a6d33282b7cd5fd4e77f6d8c9e2c3843)。Windows 4.7.2 Stable 技术自测完成。归档后用户六项集中试玩通过，ChatGPT 对固定提交独立复审通过，D04 选 A，见 [F 批补记](../p3-f/prior.md)。D05 最迟在 P4-E 实际守护战验收前决定。[前序验收与授权](prior.md) · [工程接口](../../GAME_ARCHITECTURE.md)
 
 ## 操作入口
 

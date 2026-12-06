@@ -44,6 +44,7 @@ var _logic_seconds := 0.0
 var _last_step_start := 0.0
 var _last_step_duration := 0.0
 var _transitioning := false
+var suspended := false
 var combat: CombatWorld
 var resources: SharedEnergy
 var grid: InfectionWorld
@@ -98,8 +99,37 @@ func reset_for_test() -> bool:
 	return started
 
 
-func _begin(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null) -> bool:
-	var candidate := WorldRoom.create(spec)
+func replace_room(spec: RoomSpec, seed_value: int, world_state: InfectionWorld,
+		hp: int, maximum: int, energy: float, spawn: Vector3, prepared: Node3D = null) -> bool:
+	if _transitioning or not is_inside_tree() or world_state == null or spec == null or not spec.is_valid():
+		return false
+	if maximum not in [5, 6] or hp < 1 or hp > maximum or not is_finite(energy) or energy < 0 or energy > CombatTuning.ENERGY_MAX or not spawn.is_finite():
+		return false
+	# Prepare the replacement before giving up the last working room. _begin has
+	# no fallible load after this point and publishes only fully initialized state.
+	if prepared == null:
+		prepared = WorldRoom.create(spec)
+	if prepared == null:
+		return false
+	_transitioning = true
+	if active():
+		_release()
+	var ok := _begin(spec, seed_value, world_state, prepared, hp, maximum, energy, spawn)
+	_transitioning = false
+	return ok
+
+
+func suspend_controls(value: bool) -> void:
+	suspended = value
+	if active():
+		_player.suspend_controls(value)
+		set_physics_process(not value and not combat.failed and mission.status != "failure")
+
+
+func _begin(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null,
+		prepared: Node3D = null, hp := CombatTuning.BASE_HP, maximum := CombatTuning.BASE_HP,
+		initial_energy := CombatTuning.ENERGY_MAX, spawn := Vector3.INF) -> bool:
+	var candidate := prepared if prepared != null else WorldRoom.create(spec)
 	if candidate == null:
 		return false
 	_spec = spec
@@ -109,12 +139,16 @@ func _begin(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null)
 	_room = candidate
 	add_child(_room)
 	_player = _room.get_node("Cleaner")
+	if spawn.is_finite():
+		_player.position = spawn
 	_player.set_physics_process(false)
 	grid = world_state if world_state != null else InfectionWorld.new()
 	mission = RoomMission.new(str(spec.card), grid, 0.0)
 	_player.ordinary_response = _floor_response
 	combat = CombatWorld.new()
 	resources = SharedEnergy.new(get_instance_id(), _generation)
+	resources.energy = initial_energy
+	combat.set_life(hp, maximum)
 	combat.resources = resources
 	combat.mission = mission
 	combat.name = "Combat"
@@ -125,6 +159,7 @@ func _begin(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null)
 	_room.add_child(infection_view)
 	infection_view.setup(grid, str(spec.card))
 	_sync_view(0.0)
+	suspended = false
 	set_physics_process(true)
 	_publish(&"room_ready")
 	_publish(&"session_ready")
@@ -160,7 +195,7 @@ func _exit_tree() -> void:
 
 
 func _physics_process(delta: float) -> void:
-	if not active() or combat.failed or mission.status == "failure":
+	if suspended or not active() or combat.failed or mission.status == "failure":
 		return
 	_transitioning = true
 	_last_step_start = _logic_seconds

@@ -1,0 +1,315 @@
+{
+  "method": "Win32 SendInput to owned foreground process, two fresh engine processes",
+  "samples": [
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        2297.99975585938,
+        871.499877929688
+      ],
+      "aim": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "aim_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "app_events": [],
+      "buttons": [],
+      "client": [
+        1280.0,
+        720.0
+      ],
+      "clock": 0.0,
+      "content_size_px": [
+        1280.0,
+        720.0
+      ],
+      "display_focus": true,
+      "driver": "vulkan",
+      "energy": 100.0,
+      "engine": "4.7.2-stable (official)",
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "hint": "",
+      "hp": 5,
+      "hwnd": 396588,
+      "latest": "empty",
+      "max_hp": 5,
+      "modal": "",
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "msaa": 2,
+      "nodes": 142.0,
+      "origin_px": [
+        0.0,
+        0.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        2297.99975585938,
+        871.499877929688
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "primary_held": false,
+      "renderer": "forward_plus",
+      "resources": 84.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 0,
+      "us": 1819352,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "isolated recovery scene ready",
+      "command": {
+        "id": 1,
+        "op": "config"
+      },
+      "host_start_ns": 46582979783000,
+      "host_end_ns": 46584835056700
+    },
+    {
+      "actions": {
+        "dash": 0,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        900.0,
+        -130.0
+      ],
+      "aim": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "aim_point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "app_events": [],
+      "buttons": [],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 1.0,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "display_focus": true,
+      "energy": 100.0,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "max_hp": 5,
+      "modal": "",
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 142.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        900.0,
+        -130.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "primary_held": false,
+      "resources": 84.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 60,
+      "us": 2912293,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "bar",
+      "command": {
+        "id": 2,
+        "op": "sample"
+      },
+      "host_start_ns": 46585903780700,
+      "host_end_ns": 46585923222300,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actions": {
+        "dash": 1,
+        "pulse": 0,
+        "shot": 0
+      },
+      "actual_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "aim": [
+        0.898622691631317,
+        0.0,
+        -0.438722401857376
+      ],
+      "aim_point": [
+        5.45822715759277,
+        0.0,
+        0.335204124450684
+      ],
+      "app_events": [],
+      "buttons": [],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "clock": 1.2,
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "display_focus": true,
+      "energy": 81.1999999999999,
+      "feedback": "",
+      "focus": true,
+      "generation": 1,
+      "hint": "",
+      "hp": 5,
+      "latest": "empty",
+      "max_hp": 5,
+      "modal": "",
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 147.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "page": "",
+      "player_pointer_logical": [
+        1380.0,
+        480.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        2.69586825370789,
+        0.0,
+        1.68383324146271
+      ],
+      "primary_held": false,
+      "resources": 84.0,
+      "restore": {},
+      "room": "STORY",
+      "step": 72,
+      "us": 3127759,
+      "velocity": [
+        17.9724597930908,
+        0.0,
+        -8.77444934844971
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "held re-entry",
+      "command": {
+        "id": 3,
+        "op": "sample"
+      },
+      "host_start_ns": 46586055072800,
+      "host_end_ns": 46586138568300,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    }
+  ],
+  "assertions": [
+    {
+      "label": "own game before native inputs",
+      "pass": true
+    },
+    {
+      "label": "4:3 black bar invalid",
+      "pass": true
+    },
+    {
+      "label": "right free before injection",
+      "pass": true
+    },
+    {
+      "label": "left button free before injection",
+      "pass": true
+    },
+    {
+      "label": "bar press cannot fire or cleanse",
+      "pass": false
+    }
+  ],
+  "monitors": [
+    {
+      "rect": [
+        0,
+        0,
+        2560,
+        1440
+      ],
+      "effective_dpi": [
+        120,
+        120
+      ],
+      "hresult": 0
+    }
+  ],
+  "probe_exit": 0,
+  "probe_clean": true,
+  "failure": "bar press cannot fire or cleanse"
+}

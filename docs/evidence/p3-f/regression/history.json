@@ -1,0 +1,61 @@
+{
+  "runtime_count": 447,
+  "changes_after_suites": [
+    "tools/p3_f/checkpoint_dash.gd",
+    "tools/p3_f/checkpoint_dash.gd.uid",
+    "tools/p3_f/lab.gd"
+  ],
+  "E_to_F": {
+    "move": {
+      "E_rows": 2748,
+      "F_rows": 2748,
+      "E_sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+      "F_sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+      "changed_field_counts": {}
+    },
+    "combat": {
+      "E_rows": 1093,
+      "F_rows": 1093,
+      "E_sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+      "F_sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+      "changed_field_counts": {}
+    },
+    "dash": {
+      "E_rows": 607,
+      "F_rows": 607,
+      "E_sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+      "F_sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+      "changed_field_counts": {}
+    },
+    "D": {
+      "E_rows": 502,
+      "F_rows": 502,
+      "E_sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+      "F_sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+      "changed_field_counts": {}
+    },
+    "E": {
+      "E_rows": 13830,
+      "F_rows": 13830,
+      "E_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+      "F_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+      "changed_field_counts": {}
+    }
+  },
+  "locked_runtime_count": 447,
+  "delivery_to_locked": [
+    "scripts/combat/room_mission.gd",
+    "scripts/recovery/checkpoint_schema.gd",
+    "scripts/recovery/checkpoint_store.gd",
+    "tools/p3_f/schema_checks.gd",
+    "tools/p3_f/store_probe.gd",
+    "tools/p3_f/store_trials.py"
+  ],
+  "locked_trace_matches": {
+    "move": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+    "combat": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+    "dash": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+    "D": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+    "E": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62"
+  }
+}

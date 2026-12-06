@@ -15,7 +15,12 @@ signal resolved(event: Dictionary)
 var shots := {}
 var targets := {}
 var walls: Array = []
-var hp := T.BASE_HP
+var _max_hp := T.BASE_HP
+var max_hp: int:
+	get: return _max_hp
+var hp: int = T.BASE_HP:
+	set(value): hp = clampi(value, 0, _max_hp)
+var _reward_near_until := -INF
 var failed := false
 var failed_at := -1.0
 var protected_until := -INF
@@ -35,6 +40,14 @@ var _next_id := 1
 var _start := 0.0
 var _duration := 0.0
 var _queue: Array[Dictionary] = []
+
+
+func set_life(current: int, maximum: int) -> bool:
+	if maximum not in [T.BASE_HP, T.EXPANDED_HP] or current <= 0 or current > maximum or failed:
+		return false
+	_max_hp = maximum
+	hp = current
+	return true
 
 
 func set_room_walls(room: Node3D) -> void:
@@ -187,6 +200,8 @@ func step(start: float, dt: float, player_path: Array) -> void:
 		_extend_graze_coverage(start)
 	if mission != null and mission.status == "active":
 		_mission_candidates(start, dt, player_path)
+	if mission != null and not mission.reward_id.is_empty():
+		_reward_candidates(start, dt, player_path)
 	var allies: Array[Dictionary] = []
 	var interceptable: Array[Dictionary] = []
 	for s: Dictionary in shots.values():
@@ -478,6 +493,8 @@ func _settle(open_end: float = INF) -> void:
 			_settle_node(group)
 		_settle_danger(group,time+T.TIME_EPS)
 		if mission != null:
+			if not mission.reward_id.is_empty():
+				_settle_reward(group, time)
 			if not mission.node_first:
 				_settle_node(group)
 			_settle_mission(group, time)
@@ -508,6 +525,8 @@ static func _unique_contacts(group: Array[Dictionary]) -> Array[Dictionary]:
 		if e.kind == "danger" and e.end > old.end:
 			old.end = e.end
 			old.continuation = e
+		elif e.kind == "reward_near":
+			old.until = maxf(old.until, e.until)
 		elif e.kind == "target":
 			for part in e.parts:
 				if not old.parts.has(part):
@@ -691,6 +710,39 @@ func _resume_contact(e: Dictionary, at: float) -> Dictionary:
 
 func _insert_contact(follow: Dictionary) -> void:
 	_queue.insert(_queue.bsearch_custom(follow,func(a,b): return a.at < b.at),follow)
+
+
+func _reward_candidates(start: float, dt: float, path: Array) -> void:
+	if mission.grid.function_state(mission.reward_id) == "spent":
+		return
+	for seg: Dictionary in path:
+		var a := _xz(seg.from) - mission.reward_center
+		var b := _xz(seg.to) - mission.reward_center
+		var enter := G.circle_entry(a, b-a, T.CLAIM_RADIUS)
+		if enter < 0:
+			continue
+		var leave := 1.0 - G.circle_entry(b, a-b, T.CLAIM_RADIUS)
+		var begin := start + dt * float(seg.t0)
+		var end := start + dt * float(seg.t1)
+		_schedule("reward_near", lerpf(begin,end,enter), {"id":0, "until":lerpf(begin,end,leave)})
+
+
+func _settle_reward(group: Array[Dictionary], at: float) -> void:
+	for event: Dictionary in group:
+		if event.kind == "reward_near":
+			_reward_near_until = maxf(_reward_near_until, event.until)
+	if failed or hp == 0 or at > _reward_near_until + T.TIME_EPS:
+		return
+	var id := mission.reward_id
+	var expanding := id == "Capacity"
+	if (expanding and max_hp == T.EXPANDED_HP) or (not expanding and hp == max_hp):
+		return
+	if mission.grid.spend_reward(id):
+		var before := hp
+		if expanding:
+			_max_hp = T.EXPANDED_HP
+		hp += 1
+		_emit("function_claimed", at, {"function_id":id,"before":before,"hp":hp,"max_hp":max_hp})
 
 
 func _mission_candidates(start: float, dt: float, path: Array) -> void:

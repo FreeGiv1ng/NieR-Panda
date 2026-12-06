@@ -1,0 +1,106 @@
+{
+  "runs": [
+    {
+      "fps": 30,
+      "exit": 0,
+      "issues": [],
+      "sha256": "f423beb86fb24cd40c454e62a7f567574ae73d7761385bd9ef79f8f2e707ae54",
+      "checks": 139,
+      "failures": [],
+      "steps": 4713,
+      "frames": 2368
+    },
+    {
+      "fps": 144,
+      "exit": 1,
+      "issues": [],
+      "sha256": "5752095f16762ef40f43bd3e8b7730609ea8dfe21ce46ffa03d2501b3ec01068",
+      "checks": 139,
+      "failures": [
+        [
+          "F before later save and whole Boss reset",
+          "CP-03 committed",
+          "publish_candidate"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "expanded save",
+          "publish_candidate"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "transition R6",
+          "当前无法离开"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "transition ACCESS",
+          "当前无法离开"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "CP-BOSS legal proximity",
+          "当前无法离开"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "CP-BOSS preview",
+          "当前无法离开"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "transition B",
+          "无此连接"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "whole encounter cleared",
+          ""
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "transition B",
+          "无此连接"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "whole encounter cleared",
+          ""
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "transition B",
+          "无此连接"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "whole encounter cleared",
+          ""
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "transition B",
+          "无此连接"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "victory retained after write failure",
+          "无此连接"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "completion write retry",
+          "无此连接"
+        ],
+        [
+          "F before later save and whole Boss reset",
+          "complete blocks checkpoint continue",
+          ""
+        ]
+      ],
+      "steps": 4686,
+      "frames": 11254
+    }
+  ],
+  "passed": false
+}

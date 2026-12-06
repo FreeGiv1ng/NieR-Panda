@@ -4,11 +4,14 @@ const RoomSpec := preload("res://scripts/world/room_spec.gd")
 const GameSession := preload("res://scripts/core/game_session.gd")
 const Vitals := preload("res://scripts/player/vitals.gd")
 const PulseView := preload("res://scripts/player/pulse_view.gd")
+const Recovery := preload("res://scripts/recovery/run_recovery.gd")
+const RecoveryUI := preload("res://scripts/ui/recovery_ui.gd")
 
 @export var initial_room: RoomSpec
 @export var initial_seed := 0
 
 @onready var session: GameSession = $Session
+var recovery: Recovery
 
 
 func _enter_tree() -> void:
@@ -21,7 +24,12 @@ func _enter_tree() -> void:
 
 func _ready() -> void:
 	session.lifecycle.connect(_on_session_event)
-	if not session.start(initial_room, initial_seed):
+	recovery = Recovery.new(session)
+	var spec := initial_room
+	if spec != null and recovery.initial_card(spec.card) != spec.card:
+		spec = initial_room.duplicate() as RoomSpec
+		spec.card = &"T1"
+	if not session.start(spec, initial_seed):
 		push_error("Main could not initialize the configured room.")
 		get_tree().quit(1)
 		return
@@ -31,6 +39,11 @@ func _ready() -> void:
 	hud.session = session
 	add_child(hud)
 	hud.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	var ui := RecoveryUI.new()
+	ui.name = "RecoveryUI"
+	add_child(ui)
+	ui.setup(recovery)
+	ui.offer_continue()
 
 
 func _on_session_event(kind: StringName, _id: int, _generation: int, _sequence: int,

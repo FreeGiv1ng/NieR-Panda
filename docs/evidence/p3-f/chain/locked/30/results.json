@@ -1,0 +1,764 @@
+{
+	"checks": [
+		[
+			"mandatory and rollback",
+			"clean profile",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"mandatory gate closed",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"story access",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"CP-01 legal proximity",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"CP-01 preview",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"all paused",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"cancel preserves slot",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"CP-01 legal proximity",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"CP-01 preview",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"real media failure",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"failure preserves fingerprint",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"failure preserves world",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"failure preserves hp",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"failure preserves max_hp",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"failure preserves energy",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"CP-01 legal proximity",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"CP-01 preview",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"real media failure",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"failure preserves fingerprint",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"failure preserves world",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"failure preserves hp",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"failure preserves max_hp",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"failure preserves energy",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"CP-01 legal proximity",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"CP-01 preview",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"CP-01 committed",
+			true
+		],
+		[
+			"mandatory and rollback",
+			"full baseline",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition R1",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy R1",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"cross-wall H conditional",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"R1 terminal opens H",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition LINK-02",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy LINK-02",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"real damage and H claim",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition R2",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy R2",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition LINK-03",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy LINK-03",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition R3",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy R3",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"R3 met required percentage",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition REST",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy REST",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"CP-02 legal proximity",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"CP-02 preview",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"previous actual point",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"CP-02 legal proximity",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"CP-02 preview",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"CP-02 committed",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"low life record",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"F only cleans file",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"independent crystal taken",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition R4",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy R4",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition LINK-04",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy LINK-04",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition R5",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy R5",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"guardian failed while player lives",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"guardian retry",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"all F fields rolled back",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"closed account cannot mutate generation",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition R4",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy R4",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition LINK-04",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy LINK-04",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition R5",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy R5",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"guard fresh deployment",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"R5 succeeds on full deadline",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition LINK-05",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy LINK-05",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"CP-03 legal proximity",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"CP-03 preview",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"CP03 explicit skip",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"transition R6",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"inherited life/energy R6",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"player death distinguished",
+			true
+		],
+		[
+			"save before F and guardian failure",
+			"skip restores actual CP02",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"F only cleans file",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"independent crystal taken",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"transition R4",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"inherited life/energy R4",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"transition LINK-04",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"inherited life/energy LINK-04",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"transition R5",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"inherited life/energy R5",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"transition LINK-05",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"inherited life/energy LINK-05",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"CP-03 legal proximity",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"CP-03 preview",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"CP-03 committed",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"expanded save",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"transition R6",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"inherited life/energy R6",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"transition ACCESS",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"inherited life/energy ACCESS",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"CP-BOSS legal proximity",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"CP-BOSS preview",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"CP-BOSS committed",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"access full six",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"transition B",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"inherited life/energy B",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"active retry phase 1",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"whole encounter cleared",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"transition B",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"inherited life/energy B",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"active retry phase 2",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"whole encounter cleared",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"transition B",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"inherited life/energy B",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"active retry phase 3",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"whole encounter cleared",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 0",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 1",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 2",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 3",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 4",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 5",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 6",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 7",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 8",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 9",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 10",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"repeat restore 11",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"twelve bounded releases",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"transition B",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"inherited life/energy B",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"reject old authority",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"victory retained after write failure",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"completion write retry",
+			true
+		],
+		[
+			"F before later save and whole Boss reset",
+			"complete blocks checkpoint continue",
+			true
+		],
+		[
+			"new game and teaching",
+			"new run requires consent",
+			true
+		],
+		[
+			"new game and teaching",
+			"new run resets F",
+			true
+		],
+		[
+			"new game and teaching",
+			"transition T2",
+			true
+		],
+		[
+			"new game and teaching",
+			"inherited life/energy T2",
+			true
+		],
+		[
+			"new game and teaching",
+			"teaching current room retry",
+			true
+		],
+		[
+			"new game and teaching",
+			"separate teaching completion",
+			true
+		],
+		[
+			"new game and teaching",
+			"new game keeps teaching",
+			true
+		]
+	],
+	"display_frames": 2368,
+	"failures": [],
+	"release": [
+		[
+			134,
+			0,
+			78
+		],
+		[
+			134,
+			0,
+			78
+		],
+		[
+			134,
+			0,
+			78
+		],
+		[
+			134,
+			0,
+			78
+		],
+		[
+			134,
+			0,
+			78
+		],
+		[
+			134,
+			0,
+			78
+		],
+		[
+			134,
+			0,
+			78
+		],
+		[
+			134,
+			0,
+			78
+		],
+		[
+			134,
+			0,
+			78
+		],
+		[
+			134,
+			0,
+			78
+		],
+		[
+			134,
+			0,
+			78
+		],
+		[
+			134,
+			0,
+			78
+		]
+	],
+	"steps": 4713
+}

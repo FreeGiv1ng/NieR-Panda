@@ -1,0 +1,477 @@
+{
+	"checks": [
+		[
+			"two skips",
+			"CP-01 legal proximity",
+			true
+		],
+		[
+			"two skips",
+			"CP-01 preview",
+			true
+		],
+		[
+			"two skips",
+			"CP-01 committed",
+			true
+		],
+		[
+			"two skips",
+			"transition R1",
+			true
+		],
+		[
+			"two skips",
+			"inherited life/energy R1",
+			true
+		],
+		[
+			"two skips",
+			"cross-wall H conditional",
+			true
+		],
+		[
+			"two skips",
+			"R1 terminal opens H",
+			true
+		],
+		[
+			"two skips",
+			"transition LINK-02",
+			true
+		],
+		[
+			"two skips",
+			"inherited life/energy LINK-02",
+			true
+		],
+		[
+			"two skips",
+			"real damage and H claim",
+			true
+		],
+		[
+			"two skips",
+			"transition R2",
+			true
+		],
+		[
+			"two skips",
+			"inherited life/energy R2",
+			true
+		],
+		[
+			"two skips",
+			"transition LINK-03",
+			true
+		],
+		[
+			"two skips",
+			"inherited life/energy LINK-03",
+			true
+		],
+		[
+			"two skips",
+			"transition R3",
+			true
+		],
+		[
+			"two skips",
+			"inherited life/energy R3",
+			true
+		],
+		[
+			"two skips",
+			"E partially infected after real pulse",
+			true
+		],
+		[
+			"two skips",
+			"real spread advanced",
+			true
+		],
+		[
+			"two skips",
+			"R3 met required percentage",
+			true
+		],
+		[
+			"two skips",
+			"transition REST",
+			true
+		],
+		[
+			"two skips",
+			"inherited life/energy REST",
+			true
+		],
+		[
+			"two skips",
+			"CP-02 legal proximity",
+			true
+		],
+		[
+			"two skips",
+			"CP-02 preview",
+			true
+		],
+		[
+			"two skips",
+			"CP02 skipped with no repair",
+			true
+		],
+		[
+			"two skips",
+			"transition R4",
+			true
+		],
+		[
+			"two skips",
+			"inherited life/energy R4",
+			true
+		],
+		[
+			"two skips",
+			"transition LINK-04",
+			true
+		],
+		[
+			"two skips",
+			"inherited life/energy LINK-04",
+			true
+		],
+		[
+			"two skips",
+			"transition R5",
+			true
+		],
+		[
+			"two skips",
+			"inherited life/energy R5",
+			true
+		],
+		[
+			"two skips",
+			"R5 real deadline",
+			true
+		],
+		[
+			"two skips",
+			"transition LINK-05",
+			true
+		],
+		[
+			"two skips",
+			"inherited life/energy LINK-05",
+			true
+		],
+		[
+			"two skips",
+			"CP-03 legal proximity",
+			true
+		],
+		[
+			"two skips",
+			"CP-03 preview",
+			true
+		],
+		[
+			"two skips",
+			"CP03 skipped with no repair",
+			true
+		],
+		[
+			"two skips",
+			"transition R6",
+			true
+		],
+		[
+			"two skips",
+			"inherited life/energy R6",
+			true
+		],
+		[
+			"two skips",
+			"two skips retain fingerprint",
+			true
+		],
+		[
+			"two skips",
+			"two skips retry CP01",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"transition R1",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"inherited life/energy R1",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"cross-wall H conditional",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"R1 terminal opens H",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"transition LINK-02",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"inherited life/energy LINK-02",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"real damage and H claim",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"transition R2",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"inherited life/energy R2",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"transition LINK-03",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"inherited life/energy LINK-03",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"transition R3",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"inherited life/energy R3",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"E partially infected after real pulse",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"real spread advanced",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"R3 met required percentage",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"transition REST",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"inherited life/energy REST",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"F unlocked, not claimed",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"CP-02 legal proximity",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"CP-02 preview",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"CP-02 committed",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"snapshot holds terminal spread offset",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"later F claimed",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"F eligibility and life restored",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"partial cells retained",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"successful R3 cannot restart spread",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"transition R3",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"inherited life/energy R3",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"prior mission deadline and deployment restored",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"transition REST",
+			true
+		],
+		[
+			"cleansed unclaimed F",
+			"inherited life/energy REST",
+			true
+		],
+		[
+			"low CP03",
+			"transition R4",
+			true
+		],
+		[
+			"low CP03",
+			"inherited life/energy R4",
+			true
+		],
+		[
+			"low CP03",
+			"transition LINK-04",
+			true
+		],
+		[
+			"low CP03",
+			"inherited life/energy LINK-04",
+			true
+		],
+		[
+			"low CP03",
+			"transition R5",
+			true
+		],
+		[
+			"low CP03",
+			"inherited life/energy R5",
+			true
+		],
+		[
+			"low CP03",
+			"R5 real deadline",
+			true
+		],
+		[
+			"low CP03",
+			"transition LINK-05",
+			true
+		],
+		[
+			"low CP03",
+			"inherited life/energy LINK-05",
+			true
+		],
+		[
+			"low CP03",
+			"CP-03 legal proximity",
+			true
+		],
+		[
+			"low CP03",
+			"CP-03 preview",
+			true
+		],
+		[
+			"low CP03",
+			"CP-03 committed",
+			true
+		],
+		[
+			"low CP03",
+			"CP03 1/5 becomes 3/5",
+			true
+		],
+		[
+			"low CP03",
+			"paid ability after CP03",
+			true
+		],
+		[
+			"low CP03",
+			"transition R6",
+			true
+		],
+		[
+			"low CP03",
+			"inherited life/energy R6",
+			true
+		],
+		[
+			"low CP03",
+			"ordinary entry did not refill",
+			true
+		],
+		[
+			"low CP03",
+			"retry from 3 HP, CP energy restored exactly",
+			true
+		],
+		[
+			"low CP03",
+			"old generation cannot commit outcome",
+			true
+		],
+		[
+			"damaged restore",
+			"invalid disk cannot destroy active room",
+			true
+		],
+		[
+			"damaged restore",
+			"damaged slot preserved",
+			true
+		],
+		[
+			"damaged restore",
+			"original room still controllable",
+			true
+		]
+	],
+	"display_frames": 15250,
+	"failures": [],
+	"steps": 6355
+}

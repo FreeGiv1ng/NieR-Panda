@@ -9,7 +9,7 @@
 | P0 | 环境搭建与 MCP 验收 | 已完成，见[测试日志](TEST_LOG.md) |
 | P1 | 游戏策划与 GDD | 已完成。GDD v1.0 独立复审通过，首版制作范围正式冻结。 |
 | P2 | 三维视觉原型 | 正式结项。A～F 各批验收及固定提交独立复审通过。F.6 零阻塞项、零必要修订项，最终工程归档基线为 [179aabf07e2377d2dc8e31219a9c37fba470a415](https://github.com/FreeGiv1ng/NieR-Panda/commit/179aabf07e2377d2dc8e31219a9c37fba470a415)。F.3 限 60 时 P95 未达标，用户按 DEC-114 接受 P2 风险。P6-C 按原门槛复验正式负载。[全阶段索引](evidence/p2/ARCHIVE.md) · [F.6 归档](evidence/p2-f/ARCHIVE.md) · [用户验收单](evidence/p2-f/USER_REVIEW.md) |
-| P3 | 核心玩法实现 | C-Final 与 P3-D 固定版独立复审通过，P3-D 六项实玩通过，PF-006 选 A。P3-E 交付感染、任务及功能基础，固定版复审、用户集中试玩与 D04 裁决待办。D05 最迟在 P4-E 决定。[前序结案](evidence/p3-e/prior.md) · [P3-E 矩阵](evidence/p3-e/) |
+| P3 | 核心玩法实现 | A～E 独立复审通过，P3-E 六项试玩通过，D04 选 A。F 交付单槽检查点与统一恢复，G 获准在 F 固定版后进行综合技术验收。D05 最迟 P4-E 裁决。[前序验收](evidence/p3-f/prior.md) · [P3-F 矩阵](evidence/p3-f/) |
 | P4 | 敌人、关卡与 Boss | 待开展 |
 | P5 | 剧情、UI、音效与视觉特效 | 待开展 |
 | P6 | 测试与打磨 | 待开展 |
