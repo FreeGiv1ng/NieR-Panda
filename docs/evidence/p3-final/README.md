@@ -1,5 +1,7 @@
 # P3-FG-Final 最终收束
 
+**最终状态（P4-A 开工补记）**　收束固定提交独立复审通过，P3 完成正式验收。下文为收束时执行的原始记录。[最终独立复审范围与限制](review.md)
+
 本批从 G 的固定提交 [c7cb3cda34f13ef5b00180cd0f81d6f413374521](https://github.com/FreeGiv1ng/NieR-Panda/commit/c7cb3cda34f13ef5b00180cd0f81d6f413374521) 开工。Codex 在 Windows x64、Godot 4.7.2 Stable 上补完 F-R01、检查点能量台账及回归。ChatGPT 对 F、G 原固定版的主体复审和用户七项集中试玩已完成。用户接受本次 P3 限定性能移交，最后这份修订的独立复审待执行。[复审、试玩和阶段决定](review.md) · [P3 各固定版及剩余风险](../p3/README.md) · [P4 九项接入契约](../../GAME_ARCHITECTURE.md#p3-g-移交给-p4-的接口)
 
 ## F-R01 的正式改动与真实恢复

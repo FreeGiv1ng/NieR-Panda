@@ -1,0 +1,2333 @@
+{
+	"checks": [
+		[
+			"fire 0.008000000000 death offset -0.001000000000",
+			"install",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset -0.001000000000",
+			"target killed by white shot",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset -0.001000000000",
+			"birth requires survival of settled group",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset -0.001000000000",
+			"existing volley remains after source death",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset -0.000000050000",
+			"install",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset -0.000000050000",
+			"target killed by white shot",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset -0.000000050000",
+			"birth requires survival of settled group",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset -0.000000050000",
+			"existing volley remains after source death",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000000000",
+			"install",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000000000",
+			"target killed by white shot",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000000000",
+			"birth requires survival of settled group",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000000000",
+			"existing volley remains after source death",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000050000",
+			"install",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000050000",
+			"target killed by white shot",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000050000",
+			"birth requires survival of settled group",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000050000",
+			"existing volley remains after source death",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.001000000000",
+			"install",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.001000000000",
+			"target killed by white shot",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.001000000000",
+			"birth requires survival of settled group",
+			true
+		],
+		[
+			"fire 0.008000000000 death offset 0.001000000000",
+			"existing volley remains after source death",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset -0.001000000000",
+			"install",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset -0.001000000000",
+			"target killed by white shot",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset -0.001000000000",
+			"birth requires survival of settled group",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset -0.001000000000",
+			"existing volley remains after source death",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset -0.000000050000",
+			"install",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset -0.000000050000",
+			"target killed by white shot",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset -0.000000050000",
+			"birth requires survival of settled group",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset -0.000000050000",
+			"existing volley remains after source death",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000000000",
+			"install",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000000000",
+			"target killed by white shot",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000000000",
+			"birth requires survival of settled group",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000000000",
+			"existing volley remains after source death",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000050000",
+			"install",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000050000",
+			"target killed by white shot",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000050000",
+			"birth requires survival of settled group",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000050000",
+			"existing volley remains after source death",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.001000000000",
+			"install",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.001000000000",
+			"target killed by white shot",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.001000000000",
+			"birth requires survival of settled group",
+			true
+		],
+		[
+			"fire 0.016666666667 death offset 0.001000000000",
+			"existing volley remains after source death",
+			true
+		],
+		[
+			"last target -0.0010",
+			"install",
+			true
+		],
+		[
+			"last target -0.0010",
+			"terminal clears live shots",
+			true
+		],
+		[
+			"last target -0.0010",
+			"no post-success shot",
+			true
+		],
+		[
+			"player death -0.0010",
+			"install",
+			true
+		],
+		[
+			"player death -0.0010",
+			"failure at true instant",
+			true
+		],
+		[
+			"player death -0.0010",
+			"death truncates firing",
+			true
+		],
+		[
+			"last target 0.0000",
+			"install",
+			true
+		],
+		[
+			"last target 0.0000",
+			"terminal clears live shots",
+			true
+		],
+		[
+			"last target 0.0000",
+			"no post-success shot",
+			true
+		],
+		[
+			"player death 0.0000",
+			"install",
+			true
+		],
+		[
+			"player death 0.0000",
+			"failure at true instant",
+			true
+		],
+		[
+			"player death 0.0000",
+			"death truncates firing",
+			true
+		],
+		[
+			"last target 0.0010",
+			"install",
+			true
+		],
+		[
+			"last target 0.0010",
+			"terminal clears live shots",
+			true
+		],
+		[
+			"last target 0.0010",
+			"no post-success shot",
+			true
+		],
+		[
+			"player death 0.0010",
+			"install",
+			true
+		],
+		[
+			"player death 0.0010",
+			"failure at true instant",
+			true
+		],
+		[
+			"player death 0.0010",
+			"death truncates firing",
+			true
+		],
+		[
+			"copy death -0.0010",
+			"install",
+			true
+		],
+		[
+			"copy death -0.0010",
+			"source death before or at activation cancels",
+			true
+		],
+		[
+			"copy death -0.0010",
+			"actual child controls mission",
+			true
+		],
+		[
+			"copy death -0.0010",
+			"no outstanding reservation",
+			true
+		],
+		[
+			"copy death 0.0000",
+			"install",
+			true
+		],
+		[
+			"copy death 0.0000",
+			"source death before or at activation cancels",
+			true
+		],
+		[
+			"copy death 0.0000",
+			"actual child controls mission",
+			true
+		],
+		[
+			"copy death 0.0000",
+			"no outstanding reservation",
+			true
+		],
+		[
+			"copy death 0.0010",
+			"install",
+			true
+		],
+		[
+			"copy death 0.0010",
+			"source death before or at activation cancels",
+			true
+		],
+		[
+			"copy death 0.0010",
+			"actual child controls mission",
+			true
+		],
+		[
+			"copy death 0.0010",
+			"no outstanding reservation",
+			true
+		],
+		[
+			"new target intersects only live shot",
+			"install",
+			true
+		],
+		[
+			"new target intersects only live shot",
+			"reserve",
+			true
+		],
+		[
+			"new target intersects only live shot",
+			"only still-live shot hits",
+			true
+		],
+		[
+			"new target intersects only live shot",
+			"newborn moved only after activation",
+			true
+		],
+		[
+			"retry",
+			"install",
+			true
+		],
+		[
+			"retry",
+			"fresh sender, old references released",
+			true
+		],
+		[
+			"retry",
+			"old deployment closed",
+			true
+		],
+		[
+			"retry",
+			"new accounts and targets",
+			true
+		],
+		[
+			"pulse vs actual birth -0.0010",
+			"install",
+			true
+		],
+		[
+			"pulse vs actual birth -0.0010",
+			"pulse includes shots born by its actual instant",
+			true
+		],
+		[
+			"pulse vs actual birth -0.0010",
+			"one authoritative pulse observation",
+			true
+		],
+		[
+			"pulse vs actual birth 0.0000",
+			"install",
+			true
+		],
+		[
+			"pulse vs actual birth 0.0000",
+			"pulse includes shots born by its actual instant",
+			true
+		],
+		[
+			"pulse vs actual birth 0.0000",
+			"one authoritative pulse observation",
+			true
+		],
+		[
+			"pulse vs actual birth 0.0010",
+			"install",
+			true
+		],
+		[
+			"pulse vs actual birth 0.0010",
+			"pulse includes shots born by its actual instant",
+			true
+		],
+		[
+			"pulse vs actual birth 0.0010",
+			"one authoritative pulse observation",
+			true
+		],
+		[
+			"checkpoint reload reinstalls actual protection",
+			"real CP-01 written",
+			true
+		],
+		[
+			"checkpoint reload reinstalls actual protection",
+			"enter first generation",
+			true
+		],
+		[
+			"checkpoint reload reinstalls actual protection",
+			"first generation unprotected",
+			true
+		],
+		[
+			"checkpoint reload reinstalls actual protection",
+			"retry through committed slot",
+			true
+		],
+		[
+			"checkpoint reload reinstalls actual protection",
+			"deploy again after recovery",
+			true
+		],
+		[
+			"checkpoint reload reinstalls actual protection",
+			"fresh core blocks white shot",
+			true
+		]
+	],
+	"events": [
+		[
+			"fire 0.008000000000 death offset -0.001000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.607,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.007,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset -0.001000000000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, -173.7968, 0.0)",
+				"target_pose": "[X: (0.346857, 0.0, 0.937918), Y: (0.0, 1.0, 0.0), Z: (-0.937918, 0.0, 0.346857), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.007,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"fire 0.008000000000 death offset -0.001000000000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.007,
+				"type": "exit"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset -0.001000000000",
+			{
+				"target": "source",
+				"time": 0.007,
+				"type": "target_death"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset -0.000000050000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.6079999500000002,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.00799995,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset -0.000000050000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, -173.7968, 0.0)",
+				"target_pose": "[X: (0.179453, 0.0, 0.983767), Y: (0.0, 1.0, 0.0), Z: (-0.983767, 0.0, 0.179453), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.00799995,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"fire 0.008000000000 death offset -0.000000050000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.00799995,
+				"type": "exit"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset -0.000000050000",
+			{
+				"target": "source",
+				"time": 0.00799995,
+				"type": "target_death"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.608,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000000000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, -173.7968, 0.0)",
+				"target_pose": "[X: (0.179444, 0.0, 0.983768), Y: (0.0, 1.0, 0.0), Z: (-0.983768, 0.0, 0.179444), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.008,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000000000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.008,
+				"type": "exit"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000000000",
+			{
+				"target": "source",
+				"time": 0.008,
+				"type": "target_death"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000050000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.60800005,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.00800005,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000050000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, -173.7968, 0.0)",
+				"target_pose": "[X: (0.179436, 0.0, 0.98377), Y: (0.0, 1.0, 0.0), Z: (-0.98377, 0.0, 0.179436), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.00800005,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000050000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.00800005,
+				"type": "exit"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.000000050000",
+			{
+				"target": "source",
+				"time": 0.00800005,
+				"type": "target_death"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.001000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.609,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.009000000000000001,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.001000000000",
+			{
+				"damage": 1,
+				"direction": "(0.242536, 0.0, 0.970143)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 2,
+				"interceptable": false,
+				"kind": "n",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 5.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.001000000000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, -173.7968, 0.0)",
+				"target_pose": "[X: (0.006625, 0.0, 0.999978), Y: (0.0, 1.0, 0.0), Z: (-0.999978, 0.0, 0.006625), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.009000000000000001,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.001000000000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.009000000000000001,
+				"type": "exit"
+			}
+		],
+		[
+			"fire 0.008000000000 death offset 0.001000000000",
+			{
+				"target": "source",
+				"time": 0.009000000000000001,
+				"type": "target_death"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset -0.001000000000",
+			{
+				"id": 2,
+				"kind": "n",
+				"position": "(-2.969279, 0.58, -1.877115)",
+				"reason": "session_exit",
+				"time": 0.03333333333333333,
+				"type": "exit"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset -0.001000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.6156666666666668,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.015666666666666666,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset -0.001000000000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, -173.7968, 0.0)",
+				"target_pose": "[X: (-0.913588, 0.0, 0.406642), Y: (0.0, 1.0, 0.0), Z: (-0.406642, 0.0, -0.913588), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.015666666666666666,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"fire 0.016666666667 death offset -0.001000000000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.015666666666666666,
+				"type": "exit"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset -0.001000000000",
+			{
+				"target": "source",
+				"time": 0.015666666666666666,
+				"type": "target_death"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset -0.000000050000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.6166666166666668,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.016666616666666665,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset -0.000000050000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, -173.7968, 0.0)",
+				"target_pose": "[X: (-0.97014, 0.0, 0.242544), Y: (0.0, 1.0, 0.0), Z: (-0.242544, 0.0, -0.97014), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.016666616666666665,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"fire 0.016666666667 death offset -0.000000050000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.016666616666666665,
+				"type": "exit"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset -0.000000050000",
+			{
+				"target": "source",
+				"time": 0.016666616666666665,
+				"type": "target_death"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.6166666666666667,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.016666666666666666,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000000000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, -173.7968, 0.0)",
+				"target_pose": "[X: (-0.970143, 0.0, 0.242536), Y: (0.0, 1.0, 0.0), Z: (-0.242536, 0.0, -0.970143), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.016666666666666666,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000000000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.016666666666666666,
+				"type": "exit"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000000000",
+			{
+				"target": "source",
+				"time": 0.016666666666666666,
+				"type": "target_death"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000050000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.6166667166666668,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.016666716666666668,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000050000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, 0.0, 0.0)",
+				"target_pose": "[X: (-0.970143, 0.0, 0.242536), Y: (0.0, 1.0, 0.0), Z: (-0.242536, 0.0, -0.970143), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.016666716666666668,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000050000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.016666716666666668,
+				"type": "exit"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.000000050000",
+			{
+				"target": "source",
+				"time": 0.016666716666666668,
+				"type": "target_death"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.001000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.6176666666666668,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.017666666666666667,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.001000000000",
+			{
+				"damage": 1,
+				"direction": "(0.242536, 0.0, 0.970143)",
+				"expires": 4.816666666666666,
+				"faction": "enemy",
+				"id": 2,
+				"interceptable": false,
+				"kind": "n",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 5.0,
+				"time": 0.016666666666666666,
+				"type": "shot"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.001000000000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, 0.0, 0.0)",
+				"target_pose": "[X: (-0.970143, 0.0, 0.242536), Y: (0.0, 1.0, 0.0), Z: (-0.242536, 0.0, -0.970143), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.017666666666666667,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.001000000000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.017666666666666667,
+				"type": "exit"
+			}
+		],
+		[
+			"fire 0.016666666667 death offset 0.001000000000",
+			{
+				"target": "source",
+				"time": 0.017666666666666667,
+				"type": "target_death"
+			}
+		],
+		[
+			"last target -0.0010",
+			{
+				"id": 2,
+				"kind": "n",
+				"position": "(-2.979789, 0.58, -1.919155)",
+				"reason": "session_exit",
+				"time": 0.03333333333333333,
+				"type": "exit"
+			}
+		],
+		[
+			"last target -0.0010",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.607,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.007,
+				"type": "shot"
+			}
+		],
+		[
+			"last target -0.0010",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, -173.7968, 0.0)",
+				"target_pose": "[X: (0.346857, 0.0, 0.937918), Y: (0.0, 1.0, 0.0), Z: (-0.937918, 0.0, 0.346857), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.007,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"last target -0.0010",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.007,
+				"type": "exit"
+			}
+		],
+		[
+			"last target -0.0010",
+			{
+				"target": "source",
+				"time": 0.007,
+				"type": "target_death"
+			}
+		],
+		[
+			"last target -0.0010",
+			{
+				"integrity": 6,
+				"reason": "goals_completed",
+				"room": "R4",
+				"status": "success",
+				"time": 0.007,
+				"type": "mission_terminal"
+			}
+		],
+		[
+			"player death -0.0010",
+			{
+				"damage": 5,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 4.8069999999999995,
+				"faction": "enemy",
+				"id": 1,
+				"interceptable": false,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"speed": 0.0,
+				"time": 0.007,
+				"type": "shot"
+			}
+		],
+		[
+			"player death -0.0010",
+			{
+				"id": 1,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"time": 0.007,
+				"type": "graze_enter"
+			}
+		],
+		[
+			"player death -0.0010",
+			{
+				"amount": 5,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "player_hurt",
+				"position": "(-1.0, 0.0, 6.0)",
+				"relative_velocity": "(0.0, 0.0, 0.0)",
+				"shot_position": "(-1.0, 0.0, 6.0)",
+				"source_center": "(-1.0, 0.0, 6.0)",
+				"target": "",
+				"time": 0.007,
+				"type": "contact",
+				"witness_xz": "(-1.0, 6.0)"
+			}
+		],
+		[
+			"player death -0.0010",
+			{
+				"amount": 5,
+				"hp": 0,
+				"sources": [
+					{
+						"damage": 5,
+						"shot": 1,
+						"target": ""
+					}
+				],
+				"time": 0.007,
+				"type": "damage"
+			}
+		],
+		[
+			"player death -0.0010",
+			{
+				"entered": 0.007,
+				"id": 1,
+				"kind": "n",
+				"reason": "player_hit",
+				"time": 0.007,
+				"type": "graze_rejected"
+			}
+		],
+		[
+			"player death -0.0010",
+			{
+				"id": 1,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"reason": "player_hit",
+				"time": 0.007,
+				"type": "exit"
+			}
+		],
+		[
+			"player death -0.0010",
+			{
+				"hp": 0,
+				"time": 0.007,
+				"type": "death"
+			}
+		],
+		[
+			"player death -0.0010",
+			{
+				"integrity": 6,
+				"reason": "player_dead",
+				"room": "R4",
+				"status": "failure",
+				"time": 0.007,
+				"type": "mission_terminal"
+			}
+		],
+		[
+			"last target 0.0000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.608,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"last target 0.0000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, -173.7968, 0.0)",
+				"target_pose": "[X: (0.179444, 0.0, 0.983768), Y: (0.0, 1.0, 0.0), Z: (-0.983768, 0.0, 0.179444), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.008,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"last target 0.0000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.008,
+				"type": "exit"
+			}
+		],
+		[
+			"last target 0.0000",
+			{
+				"target": "source",
+				"time": 0.008,
+				"type": "target_death"
+			}
+		],
+		[
+			"last target 0.0000",
+			{
+				"integrity": 6,
+				"reason": "goals_completed",
+				"room": "R4",
+				"status": "success",
+				"time": 0.008,
+				"type": "mission_terminal"
+			}
+		],
+		[
+			"player death 0.0000",
+			{
+				"damage": 5,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 1,
+				"interceptable": false,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"speed": 0.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"player death 0.0000",
+			{
+				"id": 1,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"time": 0.008,
+				"type": "graze_enter"
+			}
+		],
+		[
+			"player death 0.0000",
+			{
+				"amount": 5,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "player_hurt",
+				"position": "(-1.0, 0.0, 6.0)",
+				"relative_velocity": "(0.0, 0.0, 0.0)",
+				"shot_position": "(-1.0, 0.0, 6.0)",
+				"source_center": "(-1.0, 0.0, 6.0)",
+				"target": "",
+				"time": 0.008,
+				"type": "contact",
+				"witness_xz": "(-1.0, 6.0)"
+			}
+		],
+		[
+			"player death 0.0000",
+			{
+				"amount": 5,
+				"hp": 0,
+				"sources": [
+					{
+						"damage": 5,
+						"shot": 1,
+						"target": ""
+					}
+				],
+				"time": 0.008,
+				"type": "damage"
+			}
+		],
+		[
+			"player death 0.0000",
+			{
+				"entered": 0.008,
+				"id": 1,
+				"kind": "n",
+				"reason": "player_hit",
+				"time": 0.008,
+				"type": "graze_rejected"
+			}
+		],
+		[
+			"player death 0.0000",
+			{
+				"id": 1,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"reason": "player_hit",
+				"time": 0.008,
+				"type": "exit"
+			}
+		],
+		[
+			"player death 0.0000",
+			{
+				"hp": 0,
+				"time": 0.008,
+				"type": "death"
+			}
+		],
+		[
+			"player death 0.0000",
+			{
+				"integrity": 6,
+				"reason": "player_dead",
+				"room": "R4",
+				"status": "failure",
+				"time": 0.008,
+				"type": "mission_terminal"
+			}
+		],
+		[
+			"last target 0.0010",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.609,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.009000000000000001,
+				"type": "shot"
+			}
+		],
+		[
+			"last target 0.0010",
+			{
+				"damage": 1,
+				"direction": "(0.242536, 0.0, 0.970143)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 2,
+				"interceptable": false,
+				"kind": "n",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 5.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"last target 0.0010",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, -173.7968, 0.0)",
+				"target_pose": "[X: (0.006625, 0.0, 0.999978), Y: (0.0, 1.0, 0.0), Z: (-0.999978, 0.0, 0.006625), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.009000000000000001,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"last target 0.0010",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.009000000000000001,
+				"type": "exit"
+			}
+		],
+		[
+			"last target 0.0010",
+			{
+				"target": "source",
+				"time": 0.009000000000000001,
+				"type": "target_death"
+			}
+		],
+		[
+			"last target 0.0010",
+			{
+				"id": 2,
+				"kind": "n",
+				"position": "(-2.998787, 0.58, -1.995149)",
+				"reason": "task_success",
+				"time": 0.009000000000000001,
+				"type": "exit"
+			}
+		],
+		[
+			"last target 0.0010",
+			{
+				"integrity": 6,
+				"reason": "goals_completed",
+				"room": "R4",
+				"status": "success",
+				"time": 0.009000000000000001,
+				"type": "mission_terminal"
+			}
+		],
+		[
+			"player death 0.0010",
+			{
+				"damage": 5,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 4.809,
+				"faction": "enemy",
+				"id": 1,
+				"interceptable": false,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"speed": 0.0,
+				"time": 0.009000000000000001,
+				"type": "shot"
+			}
+		],
+		[
+			"player death 0.0010",
+			{
+				"damage": 1,
+				"direction": "(0.242536, 0.0, 0.970143)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 2,
+				"interceptable": false,
+				"kind": "n",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 5.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"player death 0.0010",
+			{
+				"id": 1,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"time": 0.009000000000000001,
+				"type": "graze_enter"
+			}
+		],
+		[
+			"player death 0.0010",
+			{
+				"amount": 5,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "player_hurt",
+				"position": "(-1.0, 0.0, 6.0)",
+				"relative_velocity": "(0.0, 0.0, 0.0)",
+				"shot_position": "(-1.0, 0.0, 6.0)",
+				"source_center": "(-1.0, 0.0, 6.0)",
+				"target": "",
+				"time": 0.009000000000000001,
+				"type": "contact",
+				"witness_xz": "(-1.0, 6.0)"
+			}
+		],
+		[
+			"player death 0.0010",
+			{
+				"amount": 5,
+				"hp": 0,
+				"sources": [
+					{
+						"damage": 5,
+						"shot": 1,
+						"target": ""
+					}
+				],
+				"time": 0.009000000000000001,
+				"type": "damage"
+			}
+		],
+		[
+			"player death 0.0010",
+			{
+				"entered": 0.009000000000000001,
+				"id": 1,
+				"kind": "n",
+				"reason": "player_hit",
+				"time": 0.009000000000000001,
+				"type": "graze_rejected"
+			}
+		],
+		[
+			"player death 0.0010",
+			{
+				"id": 1,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"reason": "player_hit",
+				"time": 0.009000000000000001,
+				"type": "exit"
+			}
+		],
+		[
+			"player death 0.0010",
+			{
+				"hp": 0,
+				"time": 0.009000000000000001,
+				"type": "death"
+			}
+		],
+		[
+			"player death 0.0010",
+			{
+				"id": 2,
+				"kind": "n",
+				"position": "(-2.998787, 0.58, -1.995149)",
+				"reason": "failure",
+				"time": 0.009000000000000001,
+				"type": "exit"
+			}
+		],
+		[
+			"player death 0.0010",
+			{
+				"integrity": 6,
+				"reason": "player_dead",
+				"room": "R4",
+				"status": "failure",
+				"time": 0.009000000000000001,
+				"type": "mission_terminal"
+			}
+		],
+		[
+			"copy death -0.0010",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.609,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.009000000000000001,
+				"type": "shot"
+			}
+		],
+		[
+			"copy death -0.0010",
+			{
+				"due": 0.001,
+				"generation": 17,
+				"key": "@copy/source/1",
+				"source": "source",
+				"time": 0.001,
+				"type": "reserved"
+			}
+		],
+		[
+			"copy death -0.0010",
+			{
+				"due": 0.009999999999999998,
+				"generation": 17,
+				"key": "@copy/source/1",
+				"point": "(3.0, 0.0, -2.0)",
+				"source": "source",
+				"time": 0.001,
+				"type": "warning"
+			}
+		],
+		[
+			"copy death -0.0010",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, 0.0, 0.0)",
+				"target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.009000000000000001,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"copy death -0.0010",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.009000000000000001,
+				"type": "exit"
+			}
+		],
+		[
+			"copy death -0.0010",
+			{
+				"target": "source",
+				"time": 0.009000000000000001,
+				"type": "target_death"
+			}
+		],
+		[
+			"copy death -0.0010",
+			{
+				"generation": 17,
+				"key": "@copy/source/1",
+				"reason": "source_dead",
+				"source": "source",
+				"time": 0.009000000000000001,
+				"type": "cancelled"
+			}
+		],
+		[
+			"copy death -0.0010",
+			{
+				"integrity": 6,
+				"reason": "goals_completed",
+				"room": "R4",
+				"status": "success",
+				"time": 0.009000000000000001,
+				"type": "mission_terminal"
+			}
+		],
+		[
+			"copy death 0.0000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.61,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.01,
+				"type": "shot"
+			}
+		],
+		[
+			"copy death 0.0000",
+			{
+				"due": 0.001,
+				"generation": 18,
+				"key": "@copy/source/1",
+				"source": "source",
+				"time": 0.001,
+				"type": "reserved"
+			}
+		],
+		[
+			"copy death 0.0000",
+			{
+				"due": 0.009999999999999998,
+				"generation": 18,
+				"key": "@copy/source/1",
+				"point": "(3.0, 0.0, -2.0)",
+				"source": "source",
+				"time": 0.001,
+				"type": "warning"
+			}
+		],
+		[
+			"copy death 0.0000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, 0.0, 0.0)",
+				"target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.01,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"copy death 0.0000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.01,
+				"type": "exit"
+			}
+		],
+		[
+			"copy death 0.0000",
+			{
+				"target": "source",
+				"time": 0.01,
+				"type": "target_death"
+			}
+		],
+		[
+			"copy death 0.0000",
+			{
+				"generation": 18,
+				"key": "@copy/source/1",
+				"reason": "source_dead",
+				"source": "source",
+				"time": 0.01,
+				"type": "cancelled"
+			}
+		],
+		[
+			"copy death 0.0000",
+			{
+				"integrity": 6,
+				"reason": "goals_completed",
+				"room": "R4",
+				"status": "success",
+				"time": 0.01,
+				"type": "mission_terminal"
+			}
+		],
+		[
+			"copy death 0.0010",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.611,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.011,
+				"type": "shot"
+			}
+		],
+		[
+			"copy death 0.0010",
+			{
+				"due": 0.001,
+				"generation": 19,
+				"key": "@copy/source/1",
+				"source": "source",
+				"time": 0.001,
+				"type": "reserved"
+			}
+		],
+		[
+			"copy death 0.0010",
+			{
+				"due": 0.009999999999999998,
+				"generation": 19,
+				"key": "@copy/source/1",
+				"point": "(3.0, 0.0, -2.0)",
+				"source": "source",
+				"time": 0.001,
+				"type": "warning"
+			}
+		],
+		[
+			"copy death 0.0010",
+			{
+				"generation": 19,
+				"key": "@copy/source/1",
+				"kind": "N04",
+				"point": "(3.0, 0.0, -2.0)",
+				"required": true,
+				"time": 0.009999999999999998,
+				"type": "activated"
+			}
+		],
+		[
+			"copy death 0.0010",
+			{
+				"alive": 1,
+				"created": 1,
+				"generation": 19,
+				"key": "@copy/source/1",
+				"room_count": 1,
+				"source": "source",
+				"time": 0.009999999999999998,
+				"type": "copy_committed"
+			}
+		],
+		[
+			"copy death 0.0010",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 0,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-3.0, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "source",
+				"target_angular_velocity": "(0.0, 0.0, 0.0)",
+				"target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-3.0, 0.0, -2.0)]",
+				"time": 0.011,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"copy death 0.0010",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.011,
+				"type": "exit"
+			}
+		],
+		[
+			"copy death 0.0010",
+			{
+				"target": "source",
+				"time": 0.011,
+				"type": "target_death"
+			}
+		],
+		[
+			"new target intersects only live shot",
+			{
+				"due": 0.0,
+				"generation": 20,
+				"key": "wave",
+				"source": "",
+				"time": 0.0,
+				"type": "reserved"
+			}
+		],
+		[
+			"new target intersects only live shot",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.6,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.0,
+				"type": "shot"
+			}
+		],
+		[
+			"new target intersects only live shot",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.6,
+				"faction": "player",
+				"id": 2,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(3.0, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.0,
+				"type": "shot"
+			}
+		],
+		[
+			"new target intersects only live shot",
+			{
+				"due": 0.01,
+				"generation": 20,
+				"key": "wave",
+				"point": "(3.0, 0.0, -2.0)",
+				"source": "",
+				"time": 0.0,
+				"type": "warning"
+			}
+		],
+		[
+			"new target intersects only live shot",
+			{
+				"id": 2,
+				"kind": "player",
+				"position": "(3.096, 0.58, -2.0)",
+				"reason": "lifetime",
+				"time": 0.006,
+				"type": "exit"
+			}
+		],
+		[
+			"new target intersects only live shot",
+			{
+				"generation": 20,
+				"key": "wave",
+				"kind": "N04",
+				"point": "(3.0, 0.0, -2.0)",
+				"required": true,
+				"time": 0.01,
+				"type": "activated"
+			}
+		],
+		[
+			"new target intersects only live shot",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 1,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(3.16, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(17.34164, 0.0, -2.683282)"
+				},
+				"root_relative_velocity": "(17.34164, 0.0, -2.683282)",
+				"target": "wave",
+				"target_angular_velocity": "(0.0, 401.6918, 0.0)",
+				"target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (3.0, 0.0, -2.0)]",
+				"time": 0.01,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(3.0, -2.0)"
+				}
+			}
+		],
+		[
+			"new target intersects only live shot",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(3.16, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.01,
+				"type": "exit"
+			}
+		],
+		[
+			"pulse vs actual birth -0.0010",
+			{
+				"change": {
+					"changed": [],
+					"direct": [],
+					"removed": {},
+					"visited": []
+				},
+				"id": -1,
+				"time": 0.007,
+				"type": "infection_pulse"
+			}
+		],
+		[
+			"pulse vs actual birth -0.0010",
+			{
+				"center": "(-3.0, 0.0, -2.0)",
+				"cleared_ids": [],
+				"radius": 4.5,
+				"time": 0.007,
+				"type": "pulse"
+			}
+		],
+		[
+			"pulse vs actual birth -0.0010",
+			{
+				"damage": 1,
+				"direction": "(0.242536, 0.0, 0.970143)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 1,
+				"interceptable": true,
+				"kind": "y",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 5.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"pulse vs actual birth 0.0000",
+			{
+				"id": 1,
+				"kind": "y",
+				"position": "(-2.98949, 0.58, -1.95796)",
+				"reason": "session_exit",
+				"time": 0.016666666666666666,
+				"type": "exit"
+			}
+		],
+		[
+			"pulse vs actual birth 0.0000",
+			{
+				"change": {
+					"changed": [],
+					"direct": [],
+					"removed": {},
+					"visited": []
+				},
+				"id": -1,
+				"time": 0.008,
+				"type": "infection_pulse"
+			}
+		],
+		[
+			"pulse vs actual birth 0.0000",
+			{
+				"damage": 1,
+				"direction": "(0.242536, 0.0, 0.970143)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 1,
+				"interceptable": true,
+				"kind": "y",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 5.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"pulse vs actual birth 0.0000",
+			{
+				"id": 1,
+				"kind": "y",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "pulse",
+				"time": 0.008,
+				"type": "exit"
+			}
+		],
+		[
+			"pulse vs actual birth 0.0000",
+			{
+				"center": "(-3.0, 0.0, -2.0)",
+				"cleared_ids": [
+					1
+				],
+				"radius": 4.5,
+				"time": 0.008,
+				"type": "pulse"
+			}
+		],
+		[
+			"pulse vs actual birth 0.0010",
+			{
+				"damage": 1,
+				"direction": "(0.242536, 0.0, 0.970143)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 1,
+				"interceptable": true,
+				"kind": "y",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 5.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"pulse vs actual birth 0.0010",
+			{
+				"id": 1,
+				"kind": "y",
+				"position": "(-2.998787, 0.58, -1.995149)",
+				"reason": "pulse",
+				"time": 0.009000000000000001,
+				"type": "exit"
+			}
+		],
+		[
+			"pulse vs actual birth 0.0010",
+			{
+				"change": {
+					"changed": [],
+					"direct": [],
+					"removed": {},
+					"visited": []
+				},
+				"id": -1,
+				"time": 0.009000000000000001,
+				"type": "infection_pulse"
+			}
+		],
+		[
+			"pulse vs actual birth 0.0010",
+			{
+				"center": "(-3.0, 0.0, -2.0)",
+				"cleared_ids": [
+					1
+				],
+				"radius": 4.5,
+				"time": 0.009000000000000001,
+				"type": "pulse"
+			}
+		]
+	],
+	"failed": []
+}

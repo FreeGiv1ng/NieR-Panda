@@ -1,0 +1,57 @@
+{
+	"checks": [
+		[
+			"CP03 high speed prompt",
+			"CP-01 legal proximity",
+			true
+		],
+		[
+			"CP03 high speed prompt",
+			"CP-01 preview",
+			true
+		],
+		[
+			"CP03 high speed prompt",
+			"CP-01 committed",
+			false
+		]
+	],
+	"display_frames": 14,
+	"failures": [
+		[
+			"CP03 high speed prompt",
+			"CP-01 committed",
+			"publish_candidate"
+		]
+	],
+	"release": [],
+	"steps": 28,
+	"stopped": {
+		"at": "CP-01 committed",
+		"error": "publish_candidate",
+		"storage": {
+			"after": {
+				"error": "",
+				"fingerprint": "",
+				"generation": 0,
+				"state": "empty"
+			},
+			"before": {
+				"error": "",
+				"fingerprint": "",
+				"generation": 0,
+				"state": "empty"
+			},
+			"cleanup": {
+				"directory_error": 0,
+				"record_error": 0,
+				"source_remains": false
+			},
+			"expected_generation": 1,
+			"godot_error": 1,
+			"source_exists": true,
+			"stage": "publish_candidate",
+			"target_exists": false
+		}
+	}
+}

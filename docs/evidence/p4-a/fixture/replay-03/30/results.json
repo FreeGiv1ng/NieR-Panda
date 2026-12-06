@@ -1,0 +1,294 @@
+{
+  "checks": [
+    [
+      "",
+      "60 Hz clock",
+      true
+    ],
+    [
+      "mode 1",
+      "keyboard deployment",
+      true
+    ],
+    [
+      "mode 1",
+      "initial roster sealed",
+      true
+    ],
+    [
+      "mode 1",
+      "actual mission completed by player controls",
+      true
+    ],
+    [
+      "mode 1",
+      "Esc released room, actors and old account",
+      true
+    ],
+    [
+      "mode 2",
+      "keyboard deployment",
+      true
+    ],
+    [
+      "mode 2",
+      "initial roster sealed",
+      true
+    ],
+    [
+      "mode 2",
+      "actual mission completed by player controls",
+      true
+    ],
+    [
+      "mode 2",
+      "Esc released room, actors and old account",
+      true
+    ],
+    [
+      "mode 3",
+      "keyboard deployment",
+      true
+    ],
+    [
+      "mode 3",
+      "initial roster sealed",
+      true
+    ],
+    [
+      "mode 3",
+      "actual mission completed by player controls",
+      true
+    ],
+    [
+      "mode 3",
+      "Esc released room, actors and old account",
+      true
+    ],
+    [
+      "mode 4",
+      "keyboard deployment",
+      true
+    ],
+    [
+      "mode 4",
+      "initial roster sealed",
+      true
+    ],
+    [
+      "mode 4",
+      "actual mission completed by player controls",
+      true
+    ],
+    [
+      "mode 4",
+      "Esc released room, actors and old account",
+      true
+    ],
+    [
+      "mode 5",
+      "keyboard deployment",
+      true
+    ],
+    [
+      "mode 5",
+      "initial roster sealed",
+      true
+    ],
+    [
+      "mode 5",
+      "actual mission completed by player controls",
+      true
+    ],
+    [
+      "mode 5",
+      "Esc released room, actors and old account",
+      true
+    ],
+    [
+      "mode 6",
+      "keyboard deployment",
+      true
+    ],
+    [
+      "mode 6",
+      "initial roster sealed",
+      true
+    ],
+    [
+      "mode 6",
+      "actual mission completed by player controls",
+      true
+    ],
+    [
+      "mode 6",
+      "Esc released room, actors and old account",
+      true
+    ],
+    [
+      "mode 4",
+      "keyboard deployment",
+      true
+    ],
+    [
+      "mode 4",
+      "initial roster sealed",
+      true
+    ],
+    [
+      "mode 4",
+      "R restarted same encounter in new generation",
+      true
+    ],
+    [
+      "mode 4",
+      "Esc released room, actors and old account",
+      true
+    ],
+    [
+      "mode 4",
+      "accepted resource event shot",
+      true
+    ],
+    [
+      "mode 4",
+      "accepted resource event dash",
+      true
+    ],
+    [
+      "mode 4",
+      "accepted resource event pulse",
+      true
+    ],
+    [
+      "mode 4",
+      "accepted resource event graze",
+      true
+    ],
+    [
+      "mode 4",
+      "formal resolver emitted target_death",
+      true
+    ],
+    [
+      "mode 4",
+      "formal resolver emitted target_hit",
+      true
+    ],
+    [
+      "mode 4",
+      "formal resolver emitted cancel",
+      true
+    ],
+    [
+      "mode 4",
+      "formal resolver emitted damage",
+      true
+    ],
+    [
+      "mode 4",
+      "formal resolver emitted mission_terminal",
+      true
+    ]
+  ],
+  "combat": {
+    "cancel": 30,
+    "contact": 426,
+    "damage": 11,
+    "exit": 543,
+    "graze_enter": 69,
+    "graze_rejected": 42,
+    "graze_reward": 27,
+    "immune": 163,
+    "infection_pulse": 1,
+    "mission_terminal": 6,
+    "pulse": 1,
+    "shot": 543,
+    "target_death": 18,
+    "target_hit": 201
+  },
+  "display_frames": 1837,
+  "encounters": [
+    {
+      "energy": 11.333333333332405,
+      "hp": 1,
+      "mode": 1,
+      "required": [
+        "left",
+        "center",
+        "right"
+      ],
+      "status": "success",
+      "ticks": 500
+    },
+    {
+      "energy": 19.999999999999858,
+      "hp": 2,
+      "mode": 2,
+      "required": [
+        "rotor"
+      ],
+      "status": "success",
+      "ticks": 610
+    },
+    {
+      "energy": 0.13333333333333286,
+      "hp": 5,
+      "mode": 3,
+      "required": [
+        "pursuer",
+        "shield"
+      ],
+      "status": "success",
+      "ticks": 391
+    },
+    {
+      "energy": 12.000000000000341,
+      "hp": 5,
+      "mode": 4,
+      "required": [
+        "source",
+        "@copy/source/1",
+        "@copy/source/2"
+      ],
+      "status": "success",
+      "ticks": 680
+    },
+    {
+      "energy": 1.66666666666665,
+      "hp": 4,
+      "mode": 5,
+      "required": [
+        "core",
+        "left",
+        "right"
+      ],
+      "status": "success",
+      "ticks": 395
+    },
+    {
+      "energy": 3.2666666666689146,
+      "hp": 2,
+      "mode": 6,
+      "required": [
+        "core",
+        "source",
+        "rotor",
+        "sniper",
+        "pursuer",
+        "@copy/source/1"
+      ],
+      "status": "success",
+      "ticks": 1097
+    }
+  ],
+  "failures": [],
+  "resources": {
+    "dash": 1,
+    "graze": 27,
+    "natural": 3700,
+    "pulse": 1,
+    "shot": 242
+  },
+  "steps": 3673
+}

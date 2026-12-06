@@ -1,6 +1,6 @@
 # P3 核心玩法工程移交
 
-本阶段交付 Godot 4.7.2 Windows x64 的运动、战斗、感染与任务、单槽恢复及综合验收试件。ChatGPT 已分别完成 F、G 固定提交主体技术复审，用户七项集中试玩全部通过并接受 P3 限定性能移交。FG-Final 补强 F-R01 与检查点能量流水，最终收束提交的独立复审待执行。P4 工程等待后续具体批次授权。[复审及用户裁决](../p3-final/review.md) · [最终修订与实测](../p3-final/README.md) · [P4 接入契约](../../GAME_ARCHITECTURE.md#p3-g-移交给-p4-的接口)
+本阶段交付 Godot 4.7.2 Windows x64 的运动、战斗、感染与任务、单槽恢复及综合验收试件。F/G 主体技术复审、用户七项集中试玩及 FG-Final 固定提交独立复审均已通过，P3 正式验收完成。性能、后方遮挡及偶发发布失败的限定条件继续移交。P4-A 已获本批实施授权。[复审及用户裁决](../p3-final/review.md) · [最终修订与实测](../p3-final/README.md) · [P4 接入契约](../../GAME_ARCHITECTURE.md#p3-g-移交给-p4-的接口)
 
 | 批次 | 工程固定提交 | 验收来源 |
 |---|---|---|
@@ -12,7 +12,7 @@
 | E 感染、任务与功能 | [e077d3e70fa0105da0dacdc8fa7afca7a4ca6ffd](https://github.com/FreeGiv1ng/NieR-Panda/commit/e077d3e70fa0105da0dacdc8fa7afca7a4ca6ffd) | 独立复审与六项实玩通过。DEC-117 确认 D04 A，同刻先再感染、后净化，再统一判断终态，死亡优先失败。[E 及复审补记](../p3-f/prior.md) |
 | F 修复与持久化 | [8f546ecd8a034a93d7516a993cc42b97fce2218a](https://github.com/FreeGiv1ng/NieR-Panda/commit/8f546ecd8a034a93d7516a993cc42b97fce2218a) | 主体技术复审通过，保留必要补充修订 F-R01。四处检查点、单槽故障与跨进程恢复逐项有证。[F](../p3-f/) · [独立核验](../p3-final/review.md) |
 | G 综合验收 | [c7cb3cda34f13ef5b00180cd0f81d6f413374521](https://github.com/FreeGiv1ng/NieR-Panda/commit/c7cb3cda34f13ef5b00180cd0f81d6f413374521) | 综合玩法主体技术复审通过。用户七项集中试玩通过，接受 CORE 实施起点和限定性能移交。限 60 P95 超标。[G](../p3-g/) · [验收来源](../p3-final/review.md) |
-| FG-Final 收束 | 下方命令给出本次最终收束的固定 SHA 与唯一父提交 G。 | CP-03 真实发布失败诊断与同节点再确认、成功检查点的资源流水、必要回归及阶段归档。ChatGPT 对此提交的独立复审待执行。[最终证据](../p3-final/README.md) |
+| FG-Final 收束 | 固定提交 `220674ba51c773b30781164c752be778a74ea6dd`，唯一父提交为 G。 | CP-03 真实发布失败诊断与同节点再确认、成功检查点的资源流水、必要回归及阶段归档。ChatGPT 最终独立复审通过。[最终证据](../p3-final/README.md) |
 
 ```sh
 git log -1 --diff-filter=A --format="%H %P" -- docs/evidence/p3-final/README.md

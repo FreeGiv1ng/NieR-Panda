@@ -1,0 +1,20 @@
+{
+  "runs": [
+    {
+      "fps": 30,
+      "exit": 1,
+      "issues": [],
+      "sha256": "dcea14fe1d7f3fd044bcee5a119b349e63fc0faeba251a3724e99aab222329ec",
+      "checks": 38,
+      "failures": [
+        [
+          "mode 6",
+          "actual mission completed by player controls"
+        ]
+      ],
+      "steps": 3046,
+      "frames": 1524
+    }
+  ],
+  "passed": false
+}

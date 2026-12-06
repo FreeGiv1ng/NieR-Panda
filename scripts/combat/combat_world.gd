@@ -43,6 +43,10 @@ var _next_id := 1
 var _start := 0.0
 var _duration := 0.0
 var _queue: Array[Dictionary] = []
+var enemy_clock: Node
+var _player_path: Array
+var _sweeping := false
+var _enemy_pending := false
 
 
 func set_life(current: int, maximum: int) -> bool:
@@ -101,20 +105,21 @@ func _spawn(kind: String, origin: Vector3, direction: Vector3, born: float,
 	return id
 
 
-func add_target(key: String, point: Vector3, radius: float, health: int, contact_damage: int = 0) -> void:
-	if mission != null and mission.status != "active":
-		return
+func add_target(key: String, point: Vector3, radius: float, health: int, contact_damage: int = 0) -> bool:
+	if key.is_empty() or targets.has(key) or (mission != null and mission.status != "active"):
+		return false
 	var pose := Transform3D(Basis.IDENTITY, point)
 	targets[key] = {"point":point,"pose":pose,"next_pose":pose,"hp":health,"radius":radius,
 			"contact_damage":contact_damage,"parts":{},"policy":"","protector":"","protection":""}
+	return true
 
 
 func add_parts_target(key: String, parts: Dictionary, pose: Transform3D, health: int,
-		policy: String = "white", contact_radius: float = 0.0, contact_damage: int = 0) -> void:
-	add_target(key, pose.origin, contact_radius, health, contact_damage)
-	if not targets.has(key):
-		return
+		policy: String = "white", contact_radius: float = 0.0, contact_damage: int = 0) -> bool:
+	if not add_target(key, pose.origin, contact_radius, health, contact_damage):
+		return false
 	targets[key].merge({"pose":pose,"next_pose":pose,"parts":parts,"policy":policy}, true)
+	return true
 
 
 func clear_combat(reason: String, time: float) -> void:
@@ -196,6 +201,8 @@ func step(start: float, dt: float, player_path: Array) -> void:
 	var timer := Time.get_ticks_usec()
 	_start = start
 	_duration = dt
+	_player_path = player_path
+	_sweeping = true
 	# The previous tick may have left its right-boundary contact group here.
 	last_checks = 0
 	last_graze_queries = 0
@@ -207,11 +214,33 @@ func step(start: float, dt: float, player_path: Array) -> void:
 		_mission_candidates(start, dt, player_path)
 	if mission != null and not mission.reward_id.is_empty():
 		_reward_candidates(start, dt, player_path)
+	_collect_shots(shots.values(), player_path)
+	for key: String in targets:
+		_body_contact(key, start)
+	_schedule_enemy_action()
+	_settle(start + dt)
+	for s: Dictionary in shots.values():
+		s.pos = _position(s,start+dt)
+		s.view.position = s.pos
+	for a: Dictionary in targets.values():
+		if a.has("death_pose"):
+			a.next_pose = a.death_pose
+		elif failed:
+			a.next_pose = _pose_at(a, failed_at)
+		elif enemy_clock != null and mission.status != "active":
+			a.next_pose = _pose_at(a, mission.terminal_at)
+		a.pose = a.next_pose
+		a.point = a.pose.origin
+	_sweeping = false
+	last_step_usec = Time.get_ticks_usec() - timer
+
+
+func _collect_shots(batch: Array, player_path: Array, new_volley := false) -> void:
 	var allies: Array[Dictionary] = []
 	var interceptable: Array[Dictionary] = []
-	for s: Dictionary in shots.values():
-		var begin := maxf(start, s.born)
-		var end := minf(start + dt, s.expires)
+	for s: Dictionary in batch:
+		var begin := maxf(_start, s.born)
+		var end := minf(_start + _duration, s.expires)
 		if end < begin:
 			continue
 		var p := _xz(_position(s,begin))
@@ -237,27 +266,126 @@ func step(start: float, dt: float, player_path: Array) -> void:
 				interceptable.append(s)
 			_path_danger(s.id, "", s.damage, s.origin, s.dir*s.speed, s.born,
 					T.ENEMY_RADIUS, begin, end, player_path)
-		if s.expires <= start + dt:
+		if s.expires <= _start + _duration:
 			_schedule("expiry",s.expires,{"id":s.id})
+	if new_volley and not interceptable.is_empty():
+		# Dispatch can only add hostile shots. Intersect the new volley with
+		# surviving player shots, including births at this same boundary.
+		for s: Dictionary in shots.values():
+			if s.kind == "player":
+				allies.append(s)
 	for ally: Dictionary in allies:
 		for enemy: Dictionary in interceptable:
 			_intercept(ally,enemy)
-	for key: String in targets:
-		var target: Dictionary = targets[key]
-		if target.hp > 0 and target.contact_damage > 0 and (mission == null or mission.status == "active"):
-			_path_danger(0,key,target.contact_damage,target.point,
-					(target.next_pose.origin-target.point)/dt,start,target.radius,start,start+dt,player_path)
-	_settle(start + dt)
+
+
+func _body_contact(key: String, begin: float) -> void:
+	var target: Dictionary = targets[key]
+	var duration := _motion_duration(target)
+	if duration > 0 and target.hp > 0 and target.contact_damage > 0 and (mission == null or mission.status == "active"):
+		_path_danger(0,key,target.contact_damage,target.point,
+				(target.next_pose.origin-target.point)/duration,begin,target.radius,begin,_start+_duration,_player_path)
+
+
+func _motion_duration(a: Dictionary) -> float:
+	var born: float = a.get("active_from", -INF)
+	return _duration if born <= _start else maxf(0, _start + _duration - born)
+
+
+func _pose_at(a: Dictionary, at: float) -> Transform3D:
+	var duration := _motion_duration(a)
+	if duration <= 0:
+		return a.pose
+	var begin := maxf(_start, a.get("active_from", -INF))
+	return a.pose.interpolate_with(a.next_pose, clampf((at-begin)/duration,0,1))
+
+
+func target_pose_at(key: String, at: float) -> Transform3D:
+	var a: Dictionary = targets[key]
+	return _pose_at(a, at) if _sweeping else a.pose
+
+
+func _schedule_enemy_action() -> void:
+	if enemy_clock == null or _enemy_pending or not _sweeping:
+		return
+	var due: float = enemy_clock.next_enemy_action()
+	if due <= _start + _duration:
+		_schedule("enemy_due", due, {"id":0})
+		_enemy_pending = true
+
+
+func _player_at(at: float) -> Vector3:
+	var point: Vector3 = _player_path.back().to
+	var fraction := clampf((at - _start) / _duration, 0, 1)
+	for seg: Dictionary in _player_path:
+		if seg.t1 >= fraction and seg.t1 > seg.t0:
+			point = seg.from.lerp(seg.to, clampf((fraction-seg.t0)/(seg.t1-seg.t0),0,1))
+			break
+	return point
+
+
+func _collect_volley(first_id: int) -> void:
+	var batch := []
+	for id in range(first_id, _next_id):
+		if shots.has(id):
+			batch.append(shots[id])
+	if not batch.is_empty():
+		_collect_shots(batch, _player_path, true)
+
+
+# If this group cannot end combat or kill an emitter, its due volley is
+# unconditional. Collect that volley before resolving interception, even
+# when an independent white shot would otherwise be consumed by a target.
+func _collect_surviving_emitters(group: Array[Dictionary], at: float) -> bool:
+	if enemy_clock == null or failed or mission.status != "active":
+		return false
+	var incoming := {}
+	var node_hits := 0
+	for e: Dictionary in group:
+		if e.kind == "target" and shots.has(e.id):
+			incoming[e.target] = incoming.get(e.target,0) + shots[e.id].damage
+		elif e.kind == "danger" and e.amount >= hp:
+			return false
+		elif e.kind == "node_hit" and shots.has(e.id):
+			node_hits += 1
+	if mission.room == "R5":
+		if node_hits >= mission.integrity or mission.deadline <= at + T.TIME_EPS:
+			return false
+	elif mission.roster_sealed:
+		var remains := false
+		for key: String in mission.required:
+			if targets[key].hp > incoming.get(key,0):
+				remains = true
+				break
+		if not remains:
+			return false
+	var first_id := _next_id
+	enemy_clock.fire_survivors(at, _player_at(at), incoming)
+	if first_id == _next_id:
+		return false
+	_collect_volley(first_id)
+	return true
+
+
+func _dispatch_enemy(at: float) -> void:
+	_enemy_pending = false
+	if enemy_clock == null or failed or mission.status != "active":
+		return
+	var first_id := _next_id
+	var previous := targets.size()
+	enemy_clock.dispatch_enemy_action(at, _player_at(at), _start + _duration)
+	_collect_volley(first_id)
+	var added := targets.keys().slice(previous)
+	for key: String in added:
+		_body_contact(key, maxf(at, _start))
 	for s: Dictionary in shots.values():
-		s.pos = _position(s,start+dt)
-		s.view.position = s.pos
-	for target: Dictionary in targets.values():
-		if failed:
-			var fraction := clampf((failed_at-start)/dt,0,1)
-			target.next_pose = target.pose.interpolate_with(target.next_pose,fraction)
-		target.pose = target.next_pose
-		target.point = target.pose.origin
-	last_step_usec = Time.get_ticks_usec() - timer
+		if s.kind == "player" and not added.is_empty():
+			var begin := maxf(_start, maxf(at,s.born))
+			var end := minf(_start + _duration,s.expires)
+			if end >= begin:
+				_target_contacts(s, begin, end, added)
+	_schedule_enemy_action()
+	_queue.sort_custom(func(a,b): return a.at < b.at)
 
 
 static func _near_bounds(p: Vector2, d: Vector2, bounds: Rect2, margin: float) -> bool:
@@ -270,15 +398,15 @@ func _schedule(kind: String, at: float, data: Dictionary) -> void:
 	_queue.append(data)
 
 
-func _target_contacts(s: Dictionary, begin: float, end: float) -> void:
+func _target_contacts(s: Dictionary, begin: float, end: float, keys: Array = []) -> void:
 	var p := _xz(_position(s,begin))
 	var d := _xz(_position(s,end))-p
-	for key: String in targets:
+	for key: String in (targets.keys() if keys.is_empty() else keys):
 		var a: Dictionary = targets[key]
 		if a.hp <= 0 or (mission != null and mission.status != "active"):
 			continue
-		var first: Transform3D = a.pose.interpolate_with(a.next_pose,(begin-_start)/_duration)
-		var last: Transform3D = a.pose.interpolate_with(a.next_pose,(end-_start)/_duration)
+		var first := _pose_at(a,begin)
+		var last := _pose_at(a,end)
 		var contact_time := INF
 		var parts: Array = []
 		var witnesses := {}
@@ -308,9 +436,9 @@ func _target_contacts(s: Dictionary, begin: float, end: float) -> void:
 		if not parts.is_empty():
 			_schedule("target",contact_time,{"id":s.id,"target":key,"parts":parts,
 					"witnesses":witnesses,"born_inside":born_inside,"initial_overlap_or_touch":contact_time==begin,
-					"pose":a.pose.interpolate_with(a.next_pose,(contact_time-_start)/_duration),
-					"linear_velocity":(a.next_pose.origin-a.pose.origin)/_duration,
-					"angular_velocity":Vector3.UP*a.pose.basis.z.signed_angle_to(a.next_pose.basis.z,Vector3.UP)/_duration})
+					"pose":_pose_at(a,contact_time),
+					"linear_velocity":(a.next_pose.origin-a.pose.origin)/maxf(_motion_duration(a),1e-15),
+					"angular_velocity":Vector3.UP*a.pose.basis.z.signed_angle_to(a.next_pose.basis.z,Vector3.UP)/maxf(_motion_duration(a),1e-15)})
 
 
 func _intercept(a: Dictionary, b: Dictionary) -> void:
@@ -418,19 +546,27 @@ func _complete_graze(s: Dictionary, at: float) -> void:
 			"reward":T.GRAZE_REWARD,"position":_position(s,at)})
 
 
-func _resolve_pulse(e: Dictionary) -> void:
+func _clear_pulse_shots(e: Dictionary, first_id := 0) -> Array[int]:
 	var cleared: Array[int] = []
 	for s: Dictionary in shots.values():
-		if s.kind == "y" and s.interceptable and s.born <= e.at and s.expires+T.TIME_EPS >= e.at:
+		if s.id >= first_id and s.kind == "y" and s.interceptable and s.born <= e.at and s.expires+T.TIME_EPS >= e.at:
 			if pulse_contains(e.center,_position(s,e.at),T.ENEMY_RADIUS):
 				cleared.append(s.id)
 	cleared.sort()
 	for id in cleared:
 		_exit(id,e.at,"pulse")
+	return cleared
+
+
+func _resolve_pulse(e: Dictionary, defer_result: bool) -> void:
+	var cleared := _clear_pulse_shots(e)
 	if mission != null:
 		var change: Dictionary = mission.grid.pulse(mission.room, e.center, T.PULSE_RADIUS)
 		_emit("infection_pulse", e.at, {"change":change, "id":e.id})
-	_emit("pulse",e.at,{"center":e.center,"radius":T.PULSE_RADIUS,"cleared_ids":cleared})
+	if defer_result:
+		e.cleared = cleared
+	else:
+		_emit("pulse",e.at,{"center":e.center,"radius":T.PULSE_RADIUS,"cleared_ids":cleared})
 
 
 static func _box_witness(s: Dictionary, point: Vector3, time: float) -> Vector2:
@@ -454,6 +590,7 @@ static func _orb_wall_witness(center: Vector2, poly: PackedVector2Array) -> Vect
 
 func _settle(open_end: float = INF) -> void:
 	_queue.sort_custom(func(a,b): return a.at < b.at)
+	var deferred_pulses: Array[Dictionary] = []
 	while not _queue.is_empty() and not failed and (mission == null or mission.status != "failure"):
 		var time: float = _queue.front().at
 		# Only the next tick can supply all births at this very instant. Anchor
@@ -465,6 +602,16 @@ func _settle(open_end: float = INF) -> void:
 		while not _queue.is_empty() and _queue.front().at <= time + T.TIME_EPS:
 			group.append(_queue.pop_front())
 		group = _unique_contacts(group)
+		if _enemy_pending and deferred_pulses.is_empty():
+			var expanded := false
+			for e: Dictionary in group:
+				if e.kind == "enemy_due":
+					expanded = _collect_surviving_emitters(group,e.at)
+					break
+			if expanded:
+				_queue.append_array(group)
+				_queue.sort_custom(func(a,b): return a.at < b.at)
+				continue
 		# Stable identity breaks geometrically equivalent contests, never node order.
 		group.sort_custom(_identity_order)
 		for e: Dictionary in group:
@@ -472,9 +619,10 @@ func _settle(open_end: float = INF) -> void:
 				_enter_graze(shots[e.id],e.at,time+T.TIME_EPS)
 		if mission != null and mission.d04 == "A":
 			_settle_spread(group)
+		var has_dispatch := _enemy_pending and group.any(func(row): return row.kind == "enemy_due")
 		for e: Dictionary in group:
 			if e.kind == "pulse":
-				_resolve_pulse(e)
+				_resolve_pulse(e, has_dispatch)
 		if mission != null and mission.d04 == "B":
 			_settle_spread(group)
 		for e: Dictionary in group:
@@ -513,8 +661,29 @@ func _settle(open_end: float = INF) -> void:
 		for e: Dictionary in group:
 			if e.kind == "graze_leave" and shots.has(e.id):
 				_complete_graze(shots[e.id],e.at)
+		if has_dispatch:
+			for e: Dictionary in group:
+				if e.kind == "pulse":
+					deferred_pulses.append(e)
+			var first_birth := _next_id
+			for e: Dictionary in group:
+				if e.kind == "enemy_due":
+					_dispatch_enemy(e.at)
+			# A volley is born only after survival is known. The paid pulse
+			# still covers eligible shots born at its absolute instant.
+			for e: Dictionary in deferred_pulses:
+				e.cleared.append_array(_clear_pulse_shots(e, first_birth))
+		if not deferred_pulses.is_empty() and (_queue.is_empty() or _queue.front().at > time + T.TIME_EPS):
+			_finish_pulses(deferred_pulses)
+	_finish_pulses(deferred_pulses)
 	if failed or (mission != null and mission.status == "failure"):
 		_queue.clear()
+
+
+func _finish_pulses(pulses: Array[Dictionary]) -> void:
+	for e: Dictionary in pulses:
+		_emit("pulse",e.at,{"center":e.center,"radius":T.PULSE_RADIUS,"cleared_ids":e.cleared})
+	pulses.clear()
 
 
 # Adjacent sweeps can both report the same boundary. Prefer the older entry
@@ -607,6 +776,8 @@ func _settle_targets(group: Array[Dictionary]) -> void:
 			_emit("part_pending" if part.is_empty() else "target_hit",time,fields)
 			_exit(s.id,time,"part_pending" if part.is_empty() else ("protected" if blocked else part))
 			if alive and a.hp == 0:
+				if enemy_clock != null:
+					a.death_pose = pose
 				_emit("target_death",time,{"target":e.target})
 
 

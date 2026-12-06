@@ -1,0 +1,53 @@
+{
+  "base": "220674ba51c773b30781164c752be778a74ea6dd",
+  "traces": [
+    {
+      "case": "cancel",
+      "prior": "docs/evidence/p3-final/cp03/final/cancel/trace.jsonl.gz",
+      "equal": true,
+      "lines": 2772,
+      "prior_sha256": "5353c64e541f834f7fe0ef25dc92583941df9fa3f27a5dedb56f63544bcd0a6c",
+      "current_sha256": "5353c64e541f834f7fe0ef25dc92583941df9fa3f27a5dedb56f63544bcd0a6c"
+    },
+    {
+      "case": "confirm",
+      "prior": "docs/evidence/p3-final/cp03/final/confirm/trace.jsonl.gz",
+      "equal": true,
+      "lines": 2772,
+      "prior_sha256": "0fa4c5b15b7a773052015e4fba356a73cd64851ca7bc9070bf6cef8098204030",
+      "current_sha256": "0fa4c5b15b7a773052015e4fba356a73cd64851ca7bc9070bf6cef8098204030"
+    },
+    {
+      "case": "restart-cancel",
+      "prior": "docs/evidence/p3-final/cp03/final/restart-cancel/trace.jsonl.gz",
+      "equal": true,
+      "lines": 0,
+      "prior_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "restart-confirm",
+      "prior": "docs/evidence/p3-final/cp03/final/restart-confirm/trace.jsonl.gz",
+      "equal": true,
+      "lines": 0,
+      "prior_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "restart-skip",
+      "prior": "docs/evidence/p3-final/cp03/final/restart-skip/trace.jsonl.gz",
+      "equal": true,
+      "lines": 0,
+      "prior_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "case": "skip",
+      "prior": "docs/evidence/p3-final/cp03/final/skip/trace.jsonl.gz",
+      "equal": true,
+      "lines": 2772,
+      "prior_sha256": "d148d8c44d5526191ecf75a3e3b96cc9c326b798a40836b28e608d42ac207ad1",
+      "current_sha256": "d148d8c44d5526191ecf75a3e3b96cc9c326b798a40836b28e608d42ac207ad1"
+    }
+  ]
+}

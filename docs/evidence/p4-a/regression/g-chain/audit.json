@@ -1,0 +1,127 @@
+{
+  "checks": "passed",
+  "steps": 3208,
+  "path_segments": 3210,
+  "room_sequence": [
+    "STORY",
+    "R1",
+    "LINK-02",
+    "R2",
+    "LINK-03",
+    "R3",
+    "REST",
+    "R4",
+    "LINK-04",
+    "R5",
+    "LINK-05",
+    "R6",
+    "REST"
+  ],
+  "first_awarded_graze": "R5",
+  "paid": 26,
+  "resource_rows": 5041,
+  "supply": {
+    "nominal": 1949.9999999999802,
+    "actual": 24.166666666666913,
+    "overflow": 1925.8333333333117
+  },
+  "event_counts": {
+    "ledger/natural": 3210,
+    "ledger/checkpoint_reset": 2,
+    "event/shot": 22,
+    "ledger/shot": 16,
+    "paid/shot": 16,
+    "event/cancel": 2,
+    "event/exit": 22,
+    "event/target_hit": 6,
+    "event/target_death": 1,
+    "event/contact": 83,
+    "event/graze_enter": 3,
+    "event/damage": 3,
+    "event/graze_rejected": 2,
+    "event/immune": 73,
+    "ledger/dash": 2,
+    "paid/dash": 2,
+    "ledger/pulse": 8,
+    "paid/pulse": 8,
+    "event/infection_pulse": 8,
+    "event/pulse": 8,
+    "event/mission_terminal": 5,
+    "event/function_claimed": 2,
+    "event/reinfection": 1,
+    "event/node_hit": 1,
+    "event/supply": 2,
+    "ledger/supply": 1802,
+    "ledger/graze": 1,
+    "event/graze_reward": 1
+  },
+  "account_openings": {
+    "1": 100.0,
+    "2": 100.0,
+    "3": 66.33333333333377,
+    "4": 70.46666666666731,
+    "5": 70.39999999999998,
+    "6": 70.39999999999998,
+    "7": 70.26666666666665,
+    "8": 76.26666666666631,
+    "9": 76.76666666666627,
+    "10": 76.76666666666627,
+    "11": 100.0,
+    "12": 100.0,
+    "13": 100.0
+  },
+  "checkpoint_resets": [
+    {
+      "accepted": true,
+      "actual": 0.0,
+      "balance": 100.0,
+      "before": 100.0,
+      "checkpoint": "CP-01",
+      "fingerprint": "c4efad0ecb8af8d0be197b0e5d74a7315a55c67547508417e04d9f4aa0d52d4c",
+      "generation": 1,
+      "kind": "checkpoint_reset",
+      "nominal": 0.0,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 29,
+      "target": 100.0,
+      "time": 0.4666666666666666
+    },
+    {
+      "accepted": true,
+      "actual": 21.39999999999968,
+      "balance": 100.0,
+      "before": 78.60000000000032,
+      "checkpoint": "CP-02",
+      "fingerprint": "f0dad5571e894b100796bc207e41da155f23d615092268818f98b11ce3c419f5",
+      "generation": 7,
+      "kind": "checkpoint_reset",
+      "nominal": 21.39999999999968,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 53,
+      "target": 100.0,
+      "time": 0.8666666666666677
+    }
+  ],
+  "checkpoint_events": [
+    [
+      "checkpoint_committed",
+      "CP-01"
+    ],
+    [
+      "checkpoint_committed",
+      "CP-02"
+    ],
+    [
+      "checkpoint_skipped",
+      "CP-03"
+    ],
+    [
+      "checkpoint_restored",
+      "CP-02"
+    ]
+  ],
+  "all_shots_retired": 22,
+  "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8"
+}

@@ -1,0 +1,150 @@
+{
+  "baseline": "220674ba51c773b30781164c752be778a74ea6dd",
+  "semantics": "raw bytes (gzip CRC validated, uncompressed content), no fields omitted, no newline normalization",
+  "traces": [
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/abc/motion/30/trace.csv",
+      "current_path": "abc/motion/30/trace.csv",
+      "lines": 2748,
+      "identical_bytes": true,
+      "current_sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+      "historical_sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/abc/motion/144/trace.csv",
+      "current_path": "abc/motion/144/trace.csv",
+      "lines": 2748,
+      "identical_bytes": true,
+      "current_sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+      "historical_sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/abc/combat-30/trace.jsonl",
+      "current_path": "abc/combat-30/trace.jsonl",
+      "lines": 1093,
+      "identical_bytes": true,
+      "current_sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+      "historical_sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/abc/combat-144/trace.jsonl",
+      "current_path": "abc/combat-144/trace.jsonl",
+      "lines": 1093,
+      "identical_bytes": true,
+      "current_sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+      "historical_sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/d/30/trace.jsonl",
+      "current_path": "d/30/trace.jsonl",
+      "lines": 502,
+      "identical_bytes": true,
+      "current_sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+      "historical_sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/d/144/trace.jsonl",
+      "current_path": "d/144/trace.jsonl",
+      "lines": 502,
+      "identical_bytes": true,
+      "current_sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+      "historical_sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/d/dash-30/curves.jsonl",
+      "current_path": "d/dash-30/curves.jsonl",
+      "lines": 607,
+      "identical_bytes": true,
+      "current_sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+      "historical_sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/d/dash-144/curves.jsonl",
+      "current_path": "d/dash-144/curves.jsonl",
+      "lines": 607,
+      "identical_bytes": true,
+      "current_sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+      "historical_sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/e/30/trace.jsonl.gz",
+      "current_path": "e/30/trace.jsonl.gz",
+      "lines": 13830,
+      "identical_bytes": true,
+      "current_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+      "historical_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/e/144/trace.jsonl.gz",
+      "current_path": "e/144/trace.jsonl.gz",
+      "lines": 13830,
+      "identical_bytes": true,
+      "current_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+      "historical_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/f-chain/30/trace.jsonl.gz",
+      "current_path": "f-chain/30/trace.jsonl.gz",
+      "lines": 4731,
+      "identical_bytes": true,
+      "current_sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+      "historical_sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/f-chain/144/trace.jsonl.gz",
+      "current_path": "f-chain/144/trace.jsonl.gz",
+      "lines": 4731,
+      "identical_bytes": true,
+      "current_sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+      "historical_sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/f-edges/30/trace.jsonl.gz",
+      "current_path": "f-edges/30/trace.jsonl.gz",
+      "lines": 6373,
+      "identical_bytes": true,
+      "current_sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+      "historical_sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/f-edges/144/trace.jsonl.gz",
+      "current_path": "f-edges/144/trace.jsonl.gz",
+      "lines": 6373,
+      "identical_bytes": true,
+      "current_sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+      "historical_sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/f-dash/30/trace.jsonl.gz",
+      "current_path": "f-dash-independent/30/trace.jsonl.gz",
+      "lines": 2629,
+      "identical_bytes": true,
+      "current_sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+      "historical_sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/f-dash/144/trace.jsonl.gz",
+      "current_path": "f-dash-independent/144/trace.jsonl.gz",
+      "lines": 2629,
+      "identical_bytes": true,
+      "current_sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+      "historical_sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/g-chain/30/trace.jsonl.gz",
+      "current_path": "g-chain/30/trace.jsonl.gz",
+      "lines": 3233,
+      "identical_bytes": true,
+      "current_sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+      "historical_sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8"
+    },
+    {
+      "baseline_path": "docs/evidence/p3-final/regression/g-chain/144/trace.jsonl.gz",
+      "current_path": "g-chain/144/trace.jsonl.gz",
+      "lines": 3233,
+      "identical_bytes": true,
+      "current_sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+      "historical_sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8"
+    }
+  ]
+}

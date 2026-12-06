@@ -1,0 +1,537 @@
+{
+  "checks": [
+    {
+      "assertion": "duplicate stable identity refused",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "initial pair occupancy refused",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "room edge refused",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "occupied initial point refused",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "failed installations leave roster untouched",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "interior wall polygon footprint excluded",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "live model envelope excluded",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "bounded wave accepted",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "duplicate wave refused",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "first warning independent of target and enrollment",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "occupied activation point triggers full warning at alternative",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "alternate safely activates and enrolls once",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "unavailable point queues once",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "expired request cancels once",
+      "case": "A07 initial validation and point loss",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A07 future wave and inclusive latest warning",
+      "passed": true
+    },
+    {
+      "assertion": "reject non-advancing telegraph duration",
+      "case": "A07 future wave and inclusive latest warning",
+      "passed": true
+    },
+    {
+      "assertion": "future request never warns prematurely",
+      "case": "A07 future wave and inclusive latest warning",
+      "passed": true
+    },
+    {
+      "assertion": "wait persists to final partial retry interval",
+      "case": "A07 future wave and inclusive latest warning",
+      "passed": true
+    },
+    {
+      "assertion": "fresh warning may start exactly at inclusive deadline",
+      "case": "A07 future wave and inclusive latest warning",
+      "passed": true
+    },
+    {
+      "assertion": "full warning precedes activation beyond wait limit",
+      "case": "A07 future wave and inclusive latest warning",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A07 guard guardian envelope",
+      "passed": true
+    },
+    {
+      "assertion": "existing guard body excluded",
+      "case": "A07 guard guardian envelope",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A07 activation sees actual substep pose",
+      "passed": true
+    },
+    {
+      "assertion": "moving body reached previously clear point within one physics step",
+      "case": "A07 activation sees actual substep pose",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A08 concurrent reservations and caps",
+      "passed": true
+    },
+    {
+      "assertion": "independent reservations keep committed count zero",
+      "case": "A08 concurrent reservations and caps",
+      "passed": true
+    },
+    {
+      "assertion": "cancel releases reservation once",
+      "case": "A08 concurrent reservations and caps",
+      "passed": true
+    },
+    {
+      "assertion": "reissued copy has fresh identity and both sources commit one",
+      "case": "A08 concurrent reservations and caps",
+      "passed": true
+    },
+    {
+      "assertion": "live and cumulative caps stop new reservations",
+      "case": "A08 concurrent reservations and caps",
+      "passed": true
+    },
+    {
+      "assertion": "child death frees only live slot",
+      "case": "A08 concurrent reservations and caps",
+      "passed": true
+    },
+    {
+      "assertion": "global budget stops a before its own cumulative cap",
+      "case": "A08 concurrent reservations and caps",
+      "passed": true
+    },
+    {
+      "assertion": "room budget remains exhausted after another death",
+      "case": "A08 concurrent reservations and caps",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A08 two sources compete for one room slot",
+      "passed": true
+    },
+    {
+      "assertion": "one concurrent hold at room budget one",
+      "case": "A08 two sources compete for one room slot",
+      "passed": true
+    },
+    {
+      "assertion": "one commit across simultaneous sources",
+      "case": "A08 two sources compete for one room slot",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A08 no legal points then recovery",
+      "passed": true
+    },
+    {
+      "assertion": "occupied point accumulates one wait and no backlog",
+      "case": "A08 no legal points then recovery",
+      "passed": true
+    },
+    {
+      "assertion": "recovery after a fresh warning produces one birth",
+      "case": "A08 no legal points then recovery",
+      "passed": true
+    },
+    {
+      "assertion": "reject child kind S-V01",
+      "case": "A08 two-two-two reference and invalid copy kinds",
+      "passed": true
+    },
+    {
+      "assertion": "reject child kind S-V02",
+      "case": "A08 two-two-two reference and invalid copy kinds",
+      "passed": true
+    },
+    {
+      "assertion": "reject child kind S-V03",
+      "case": "A08 two-two-two reference and invalid copy kinds",
+      "passed": true
+    },
+    {
+      "assertion": "reject child kind B",
+      "case": "A08 two-two-two reference and invalid copy kinds",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A08 two-two-two reference and invalid copy kinds",
+      "passed": true
+    },
+    {
+      "assertion": "reference 2/2/2 yields two living single-generation copies",
+      "case": "A08 two-two-two reference and invalid copy kinds",
+      "passed": true
+    },
+    {
+      "assertion": "living chaser keeps moving after source death @copy/a/1",
+      "case": "A08 two-two-two reference and invalid copy kinds",
+      "passed": true
+    },
+    {
+      "assertion": "living chaser keeps moving after source death @copy/a/2",
+      "case": "A08 two-two-two reference and invalid copy kinds",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A09 source death earlier activation",
+      "passed": true
+    },
+    {
+      "assertion": "source death cancels warning before activation",
+      "case": "A09 source death earlier activation",
+      "passed": true
+    },
+    {
+      "assertion": "early source kill completes ordinary mission",
+      "case": "A09 source death earlier activation",
+      "passed": true
+    },
+    {
+      "assertion": "terminal rejects new wave",
+      "case": "A09 source death earlier activation",
+      "passed": true
+    },
+    {
+      "assertion": "post-terminal stays quiet",
+      "case": "A09 source death earlier activation",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A09 source death same activation",
+      "passed": true
+    },
+    {
+      "assertion": "source death cancels warning before activation",
+      "case": "A09 source death same activation",
+      "passed": true
+    },
+    {
+      "assertion": "early source kill completes ordinary mission",
+      "case": "A09 source death same activation",
+      "passed": true
+    },
+    {
+      "assertion": "terminal rejects new wave",
+      "case": "A09 source death same activation",
+      "passed": true
+    },
+    {
+      "assertion": "post-terminal stays quiet",
+      "case": "A09 source death same activation",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A09 source death later activation",
+      "passed": true
+    },
+    {
+      "assertion": "already born child keeps required mission active",
+      "case": "A09 source death later activation",
+      "passed": true
+    },
+    {
+      "assertion": "last actual child completes ordinary mission",
+      "case": "A09 source death later activation",
+      "passed": true
+    },
+    {
+      "assertion": "terminal rejects new wave",
+      "case": "A09 source death later activation",
+      "passed": true
+    },
+    {
+      "assertion": "post-terminal stays quiet",
+      "case": "A09 source death later activation",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A09 optional child and queued wave on terminal",
+      "passed": true
+    },
+    {
+      "assertion": "optional child registered without enrollment",
+      "case": "A09 optional child and queued wave on terminal",
+      "passed": true
+    },
+    {
+      "assertion": "optional child does not delay success and future wave exits",
+      "case": "A09 optional child and queued wave on terminal",
+      "passed": true
+    },
+    {
+      "assertion": "success releases live child, core, protected actor and its relation visuals",
+      "case": "A09 optional child and queued wave on terminal",
+      "passed": true
+    },
+    {
+      "assertion": "retirement preserves HP and cumulative count without fabricated kills",
+      "case": "A09 optional child and queued wave on terminal",
+      "passed": true
+    },
+    {
+      "assertion": "retired optional actors cannot resume fire, replication or visual links",
+      "case": "A09 optional child and queued wave on terminal",
+      "passed": true
+    },
+    {
+      "assertion": "refused { \"a\": \"a\" }",
+      "case": "A10 illegal protection graphs",
+      "passed": true
+    },
+    {
+      "assertion": "refused { \"a\": \"b\", \"b\": \"a\" }",
+      "case": "A10 illegal protection graphs",
+      "passed": true
+    },
+    {
+      "assertion": "refused { \"unit\": \"a\", \"a\": \"b\" }",
+      "case": "A10 illegal protection graphs",
+      "passed": true
+    },
+    {
+      "assertion": "refused { \"unit\": [\"a\", \"b\"] }",
+      "case": "A10 illegal protection graphs",
+      "passed": true
+    },
+    {
+      "assertion": "refused { \"shield\": \"a\" }",
+      "case": "A10 illegal protection graphs",
+      "passed": true
+    },
+    {
+      "assertion": "refused { \"unit\": \"missing\" }",
+      "case": "A10 illegal protection graphs",
+      "passed": true
+    },
+    {
+      "assertion": "refused { \"a\": \"unit\" }",
+      "case": "A10 illegal protection graphs",
+      "passed": true
+    },
+    {
+      "assertion": "invalid graph has no partial installation",
+      "case": "A10 illegal protection graphs",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A10 hit offset -0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "pulse inside core leaves one-to-many relation live",
+      "case": "A10 hit offset -0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 target damage follows independent death time",
+      "case": "A10 hit offset -0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "two links released and both projectiles exited",
+      "case": "A10 hit offset -0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "intercepted or consumed shot never restored",
+      "case": "A10 hit offset -0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A10 hit offset -0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "pulse inside core leaves one-to-many relation live",
+      "case": "A10 hit offset -0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 target damage follows independent death time",
+      "case": "A10 hit offset -0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "two links released and both projectiles exited",
+      "case": "A10 hit offset -0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "intercepted or consumed shot never restored",
+      "case": "A10 hit offset -0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A10 hit offset 0.0 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "pulse inside core leaves one-to-many relation live",
+      "case": "A10 hit offset 0.0 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 target damage follows independent death time",
+      "case": "A10 hit offset 0.0 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "two links released and both projectiles exited",
+      "case": "A10 hit offset 0.0 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "intercepted or consumed shot never restored",
+      "case": "A10 hit offset 0.0 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A10 hit offset 0.0 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "pulse inside core leaves one-to-many relation live",
+      "case": "A10 hit offset 0.0 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 target damage follows independent death time",
+      "case": "A10 hit offset 0.0 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "two links released and both projectiles exited",
+      "case": "A10 hit offset 0.0 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "intercepted or consumed shot never restored",
+      "case": "A10 hit offset 0.0 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A10 hit offset 0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "pulse inside core leaves one-to-many relation live",
+      "case": "A10 hit offset 0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 target damage follows independent death time",
+      "case": "A10 hit offset 0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "two links released and both projectiles exited",
+      "case": "A10 hit offset 0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "intercepted or consumed shot never restored",
+      "case": "A10 hit offset 0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "A10 hit offset 0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "pulse inside core leaves one-to-many relation live",
+      "case": "A10 hit offset 0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 target damage follows independent death time",
+      "case": "A10 hit offset 0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "two links released and both projectiles exited",
+      "case": "A10 hit offset 0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "intercepted or consumed shot never restored",
+      "case": "A10 hit offset 0.00001 reverse true",
+      "passed": true
+    }
+  ],
+  "engine": "4.7.2-stable (official)",
+  "failed": 0,
+  "step_seconds": 0.016666666666666666
+}

@@ -9,6 +9,7 @@ const Cleaner := preload("res://scripts/player/cleaner.gd")
 const InfectionWorld := preload("res://scripts/world/infection_world.gd")
 const InfectionView := preload("res://scripts/world/infection_view.gd")
 const RoomMission := preload("res://scripts/combat/room_mission.gd")
+const Deployment := preload("res://scripts/enemies/deployment.gd")
 
 # The sender plus generation identifies one run. Sequence orders observations
 # at the same instant; it is never a priority for gameplay decisions.
@@ -50,6 +51,7 @@ var resources: SharedEnergy
 var grid: InfectionWorld
 var infection_view: InfectionView
 var mission: RoomMission
+var deployment: Deployment
 var last_view_usec := 0
 var _paid_pulse := Vector3.INF
 # Optional extra veto for isolated P3-C fixtures. Every grant still pays
@@ -169,6 +171,10 @@ func _begin(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null,
 func _release() -> void:
 	set_physics_process(false)
 	_publish(&"cleanup_started")
+	if deployment != null:
+		combat.enemy_clock = null
+		deployment.close(_logic_seconds)
+		deployment = null
 	shot_permit = Callable()
 	_next_shot = 0.0
 	combat.clear_combat("session_exit", _logic_seconds)
@@ -194,6 +200,56 @@ func _exit_tree() -> void:
 	stop()
 
 
+func deploy_enemies(initial: Array, protections: Dictionary = {}, sources: Dictionary = {},
+		room_budget: int = 2) -> bool:
+	if not active() or deployment != null or mission.roster_sealed or mission.status != "active" or room_budget < 0:
+		return false
+	var candidate := Deployment.new()
+	candidate.setup(self, room_budget)
+	if not candidate.install(initial, protections, sources):
+		candidate.close(_logic_seconds)
+		return false
+	deployment = candidate
+	combat.enemy_clock = self
+	return true
+
+
+func next_enemy_action() -> float:
+	if deployment == null or combat.failed or mission.status != "active":
+		return INF
+	var due := float(deployment.next_due())
+	for actor in deployment.actors.values():
+		if combat.targets[actor.key].hp > 0:
+			due = minf(due, actor.next_fire)
+	return due
+
+
+# Only guaranteed survivors can contribute new contacts before a group is
+# settled. Actual damage, death and terminal decisions belong to CombatWorld.
+func fire_survivors(at: float, point: Vector3, incoming: Dictionary) -> void:
+	for actor in deployment.actors.values():
+		if actor.next_fire == at and combat.targets[actor.key].hp > incoming.get(actor.key,0):
+			actor.fire(at,point)
+
+
+func dispatch_enemy_action(at: float, point: Vector3, end: float) -> void:
+	var previous: int = deployment.actors.size()
+	deployment.advance(at, point)
+	var actors: Array = deployment.actors.values()
+	if actors.size() > previous:
+		for i in range(previous, actors.size()):
+			var actor = actors[i]
+			combat.targets[actor.key].active_from = at
+			if end > at:
+				actor.plan_motion(end - at, point)
+		# At this instant a live player shot may overlap a newborn. Let
+		# combat collect those contacts before any due volley can commit.
+		return
+	for actor in actors:
+		if combat.targets[actor.key].hp > 0 and actor.next_fire <= at:
+			actor.fire(at, point)
+
+
 func _physics_process(delta: float) -> void:
 	if suspended or not active() or combat.failed or mission.status == "failure":
 		return
@@ -206,6 +262,10 @@ func _physics_process(delta: float) -> void:
 	if not combat.failed and mission.status != "failure":
 		_arbitrate(_last_step_start)
 		_player.advance_motion(delta, _last_step_start)
+		if deployment != null and mission.status == "active":
+			for actor in deployment.actors.values():
+				if combat.targets[actor.key].hp > 0:
+					actor.plan_motion(delta, _player.motion_path.front().from)
 	combat.step(_last_step_start, delta, _player.motion_path)
 	if combat.failed or mission.status == "failure":
 		var ended := combat.failed_at if combat.failed else mission.terminal_at
@@ -220,6 +280,10 @@ func _physics_process(delta: float) -> void:
 		_logic_seconds = combat.failed_at
 	elif mission.status == "failure":
 		_logic_seconds = mission.terminal_at
+	if deployment != null:
+		deployment.sync_views(_logic_seconds)
+		for actor in deployment.actors.values():
+			actor.sync(_logic_seconds)
 	_sync_view(_logic_seconds)
 	_transitioning = false
 

@@ -33,3 +33,8 @@ docs/evidence/p3-d/**/*.csv -text whitespace=cr-at-eol
 docs/evidence/p3-d/**/*.json -text whitespace=cr-at-eol
 docs/evidence/p3-d/**/*.jsonl -text whitespace=cr-at-eol
 docs/evidence/p3-d/**/*.html -text whitespace=cr-at-eol
+# Preserve measured bytes for independent CRC, SHA-256 and timeline comparison.
+docs/evidence/p4-a/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+docs/evidence/p4-a/**/*.csv -text whitespace=cr-at-eol
+docs/evidence/p4-a/**/*.json -text whitespace=cr-at-eol
+docs/evidence/p4-a/**/*.jsonl -text whitespace=cr-at-eol

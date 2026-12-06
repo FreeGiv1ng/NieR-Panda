@@ -1,0 +1,37 @@
+{
+  "assertions": [
+    {
+      "label": "T1 is the only new-game route before learning",
+      "ok": true
+    },
+    {
+      "label": "new game from controls enters T1 with fresh health",
+      "ok": true
+    },
+    {
+      "label": "T1 succeeds in the empty roster trial",
+      "ok": true
+    },
+    {
+      "label": "T2 succeeds and independently records the teaching mark",
+      "ok": true
+    },
+    {
+      "label": "completed teaching enables explicit skip",
+      "ok": true
+    },
+    {
+      "label": "skipped tutorial returns to necessary story and CP-01",
+      "ok": true
+    },
+    {
+      "label": "lethal shot shows player failure, no checkpoint yet",
+      "ok": true
+    },
+    {
+      "label": "cancel new game returns to actual defeat",
+      "ok": true
+    }
+  ],
+  "failures": []
+}

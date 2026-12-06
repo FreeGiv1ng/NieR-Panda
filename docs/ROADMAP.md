@@ -9,8 +9,8 @@
 | P0 | 环境搭建与 MCP 验收 | 已完成，见[测试日志](TEST_LOG.md) |
 | P1 | 游戏策划与 GDD | 已完成。GDD v1.0 独立复审通过，首版制作范围正式冻结。 |
 | P2 | 三维视觉原型 | 正式结项。A～F 各批验收及固定提交独立复审通过。F.6 零阻塞项、零必要修订项，最终工程归档基线为 [179aabf07e2377d2dc8e31219a9c37fba470a415](https://github.com/FreeGiv1ng/NieR-Panda/commit/179aabf07e2377d2dc8e31219a9c37fba470a415)。F.3 限 60 时 P95 未达标，用户按 DEC-114 接受 P2 风险。P6-C 按原门槛复验正式负载。[全阶段索引](evidence/p2/ARCHIVE.md) · [F.6 归档](evidence/p2-f/ARCHIVE.md) · [用户验收单](evidence/p2-f/USER_REVIEW.md) |
-| P3 | 核心玩法实现 | A～E 及 C-Final 已按各批复审。F/G 主体技术复审通过，用户七项集中试玩通过，按 DEC-118 接受限定移交。FG-Final 收束 F-R01 与检查点能量流水，该固定提交的 ChatGPT 独立复审待执行。[阶段总表](evidence/p3/README.md) · [用户与独立复审记录](evidence/p3-final/review.md) · [本批证据](evidence/p3-final/README.md) |
-| P4 | 敌人、关卡与 Boss | 等待 P3-FG-Final 固定提交独立复审及后续具体批次授权。[工程接口](GAME_ARCHITECTURE.md#p3-g-移交给-p4-的接口) |
+| P3 | 核心玩法实现 | 正式验收完成。FG-Final 固定提交独立复审零阻塞、零必要修订。沿用 DEC-118 限定移交。[阶段总表](evidence/p3/README.md) · [复审及验收边界](evidence/p3-final/review.md) |
+| P4 | 敌人、关卡与 Boss | A 已获实施授权，敌人及统一部署待用户六组实玩与固定提交独立复审。[工程接口](GAME_ARCHITECTURE.md#p4-a-实际接入) · [本批证据](evidence/p4-a/README.md) |
 | P5 | 剧情、UI、音效与视觉特效 | 待开展 |
 | P6 | 测试与打磨 | 待开展 |
 | P7 | 打包交付与结课报告 | 待开展 |
@@ -174,6 +174,8 @@ P3-D 对 PV-RISK-007/010 增测真实 3.6 格闪避、闭门与斜向滑墙、�
 阶段交付为正式核心战斗测试版本、边界检查证据和用户操作反馈。P4 使用已验的系统与事件，P5 接入正式界面。
 
 ### P4 敌人、关卡与 Boss · 8 批
+
+2026-12-06，P3 最终验收完成。本轮授权限 P4-A。八种敌人和统一部署已接入正式会话，通过隔离 F6 阵容验证。当前等待用户六组实玩及 ChatGPT 固定提交独立复审。P4-B 的正式房卡、门禁及衔接待后续授权。[P3 最终复审](evidence/p3-final/review.md) · [P4-A 复核入口](evidence/p4-a/README.md)
 
 | 主批次 | 输入与依赖 | 职责、交付物与验收 |
 | --- | --- | --- |

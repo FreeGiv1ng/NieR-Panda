@@ -1,0 +1,60 @@
+{
+  "30": {
+    "line_count_old": 10626,
+    "line_count_new": 10626,
+    "different_one_based_lines": [
+      2987,
+      2988,
+      2989,
+      2990,
+      2991,
+      2992
+    ],
+    "identical_multiset_of_changed_rows": true,
+    "old_order": [
+      "contact",
+      "immune",
+      "shot",
+      "shot",
+      "shot",
+      "shot"
+    ],
+    "new_order": [
+      "shot",
+      "shot",
+      "shot",
+      "shot",
+      "contact",
+      "immune"
+    ]
+  },
+  "144": {
+    "line_count_old": 10626,
+    "line_count_new": 10626,
+    "different_one_based_lines": [
+      2987,
+      2988,
+      2989,
+      2990,
+      2991,
+      2992
+    ],
+    "identical_multiset_of_changed_rows": true,
+    "old_order": [
+      "contact",
+      "immune",
+      "shot",
+      "shot",
+      "shot",
+      "shot"
+    ],
+    "new_order": [
+      "shot",
+      "shot",
+      "shot",
+      "shot",
+      "contact",
+      "immune"
+    ]
+  }
+}

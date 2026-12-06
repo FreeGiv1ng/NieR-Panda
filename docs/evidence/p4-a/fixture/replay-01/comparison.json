@@ -1,0 +1,14 @@
+{
+  "runs": [
+    {
+      "fps": 30,
+      "exit": 1,
+      "issues": [
+        "SCRIPT ERROR: Parse Error: The variable type is being inferred from a Variant value, so it will be typed as Variant. (Warning treated as error.)",
+        "SCRIPT ERROR: Parse Error: The variable type is being inferred from a Variant value, so it will be typed as Variant. (Warning treated as error.)",
+        "ERROR: Failed to load script \"res://tools/p4_a/replay.gd\" with error \"Parse error\"."
+      ]
+    }
+  ],
+  "passed": false
+}

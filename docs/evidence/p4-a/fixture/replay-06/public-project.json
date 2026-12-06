@@ -1,0 +1,1557 @@
+{
+  "files": 310,
+  "engine": "4.7.2.stable.official.ed1daf0bf",
+  "policy": "Complete clean-project inputs, including unused baseline assets and importer-generated UID sidecars, excluding Godot cache. Hashes refer to the bytes in this copy.",
+  "inputs": [
+    {
+      "path": "assets/boss/critical_surface.gdshader",
+      "bytes": 3385,
+      "sha256": "50aabbeb15ac655d3c2b300a05384e68d37ab9a30bf6e13b8fd3e73a0783de66"
+    },
+    {
+      "path": "assets/boss/critical_surface.gdshader.uid",
+      "bytes": 20,
+      "sha256": "ce49982101e7b87596a92991a742066f44bf418dee18483b30d8c9b5201d533a"
+    },
+    {
+      "path": "assets/boss/panda_core.gd",
+      "bytes": 3025,
+      "sha256": "057f5af2231ba7fb054913c9f3b80d057464b3e348fbf7312810ba49b2ab7883"
+    },
+    {
+      "path": "assets/boss/panda_core.gd.uid",
+      "bytes": 20,
+      "sha256": "32461fd605dc9168e3d9965585cfff3e62c25ee6a4f575a3999c560978c9b3ec"
+    },
+    {
+      "path": "assets/boss/panda_core.glb",
+      "bytes": 207084,
+      "sha256": "d1a8ddf6bbf57acfa0d8ad285ab6dbcbdc2de6ebce0acfc01210eb11a3b9838f"
+    },
+    {
+      "path": "assets/boss/panda_core.glb.import",
+      "bytes": 1157,
+      "sha256": "6a8b62546d4a3d05db07c4c3b1e41ee43e6e82d333e78b84252e847db19e1f64"
+    },
+    {
+      "path": "assets/boss/panda_core.tscn",
+      "bytes": 1143,
+      "sha256": "e820f8443863a752db25f224a10005f843d4b8e915bf4b7a652f5df2b953927f"
+    },
+    {
+      "path": "assets/boss/protection_grid.gdshader",
+      "bytes": 459,
+      "sha256": "6357c0c6fe40ca1e65be147f493b84898c14f1dc71e379305eb9e5e4eebd6ac7"
+    },
+    {
+      "path": "assets/boss/protection_grid.gdshader.uid",
+      "bytes": 20,
+      "sha256": "d3d372c3d27c4f831e002b81240d786ca5c1886f6abb0fadf80b212d4cdd38b0"
+    },
+    {
+      "path": "assets/effects/p2_d/chip.tres",
+      "bytes": 211,
+      "sha256": "674daf504fd82aa1a064f513be122110c21b46f48cb94da5c9a51fd069efd292"
+    },
+    {
+      "path": "assets/effects/p2_d/fragments.gd",
+      "bytes": 3453,
+      "sha256": "561803ee5cfefe46f227aa10381e41fbdbe8649c513522ce37928a8ee1eacf05"
+    },
+    {
+      "path": "assets/effects/p2_d/fragments.gd.uid",
+      "bytes": 19,
+      "sha256": "91e4218e19f30f5502474822f72dfa871510da9d6668a138f1b13669a8a4931a"
+    },
+    {
+      "path": "assets/effects/p2_d/grid_mask.gd",
+      "bytes": 2512,
+      "sha256": "5a1201f37ee3227c94b0aafe206a672e0a6702f47468618e9b2202a3df8a18fc"
+    },
+    {
+      "path": "assets/effects/p2_d/grid_mask.gd.uid",
+      "bytes": 19,
+      "sha256": "13b28a390b867c3941c1f653c669ec1738733e2fb2ea93923be35c276214cca4"
+    },
+    {
+      "path": "assets/effects/p2_d/grid_mask.gdshader",
+      "bytes": 1391,
+      "sha256": "2e76cb6bf8c87d133f6d306ad0a8fe5efa6ba7630419f6b4ddd00d32396f957d"
+    },
+    {
+      "path": "assets/effects/p2_d/grid_mask.gdshader.uid",
+      "bytes": 20,
+      "sha256": "3175bd4b397284341c3a980b3d9ac1229a97099031584903a3b7a087f244d644"
+    },
+    {
+      "path": "assets/functions/entity.gd",
+      "bytes": 15435,
+      "sha256": "1031a6e78f8e4733cc9228466237cbde392e3c23f53143224f71829ef1e8fb79"
+    },
+    {
+      "path": "assets/functions/entity.gd.uid",
+      "bytes": 19,
+      "sha256": "120b88657bb5c195433aa8a26ef0846c3ee0f39fd3cd519545a4b0b13a24f719"
+    },
+    {
+      "path": "assets/functions/geometry.gd",
+      "bytes": 2756,
+      "sha256": "594affa6c62e2e51173aa47caa29604ba7c959c676e4466e53a401b4e2d37dbc"
+    },
+    {
+      "path": "assets/functions/geometry.gd.uid",
+      "bytes": 20,
+      "sha256": "368b1d9160430fbe668d4be072d3e154ca1f489147231e944129f1b0092fcce1"
+    },
+    {
+      "path": "assets/infection/ground.gdshader",
+      "bytes": 2587,
+      "sha256": "8013faae2cb77c3a2c68941d3eec8ce71a409e83e13bf8d1bdc5ed590c12be36"
+    },
+    {
+      "path": "assets/infection/ground.gdshader.uid",
+      "bytes": 20,
+      "sha256": "100fef9d543636c5e10549a2de6b45f3329ea2d9d4292fdb68c97da9c2cc5678"
+    },
+    {
+      "path": "assets/infection/ground.tres",
+      "bytes": 166,
+      "sha256": "298f66ba75c74ef7d2bbf66fa240145d5befa7e9c3abc0826b66d0a3d2cbc348"
+    },
+    {
+      "path": "assets/infection/region.gd",
+      "bytes": 8269,
+      "sha256": "a3b750dbf52d0c1d0789ef513a636ec2128d733cb51f756ca5acaa2cd6784ca3"
+    },
+    {
+      "path": "assets/infection/region.gd.uid",
+      "bytes": 20,
+      "sha256": "ac844206dde618f6f2171ed766dc0be088d60219a214933f7fbf3ee95fb50c0a"
+    },
+    {
+      "path": "assets/models/p2_c/block.glb",
+      "bytes": 2792,
+      "sha256": "7358636b3775c30b6aafb6060bf49542ea57df33cfd36102c32b057efba6cfb4"
+    },
+    {
+      "path": "assets/models/p2_c/block.glb.import",
+      "bytes": 1149,
+      "sha256": "a9731eded78757c56a2dd408379995b15fc93a22b051485cf79512bc91e39271"
+    },
+    {
+      "path": "assets/models/p2_c/block_black.tscn",
+      "bytes": 215,
+      "sha256": "5d7fc4bd39009c20c1b859597bfa1e8f6b52621a3b3b04fb7683533b8b69dc1c"
+    },
+    {
+      "path": "assets/models/p2_c/block_shield.tscn",
+      "bytes": 503,
+      "sha256": "64a4c50c9e5db7978e84bfc49ba0c356d5fa8ba666adee857c4f03e157c99dc4"
+    },
+    {
+      "path": "assets/models/p2_c/cleaner.glb",
+      "bytes": 16368,
+      "sha256": "42ae87bf3986e2d8d22ad58490fefdbacadc519b5f60c1a3fe574f7fec74e99f"
+    },
+    {
+      "path": "assets/models/p2_c/cleaner.glb.import",
+      "bytes": 1155,
+      "sha256": "4860bfb2f34cc30902bc712cc32275bc5cf3c6945f9f6c7184e8d74eb70a3336"
+    },
+    {
+      "path": "assets/models/p2_c/cleaner.tscn",
+      "bytes": 464,
+      "sha256": "0920fd39149c5ad87eac2fb5cc51ad3183b58dcd646bca96114ebc641b7f917c"
+    },
+    {
+      "path": "assets/models/p2_c/cylinder.glb",
+      "bytes": 6796,
+      "sha256": "0d833cfb5367a59f682e7f10726fea9342465af5a71f11d1df5c6fed2237c36c"
+    },
+    {
+      "path": "assets/models/p2_c/cylinder.glb.import",
+      "bytes": 1157,
+      "sha256": "845751c8be316705f4061afd4e21026a7e4eb0cca445376bb2a769d64c41e967"
+    },
+    {
+      "path": "assets/models/p2_c/cylinder.tscn",
+      "bytes": 216,
+      "sha256": "6d3f4711e83d7da7b66a981d9edab43b2009eeb0396a0b10822cbbfbf304fbdf"
+    },
+    {
+      "path": "assets/models/p2_c/sphere.glb",
+      "bytes": 28528,
+      "sha256": "ccf5a85d9a5a08b732cb9935d4fb480a8864b7e2fcebaef1f6a40e31646b100c"
+    },
+    {
+      "path": "assets/models/p2_c/sphere.glb.import",
+      "bytes": 1152,
+      "sha256": "1f4e34389a766afaf7f19448658d35f0abe15cede9ef089f30c5f93a8a26ec1b"
+    },
+    {
+      "path": "assets/models/p2_c/sphere.tscn",
+      "bytes": 212,
+      "sha256": "3e0ac7af4bfe2f0aa65d08a0b108c0895c17ac2080d4d37c119fbf1a540dd307"
+    },
+    {
+      "path": "assets/models/visual_tests/p2_a/assembly.glb",
+      "bytes": 3036,
+      "sha256": "8659ebf109543f651d5747a64df65073639e636de2fa1ea9df6531e5d6e7247e"
+    },
+    {
+      "path": "assets/models/visual_tests/p2_a/assembly.glb.import",
+      "bytes": 1170,
+      "sha256": "4c577e95ae75356fa75f52becde325d6c38f275c1992c0865fc979541ccfb031"
+    },
+    {
+      "path": "assets/models/visual_tests/p2_a/cube.glb",
+      "bytes": 11396,
+      "sha256": "d63e8f4b0b9dd430b50dc03c05aef15cfd266b14a68cc29f0790e4a83c8c5f54"
+    },
+    {
+      "path": "assets/models/visual_tests/p2_a/cube.glb.import",
+      "bytes": 1159,
+      "sha256": "82e37ffc13354d87ff755c8cabaf35a7034faaa475bc308f09c46e50f2a12561"
+    },
+    {
+      "path": "assets/models/visual_tests/p2_a/cylinder.glb",
+      "bytes": 8796,
+      "sha256": "94ca65add86f87d6b97b1d6dd3b3dac15a7f1d5a9a40d440bc16fdf18c5c19ff"
+    },
+    {
+      "path": "assets/models/visual_tests/p2_a/cylinder.glb.import",
+      "bytes": 1171,
+      "sha256": "bbd28b2097a71a5f6fee9721caa42e2cb20cd193d3c8a84faf32b6e4a65b860c"
+    },
+    {
+      "path": "assets/projectiles/p2_c/n.tscn",
+      "bytes": 1015,
+      "sha256": "a50961a8d7ee79d2c92028674d924699ef6cb843357b4d03b3493571f468451f"
+    },
+    {
+      "path": "assets/projectiles/p2_c/orb_body.gdshader",
+      "bytes": 367,
+      "sha256": "94c3ce68f0c13506d460b14a88992bc2e9b52cf2eb1c47d174acf116f380c7ef"
+    },
+    {
+      "path": "assets/projectiles/p2_c/orb_body.gdshader.uid",
+      "bytes": 19,
+      "sha256": "c3586fb8bdc1ecc99d22bca55b8b306b10404d713d796af8a7f7eaa74498371b"
+    },
+    {
+      "path": "assets/projectiles/p2_c/orb_halo.gdshader",
+      "bytes": 826,
+      "sha256": "e069e642813fcbd443c0e27a0d6d56a35e5a360fc4207478a51ba6c335194782"
+    },
+    {
+      "path": "assets/projectiles/p2_c/orb_halo.gdshader.uid",
+      "bytes": 20,
+      "sha256": "2a50611691e2ac385b28bfdad605d43d2edafbba7d3fa453a1103aacbbd38eea"
+    },
+    {
+      "path": "assets/projectiles/p2_c/player.tscn",
+      "bytes": 1426,
+      "sha256": "f5ae04977008b9b2f88ba2cd9f5a27594b6e23538d8520e90e493f6d5d1854b4"
+    },
+    {
+      "path": "assets/projectiles/p2_c/prism_halo.gdshader",
+      "bytes": 957,
+      "sha256": "5d7204c70918b733599c3a52e0a65945f8e51a8cc6082641c17ffd799e2eb819"
+    },
+    {
+      "path": "assets/projectiles/p2_c/prism_halo.gdshader.uid",
+      "bytes": 19,
+      "sha256": "5599e06ba816e41e42823bede5832966dea482c6a6046ba272a2e1fe7141d815"
+    },
+    {
+      "path": "assets/projectiles/p2_c/shot_sphere.tres",
+      "bytes": 116,
+      "sha256": "d136a67445c6c2ea1020b6a4752cf93bb7f51d2eb1ab01973b9984f59463163f"
+    },
+    {
+      "path": "assets/projectiles/p2_c/white_body.gdshader",
+      "bytes": 543,
+      "sha256": "a0327ae92e00495505460ce5f73b023d1e4ab03ebed5019d1f7c88d728aa1d17"
+    },
+    {
+      "path": "assets/projectiles/p2_c/white_body.gdshader.uid",
+      "bytes": 20,
+      "sha256": "696e2aac54bbc7085339c3f34c15bb44838255e8abf354abc36a10eb194b91e9"
+    },
+    {
+      "path": "assets/projectiles/p2_c/y.tscn",
+      "bytes": 1009,
+      "sha256": "fbefb9ce7290bdd64781eef0873258674c7697d17410fc68ab268b3b9648086a"
+    },
+    {
+      "path": "data/world/default_room.tres",
+      "bytes": 173,
+      "sha256": "d40a5682f3a7d4bf5a207f00059c7c9a7bb65b56b7e04dc841a84a909479f626"
+    },
+    {
+      "path": "main.tscn",
+      "bytes": 456,
+      "sha256": "8ff1f80f3a430824422bd55138159bb54dbb718bee61456d3bcc46cf21ab59ad"
+    },
+    {
+      "path": "project.godot",
+      "bytes": 203,
+      "sha256": "f03f123d2ecdd7c7abe6fea1f4196fd6d82893567646c8489c6c597d4a495f2f"
+    },
+    {
+      "path": "scenes/game/main.gd",
+      "bytes": 1742,
+      "sha256": "84d8a2568cb2f0ff2b4d3e9a4ecbbee5e93a06490fad884e7b70d704e507b63c"
+    },
+    {
+      "path": "scenes/game/main.gd.uid",
+      "bytes": 20,
+      "sha256": "9b9b1c1fa684ca1af6edf7dc4c7e85946bfcb5bf958250f09dd1294307e8b8ac"
+    },
+    {
+      "path": "scenes/player/cleaner.tscn",
+      "bytes": 825,
+      "sha256": "9f0c03f6bdd67180cc24dbd6ea83640aaaa3b835b461186325c2da6c9b121e5d"
+    },
+    {
+      "path": "scenes/visual_tests/p2_a/check_import.gd",
+      "bytes": 6107,
+      "sha256": "e73b3fe38995194a7cad427d482f10e7b71c53a42cd323fdfb15ae31addea740"
+    },
+    {
+      "path": "scenes/visual_tests/p2_a/check_import.gd.uid",
+      "bytes": 20,
+      "sha256": "4de8d8c9d49f557a89c253a4ae6a17ce4111aea854a1a7c0321638a66f2f366d"
+    },
+    {
+      "path": "scenes/visual_tests/p2_a/inspection.tscn",
+      "bytes": 1883,
+      "sha256": "63a8b9082ce4c0536df9eea535bfefea543dd7f5958d06686805f02d38630850"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/check_display.gd",
+      "bytes": 3248,
+      "sha256": "2128cb451cf363a2ba6e3e0fd841eda0f4837ca94b2897d0c9f84c2b8269ee47"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/check_display.gd.uid",
+      "bytes": 20,
+      "sha256": "575a5e5c32548454b6a4e7ed9f89ba91243a493ddf51783befac0ae1ff25784d"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/check_room.gd",
+      "bytes": 8789,
+      "sha256": "7fe49143ca64c41389977def38643eab63d35cc0fedbe612db1e8054e7f4558e"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/check_room.gd.uid",
+      "bytes": 19,
+      "sha256": "25d92a0643f7348abdca0820c53ee6615d4672794c1fa7ae5eaa242b437bda2b"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/hud.gd",
+      "bytes": 1313,
+      "sha256": "cfb8b898e9915e7ce35c3fe3c6c0e9731a41cee5311a9b485b33d5b0f1c20766"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/hud.gd.uid",
+      "bytes": 20,
+      "sha256": "19689e14547e3d8ad6a01e6994c8139b8796a6b09866067f9850657c6406ceb7"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/inspection.gd",
+      "bytes": 5272,
+      "sha256": "c671347feac5fe0640bc9ec8050834c232e39c9bbfa6fbe616bb640c2c66f006"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/inspection.gd.uid",
+      "bytes": 19,
+      "sha256": "c450f18add917c1f5cfdb9738d7401dca1db7f8d4c8efc7965c15ee4b0edd1a3"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/inspection.tscn",
+      "bytes": 1172,
+      "sha256": "274fb17b12e8fc9d262c141389eed3d8aa0029b32a55cca46ffc540ea329e710"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/materials/floor.gdshader",
+      "bytes": 816,
+      "sha256": "d22117ab948b42ab33f48851b9df37d6c8d802d5432768c3eca3a68fc84f17f1"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/materials/floor.gdshader.uid",
+      "bytes": 20,
+      "sha256": "640be04d8255762c0e35983b9b956e59c303989f25ba2c247804817f44070941"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/materials/gate.gdshader",
+      "bytes": 641,
+      "sha256": "14629c86dc439482a26d6e646b45d5889f6a6257efc1172d3b3340ca0004ec4e"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/materials/gate.gdshader.uid",
+      "bytes": 19,
+      "sha256": "f123d4f68c1f9816599ce541058e53337e7309c43d247dd41d13000fa3402869"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/room.gd",
+      "bytes": 913,
+      "sha256": "c47ba8459ddc483677674bae4dc65b2c9e79b74a6d55380b47b914d10880481e"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/room.gd.uid",
+      "bytes": 19,
+      "sha256": "d70576b0f4a4cb396958f841cdffe3f74e75a534ee352487d093fbdd84e31108"
+    },
+    {
+      "path": "scenes/visual_tests/p2_b/room.tscn",
+      "bytes": 342,
+      "sha256": "0120206965fd6784257d619fadc06dda87b38362b573cf187afd07a65ad60eaf"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_gallery.gd",
+      "bytes": 5398,
+      "sha256": "9fc99e689ef74e78af67b98eb7daa6cc16553e82e2ed5827c01a44bacf866d95"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_gallery.gd.uid",
+      "bytes": 20,
+      "sha256": "84ed83c0f0909ac19568f505bc68533d58e3cfc81b8b36f83a8beb9846a89a3e"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_models.gd",
+      "bytes": 4769,
+      "sha256": "b09a9f100b1ce7d01695da5420e056612088b8fd2f33602498721ff18af41686"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_models.gd.uid",
+      "bytes": 20,
+      "sha256": "b1f52dc2f7c140416ff5a564b4cab504aca252294430f74c7f27449a29d6f1c3"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_projectiles.gd",
+      "bytes": 7774,
+      "sha256": "b7cd418c9fbb10cde9e5df779d642e53cbbf3562ab6664b6bdfe5da5dad78bce"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_projectiles.gd.uid",
+      "bytes": 20,
+      "sha256": "838302d30f5b5dd9b23eea75edb29df1ebb44c4d3a5eefa4fab1dcb333a31347"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_round_backgrounds.gd",
+      "bytes": 7031,
+      "sha256": "6a8d123c00d6fd59c496da1355a7942e9ab9a7e35aef031289e69c36ee1323cd"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_round_backgrounds.gd.uid",
+      "bytes": 19,
+      "sha256": "7201fd9f9b194fc938b3bc42bf71e8f8b8e8fdb1e038d817541eea4febb14c11"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_round_envelopes.gd",
+      "bytes": 4409,
+      "sha256": "e73b84ef74c346f5d665292620ed0bd0a278463c63a73e53fc87b0d313788896"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_round_envelopes.gd.uid",
+      "bytes": 20,
+      "sha256": "ba748f84e9eeed837a03258c70382a79c7e2fb7ed2b5710ee491728e46df8a18"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_round_lighting.gd",
+      "bytes": 7404,
+      "sha256": "ddf8ff693ec58a2a484882a6d1c8a1b29c001645258b8c880f6de91f67bba820"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/check_round_lighting.gd.uid",
+      "bytes": 20,
+      "sha256": "18a067ac06e8bff7364f5dcbca9f9d03d2819259560262e3a8016d716b8e7ddc"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/gallery.gd",
+      "bytes": 4984,
+      "sha256": "d48f38779f24daf7ca6e4eb3f53ffa770450e3d37353de93578ec205a3e496da"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/gallery.gd.uid",
+      "bytes": 20,
+      "sha256": "3e4c36c55c004ff46909b5cb9e8091760cb6c08b671e280996c6b6bfc3c1e3e8"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/inspection.gd",
+      "bytes": 191,
+      "sha256": "d7b17057db8264b538201be364b3ccd42edd957c2f532b33eec636a2ce2d4d79"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/inspection.gd.uid",
+      "bytes": 20,
+      "sha256": "18a9ff945f2d8d6524e15839013c451cacb3b04381808aa52b98d5275bf0c274"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/inspection.tscn",
+      "bytes": 488,
+      "sha256": "8541820e5c12304e541b0417901879134daf892f3ab398a967bd2ed990ca2ac8"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/wall.gd",
+      "bytes": 4339,
+      "sha256": "9053653130dfbaef174975853457f6cab3573e4de5a3921e0b272cf296d0ec32"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/wall.gd.uid",
+      "bytes": 20,
+      "sha256": "f6aaf494007e9a6226412aa42fa1b9386deffef6d465cb645002eb34d36182ef"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/wall.tscn",
+      "bytes": 327,
+      "sha256": "c66ec4921b823e4b17f592f4e35c91134f4d28d8fe884ba886bae922697fbb41"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/wall_check.gd",
+      "bytes": 9463,
+      "sha256": "57fd90849083b21e19ae23517a4248398a137bc2e8c327dbcd1a6d71a363ee3d"
+    },
+    {
+      "path": "scenes/visual_tests/p2_c/wall_check.gd.uid",
+      "bytes": 20,
+      "sha256": "395cf1589fa480fc9e88f6ecab2c469a0712fb754efd3a7068460c9757f5de45"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/capture.gd",
+      "bytes": 2398,
+      "sha256": "9938316dfcdfd1b3898a500a51447d901a3cd6b9e66bd51e910d65cd9188d4f4"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/capture.gd.uid",
+      "bytes": 19,
+      "sha256": "acc9caef6d6a6cb4f5bb3cee7e400a1e64d76f35ec978facdc9fd556f2905803"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/check_cleaner.gd",
+      "bytes": 6107,
+      "sha256": "72bcec7cfd6d614516138f466c5054a50890eaf108f728aaeb55f73914958d16"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/check_cleaner.gd.uid",
+      "bytes": 19,
+      "sha256": "23028d64c23b5d63f8d7b09499076088d16b056457aeb41ad405d8c506dfb6ed"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/check_display.gd",
+      "bytes": 3218,
+      "sha256": "93e7d979aa510692742cc954fedf4a2f6d62982035dfb1e5dd2e291c3937fc9f"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/check_display.gd.uid",
+      "bytes": 20,
+      "sha256": "b57238a39b0735ffd4ad48f6d33cc4642c37916e4599be1c234e07bce68e78f8"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/check_events.gd",
+      "bytes": 5319,
+      "sha256": "8360a35be06047b3f5b98427818fed7f2626cb0bfdcdd0f92a63489180aa8f26"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/check_events.gd.uid",
+      "bytes": 20,
+      "sha256": "acd0824bb805e392b6625bbfc062bb81013d8954eb94823f939d3471e060b8c7"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/check_load.gd",
+      "bytes": 8219,
+      "sha256": "d33909a69dbeb732c868ac2c000f0e01c6394271525088ca77afef14ceade516"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/check_load.gd.uid",
+      "bytes": 20,
+      "sha256": "c1886aee8aa981695f489f342a78cd0d868c7dbef55141b24f36b0c6a2192ded"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/check_shared.gd",
+      "bytes": 4525,
+      "sha256": "1299f0017304ff5881cc58e6e62ed5f6bd84e348489e958efeabc3a3b42f4df8"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/check_shared.gd.uid",
+      "bytes": 20,
+      "sha256": "dd31ababaee2fdbe4c417da91c256cef729f45496fb880e2272427e259d4fbe9"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/cleaner_demo.gd",
+      "bytes": 9878,
+      "sha256": "85f0b72a509f091f8f7f33d187e41a4c3608d1d388dbac7aef337fe8f4222973"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/cleaner_demo.gd.uid",
+      "bytes": 20,
+      "sha256": "2dba1ce7ebcadda4633a5f5d9b593d899e6efdfe9450f639803b7e3ee07b7fdd"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/event_demo.gd",
+      "bytes": 12360,
+      "sha256": "c9af0ee4b483e9e1987f397bcc28ecf7819a7f217cbabed39d66e80100b6920e"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/event_demo.gd.uid",
+      "bytes": 20,
+      "sha256": "4237d47bec4df15cc899e47e5d35256c973e7c7b915fa3c19dcad2135b05ea76"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/inspection.gd",
+      "bytes": 3796,
+      "sha256": "32ef62d8f312d39f908d9d5181c863170bfe0553312d1294aecb0e71e676886a"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/inspection.gd.uid",
+      "bytes": 20,
+      "sha256": "d0ab679099ef16c7886f7ab4da7126ab61b97f76943476630dfbca57f06d41e8"
+    },
+    {
+      "path": "scenes/visual_tests/p2_d/inspection.tscn",
+      "bytes": 625,
+      "sha256": "0d3fca79967bfd3e76cfee3989f243f4e6716c3e2b8c642e2e982349e2bfc10a"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/capture.gd",
+      "bytes": 10032,
+      "sha256": "59cf73c2ab77bbca4c63a9a7e9ff5458a3718a70633169c8016cd6cf41796313"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/capture.gd.uid",
+      "bytes": 20,
+      "sha256": "cc41b835d321b4478135826c896838166b172aeff43478e949223a66fd2eabb0"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/capture_r1.gd",
+      "bytes": 3866,
+      "sha256": "17b3eb1ab0ea93493b05d9d20ad1b842aed0ac4edba758d7de5c79eca377cb8b"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/capture_r1.gd.uid",
+      "bytes": 18,
+      "sha256": "785f8ec692ff0c26885810d602a4d22ad6159581760723314635635f525b3ba1"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/check_model.gd",
+      "bytes": 7881,
+      "sha256": "c81d84aa4f7af380775dd2366aeca6c078fd8893a8311122946b3bd9dbc630b2"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/check_model.gd.uid",
+      "bytes": 20,
+      "sha256": "345d99b7efba05c3afbd0412d626aa6b658bc31d2d9b79bb0a1ca7b6002028f2"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/check_scan.gd",
+      "bytes": 7853,
+      "sha256": "8230d470a3332da3ac4b9eb304848c3ed6a0880317e545ba5cdb86dd9edc3826"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/check_scan.gd.uid",
+      "bytes": 20,
+      "sha256": "34286c86aa969e0dcbcf8be09348d5cabe7654213dfb418c3c1fea63ab409fdb"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/check_stage.gd",
+      "bytes": 9028,
+      "sha256": "db02e53de92965d6c90c4f476d6e7c2c5ebcc3239ad9e6b776fe9af1394b39a9"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/check_stage.gd.uid",
+      "bytes": 20,
+      "sha256": "405da4630bdfceb4302f35b7fb2010ae75020362e6fe362cc67e65e2dab71893"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/inspection.gd",
+      "bytes": 10071,
+      "sha256": "edccc580d4b04526ed62d37141cb902207e3100fce2f5eda4bc2ef0e76a50b6f"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/inspection.gd.uid",
+      "bytes": 19,
+      "sha256": "e4bbd23beb7eb1186c15329be6b9c1b324c4bd250ebd62f3748762940ea06f2e"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/inspection.tscn",
+      "bytes": 601,
+      "sha256": "eb9876be7e39b5bf1a37c7c9de57ea3a000118b387a97bd5aed81b1b49c3d579"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/scan.gd",
+      "bytes": 5035,
+      "sha256": "66054def68b5ba5ad4527ad14912f971a0cbafdcc00ebde1cf8ffff6c7992700"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/boss/scan.gd.uid",
+      "bytes": 20,
+      "sha256": "8142ed3593c8568c0a49d4f0e21ca3b1914913057c12274adb611b2dc5a82527"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/capture.gd",
+      "bytes": 11466,
+      "sha256": "43b570fc28c5335ea95de19cf9aa94f0cad7235f7287b5cdb10517e40452ae3a"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/capture.gd.uid",
+      "bytes": 20,
+      "sha256": "c18b0286e954cfa2790fffa25de3f41d68230be6ed0816d64f19ee5ce75a7a31"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/capture_mixed.gd",
+      "bytes": 3520,
+      "sha256": "a649185005400f14ec5d996cdcc23c178a7125df1aee8fc1817803f938639cfe"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/capture_mixed.gd.uid",
+      "bytes": 20,
+      "sha256": "b3fb7c1bd6392bb67d2ac3894cdbda42278bbfc2fd3317280aba5bfee3c55916"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/check_rooms.gd",
+      "bytes": 14108,
+      "sha256": "22aeb979dd3dfa66a22414975467b67b79db82828dd0ba0b5891e67c26d6196d"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/check_rooms.gd.uid",
+      "bytes": 20,
+      "sha256": "7a73e8d3c516c3499357bd611389cc91fb77f31b900a0232220ca15a5f489508"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/boss_events.gd",
+      "bytes": 5558,
+      "sha256": "2114dc8a97538fd3ea87ba0a448422531b35dbd769acac3501db2216b079914a"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/boss_events.gd.uid",
+      "bytes": 19,
+      "sha256": "631a691b506d02f0fe0400d26ab733f28d7de327cd078208bd50f6063a02c40f"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/capture.gd",
+      "bytes": 6146,
+      "sha256": "4571ca0f33c9cfbf2887590c4842651f5f14c4089ea2314b2c0008bab71d3701"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/capture.gd.uid",
+      "bytes": 19,
+      "sha256": "efb75a95176c642a75ff101bf0c3b09d299724822786993d43390ceb81549f79"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/cards.gd",
+      "bytes": 2807,
+      "sha256": "73b4c4d6c4fbff6f89fffe28f827b01793916650e06a133f7738b5274e567732"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/cards.gd.uid",
+      "bytes": 20,
+      "sha256": "f542f9f1317ab1e54db76bc4e19fc9e7e5c18b341017636d8fb11f678dee48e2"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/check_boss.gd",
+      "bytes": 6801,
+      "sha256": "bf3de127e6f64d8dd24cf3178ac5b2420b7c982eebf4a05645744c4baf1f9772"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/check_boss.gd.uid",
+      "bytes": 19,
+      "sha256": "1d8506562c00ab8795d818a46d53d454188841275b649180fd556a82fa6dd5a1"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/check_events.gd",
+      "bytes": 7902,
+      "sha256": "00800110d5e2bc05b87a0073f2e7d6c6ae62449e7ff9de2a55c9079c6a455f61"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/check_events.gd.uid",
+      "bytes": 20,
+      "sha256": "cbfffe87b35ef507b8d64608e75736f5ad0be2ed1faa43161c30624f3ba6077d"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/check_layout.gd",
+      "bytes": 9364,
+      "sha256": "f0e5bbefd787057df2c4e1e3555c9152a63ded1f42bcafd0b15bba10659c6b4c"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/check_layout.gd.uid",
+      "bytes": 19,
+      "sha256": "d5eaaf3879f4fee20e800c2de1852391b9629d76023099aed2b3064da98d3f0f"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/check_view.gd",
+      "bytes": 3097,
+      "sha256": "4d7baa02bfa1b78da5d07d98a6288f23a261a7a54b73adf6a0aeaeaa522a178a"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/check_view.gd.uid",
+      "bytes": 20,
+      "sha256": "3ef62690820c39cb0384a6dd0ebe369a66d356ddd9cf0acd1368fafa1bb228b6"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/diagnostics.gd",
+      "bytes": 4131,
+      "sha256": "d625142858a3a9ca5fbdee65514a40ece32144270b3f122e17e107c16c9401b6"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/diagnostics.gd.uid",
+      "bytes": 20,
+      "sha256": "ca7ca3ab47d406da3fc9ec107694562bcd4db152a1ff13db853b21611f99b0f8"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/envelopes.gd",
+      "bytes": 1373,
+      "sha256": "b8f4f3287cf44772239c995317b9272b248fea9fa835f8302d91f46cb5d25907"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/envelopes.gd.uid",
+      "bytes": 20,
+      "sha256": "bc8321c5dab9489bba804ad5f1918013e799b502585f383b4a355ddc6cacc64a"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/events.gd",
+      "bytes": 9403,
+      "sha256": "4383d37d625350aa6f3363d0721739feb0f1f84b4a9b4042e6b7f1c80156bf4a"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/events.gd.uid",
+      "bytes": 19,
+      "sha256": "26f7d7ea1fdbf24cf71dc0976b8857c0ea686768940aafd539bf65d9108f071e"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/flights.gd",
+      "bytes": 1509,
+      "sha256": "da779f0e5f88c5a9520a626603dad66717858009d1afc46c6ef9f0cd9677a8ca"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/flights.gd.uid",
+      "bytes": 20,
+      "sha256": "b7de2c4c9e49d649487209f01ca6cd001c02f745265ff16955a7de3dca3dcb3b"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/inspection.gd",
+      "bytes": 6060,
+      "sha256": "44bb5b9f77bffe4adc5bb928e28db21363bfeae745111b840484436247d814d8"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/inspection.gd.uid",
+      "bytes": 19,
+      "sha256": "3fa9884a612d37043cc110cd2f57ecbce070f0cc957c309c51c7ccaa7af1b1e0"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/inspection.tscn",
+      "bytes": 879,
+      "sha256": "453bdf4eb42e545c3b8bba9772dce8409fa117a78471cf7f2e4287faf3e1589f"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/relations.gd",
+      "bytes": 3461,
+      "sha256": "8d18699ee12f11fe37d4068e660dae4c8c09be7bc975395733644fd5abd6ef7b"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/relations.gd.uid",
+      "bytes": 20,
+      "sha256": "270e0fc38f6938a4f86555871e59ee4649c76a163a5c92ebfb4114d3c1e1303b"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/space.gd",
+      "bytes": 5052,
+      "sha256": "972c54b5c1027d60cd22becac4fa74ad040a3fece5bb9d3886a7c0caad415650"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/space.gd.uid",
+      "bytes": 20,
+      "sha256": "60183e20e614403e6ab77cf28bb9d666f5c993b8601bcd880336c72eeb02d1e5"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/teaching.gd",
+      "bytes": 3106,
+      "sha256": "553b61bf3cc647aa09b5c4520550589fb1262c6aad166767a80079c5e1c445de"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/composition/teaching.gd.uid",
+      "bytes": 20,
+      "sha256": "4b3a0d1dcbc0b30b5043386701f5a02f9edf29e97e696956109a7622152e1a5b"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/exhibits.gd",
+      "bytes": 3465,
+      "sha256": "8d68ba31485e8756ba9f5eaf71c7ce5f8c7f333250b60a26c6669d8823d39633"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/exhibits.gd.uid",
+      "bytes": 19,
+      "sha256": "e886a6cbf9b22bb7fede6e1c69c9e17043ebf7e704ca912482782993e986019d"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/capture.gd",
+      "bytes": 5161,
+      "sha256": "6f61b34402ec64a2d884c1d766627e79a1c5c7a553dbf551c76e24756d513906"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/capture.gd.uid",
+      "bytes": 20,
+      "sha256": "b8df73cc27d7e8547de17a9aec81ab31b6fbded61e0d732c9a85e4890ba6171c"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/check_layout.gd",
+      "bytes": 7994,
+      "sha256": "547ba38becdf90c963f1fb76d15015c6e4e50d722c9ee5a0bc2728723d3a9ed9"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/check_layout.gd.uid",
+      "bytes": 20,
+      "sha256": "4a88c453864d52ebf099d35fccc2e34e713bb87a41fdb852a6cc2f0fbaf75386"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/check_models.gd",
+      "bytes": 5399,
+      "sha256": "a361824f591f7dafba5f1cb7812ca94b94720488166005c335d1697387c10440"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/check_models.gd.uid",
+      "bytes": 20,
+      "sha256": "8c2894b9a2df8c551b20a515e33a41a6598fdc2cb759e508492af7dec34520bd"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/check_stage.gd",
+      "bytes": 12269,
+      "sha256": "fa7204b82ae96d5045d047c2a7c0afffe423f33dda4ada4a4d55229d66e08b4b"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/check_stage.gd.uid",
+      "bytes": 20,
+      "sha256": "8f034ed7df9ffbdaad286f9a744a796aa704e24fc05782a6d7285eac8e5bfbaf"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/events.gd",
+      "bytes": 9839,
+      "sha256": "f80a9e135a32127956c13bdfb3a430018931cdc825cb8a06c374215f408fab41"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/events.gd.uid",
+      "bytes": 20,
+      "sha256": "749af306cb6dd26982feb9864b1df8cd4f3b25c5c3a0a381a5a06ccca91aafe8"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/hall.gd",
+      "bytes": 2848,
+      "sha256": "b5b83cda59ad7bb888ca9b9f6eda82c4ef340fa286df0b3eafd3ba58cc2a57c3"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/hall.gd.uid",
+      "bytes": 20,
+      "sha256": "0e78bb550ee81b676bc365ace82d3095406e6d5623823b1094d2a30f5cbb2be9"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/inspection.gd",
+      "bytes": 5048,
+      "sha256": "26060600eedbfac272e7ea2ce5b606cec2ed8b07ec9e3b00901c852c0b5b3489"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/inspection.gd.uid",
+      "bytes": 20,
+      "sha256": "7f676ab5f829f3ea4dffde0dd74efea4963728b2114a188e4e9a0a44ad921286"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/inspection.tscn",
+      "bytes": 606,
+      "sha256": "6517a4652887cd99c26a7059d078038aa3eae9e718a3f02963e39f26c59eb419"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/layout.gd",
+      "bytes": 3278,
+      "sha256": "c8732028ad9c53308da14afee20aa5e5757a39c4610bc1b068a8e44362d2b4d6"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/layout.gd.uid",
+      "bytes": 20,
+      "sha256": "b2905ede118ae961c0e2160a1211668e41b0bfcf6fa4694bb37bb0d3b5b83598"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/supply.gd",
+      "bytes": 2516,
+      "sha256": "1c8167b012b8be4a6c6d32ede80bd0de6009258f7af7d743cd68ffbddb6d0024"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/functions/supply.gd.uid",
+      "bytes": 20,
+      "sha256": "fe71a36523650eac7dd29693169a5c328c76cefbaa38d2fbbd98068db2c676c8"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/capture.gd",
+      "bytes": 4030,
+      "sha256": "d07e23e34cfed6de28995350cac69a96cf1f6f51b00fe07037052702ade06408"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/capture.gd.uid",
+      "bytes": 20,
+      "sha256": "5e4d51f3c6f5bb3a81b9e387297acea4b113cf1fac06561b197aaac4d9510b01"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/check_state.gd",
+      "bytes": 13669,
+      "sha256": "76253ff7178f88b001ad012e100812cb26a338bed9c061cef5921de7b59e85a0"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/check_state.gd.uid",
+      "bytes": 19,
+      "sha256": "73235ed66c5be64356599866568d6dca2d1c62f7cf9ba186bda3da291e013613"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/check_view.gd",
+      "bytes": 6872,
+      "sha256": "b4119cb3517a9bf01a53c4416add2b2be4cd68c9a11ff25c1b42778752543e9e"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/check_view.gd.uid",
+      "bytes": 20,
+      "sha256": "4a009e31493a38d5fb86b956096c8b3fe7241a5ea46659cdd3103fef50a3f08a"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/event_marks.gd",
+      "bytes": 3459,
+      "sha256": "0d8feede110da26f787b63fa6a66e09260fac7752c28e808684173fd66713bfa"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/event_marks.gd.uid",
+      "bytes": 20,
+      "sha256": "cef407f5b8472407aa19e2a3f85ead14a049ff421aaae7915f03d9bb8f5b9d5f"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/inspection.gd",
+      "bytes": 9225,
+      "sha256": "f56ef38717d37dd1b3c0f2bd2792a422fc5a3c252203e9f99cb7f2aa08d3a8b0"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/inspection.gd.uid",
+      "bytes": 20,
+      "sha256": "3b08f938073413bcad009d7b4a0d9b8378490f4640eae093a3343a5a35a7a8c6"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/inspection.tscn",
+      "bytes": 607,
+      "sha256": "a162723b5e5a419a574d06c71486b4e69f509a4d27278623eadf938f059e7310"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/presets.gd",
+      "bytes": 4131,
+      "sha256": "b1e65602a17b73652d9e9486d9b430c631bc54918389691297290ef6956e1491"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/presets.gd.uid",
+      "bytes": 20,
+      "sha256": "97f11c84e85e1427d0249b8b66cc46b160e99c90d59dbf7b5073fbb8302a8daa"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/pulse.gdshader",
+      "bytes": 508,
+      "sha256": "c87136fd18774896388a236d8a4dee6a2d757206c3b024993a9e93254a86d471"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/infection/pulse.gdshader.uid",
+      "bytes": 20,
+      "sha256": "298998710f4e2f1ce26caf41a98b6e07c1366e327d987fa9840fb026400c9b78"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/inspection.gd",
+      "bytes": 3067,
+      "sha256": "f8aec06c7bd12627b7bb68f12986d983e43c21392bb0366fa3b8fd962c3ce81f"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/inspection.gd.uid",
+      "bytes": 19,
+      "sha256": "1749bc5edc2937d84468de93efa224d459248915f280de3a6b44e9ea0092f063"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/inspection.tscn",
+      "bytes": 792,
+      "sha256": "f034a6f7c9a58e4a3ca0f5131e17f525bc33375fff92f1d01718eec1065c1bf2"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/mixed.gd",
+      "bytes": 3261,
+      "sha256": "81657d4a159d77f4227090af6777ec4ac5eadf00cbc3739e3346377a6b3bad23"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/mixed.gd.uid",
+      "bytes": 19,
+      "sha256": "715c0fe5612db2b7ae56d2e57f6ff68debaf4a87bcb3ab4aa2fef70072b41f56"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/mixed.tscn",
+      "bytes": 272,
+      "sha256": "0e1f094ebb7923593d1aa84a47d76bde29eeadcf226be91359ab3e6b3d4a87c1"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/room_profiles.gd",
+      "bytes": 1338,
+      "sha256": "9fdbe0e4f205269f4f8c43ef66c5599f932a1a10c60c44cc2d945788f944ce9e"
+    },
+    {
+      "path": "scenes/visual_tests/p2_e/room_profiles.gd.uid",
+      "bytes": 20,
+      "sha256": "81ba5e8023cb44b4d5fab743f893ca1f665d449dae864d1c25d52cda359ee806"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/audio/f5-tone.wav",
+      "bytes": 96044,
+      "sha256": "455b175a65c7ef9f052be797060fff7ea201cf9db557e74c19c608052d0a2290"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/audio/f5-tone.wav.import",
+      "bytes": 509,
+      "sha256": "a54f5f68c75c50c6ca0b899ff504b170f309d8fcedf118334cbcfc3581b9869b"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/audio/preview.gd",
+      "bytes": 726,
+      "sha256": "1fafd328ff471ade949da6832bf829d1a8f863b49bf0f132ac67f04d1291df6b"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/audio/preview.gd.uid",
+      "bytes": 19,
+      "sha256": "686a4863a1a161b86fba8121df4eba215b03781b738da3fb602e9be3fa0399e9"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/audio/preview.tscn",
+      "bytes": 348,
+      "sha256": "eeab1d958db20f97d54122af91f717a7c9567413c44493b8e52b161512a28df1"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/audio/track.gd",
+      "bytes": 1663,
+      "sha256": "909aca862c0baef765a6b73d3eb564c682e1e1659a556d8ebede1c191002891f"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/audio/track.gd.uid",
+      "bytes": 20,
+      "sha256": "a1778756143f65ab0dc0407b03aaef618949ab56ecff164b2a136c5c2b0e0e0c"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/concurrency.gd",
+      "bytes": 3328,
+      "sha256": "4a52b011e21c371da4fa72e00615d06248c6eabc64bc288096368670aaaf2f82"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/concurrency.gd.uid",
+      "bytes": 20,
+      "sha256": "b2cc6b4e69d6b223a48b3a3daac35bd4b1f27384a4e37624190ba1fdfe875387"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/concurrency.tscn",
+      "bytes": 301,
+      "sha256": "b8d885634c436892f48821f755add022311581fdf9f4cfb1c3f054c5cb79769b"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/inspection.tscn",
+      "bytes": 467,
+      "sha256": "f38f12c3d06cab4942db0b9b7c69232d145b7caa7fba20618d4d31e06ec1f359"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/pressure.gd",
+      "bytes": 7857,
+      "sha256": "98fc7020fe738c5a34530a441e21af91162f4d0fa6405879124077ba967b24e7"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/pressure.gd.uid",
+      "bytes": 20,
+      "sha256": "fe1c10039c696acbff7a599e414b61dc4366eb5983cc21d25b9041d828ad949f"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/visual_capture.gd",
+      "bytes": 8035,
+      "sha256": "8dfbe26886899663387b77768f9a949420ba9a38f78c62e4bc075ad210d98579"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/visual_capture.gd.uid",
+      "bytes": 20,
+      "sha256": "2f9906ef6ed8a9bd973644cfb96ef8807edada75791ac9252a7a1517de226e59"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/visual_supplement.gd",
+      "bytes": 1760,
+      "sha256": "ab68798c5e55ddebc0dd0097c99467ed7db0bc14d7c368e9624198c766926c6a"
+    },
+    {
+      "path": "scenes/visual_tests/p2_f/visual_supplement.gd.uid",
+      "bytes": 19,
+      "sha256": "d71f667cf0f6d785a5f513bed91f50c63a2d73ab19dcd81f841ac9c14f69946c"
+    },
+    {
+      "path": "scenes/world/room_shell.tscn",
+      "bytes": 1433,
+      "sha256": "43b6475f0eb0ffe7916ccd13daec436c4ae8d1f68842f12f850a27f7b6c69290"
+    },
+    {
+      "path": "scenes/world/world_room.tscn",
+      "bytes": 309,
+      "sha256": "e6be2caa1ddc53d49b283123cc503a3c1810b4e0faaafe1757815f3dcfd0a6e8"
+    },
+    {
+      "path": "scripts/combat/combat_world.gd",
+      "bytes": 38283,
+      "sha256": "63ab6eff927782688b99e4b53b3d4a2f86384ff3058684e9f6ce6b6648d26b71"
+    },
+    {
+      "path": "scripts/combat/combat_world.gd.uid",
+      "bytes": 20,
+      "sha256": "4e0b5fe2c3087890d3e14ff5c5a82e4f266d29e6604f05e3506b72acf06965e1"
+    },
+    {
+      "path": "scripts/combat/geometry.gd",
+      "bytes": 6562,
+      "sha256": "c9abba39516a1a2dfd68c3834457d4dee6df78081bae7200decfae62d854d665"
+    },
+    {
+      "path": "scripts/combat/geometry.gd.uid",
+      "bytes": 19,
+      "sha256": "0abac0eb3321a2d1546321ef16acb17e839fd18faa30c21a706f64ee11a8f18a"
+    },
+    {
+      "path": "scripts/combat/parts.gd",
+      "bytes": 9729,
+      "sha256": "4066c7332d0d3b6f0565250675cbbffbfdb9db1d5d9e6fcfa43c9e4e08c4fb73"
+    },
+    {
+      "path": "scripts/combat/parts.gd.uid",
+      "bytes": 20,
+      "sha256": "54c3fb83b261039949243ad7a17a580eeee59ec38a53f95a6d64edcbc8a31eef"
+    },
+    {
+      "path": "scripts/combat/room_mission.gd",
+      "bytes": 6115,
+      "sha256": "f1f7dfaf303bc562aca2585108745002e573ebfbc6db17974d6b409c57b86786"
+    },
+    {
+      "path": "scripts/combat/room_mission.gd.uid",
+      "bytes": 19,
+      "sha256": "d43c6b6e8b1ef6275f204676798e207f77dc5d6d58d3bc46ce5c8e213f6a3417"
+    },
+    {
+      "path": "scripts/combat/shared_energy.gd",
+      "bytes": 4042,
+      "sha256": "9df0b958b5963eb6ee723bfc03426ac7eab3845d65615a8e7e3ac390a1f4b298"
+    },
+    {
+      "path": "scripts/combat/shared_energy.gd.uid",
+      "bytes": 20,
+      "sha256": "70b03419c099190985b4bb6545dc7314198e2bbbdd8d82a04488c59c90ceebed"
+    },
+    {
+      "path": "scripts/combat/tuning.gd",
+      "bytes": 977,
+      "sha256": "428723fd1945b9fac1c0af1bed48be31510338249aaffdb66da95de18e1e9f2f"
+    },
+    {
+      "path": "scripts/combat/tuning.gd.uid",
+      "bytes": 20,
+      "sha256": "f1023a7850dc53b308c0b7bf3f0a31b2647906e9184c8e5c020671559b7a703e"
+    },
+    {
+      "path": "scripts/core/game_session.gd",
+      "bytes": 11481,
+      "sha256": "ea25a6ec2822115e4146f17b8aad401b6a1a5dd08feeef562c199996dec49854"
+    },
+    {
+      "path": "scripts/core/game_session.gd.uid",
+      "bytes": 20,
+      "sha256": "6762a4c0f9f0cc9cf89a0802d1a66d387e63d41dda84f22dfa225bcf6057138e"
+    },
+    {
+      "path": "scripts/enemies/deployment.gd",
+      "bytes": 13866,
+      "sha256": "9341a53aa91892b5fdaf7f5bdb6897a56e8e77a949a4d9e44fdb4551903e8632"
+    },
+    {
+      "path": "scripts/enemies/deployment.gd.uid",
+      "bytes": 20,
+      "sha256": "88fc28e9febadb24509ebcf5e3758429d2f94d324061e173b853cc36127200ae"
+    },
+    {
+      "path": "scripts/enemies/enemy_actor.gd",
+      "bytes": 6096,
+      "sha256": "8d786ead3ce84baf2064292bb09adba983d1d840f89cdedd938d3bea456fa4dc"
+    },
+    {
+      "path": "scripts/enemies/enemy_actor.gd.uid",
+      "bytes": 20,
+      "sha256": "182d3dbc430ed6103e9cc3bbd624a72aed1acccbe323098c9f5ba07124131cc0"
+    },
+    {
+      "path": "scripts/enemies/enemy_catalog.gd",
+      "bytes": 3337,
+      "sha256": "bfaa25a97b40034b8a0d0c4512c6fe23c463e8bf2114104df66c06de336ffc0e"
+    },
+    {
+      "path": "scripts/enemies/enemy_catalog.gd.uid",
+      "bytes": 20,
+      "sha256": "e682d9bcc3de2cea562fcc1aec4d10e92bdb2f4f680261f6a31be1dfea5a08de"
+    },
+    {
+      "path": "scripts/enemies/enemy_view.gd",
+      "bytes": 3525,
+      "sha256": "a5b7890e96987f7d077357caf91c33c7f573f2179df5feae9e42f356940230d5"
+    },
+    {
+      "path": "scripts/enemies/enemy_view.gd.uid",
+      "bytes": 20,
+      "sha256": "7966ebea1c6f07469225e18785734f0b4563ed8aec4f9cec1e33be35f6241892"
+    },
+    {
+      "path": "scripts/enemies/spawn_warning.gd",
+      "bytes": 1087,
+      "sha256": "8ee70cd5b988c90016f54c32e41de786b33e921f11662f476136382c50c9eb99"
+    },
+    {
+      "path": "scripts/enemies/spawn_warning.gd.uid",
+      "bytes": 20,
+      "sha256": "19d1416a4a4d717ad73452a81614c70ab45b4f085b1bd2e45a716d9a691a071e"
+    },
+    {
+      "path": "scripts/player/aim_reticle.gd",
+      "bytes": 332,
+      "sha256": "de65b51cf78c9e7b9146e06a5db3df16573e94bdc11830cad817562d4d6e2df5"
+    },
+    {
+      "path": "scripts/player/aim_reticle.gd.uid",
+      "bytes": 20,
+      "sha256": "5f9d8d4676f1a59f545edf2eb22a864a0767e9ffee2d0ffb16f0b9481370fa13"
+    },
+    {
+      "path": "scripts/player/cleaner.gd",
+      "bytes": 13236,
+      "sha256": "01f41084f2c6d3f29d17f6d95968f5ba0b16bcbf72c5423198123324601fe87c"
+    },
+    {
+      "path": "scripts/player/cleaner.gd.uid",
+      "bytes": 19,
+      "sha256": "ca362578e9b2634e67c4703020983b7d0e9706f3350ce8c150885282848ae106"
+    },
+    {
+      "path": "scripts/player/dash_effect.gd",
+      "bytes": 3442,
+      "sha256": "e962995116855c727aed644f1f469e746af0d567c5ef38fd044896506ee7ca57"
+    },
+    {
+      "path": "scripts/player/dash_effect.gd.uid",
+      "bytes": 20,
+      "sha256": "2aa740022d4b30784cbffbc90718325e6d63400b914b813c5ccf150c22d78d01"
+    },
+    {
+      "path": "scripts/player/pulse_view.gd",
+      "bytes": 959,
+      "sha256": "87098067a3352251fe6d226167c429b014aecb7ede8cf26aa70cdefe53df36cc"
+    },
+    {
+      "path": "scripts/player/pulse_view.gd.uid",
+      "bytes": 20,
+      "sha256": "20071cc0c78741653b9492759714d3d4209e99be44a7fdf9b8b3c1505063e86a"
+    },
+    {
+      "path": "scripts/player/vitals.gd",
+      "bytes": 2395,
+      "sha256": "a837dd91bd4ccb6faf5b64b78d94148ee860dcba746d6ac6e13b4646c70c9500"
+    },
+    {
+      "path": "scripts/player/vitals.gd.uid",
+      "bytes": 20,
+      "sha256": "6896aee33760bebfc1d7e7d47f1971be24c4a18b1d3571bce0d7492dfe79b03b"
+    },
+    {
+      "path": "scripts/recovery/checkpoint_schema.gd",
+      "bytes": 5255,
+      "sha256": "e4af61c163820ec0ace829f41d419946fff3ddcf4dbe846b573b4be8ad1d686b"
+    },
+    {
+      "path": "scripts/recovery/checkpoint_schema.gd.uid",
+      "bytes": 20,
+      "sha256": "c411d71cb6539982d0a98d6a6d313bed53232cfc07503491c59daa9314d6ee7c"
+    },
+    {
+      "path": "scripts/recovery/checkpoint_store.gd",
+      "bytes": 9216,
+      "sha256": "661fc2426a42c45a22efc786cc215b3953fd7ccf7bb225a66c544dd2c320296a"
+    },
+    {
+      "path": "scripts/recovery/checkpoint_store.gd.uid",
+      "bytes": 20,
+      "sha256": "5f573fa0eeee02869e45be3d596dcbb47949275cae792332fcf6d758e46eabd7"
+    },
+    {
+      "path": "scripts/recovery/recovery_space.gd",
+      "bytes": 842,
+      "sha256": "5d09dffec112ad8d66f31d3d8db27862a51e416c2967eaf03a6778d9d3c0e15b"
+    },
+    {
+      "path": "scripts/recovery/recovery_space.gd.uid",
+      "bytes": 20,
+      "sha256": "bfdd15c001b2695ca34304894a0c33030c5c51b32b5097e372d1f6dfdc4e2482"
+    },
+    {
+      "path": "scripts/recovery/run_recovery.gd",
+      "bytes": 14664,
+      "sha256": "9e76ded465c7e0a161dc78456c19c9e7b998280cbd582d200805118db6106c97"
+    },
+    {
+      "path": "scripts/recovery/run_recovery.gd.uid",
+      "bytes": 20,
+      "sha256": "1168c599617736cd072a5f413d0a945f38ce0c172ac320608edc71857281a5ed"
+    },
+    {
+      "path": "scripts/ui/recovery_ui.gd",
+      "bytes": 8412,
+      "sha256": "d7e5080b55358f914617d3ea88466d96bb3dac3282c52ed71d6675274c20ac78"
+    },
+    {
+      "path": "scripts/ui/recovery_ui.gd.uid",
+      "bytes": 20,
+      "sha256": "60ba328e730c6ed2ae9f9aa80c1d40dcdfc120a376c9f5f2a2045ccb94d9ddb8"
+    },
+    {
+      "path": "scripts/world/core_body.gd",
+      "bytes": 2595,
+      "sha256": "b71e811d2e47abc91662a712b0e973e2970c69077ea89b9b1e19c8a35a74617c"
+    },
+    {
+      "path": "scripts/world/core_body.gd.uid",
+      "bytes": 20,
+      "sha256": "b8270116d9ae5ddb6e1e079c3cef6bccddd7acbe1ba8c62d05f9d2a5052a8fd3"
+    },
+    {
+      "path": "scripts/world/infection_config.gd",
+      "bytes": 4104,
+      "sha256": "91c0dafccb07d981d39105ac3cfd11d22df9fa1f443ae1c10a7978b9a0e81976"
+    },
+    {
+      "path": "scripts/world/infection_config.gd.uid",
+      "bytes": 20,
+      "sha256": "be7870efe218134ba8a4a698a7ac211bcb4ba3ee9a48771cec5e0b85cbc77273"
+    },
+    {
+      "path": "scripts/world/infection_view.gd",
+      "bytes": 4071,
+      "sha256": "d27b2309297cbbcf1ddf117ee498d507b7a4ad7dfe862aaa2c18eaef07de5090"
+    },
+    {
+      "path": "scripts/world/infection_view.gd.uid",
+      "bytes": 20,
+      "sha256": "817478e03c7c96fcf4227b347aded9dc50aae2aef9b8ac6944ae1679b1373835"
+    },
+    {
+      "path": "scripts/world/infection_world.gd",
+      "bytes": 11403,
+      "sha256": "ac1e0c6977d407500f8eb47ff264f1cc82cf1dee814e1635a879e0c6f939f6c3"
+    },
+    {
+      "path": "scripts/world/infection_world.gd.uid",
+      "bytes": 20,
+      "sha256": "29014d8ce373ed07a40a29c1df34c8ae8aa24be6f5eca2df24226d1b2fa7e36d"
+    },
+    {
+      "path": "scripts/world/room_shell.gd",
+      "bytes": 5532,
+      "sha256": "a6fe3f92a2225d206fb04ac99b15f4abe19be3e8f26fa214f2ef0804184f2549"
+    },
+    {
+      "path": "scripts/world/room_shell.gd.uid",
+      "bytes": 19,
+      "sha256": "a933c432df072b21013627cc1fa11806938a6bad84932f2dcca0f9a5b94b0164"
+    },
+    {
+      "path": "scripts/world/room_spec.gd",
+      "bytes": 898,
+      "sha256": "779d44414ee1715c06dadd6096fad5943adbbbec2c3520ecbd6f00a42323d0b0"
+    },
+    {
+      "path": "scripts/world/room_spec.gd.uid",
+      "bytes": 20,
+      "sha256": "478b462e5fb4984624381f5ac63ddaf7e77913b64d9ac0908e68ec5d3fb96371"
+    },
+    {
+      "path": "scripts/world/world_room.gd",
+      "bytes": 791,
+      "sha256": "ca85efc2e25fa509cdf44f90fdfd5bd4f2b71e25397ab2075f40c55623744daa"
+    },
+    {
+      "path": "scripts/world/world_room.gd.uid",
+      "bytes": 20,
+      "sha256": "495875e622dede4c4495dea74b558c738aa1f559056354411ab24c67e6f7b02d"
+    },
+    {
+      "path": "tools/p4_a/actor_checks.gd",
+      "bytes": 14217,
+      "sha256": "5b5c1a3cd86ca794bf54e1684e0f3e9454e74e4dcfaa405be57afebc1bb3c23b"
+    },
+    {
+      "path": "tools/p4_a/actor_checks.gd.uid",
+      "bytes": 20,
+      "sha256": "c58f3e65520fb0e921ec9700910489424549a289d1773744383a1b156b7e382b"
+    },
+    {
+      "path": "tools/p4_a/boundaries.gd",
+      "bytes": 7176,
+      "sha256": "ba6dfa0b49a6230fd9b71c07abb8fd093eab4b6394ade805fde1b41d869a53ce"
+    },
+    {
+      "path": "tools/p4_a/boundaries.gd.uid",
+      "bytes": 19,
+      "sha256": "8ccd953c6a2f188306e07d4e37d5643d32e9e92b16a37f351aa92a8ec72ed273"
+    },
+    {
+      "path": "tools/p4_a/deployment_checks.gd",
+      "bytes": 13958,
+      "sha256": "afc65134c5e06255f790ee9cd79cffeb0192bd860d92f12acd6764a49f0ee44c"
+    },
+    {
+      "path": "tools/p4_a/deployment_checks.gd.uid",
+      "bytes": 19,
+      "sha256": "80d8df0483d45d663a386382eabbab1bd0b3332f58c5aee721adec2b5fc9166a"
+    },
+    {
+      "path": "tools/p4_a/encounters.gd",
+      "bytes": 2306,
+      "sha256": "6f3b1961f98cb58ca8e16d0b85e0a9180db384ec2f999046a1ba35f4c77e508d"
+    },
+    {
+      "path": "tools/p4_a/encounters.gd.uid",
+      "bytes": 20,
+      "sha256": "00a2b2449805c1e2eaa1234e2e2058d0ddc78a2a42262011f551f206ec27eda3"
+    },
+    {
+      "path": "tools/p4_a/lab.gd",
+      "bytes": 4216,
+      "sha256": "132b02c130cb402647e0bbf21113223213e556b6d6e911e85d41896d8f28f4d6"
+    },
+    {
+      "path": "tools/p4_a/lab.gd.uid",
+      "bytes": 19,
+      "sha256": "16025d29efaaac9634e5e97261ce73ff027b9a920bcef5ead84e7b26f6684750"
+    },
+    {
+      "path": "tools/p4_a/lab.tscn",
+      "bytes": 152,
+      "sha256": "623db5fdfe9375801af0ec0ef7e955d7485790151433ddb700247c8e976b0fc4"
+    },
+    {
+      "path": "tools/p4_a/replay.gd",
+      "bytes": 7477,
+      "sha256": "39312950ef8ff46238ad5424b49c1673ef711cb3c4d16bbd5b887414772dd177"
+    },
+    {
+      "path": "tools/p4_a/replay.gd.uid",
+      "bytes": 19,
+      "sha256": "e555c38a0036dfe29824e70ca36c6a8c16744813d3e17075357e5744aea41d20"
+    },
+    {
+      "path": "tools/p4_a/window.gd",
+      "bytes": 4933,
+      "sha256": "ccc9a60a4dd90b166a983a3cb997ed3d9bd453ea2c5109940a97f2487d98019b"
+    },
+    {
+      "path": "tools/p4_a/window.gd.uid",
+      "bytes": 20,
+      "sha256": "b0a578dcfcc880f5e978812fe229b2fac5fba80568308156e86e2a3d6291ae1b"
+    }
+  ]
+}
