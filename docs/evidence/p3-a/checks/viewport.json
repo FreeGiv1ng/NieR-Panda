@@ -1,0 +1,147 @@
+{
+  "driver": "vulkan",
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "samples": [
+    {
+      "checks": {
+        "centered_content": true,
+        "logical_visible_rect": true,
+        "mapping_axes": true,
+        "native_client": true,
+        "raster_readback": true,
+        "standalone_vulkan": true
+      },
+      "final_basis": [
+        [
+          0.600000023841858,
+          0.0
+        ],
+        [
+          0.0,
+          0.600000023841858
+        ]
+      ],
+      "final_bottom_right": [
+        1152.0,
+        648.0
+      ],
+      "final_top_left": [
+        0.0,
+        0.0
+      ],
+      "gpu_readback_size": [
+        1920.0,
+        1080.0
+      ],
+      "margins_left_top_right_bottom": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_client": [
+        1152.0,
+        648.0
+      ],
+      "requested_client": [
+        1152.0,
+        648.0
+      ],
+      "screen_bottom_right": [
+        1152.0,
+        648.0
+      ],
+      "screen_top_left": [
+        0.0,
+        0.0
+      ],
+      "texture_reported_size": [
+        1920.0,
+        1080.0
+      ],
+      "visible_origin": [
+        0.0,
+        0.0
+      ],
+      "visible_size": [
+        1920.0,
+        1080.0
+      ],
+      "window_origin": [
+        320.0,
+        150.0
+      ]
+    },
+    {
+      "checks": {
+        "centered_content": true,
+        "logical_visible_rect": true,
+        "mapping_axes": true,
+        "native_client": true,
+        "raster_readback": true,
+        "standalone_vulkan": true
+      },
+      "final_basis": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.5
+        ]
+      ],
+      "final_bottom_right": [
+        960.0,
+        630.0
+      ],
+      "final_top_left": [
+        0.0,
+        90.0
+      ],
+      "gpu_readback_size": [
+        1920.0,
+        1080.0
+      ],
+      "margins_left_top_right_bottom": [
+        0.0,
+        90.0,
+        0.0,
+        90.0
+      ],
+      "native_client": [
+        960.0,
+        720.0
+      ],
+      "requested_client": [
+        960.0,
+        720.0
+      ],
+      "screen_bottom_right": [
+        960.0,
+        630.0
+      ],
+      "screen_top_left": [
+        0.0,
+        90.0
+      ],
+      "texture_reported_size": [
+        1920.0,
+        1080.0
+      ],
+      "visible_origin": [
+        0.0,
+        0.0
+      ],
+      "visible_size": [
+        1920.0,
+        1080.0
+      ],
+      "window_origin": [
+        320.0,
+        150.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/world/room_shell.tscn" id="room"]
+[ext_resource type="PackedScene" path="res://assets/models/p2_c/cleaner.tscn" id="cleaner"]
+
+[node name="Room" instance=ExtResource("room")]
+
+[node name="Cleaner" parent="." instance=ExtResource("cleaner")]

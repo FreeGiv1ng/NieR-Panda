@@ -5,3 +5,10 @@
 docs/evidence/p2-f/** -text whitespace=cr-at-eol,-blank-at-eof
 scenes/visual_tests/p2_f/** -text whitespace=cr-at-eol,-blank-at-eof
 tools/p2_f/** -text whitespace=cr-at-eol,-blank-at-eof
+# Windows 原始日志、截图与帧时间 CSV 按采集字节归档。
+docs/evidence/p3-a/attempts/** -text whitespace=cr-at-eol,-blank-at-eof
+docs/evidence/p3-a/bench/** -text whitespace=cr-at-eol,-blank-at-eof
+docs/evidence/p3-a/checks/*.log -text whitespace=cr-at-eol,-blank-at-eof
+# Godot 导入进度行在分隔符后输出空格，复核时保留采集字节。
+docs/evidence/p3-a/bench/*/import.log whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+docs/evidence/p3-a/checks/clean-import.log whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

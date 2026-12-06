@@ -1,0 +1,63 @@
+{
+  "started": "2026-12-06T16:39:32.747984+08:00",
+  "head": "d65655f856e89d31576acc381b2b3650bdf86ca9",
+  "engine_sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+  "commands": {
+    "import": {
+      "exit_code": 0,
+      "clean_log": true
+    },
+    "entry": {
+      "exit_code": 0,
+      "clean_log": true
+    },
+    "probe": {
+      "exit_code": 0,
+      "clean_log": true
+    }
+  },
+  "adapter_driver_vram": "NVIDIA GeForce RTX 5060 Laptop GPU, 591.91, 8151 MiB",
+  "entry": {
+    "visible_client": [
+      1152,
+      648
+    ],
+    "pid": 33372,
+    "first_visible_s": 0.531,
+    "image_pixels": [
+      1152,
+      648
+    ],
+    "action": "WM_CLOSE",
+    "exit_code": 0
+  },
+  "frame_intervals": {
+    "empty": {
+      "frames": 2155,
+      "mean_fps": 143.63276933310405,
+      "p95_ms": 7.51,
+      "p99_ms": 9.998,
+      "max_ms": 20.612,
+      "over_16_67_ms": 2,
+      "over_25_ms": 0
+    },
+    "M": {
+      "frames": 2159,
+      "mean_fps": 143.9050032350298,
+      "p95_ms": 7.746,
+      "p99_ms": 10.363,
+      "max_ms": 12.275,
+      "over_16_67_ms": 0,
+      "over_25_ms": 0
+    },
+    "XL": {
+      "frames": 2159,
+      "mean_fps": 143.90306572184318,
+      "p95_ms": 7.715,
+      "p99_ms": 10.359,
+      "max_ms": 11.913,
+      "over_16_67_ms": 0,
+      "over_25_ms": 0
+    }
+  }
+}

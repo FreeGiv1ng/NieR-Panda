@@ -1,0 +1,26 @@
+{
+  "bench_source_files": 238,
+  "verified_source_files": 310,
+  "identical_sha256": 220,
+  "working_crlf_equals_index_lf": [
+    "assets/functions/entity.gd",
+    "assets/functions/geometry.gd",
+    "scenes/visual_tests/p2_b/room.tscn",
+    "scenes/visual_tests/p2_d/check_events.gd",
+    "scenes/visual_tests/p2_d/event_demo.gd",
+    "scenes/visual_tests/p2_e/capture.gd",
+    "scenes/visual_tests/p2_e/exhibits.gd",
+    "scenes/visual_tests/p2_e/functions/check_layout.gd",
+    "scenes/visual_tests/p2_e/functions/check_models.gd",
+    "scenes/visual_tests/p2_e/functions/check_stage.gd",
+    "scenes/visual_tests/p2_e/functions/events.gd",
+    "scenes/visual_tests/p2_e/functions/hall.gd",
+    "scenes/visual_tests/p2_e/functions/inspection.gd",
+    "scenes/visual_tests/p2_e/functions/inspection.tscn",
+    "scenes/visual_tests/p2_e/functions/layout.gd",
+    "scenes/visual_tests/p2_e/functions/supply.gd",
+    "scenes/visual_tests/p2_e/inspection.gd",
+    "scenes/visual_tests/p2_e/inspection.tscn"
+  ],
+  "other_differences": []
+}

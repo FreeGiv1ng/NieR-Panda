@@ -1,0 +1,151 @@
+{
+  "assertions": 2398,
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "rooms": [
+    {
+      "camera_xyz": [
+        0.0,
+        27.020788192749,
+        12.4552011489868
+      ],
+      "card": "T1",
+      "clear_xz": [
+        15,
+        13
+      ],
+      "entry": false,
+      "exit": true,
+      "gate_cells": 3,
+      "wall_cells": 57
+    },
+    {
+      "camera_xyz": [
+        0.0,
+        27.020788192749,
+        12.4552011489868
+      ],
+      "card": "T2",
+      "clear_xz": [
+        15,
+        13
+      ],
+      "entry": true,
+      "exit": true,
+      "gate_cells": 6,
+      "wall_cells": 54
+    },
+    {
+      "camera_xyz": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "card": "R1",
+      "clear_xz": [
+        21,
+        17
+      ],
+      "entry": false,
+      "exit": true,
+      "gate_cells": 3,
+      "wall_cells": 77
+    },
+    {
+      "camera_xyz": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "card": "R2",
+      "clear_xz": [
+        21,
+        17
+      ],
+      "entry": true,
+      "exit": true,
+      "gate_cells": 6,
+      "wall_cells": 74
+    },
+    {
+      "camera_xyz": [
+        0.0,
+        39.7364540100098,
+        18.3164710998535
+      ],
+      "card": "R3",
+      "clear_xz": [
+        25,
+        21
+      ],
+      "entry": true,
+      "exit": true,
+      "gate_cells": 6,
+      "wall_cells": 90
+    },
+    {
+      "camera_xyz": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "card": "R4",
+      "clear_xz": [
+        21,
+        17
+      ],
+      "entry": false,
+      "exit": true,
+      "gate_cells": 3,
+      "wall_cells": 77
+    },
+    {
+      "camera_xyz": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "card": "R5",
+      "clear_xz": [
+        21,
+        17
+      ],
+      "entry": true,
+      "exit": true,
+      "gate_cells": 6,
+      "wall_cells": 74
+    },
+    {
+      "camera_xyz": [
+        0.0,
+        39.7364540100098,
+        18.3164710998535
+      ],
+      "card": "R6",
+      "clear_xz": [
+        25,
+        21
+      ],
+      "entry": true,
+      "exit": false,
+      "gate_cells": 3,
+      "wall_cells": 93
+    },
+    {
+      "camera_xyz": [
+        0.0,
+        46.0942840576172,
+        21.247106552124
+      ],
+      "card": "B",
+      "clear_xz": [
+        29,
+        25
+      ],
+      "entry": true,
+      "exit": false,
+      "gate_cells": 3,
+      "wall_cells": 109
+    }
+  ]
+}
