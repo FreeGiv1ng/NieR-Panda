@@ -1,0 +1,1098 @@
+{
+  "checks": {
+    "R3 / A recursive pulse restores A and C": true,
+    "R3 / A to C only with real ground packet": true,
+    "R3 / B peripheral sample preserves its anchor": true,
+    "R3 / D and E retain independent anchor": true,
+    "R3 / N03-0.25 mixed even ring": true,
+    "R3 / N03-2.05 mixed even ring": true,
+    "R3 / N03-R-0.12 four directions and attribute pattern": true,
+    "R3 / N03-R-0.42 four directions and attribute pattern": true,
+    "R3 / N03-R-0.72 four directions and attribute pattern": true,
+    "R3 / N03-R-2.00 four directions and attribute pattern": true,
+    "R3 / N03-R-2.30 four directions and attribute pattern": true,
+    "R3 / N03-R-2.60 four directions and attribute pattern": true,
+    "R3 / S active and initial five areas": true,
+    "R3 / all three original templates restored": true,
+    "R3 / inactive source cannot re-infect": true,
+    "R3 / peripheral pulse preserves A anchor and reduces cells": true,
+    "R3 / reverse / replay 0 restores displayed sample": true,
+    "R3 / reverse / replay 1 restores displayed sample": true,
+    "R3 / reverse / replay 2 restores displayed sample": true,
+    "R3 / source directly re-infects A/B/C": true,
+    "R3 / source inactive and recursive edges": true,
+    "R4 / G1 separate from CLEANER and initial enemies": true,
+    "R4 / actual sphere source": true,
+    "R4 / airborne finite packet": true,
+    "R4 / brackets and partial reconstruction precede active": true,
+    "R4 / child remains unprotected": true,
+    "R4 / real source off cancels stream and grid": true,
+    "R4 / reverse / replay 0 restores displayed sample": true,
+    "R4 / reverse / replay 1 restores displayed sample": true,
+    "R4 / reverse / replay 2 restores displayed sample": true,
+    "R4 / reverse seek re-arms protection": true,
+    "R4 / single N04 and no active bracket": true,
+    "R4 / sole configured target": true,
+    "R4 / target reverts to original material": true,
+    "R4 / target white and grid only on target": true,
+    "R4 / uses actual preselected card G1": true,
+    "R5 / approach has both white and Y": true,
+    "R5 / destroyed removes field; player retained": true,
+    "R5 / final wave allowed trio, no middle wave": true,
+    "R5 / first wave only": true,
+    "R5 / hit, low state and supply in combat": true,
+    "R5 / independent success case restores three segments": true,
+    "R5 / interception has local chips and no node damage": true,
+    "R5 / later card slots": true,
+    "R5 / representative pursuer faces player": true,
+    "R5 / reverse / replay 0 restores displayed sample": true,
+    "R5 / reverse / replay 1 restores displayed sample": true,
+    "R5 / reverse / replay 2 restores displayed sample": true,
+    "R5 / six local segments with two left in late sample": true,
+    "R5 / success withdraws receiver and field": true,
+    "R6 / G1 separate from CLEANER and initial enemies": true,
+    "R6 / N03-R-0.12 four directions and attribute pattern": true,
+    "R6 / N03-R-0.42 four directions and attribute pattern": true,
+    "R6 / N03-R-0.72 four directions and attribute pattern": true,
+    "R6 / N03-R-2.00 four directions and attribute pattern": true,
+    "R6 / N03-R-2.30 four directions and attribute pattern": true,
+    "R6 / N03-R-2.60 four directions and attribute pattern": true,
+    "R6 / actual sphere source": true,
+    "R6 / airborne finite packet": true,
+    "R6 / brackets and partial reconstruction precede active": true,
+    "R6 / child remains unprotected": true,
+    "R6 / real source off cancels stream and grid": true,
+    "R6 / reverse / replay 0 restores displayed sample": true,
+    "R6 / reverse / replay 1 restores displayed sample": true,
+    "R6 / reverse / replay 2 restores displayed sample": true,
+    "R6 / reverse seek re-arms protection": true,
+    "R6 / single N04 and no active bracket": true,
+    "R6 / sole configured target": true,
+    "R6 / target reverts to original material": true,
+    "R6 / target white and grid only on target": true,
+    "R6 / uses actual preselected card G1": true
+  },
+  "count": 71,
+  "event_samples": {
+    "R3": [
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            0.0,
+            8.0
+          ],
+          "N03": [
+            true,
+            7.0,
+            0.0
+          ],
+          "N03-R": [
+            true,
+            -2.0,
+            -1.0
+          ]
+        },
+        "cue": "房卡起点与五区",
+        "seconds": 0.1,
+        "visible_projectiles": {
+          "N": 0,
+          "W": 1,
+          "Y": 0
+        },
+        "zones_cells_and_anchor": {
+          "A": [
+            21,
+            true
+          ],
+          "B": [
+            21,
+            true
+          ],
+          "C": [
+            13,
+            true
+          ],
+          "D": [
+            21,
+            true
+          ],
+          "E": [
+            5,
+            true
+          ],
+          "S": [
+            0,
+            true
+          ]
+        }
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -11.8999996185303,
+            -5.0
+          ],
+          "N03": [
+            true,
+            7.0,
+            0.0
+          ],
+          "N03-R": [
+            true,
+            -2.0,
+            -1.0
+          ]
+        },
+        "cue": "取样 · A 外围逐格恢复",
+        "seconds": 0.7,
+        "visible_projectiles": {
+          "N": 8,
+          "W": 0,
+          "Y": 16
+        },
+        "zones_cells_and_anchor": {
+          "A": [
+            13,
+            true
+          ],
+          "B": [
+            21,
+            true
+          ],
+          "C": [
+            13,
+            true
+          ],
+          "D": [
+            21,
+            true
+          ],
+          "E": [
+            5,
+            true
+          ],
+          "S": [
+            0,
+            true
+          ]
+        }
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -7.0,
+            -5.0
+          ],
+          "N03": [
+            true,
+            7.0,
+            0.0
+          ],
+          "N03-R": [
+            true,
+            -2.0,
+            -1.0
+          ]
+        },
+        "cue": "取样 · A 净化并传至 C",
+        "seconds": 1.45,
+        "visible_projectiles": {
+          "N": 6,
+          "W": 1,
+          "Y": 15
+        },
+        "zones_cells_and_anchor": {
+          "A": [
+            0,
+            false
+          ],
+          "B": [
+            21,
+            true
+          ],
+          "C": [
+            0,
+            false
+          ],
+          "D": [
+            21,
+            true
+          ],
+          "E": [
+            5,
+            true
+          ],
+          "S": [
+            0,
+            true
+          ]
+        }
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            11.8999996185303,
+            -5.0
+          ],
+          "N03": [
+            true,
+            7.0,
+            0.0
+          ],
+          "N03-R": [
+            true,
+            -2.0,
+            -1.0
+          ]
+        },
+        "cue": "取样 · B 外围恢复",
+        "seconds": 2.05,
+        "visible_projectiles": {
+          "N": 13,
+          "W": 0,
+          "Y": 23
+        },
+        "zones_cells_and_anchor": {
+          "A": [
+            0,
+            false
+          ],
+          "B": [
+            13,
+            true
+          ],
+          "C": [
+            0,
+            false
+          ],
+          "D": [
+            21,
+            true
+          ],
+          "E": [
+            5,
+            true
+          ],
+          "S": [
+            0,
+            true
+          ]
+        }
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            11.8999996185303,
+            -5.0
+          ],
+          "N03": [
+            true,
+            7.0,
+            0.0
+          ],
+          "N03-R": [
+            true,
+            -2.0,
+            -1.0
+          ]
+        },
+        "cue": "S 直接恢复 A／B／C",
+        "seconds": 2.6,
+        "visible_projectiles": {
+          "N": 8,
+          "W": 0,
+          "Y": 20
+        },
+        "zones_cells_and_anchor": {
+          "A": [
+            21,
+            true
+          ],
+          "B": [
+            21,
+            true
+          ],
+          "C": [
+            13,
+            true
+          ],
+          "D": [
+            21,
+            true
+          ],
+          "E": [
+            5,
+            true
+          ],
+          "S": [
+            0,
+            true
+          ]
+        }
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            0.0,
+            -5.0
+          ],
+          "N03": [
+            true,
+            7.0,
+            0.0
+          ],
+          "N03-R": [
+            true,
+            -2.0,
+            -1.0
+          ]
+        },
+        "cue": "取样 · 停源并递归净化",
+        "seconds": 3.75,
+        "visible_projectiles": {
+          "N": 5,
+          "W": 0,
+          "Y": 13
+        },
+        "zones_cells_and_anchor": {
+          "A": [
+            0,
+            false
+          ],
+          "B": [
+            0,
+            false
+          ],
+          "C": [
+            0,
+            false
+          ],
+          "D": [
+            21,
+            true
+          ],
+          "E": [
+            5,
+            true
+          ],
+          "S": [
+            0,
+            false
+          ]
+        }
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            0.0,
+            -5.0
+          ],
+          "N03": [
+            true,
+            7.0,
+            0.0
+          ],
+          "N03-R": [
+            true,
+            -2.0,
+            -1.0
+          ]
+        },
+        "cue": "停源后再感染无效",
+        "seconds": 4.95,
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 0
+        },
+        "zones_cells_and_anchor": {
+          "A": [
+            0,
+            false
+          ],
+          "B": [
+            0,
+            false
+          ],
+          "C": [
+            0,
+            false
+          ],
+          "D": [
+            21,
+            true
+          ],
+          "E": [
+            5,
+            true
+          ],
+          "S": [
+            0,
+            false
+          ]
+        }
+      }
+    ],
+    "R4": [
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -1.0,
+            6.0
+          ],
+          "G1-N04": [
+            false,
+            -7.0,
+            0.0
+          ],
+          "N01": [
+            true,
+            6.0,
+            0.0
+          ],
+          "S-V01": [
+            true,
+            -5.0,
+            -2.0
+          ],
+          "S-V02": [
+            true,
+            5.0,
+            -4.0
+          ]
+        },
+        "cue": "核心只保护 N01",
+        "protected": true,
+        "seconds": 0.1,
+        "spawn": "idle",
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 0
+        },
+        "zones_cells_and_anchor": {}
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -1.0,
+            6.0
+          ],
+          "G1-N04": [
+            true,
+            -7.0,
+            0.0
+          ],
+          "N01": [
+            true,
+            6.0,
+            0.0
+          ],
+          "S-V01": [
+            true,
+            -5.0,
+            -2.0
+          ],
+          "S-V02": [
+            true,
+            5.0,
+            -4.0
+          ]
+        },
+        "cue": "G1 安全生成预告",
+        "protected": true,
+        "seconds": 0.62,
+        "spawn": "telegraph",
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 1
+        },
+        "zones_cells_and_anchor": {}
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -1.0,
+            6.0
+          ],
+          "G1-N04": [
+            true,
+            -6.94343137741089,
+            0.0565685443580151
+          ],
+          "N01": [
+            true,
+            6.0,
+            0.0
+          ],
+          "S-V01": [
+            true,
+            -5.0,
+            -2.0
+          ],
+          "S-V02": [
+            true,
+            5.0,
+            -4.0
+          ]
+        },
+        "cue": "一只 N04 子代出现",
+        "protected": true,
+        "seconds": 1.75,
+        "spawn": "active",
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 1
+        },
+        "zones_cells_and_anchor": {}
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -1.0,
+            6.0
+          ],
+          "G1-N04": [
+            true,
+            -6.292893409729,
+            0.707106828689575
+          ],
+          "N01": [
+            true,
+            6.0,
+            0.0
+          ],
+          "S-V01": [
+            true,
+            -5.0,
+            -2.0
+          ],
+          "S-V02": [
+            false,
+            5.0,
+            -4.0
+          ]
+        },
+        "cue": "核心移除 · N01 恢复黑色",
+        "protected": false,
+        "seconds": 2.9,
+        "spawn": "active",
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 0
+        },
+        "zones_cells_and_anchor": {}
+      }
+    ],
+    "R5": [
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -2.0,
+            6.0
+          ],
+          "Guardian": [
+            true,
+            0.0,
+            4.0
+          ],
+          "N01": [
+            true,
+            0.0,
+            -6.0
+          ],
+          "N02": [
+            false,
+            7.0,
+            -5.0
+          ],
+          "N04": [
+            false,
+            -7.0,
+            -5.0
+          ]
+        },
+        "cue": "首批 N01 与守护起点",
+        "guardian": [
+          "intact",
+          6
+        ],
+        "seconds": 0.1,
+        "supply": true,
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 0
+        },
+        "zones_cells_and_anchor": {}
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -2.0,
+            6.0
+          ],
+          "Guardian": [
+            true,
+            0.0,
+            4.0
+          ],
+          "N01": [
+            true,
+            0.0,
+            -6.0
+          ],
+          "N02": [
+            true,
+            7.0,
+            -5.0
+          ],
+          "N04": [
+            true,
+            -6.96275758743286,
+            -4.91806697845459
+          ]
+        },
+        "cue": "切至末批 · 节点 2/6，区内供能",
+        "guardian": [
+          "low",
+          2
+        ],
+        "seconds": 0.55,
+        "supply": true,
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 0
+        },
+        "zones_cells_and_anchor": {}
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -2.0,
+            6.0
+          ],
+          "Guardian": [
+            true,
+            0.0,
+            4.0
+          ],
+          "N01": [
+            true,
+            0.0,
+            -6.0
+          ],
+          "N02": [
+            true,
+            7.0,
+            -5.0
+          ],
+          "N04": [
+            true,
+            -6.52702331542969,
+            -3.95945119857788
+          ]
+        },
+        "cue": "白弹拦截一颗 Y",
+        "guardian": [
+          "low",
+          2
+        ],
+        "seconds": 1.72,
+        "supply": true,
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 6
+        },
+        "zones_cells_and_anchor": {}
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -2.0,
+            6.0
+          ],
+          "Guardian": [
+            true,
+            0.0,
+            4.0
+          ],
+          "N01": [
+            true,
+            0.0,
+            -6.0
+          ],
+          "N02": [
+            true,
+            7.0,
+            -5.0
+          ],
+          "N04": [
+            true,
+            -6.2179126739502,
+            -3.2794075012207
+          ]
+        },
+        "cue": "另一颗 Y 命中 · 1/6",
+        "guardian": [
+          "low",
+          1
+        ],
+        "seconds": 2.55,
+        "supply": true,
+        "visible_projectiles": {
+          "N": 0,
+          "W": 1,
+          "Y": 5
+        },
+        "zones_cells_and_anchor": {}
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -2.0,
+            6.0
+          ],
+          "Guardian": [
+            true,
+            0.0,
+            4.0
+          ],
+          "N01": [
+            true,
+            0.0,
+            -6.0
+          ],
+          "N02": [
+            true,
+            7.0,
+            -5.0
+          ],
+          "N04": [
+            true,
+            -5.90135288238525,
+            -2.5829770565033
+          ]
+        },
+        "cue": "节点毁坏 · 撤销供能",
+        "guardian": [
+          "destroyed",
+          0
+        ],
+        "seconds": 3.5,
+        "supply": false,
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 0
+        },
+        "zones_cells_and_anchor": {}
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -2.0,
+            6.0
+          ],
+          "Guardian": [
+            true,
+            0.0,
+            4.0
+          ],
+          "N01": [
+            true,
+            0.0,
+            -6.0
+          ],
+          "N02": [
+            false,
+            7.0,
+            -5.0
+          ],
+          "N04": [
+            false,
+            -5.90135288238525,
+            -2.5829770565033
+          ]
+        },
+        "cue": "独立成功样例 · 3/6",
+        "guardian": [
+          "intact",
+          3
+        ],
+        "seconds": 4.35,
+        "supply": true,
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 0
+        },
+        "zones_cells_and_anchor": {}
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            -2.0,
+            6.0
+          ],
+          "Guardian": [
+            true,
+            0.0,
+            4.0
+          ],
+          "N01": [
+            true,
+            0.0,
+            -6.0
+          ],
+          "N02": [
+            false,
+            7.0,
+            -5.0
+          ],
+          "N04": [
+            false,
+            -5.90135288238525,
+            -2.5829770565033
+          ]
+        },
+        "cue": "守护结束 · 撤销供能",
+        "guardian": [
+          "stable",
+          3
+        ],
+        "seconds": 4.88,
+        "supply": false,
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 0
+        },
+        "zones_cells_and_anchor": {}
+      }
+    ],
+    "R6": [
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            0.0,
+            8.0
+          ],
+          "G1-N04": [
+            false,
+            8.0,
+            0.0
+          ],
+          "N03-R": [
+            true,
+            1.0,
+            -1.0
+          ],
+          "P-03": [
+            true,
+            0.0,
+            -8.69999980926514
+          ],
+          "S-V01": [
+            true,
+            6.0,
+            -5.0
+          ],
+          "S-V02": [
+            true,
+            -6.0,
+            -5.0
+          ]
+        },
+        "cue": "核心只保护复制源",
+        "protected": true,
+        "seconds": 0.1,
+        "spawn": "idle",
+        "visible_projectiles": {
+          "N": 0,
+          "W": 0,
+          "Y": 0
+        },
+        "zones_cells_and_anchor": {
+          "A": [
+            21,
+            true
+          ]
+        }
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            0.0,
+            8.0
+          ],
+          "G1-N04": [
+            true,
+            8.0,
+            0.0
+          ],
+          "N03-R": [
+            true,
+            1.0,
+            -1.0
+          ],
+          "P-03": [
+            true,
+            0.0,
+            -8.69999980926514
+          ],
+          "S-V01": [
+            true,
+            6.0,
+            -5.0
+          ],
+          "S-V02": [
+            true,
+            -6.0,
+            -5.0
+          ]
+        },
+        "cue": "G1 生成预告 · 旋转 YNYN",
+        "protected": true,
+        "seconds": 0.62,
+        "spawn": "telegraph",
+        "visible_projectiles": {
+          "N": 4,
+          "W": 0,
+          "Y": 4
+        },
+        "zones_cells_and_anchor": {
+          "A": [
+            21,
+            true
+          ]
+        }
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            0.0,
+            8.0
+          ],
+          "G1-N04": [
+            true,
+            7.94343137741089,
+            0.0565685406327248
+          ],
+          "N03-R": [
+            true,
+            1.0,
+            -1.0
+          ],
+          "P-03": [
+            true,
+            0.0,
+            -8.69999980926514
+          ],
+          "S-V01": [
+            true,
+            6.0,
+            -5.0
+          ],
+          "S-V02": [
+            true,
+            -6.0,
+            -5.0
+          ]
+        },
+        "cue": "N04 子代已生成",
+        "protected": true,
+        "seconds": 1.75,
+        "spawn": "active",
+        "visible_projectiles": {
+          "N": 6,
+          "W": 0,
+          "Y": 6
+        },
+        "zones_cells_and_anchor": {
+          "A": [
+            21,
+            true
+          ]
+        }
+      },
+      {
+        "actors_visible_x_z": {
+          "CLEANER": [
+            true,
+            0.0,
+            8.0
+          ],
+          "G1-N04": [
+            true,
+            7.292893409729,
+            0.70710676908493
+          ],
+          "N03-R": [
+            true,
+            1.0,
+            -1.0
+          ],
+          "P-03": [
+            true,
+            0.0,
+            -8.69999980926514
+          ],
+          "S-V01": [
+            true,
+            6.0,
+            -5.0
+          ],
+          "S-V02": [
+            false,
+            -6.0,
+            -5.0
+          ]
+        },
+        "cue": "核心移除 · 复制源解保",
+        "protected": false,
+        "seconds": 2.9,
+        "spawn": "active",
+        "visible_projectiles": {
+          "N": 6,
+          "W": 0,
+          "Y": 6
+        },
+        "zones_cells_and_anchor": {
+          "A": [
+            21,
+            true
+          ]
+        }
+      }
+    ]
+  },
+  "failures": [],
+  "pass": true
+}

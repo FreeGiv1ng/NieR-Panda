@@ -1,0 +1,349 @@
+{
+  "baseline": "ac1256f393e3428952bc35eff481106732f31fa4",
+  "checks": [
+    {
+      "check": "clean_import",
+      "args": [
+        "--import"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "Main",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://main.tscn"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "p2_a",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_a/inspection.tscn"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "p2_b",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_b/inspection.tscn"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "p2_c",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_c/inspection.tscn"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "p2_d",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_d/inspection.tscn"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "p2_e",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_e/inspection.tscn"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "C-wall",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_c/wall.tscn"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E1-mixed",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_e/mixed.tscn"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "A-import",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_a/check_import.gd"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "B-room",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_b/check_room.gd"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "C-models",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_models.gd"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "D-events",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_events.gd"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E1-rooms",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/check_rooms.gd"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E2-entry",
+      "args": [
+        "--quit-after",
+        "40",
+        "res://scenes/visual_tests/p2_e/boss/inspection.tscn"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E2-model",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/boss/check_model.gd",
+        "--",
+        "REGRESSION_OUT/model.json"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E2-stage",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/boss/check_stage.gd",
+        "--",
+        "REGRESSION_OUT/stage.json"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E2-scan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/boss/check_scan.gd",
+        "--",
+        "--report=REGRESSION_OUT/scan.json"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E3-entry",
+      "args": [
+        "--quit-after",
+        "24",
+        "res://scenes/visual_tests/p2_e/infection/inspection.tscn"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E3-geometry-and-state",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/infection/check_state.gd",
+        "--",
+        "REGRESSION_OUT"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E3-stage",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/infection/check_view.gd",
+        "--",
+        "REGRESSION_OUT\\view.json"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E4-entry",
+      "args": [
+        "--quit-after",
+        "35",
+        "res://scenes/visual_tests/p2_e/functions/inspection.tscn"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E4-check_models",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/functions/check_models.gd",
+        "--",
+        "REGRESSION_OUT\\geometry.json"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E4-check_stage",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/functions/check_stage.gd",
+        "--",
+        "REGRESSION_OUT\\state.json"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E4-check_layout",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/functions/check_layout.gd",
+        "--",
+        "REGRESSION_OUT\\layout.json"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E5-import",
+      "args": [
+        "--import"
+      ],
+      "mode": "headless",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E5-entry",
+      "args": [
+        "--quit-after",
+        "30",
+        "res://scenes/visual_tests/p2_e/composition/inspection.tscn"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E5-check_layout",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/composition/check_layout.gd",
+        "--",
+        "E5_EVIDENCE\\layout.json"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E5-check_events",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/composition/check_events.gd",
+        "--",
+        "E5_EVIDENCE\\events.json"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E5-check_boss",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/composition/check_boss.gd",
+        "--",
+        "E5_EVIDENCE\\boss.json"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E5-check_view",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/composition/check_view.gd",
+        "--",
+        "E5_EVIDENCE\\viewer.json"
+      ],
+      "mode": "Vulkan",
+      "exit": 0,
+      "messages": []
+    }
+  ]
+}

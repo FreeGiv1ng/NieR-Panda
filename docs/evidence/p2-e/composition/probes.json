@@ -1,0 +1,1206 @@
+{
+  "viewport": [
+    1920,
+    1080
+  ],
+  "renderer": "forward_plus",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "sample_rule": "Count a pixel if the largest absolute RGB8 channel change is >=24. Shadows, halos and MSAA are included. Counts are screen signal, not an exposed-body percentage.",
+  "occlusion_rule": "The room, walls, source, camera and clock are held fixed. Only the named target is hidden. Placement categories distinguish deployment/display, estimated positions and artificial overlaps. Left,top,right,bottom crops use exclusive right/bottom bounds and retain native pixels.",
+  "priority_rule": "Matched full-frame captures with low-priority fragments and pollution debris visible / omitted. The two layers are toggled together. A white difference-mask pixel meets the same threshold.",
+  "pairs": {
+    "B-probe0": {
+      "camera": [
+        0.0,
+        46.0942840576172,
+        21.247106552124
+      ],
+      "description": "房卡时间切片中的玩家",
+      "index": 0,
+      "placement": "room_card",
+      "px": [
+        960.0,
+        793.322021484375
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "crop_ltrb": [
+        826,
+        715,
+        1094,
+        899
+      ],
+      "rgb8_delta_pixels_local": 472,
+      "rgb8_delta_pixels_full": 472,
+      "changed_full_bounds": [
+        950,
+        777,
+        983,
+        816
+      ]
+    },
+    "B-probe1": {
+      "camera": [
+        0.0,
+        46.0942840576172,
+        21.247106552124
+      ],
+      "description": "Boss 正后：1.50 格诊断圆与玩家网格相切，中心距 1.99 格",
+      "index": 1,
+      "placement": "movement_reference",
+      "px": [
+        960.0,
+        335.668670654297
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        0.0,
+        0.0,
+        -3.99000000953674
+      ],
+      "crop_ltrb": [
+        826,
+        258,
+        1094,
+        442
+      ],
+      "rgb8_delta_pixels_local": 0,
+      "rgb8_delta_pixels_full": 0,
+      "changed_full_bounds": null
+    },
+    "B-probe2": {
+      "camera": [
+        0.0,
+        46.0942840576172,
+        21.247106552124
+      ],
+      "description": "故意进入 Boss 参考圆，中心距 1.05 格",
+      "index": 2,
+      "placement": "artificial",
+      "px": [
+        960.0,
+        363.518920898438
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        0.0,
+        0.0,
+        -3.04999995231628
+      ],
+      "crop_ltrb": [
+        826,
+        286,
+        1094,
+        470
+      ],
+      "rgb8_delta_pixels_local": 0,
+      "rgb8_delta_pixels_full": 0,
+      "changed_full_bounds": null
+    },
+    "CORE-probe0": {
+      "camera": [
+        0.0,
+        23.8418712615967,
+        10.9898834228516
+      ],
+      "description": "房卡功能位置 / 查看器安装位",
+      "index": 0,
+      "placement": "room_card",
+      "px": [
+        960.0,
+        456.548400878906
+      ],
+      "t": 0.18,
+      "target": "CP-BOSS",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crop_ltrb": [
+        826,
+        353,
+        1094,
+        537
+      ],
+      "rgb8_delta_pixels_local": 8228,
+      "rgb8_delta_pixels_full": 8228,
+      "changed_full_bounds": [
+        907,
+        410,
+        1022,
+        498
+      ]
+    },
+    "CORE-probe1": {
+      "camera": [
+        0.0,
+        23.8418712615967,
+        10.9898834228516
+      ],
+      "description": "功能实体附近的接近参考",
+      "index": 1,
+      "placement": "movement_reference",
+      "px": [
+        960.0,
+        548.976806640625
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "crop_ltrb": [
+        826,
+        445,
+        1094,
+        629
+      ],
+      "rgb8_delta_pixels_local": 1552,
+      "rgb8_delta_pixels_full": 1552,
+      "changed_full_bounds": [
+        928,
+        517,
+        994,
+        584
+      ]
+    },
+    "CORE-probe2": {
+      "camera": [
+        0.0,
+        23.8418712615967,
+        10.9898834228516
+      ],
+      "description": "玩家平面中心故意与实体模型中心重叠",
+      "index": 2,
+      "placement": "artificial",
+      "px": [
+        960.0,
+        456.548400878906
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crop_ltrb": [
+        826,
+        353,
+        1094,
+        537
+      ],
+      "rgb8_delta_pixels_local": 0,
+      "rgb8_delta_pixels_full": 0,
+      "changed_full_bounds": null
+    },
+    "CP03-probe0": {
+      "camera": [
+        0.0,
+        16.6893100738525,
+        -3.75708055496216
+      ],
+      "description": "房卡功能位置 / 查看器安装位",
+      "index": 0,
+      "placement": "room_card",
+      "px": [
+        733.416137695313,
+        549.164855957031
+      ],
+      "t": 0.18,
+      "target": "CP-03",
+      "xyz": [
+        -2.20000004768372,
+        1.0,
+        -10.0
+      ],
+      "crop_ltrb": [
+        599,
+        445,
+        867,
+        629
+      ],
+      "rgb8_delta_pixels_local": 7340,
+      "rgb8_delta_pixels_full": 7340,
+      "changed_full_bounds": [
+        671,
+        503,
+        795,
+        595
+      ]
+    },
+    "CP03-probe1": {
+      "camera": [
+        0.0,
+        16.6893100738525,
+        -3.75708055496216
+      ],
+      "description": "功能实体附近的接近参考",
+      "index": 1,
+      "placement": "movement_reference",
+      "px": [
+        960.0,
+        585.261291503906
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        0.0,
+        0.0,
+        -10.0
+      ],
+      "crop_ltrb": [
+        826,
+        481,
+        1094,
+        665
+      ],
+      "rgb8_delta_pixels_local": 3316,
+      "rgb8_delta_pixels_full": 3316,
+      "changed_full_bounds": [
+        913,
+        538,
+        1009,
+        635
+      ]
+    },
+    "CP03-probe2": {
+      "camera": [
+        0.0,
+        16.6893100738525,
+        -3.75708055496216
+      ],
+      "description": "玩家平面中心故意与实体模型中心重叠",
+      "index": 2,
+      "placement": "artificial",
+      "px": [
+        745.210205078125,
+        585.261291503906
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        -2.20000004768372,
+        0.0,
+        -10.0
+      ],
+      "crop_ltrb": [
+        611,
+        481,
+        879,
+        665
+      ],
+      "rgb8_delta_pixels_local": 0,
+      "rgb8_delta_pixels_full": 6,
+      "changed_full_bounds": [
+        944,
+        936,
+        948,
+        938
+      ]
+    },
+    "H-probe0": {
+      "camera": [
+        -1.0,
+        16.6893100738525,
+        -3.75708055496216
+      ],
+      "description": "房卡功能位置 / 查看器安装位",
+      "index": 0,
+      "placement": "room_card",
+      "px": [
+        768.758483886719,
+        495.671020507813
+      ],
+      "t": 0.18,
+      "target": "H-01",
+      "xyz": [
+        -3.0,
+        0.0,
+        -11.0
+      ],
+      "crop_ltrb": [
+        635,
+        392,
+        903,
+        576
+      ],
+      "rgb8_delta_pixels_local": 30013,
+      "rgb8_delta_pixels_full": 30013,
+      "changed_full_bounds": [
+        657,
+        420,
+        895,
+        573
+      ]
+    },
+    "H-probe1": {
+      "camera": [
+        -1.0,
+        16.6893100738525,
+        -3.75708055496216
+      ],
+      "description": "功能实体附近的接近参考",
+      "index": 1,
+      "placement": "movement_reference",
+      "px": [
+        869.160278320313,
+        495.671020507813
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        -1.95000004768372,
+        0.0,
+        -11.0
+      ],
+      "crop_ltrb": [
+        735,
+        392,
+        1003,
+        576
+      ],
+      "rgb8_delta_pixels_local": 1108,
+      "rgb8_delta_pixels_full": 1108,
+      "changed_full_bounds": [
+        868,
+        462,
+        916,
+        539
+      ]
+    },
+    "H-probe2": {
+      "camera": [
+        -1.0,
+        16.6893100738525,
+        -3.75708055496216
+      ],
+      "description": "玩家平面中心故意与实体模型中心重叠",
+      "index": 2,
+      "placement": "artificial",
+      "px": [
+        768.758483886719,
+        495.671020507813
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        -3.0,
+        0.0,
+        -11.0
+      ],
+      "crop_ltrb": [
+        635,
+        392,
+        903,
+        576
+      ],
+      "rgb8_delta_pixels_local": 0,
+      "rgb8_delta_pixels_full": 0,
+      "changed_full_bounds": null
+    },
+    "R1-probe0": {
+      "camera": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "description": "房卡功能位置 / 查看器安装位",
+      "index": 0,
+      "placement": "room_card",
+      "px": [
+        768.561279296875,
+        500.062866210938
+      ],
+      "t": 0.18,
+      "target": "A",
+      "xyz": [
+        -4.0,
+        0.0,
+        1.0
+      ],
+      "crop_ltrb": [
+        635,
+        396,
+        903,
+        580
+      ],
+      "rgb8_delta_pixels_local": 2704,
+      "rgb8_delta_pixels_full": 2704,
+      "changed_full_bounds": [
+        734,
+        453,
+        803,
+        539
+      ]
+    },
+    "R1-probe1": {
+      "camera": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "description": "功能实体附近的接近参考",
+      "index": 1,
+      "placement": "movement_reference",
+      "px": [
+        766.062072753906,
+        555.734069824219
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        -4.0,
+        0.0,
+        2.25
+      ],
+      "crop_ltrb": [
+        632,
+        452,
+        900,
+        636
+      ],
+      "rgb8_delta_pixels_local": 897,
+      "rgb8_delta_pixels_full": 897,
+      "changed_full_bounds": [
+        742,
+        531,
+        789,
+        579
+      ]
+    },
+    "R1-probe2": {
+      "camera": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "description": "玩家平面中心故意与实体模型中心重叠",
+      "index": 2,
+      "placement": "artificial",
+      "px": [
+        768.561279296875,
+        500.062866210938
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        -4.0,
+        0.0,
+        1.0
+      ],
+      "crop_ltrb": [
+        635,
+        396,
+        903,
+        580
+      ],
+      "rgb8_delta_pixels_local": 1,
+      "rgb8_delta_pixels_full": 1,
+      "changed_full_bounds": [
+        789,
+        516,
+        790,
+        517
+      ]
+    },
+    "R3-black-sphere": {
+      "camera": [
+        0.0,
+        39.7364540100098,
+        18.3164710998535
+      ],
+      "description": "R3 普通感染上的人工黑球",
+      "placement": "artificial",
+      "px": [
+        731.060180664063,
+        283.086883544922
+      ],
+      "t": 0.18,
+      "target": "DarkSphere",
+      "xyz": [
+        -6.0,
+        0.0,
+        -5.0
+      ],
+      "crop_ltrb": [
+        597,
+        179,
+        865,
+        363
+      ],
+      "rgb8_delta_pixels_local": 1526,
+      "rgb8_delta_pixels_full": 1526,
+      "changed_full_bounds": [
+        705,
+        248,
+        762,
+        294
+      ]
+    },
+    "R3-probe0": {
+      "camera": [
+        0.0,
+        39.7364540100098,
+        18.3164710998535
+      ],
+      "description": "房卡时间切片中的玩家",
+      "index": 0,
+      "placement": "room_card",
+      "px": [
+        960.0,
+        767.289245605469
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        0.0,
+        0.0,
+        8.0
+      ],
+      "crop_ltrb": [
+        826,
+        663,
+        1094,
+        847
+      ],
+      "rgb8_delta_pixels_local": 646,
+      "rgb8_delta_pixels_full": 646,
+      "changed_full_bounds": [
+        932,
+        752,
+        974,
+        794
+      ]
+    },
+    "R3-probe1": {
+      "camera": [
+        0.0,
+        39.7364540100098,
+        18.3164710998535
+      ],
+      "description": "CLEANER 位于普通感染 A 内的移动参考",
+      "index": 1,
+      "placement": "movement_reference",
+      "px": [
+        746.322814941406,
+        283.086883544922
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        -5.59999990463257,
+        0.0,
+        -5.0
+      ],
+      "crop_ltrb": [
+        612,
+        179,
+        880,
+        363
+      ],
+      "rgb8_delta_pixels_local": 504,
+      "rgb8_delta_pixels_full": 504,
+      "changed_full_bounds": [
+        722,
+        268,
+        759,
+        303
+      ]
+    },
+    "R3-probe2": {
+      "camera": [
+        0.0,
+        39.7364540100098,
+        18.3164710998535
+      ],
+      "description": "N 弹对照于惯性 D；另在普通感染 A 加入非房卡黑球",
+      "extra": {
+        "DarkSphere": [
+          -6,
+          0,
+          -5
+        ]
+      },
+      "index": 2,
+      "placement": "artificial",
+      "px": [
+        1205.99536132813,
+        521.13623046875
+      ],
+      "t": 0.18,
+      "target": "InertiaN",
+      "xyz": [
+        6.0,
+        0.579999983310699,
+        2.0
+      ],
+      "crop_ltrb": [
+        1072,
+        417,
+        1340,
+        601
+      ],
+      "rgb8_delta_pixels_local": 1050,
+      "rgb8_delta_pixels_full": 1050,
+      "changed_full_bounds": [
+        1188,
+        503,
+        1224,
+        539
+      ]
+    },
+    "R5-probe0": {
+      "camera": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "description": "房卡功能位置 / 查看器安装位",
+      "index": 0,
+      "placement": "room_card",
+      "px": [
+        960.0,
+        636.161071777344
+      ],
+      "t": 0.18,
+      "target": "Guardian",
+      "xyz": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "crop_ltrb": [
+        826,
+        532,
+        1094,
+        716
+      ],
+      "rgb8_delta_pixels_local": 6733,
+      "rgb8_delta_pixels_full": 6733,
+      "changed_full_bounds": [
+        923,
+        584,
+        1021,
+        693
+      ]
+    },
+    "R5-probe1": {
+      "camera": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "description": "功能实体附近的接近参考",
+      "index": 1,
+      "placement": "movement_reference",
+      "px": [
+        1034.08068847656,
+        636.161071777344
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        1.5,
+        0.0,
+        4.0
+      ],
+      "crop_ltrb": [
+        900,
+        532,
+        1168,
+        716
+      ],
+      "rgb8_delta_pixels_local": 826,
+      "rgb8_delta_pixels_full": 826,
+      "changed_full_bounds": [
+        1018,
+        613,
+        1063,
+        663
+      ]
+    },
+    "R5-probe2": {
+      "camera": [
+        0.0,
+        33.3786201477051,
+        15.3858366012573
+      ],
+      "description": "玩家平面中心故意与实体模型中心重叠",
+      "index": 2,
+      "placement": "artificial",
+      "px": [
+        960.0,
+        636.161071777344
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "crop_ltrb": [
+        826,
+        532,
+        1094,
+        716
+      ],
+      "rgb8_delta_pixels_local": 0,
+      "rgb8_delta_pixels_full": 0,
+      "changed_full_bounds": null
+    },
+    "REST-probe0": {
+      "camera": [
+        0.0,
+        27.020788192749,
+        12.4552011489868
+      ],
+      "description": "房卡功能位置 / 查看器安装位",
+      "index": 0,
+      "placement": "room_card",
+      "px": [
+        842.964965820313,
+        456.548461914063
+      ],
+      "t": 0.18,
+      "target": "F",
+      "xyz": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "crop_ltrb": [
+        709,
+        353,
+        977,
+        537
+      ],
+      "rgb8_delta_pixels_local": 6745,
+      "rgb8_delta_pixels_full": 6745,
+      "changed_full_bounds": [
+        803,
+        398,
+        897,
+        505
+      ]
+    },
+    "REST-probe1": {
+      "camera": [
+        0.0,
+        27.020788192749,
+        12.4552011489868
+      ],
+      "description": "功能实体附近的接近参考",
+      "index": 1,
+      "placement": "movement_reference",
+      "px": [
+        841.091430664063,
+        524.118896484375
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        -2.0,
+        0.0,
+        1.25
+      ],
+      "crop_ltrb": [
+        707,
+        420,
+        975,
+        604
+      ],
+      "rgb8_delta_pixels_local": 1225,
+      "rgb8_delta_pixels_full": 1225,
+      "changed_full_bounds": [
+        812,
+        495,
+        870,
+        554
+      ]
+    },
+    "REST-probe2": {
+      "camera": [
+        0.0,
+        27.020788192749,
+        12.4552011489868
+      ],
+      "description": "玩家平面中心故意与实体模型中心重叠",
+      "index": 2,
+      "placement": "artificial",
+      "px": [
+        842.964965820313,
+        456.548461914063
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "crop_ltrb": [
+        709,
+        353,
+        977,
+        537
+      ],
+      "rgb8_delta_pixels_local": 5,
+      "rgb8_delta_pixels_full": 5,
+      "changed_full_bounds": [
+        868,
+        475,
+        870,
+        479
+      ]
+    },
+    "T1-probe0": {
+      "camera": [
+        0.0,
+        27.020788192749,
+        12.4552011489868
+      ],
+      "description": "房卡时间切片中的玩家",
+      "index": 0,
+      "placement": "room_card",
+      "px": [
+        960.0,
+        680.666809082031
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "crop_ltrb": [
+        826,
+        577,
+        1094,
+        761
+      ],
+      "rgb8_delta_pixels_local": 1287,
+      "rgb8_delta_pixels_full": 1287,
+      "changed_full_bounds": [
+        931,
+        650,
+        991,
+        713
+      ]
+    },
+    "T1-probe1": {
+      "camera": [
+        0.0,
+        27.020788192749,
+        12.4552011489868
+      ],
+      "description": "靠近完整白墙，网格整体留在可见地板内",
+      "index": 1,
+      "placement": "movement_reference",
+      "px": [
+        1199.74267578125,
+        786.380554199219
+      ],
+      "t": 0.18,
+      "target": "CLEANER",
+      "xyz": [
+        3.79999995231628,
+        0.0,
+        5.75
+      ],
+      "crop_ltrb": [
+        1066,
+        682,
+        1334,
+        866
+      ],
+      "rgb8_delta_pixels_local": 1327,
+      "rgb8_delta_pixels_full": 1327,
+      "changed_full_bounds": [
+        1171,
+        755,
+        1232,
+        819
+      ]
+    },
+    "T1-probe2": {
+      "camera": [
+        0.0,
+        27.020788192749,
+        12.4552011489868
+      ],
+      "description": "白弹近侧墙交界人工样位，弹丸包络跨边",
+      "index": 2,
+      "placement": "artificial",
+      "px": [
+        1206.66674804688,
+        817.309753417969
+      ],
+      "t": 0.18,
+      "target": "WallWhite",
+      "xyz": [
+        3.79999995231628,
+        0.579999983310699,
+        6.38000011444092
+      ],
+      "crop_ltrb": [
+        1073,
+        713,
+        1341,
+        897
+      ],
+      "rgb8_delta_pixels_local": 292,
+      "rgb8_delta_pixels_full": 292,
+      "changed_full_bounds": [
+        1198,
+        799,
+        1214,
+        819
+      ]
+    }
+  },
+  "priority": {
+    "R3-priority00": {
+      "cue": "房卡起点与五区",
+      "room": "R3",
+      "t": 0.12,
+      "rgb8_delta_pixels_full": 359,
+      "changed_full_bounds": [
+        675,
+        215,
+        1273,
+        639
+      ],
+      "focus_crop_ltrb": [
+        1096,
+        506,
+        1352,
+        650
+      ],
+      "rgb8_delta_pixels_local": 121
+    },
+    "R3-priority01": {
+      "cue": "取样 · A 外围逐格恢复",
+      "room": "R3",
+      "t": 0.72,
+      "rgb8_delta_pixels_full": 303,
+      "changed_full_bounds": [
+        675,
+        215,
+        1272,
+        638
+      ],
+      "focus_crop_ltrb": [
+        1096,
+        504,
+        1352,
+        648
+      ],
+      "rgb8_delta_pixels_local": 96
+    },
+    "R3-priority02": {
+      "cue": "取样 · A 净化并传至 C",
+      "room": "R3",
+      "t": 1.47,
+      "rgb8_delta_pixels_full": 239,
+      "changed_full_bounds": [
+        677,
+        217,
+        1271,
+        637
+      ],
+      "focus_crop_ltrb": [
+        1096,
+        504,
+        1352,
+        648
+      ],
+      "rgb8_delta_pixels_local": 112
+    },
+    "R3-priority03": {
+      "cue": "取样 · B 外围恢复",
+      "room": "R3",
+      "t": 2.07,
+      "rgb8_delta_pixels_full": 169,
+      "changed_full_bounds": [
+        759,
+        244,
+        1274,
+        637
+      ],
+      "focus_crop_ltrb": [
+        1096,
+        504,
+        1352,
+        648
+      ],
+      "rgb8_delta_pixels_local": 110
+    },
+    "R3-priority04": {
+      "cue": "S 直接恢复 A／B／C",
+      "room": "R3",
+      "t": 2.62,
+      "rgb8_delta_pixels_full": 318,
+      "changed_full_bounds": [
+        674,
+        217,
+        1271,
+        638
+      ],
+      "focus_crop_ltrb": [
+        1096,
+        506,
+        1352,
+        650
+      ],
+      "rgb8_delta_pixels_local": 97
+    },
+    "R3-priority05": {
+      "cue": "取样 · 停源并递归净化",
+      "room": "R3",
+      "t": 3.77,
+      "rgb8_delta_pixels_full": 187,
+      "changed_full_bounds": [
+        677,
+        247,
+        1275,
+        637
+      ],
+      "focus_crop_ltrb": [
+        1096,
+        504,
+        1352,
+        648
+      ],
+      "rgb8_delta_pixels_local": 125,
+      "included_in_priority_sheet": true
+    },
+    "R3-priority06": {
+      "cue": "停源后再感染无效",
+      "room": "R3",
+      "t": 4.97,
+      "rgb8_delta_pixels_full": 174,
+      "changed_full_bounds": [
+        759,
+        490,
+        1254,
+        638
+      ],
+      "focus_crop_ltrb": [
+        1096,
+        504,
+        1352,
+        648
+      ],
+      "rgb8_delta_pixels_local": 122
+    },
+    "R5-priority00": {
+      "cue": "首批 N01 与守护起点",
+      "room": "R5",
+      "t": 0.12,
+      "rgb8_delta_pixels_full": 0,
+      "changed_full_bounds": null,
+      "focus_crop_ltrb": null,
+      "rgb8_delta_pixels_local": 0
+    },
+    "R5-priority01": {
+      "cue": "切至末批 · 节点 2/6，区内供能",
+      "room": "R5",
+      "t": 0.57,
+      "rgb8_delta_pixels_full": 0,
+      "changed_full_bounds": null,
+      "focus_crop_ltrb": null,
+      "rgb8_delta_pixels_local": 0
+    },
+    "R5-priority02": {
+      "cue": "白弹拦截一颗 Y",
+      "room": "R5",
+      "t": 1.74,
+      "rgb8_delta_pixels_full": 17,
+      "changed_full_bounds": [
+        932,
+        420,
+        972,
+        452
+      ],
+      "focus_crop_ltrb": [
+        824,
+        364,
+        1080,
+        508
+      ],
+      "rgb8_delta_pixels_local": 17,
+      "included_in_priority_sheet": true
+    },
+    "R5-priority03": {
+      "cue": "另一颗 Y 命中 · 1/6",
+      "room": "R5",
+      "t": 2.57,
+      "rgb8_delta_pixels_full": 33,
+      "changed_full_bounds": [
+        942,
+        579,
+        968,
+        589
+      ],
+      "focus_crop_ltrb": [
+        827,
+        512,
+        1083,
+        656
+      ],
+      "rgb8_delta_pixels_local": 33,
+      "included_in_priority_sheet": true
+    },
+    "R5-priority04": {
+      "cue": "节点毁坏 · 撤销供能",
+      "room": "R5",
+      "t": 3.52,
+      "rgb8_delta_pixels_full": 40,
+      "changed_full_bounds": [
+        986,
+        587,
+        998,
+        609
+      ],
+      "focus_crop_ltrb": [
+        864,
+        526,
+        1120,
+        670
+      ],
+      "rgb8_delta_pixels_local": 40,
+      "included_in_priority_sheet": true
+    },
+    "R5-priority05": {
+      "cue": "独立成功样例 · 3/6",
+      "room": "R5",
+      "t": 4.37,
+      "rgb8_delta_pixels_full": 0,
+      "changed_full_bounds": null,
+      "focus_crop_ltrb": null,
+      "rgb8_delta_pixels_local": 0
+    },
+    "R5-priority06": {
+      "cue": "守护结束 · 撤销供能",
+      "room": "R5",
+      "t": 4.9,
+      "rgb8_delta_pixels_full": 0,
+      "changed_full_bounds": null,
+      "focus_crop_ltrb": null,
+      "rgb8_delta_pixels_local": 0
+    }
+  }
+}

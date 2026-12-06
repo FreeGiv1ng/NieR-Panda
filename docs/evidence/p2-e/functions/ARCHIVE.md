@@ -1,6 +1,6 @@
 # P2-E.4 正式归档 · 六类功能实体
 
-2026-12-06。用户实际观看首轮并接受五项，ChatGPT 独立材料初审通过，无阻塞项，无须 R1。DEC-112 将六类功能实体首轮视觉及已验收试件确认为工程基线。GitHub 固定提交独立复审待执行。归档沿用首轮模型、试件与送验原件。[首轮报告、运行方法与证据](FIRST_LOOK.md) · [父提交 E.3](https://github.com/FreeGiv1ng/NieR-Panda/commit/095f7fc93b6ed8279debe5ba6e27017bca079527) · [决策记录](../../../DECISIONS.md)
+2026-12-06。用户实际观看首轮并接受五项，ChatGPT 独立材料初审通过，无阻塞项，无须 R1。DEC-112 将六类功能实体首轮视觉及已验收试件确认为工程基线。ChatGPT 固定提交独立复审通过，接受为正式工程基线，零阻塞项、零必要修订项，无须 R1。归档沿用首轮模型、试件与送验原件。[首轮报告、运行方法与证据](FIRST_LOOK.md) · [父提交 E.3](https://github.com/FreeGiv1ng/NieR-Panda/commit/095f7fc93b6ed8279debe5ba6e27017bca079527) · [决策记录](../../../DECISIONS.md)
 
 ## 用户实际接受的画面
 
@@ -33,7 +33,17 @@ Codex 首轮实际运行 Godot，模型 115 项、状态 109 项、布局 114 �
 
 Codex 归档前再次比对首轮包 37 件与工作树，37/37 原始字节相同。与待归档 Git blob 对照，33 件字节相同，4 份 JSON 仅换行不同。23 个运行文件的工作树字节均与实测版本相同，其中 12 个暂存 blob 字节相同，11 个仅换行不同。保留三份首轮 GDScript 文件的末尾空行。
 
-## 固定提交复审入口与后续验证
+## ChatGPT 固定提交独立复审（2026-12-06 补记）
+
+ChatGPT 通过 GitHub 连接器核对受审提交 `ac1256f393e3428952bc35eff481106732f31fa4`、唯一父提交 `095f7fc93b6ed8279debe5ba6e27017bca079527` 和 69 个变更路径。复审时远程 main 指向受审提交。DEC-112 与用户五项实际验收一致，E.3 固定提交复审补记正确。[E.4 固定提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/ac1256f393e3428952bc35eff481106732f31fa4)
+
+独立检查覆盖关键源码、六类模型职责、16 个计划内实例（14 Must、2 个首版 Should）、文件／修复／检查点／扩展晶体／守护／单向传输状态与功能关系、三格通路／侧舱／紧凑 CP-03 布置、供能矩形及含边界规则。独立复算 H 平台距主通路边缘约 0.420 格，CP-03 动态包络距边缘约 0.099 格，R5 连续供能面积 72 平方格。[布局](layout.json) · [状态](state.json)
+
+首轮包 37 件逐一对应固定提交 Git blob。33 件原始字节相同，inheritance.json、media.json、raster.json、regression.json 四件规范化 CRLF/LF 后完全相同。上表六段媒体均与固定 blob 一致，本次独立完整解码分别为 216、246、252、312、330、231 帧，合计 1,587 帧／26.45 秒，均为 1920×1080、60 fps，无解码错误。[媒体记录](media.json)
+
+ChatGPT 未重新运行 Godot，也未穷尽审读 69 个变更路径中的全部文件。115 项模型、109 项状态、114 项布局及 25 项工程回归为 Codex 首轮实测。
+
+## 运行入口与后续验证
 
 使用 Godot 打开查看器场景并按 F6。数字 1～9 选场，左右键选状态，空格暂停或播放，R 重播，Esc 重置，F1 显示帮助。可从共享模型、布局与事件脚本追溯到各检测记录。[查看器](../../../../scenes/visual_tests/p2_e/functions/inspection.tscn) · [模型及状态](../../../../assets/functions/entity.gd) · [几何](../../../../assets/functions/geometry.gd) · [空间配置](../../../../scenes/visual_tests/p2_e/functions/layout.gd) · [事件](../../../../scenes/visual_tests/p2_e/functions/events.gd) · [供能区域](../../../../scenes/visual_tests/p2_e/functions/supply.gd)
 

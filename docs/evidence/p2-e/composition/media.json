@@ -1,0 +1,241 @@
+{
+  "engine": "4.7.2-stable (official)",
+  "renderer": "forward_plus",
+  "capture": "60 Hz externally sampled GPU framebuffer, original JPEG sequence; H.264 with selectable Chinese cue subtitles",
+  "clips": {
+    "R3": {
+      "decoded_frames": 321,
+      "decoded_duration_seconds": 5.35,
+      "fps": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "decoder_exit": 0,
+      "distinct_rgb320x180_frames": 318,
+      "changed_adjacent_pairs": 317,
+      "subtitle_count": 7,
+      "samples": [
+        {
+          "frame": 102,
+          "seconds": 1.7,
+          "title": "A→C 贴地递归",
+          "native_crop_center": [
+            700,
+            365
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9613845486111111,
+            0.9744044174382716,
+            1.863455825617284
+          ]
+        },
+        {
+          "frame": 154,
+          "seconds": 2.566666666666667,
+          "title": "S 直接恢复 A／B／C · A 侧",
+          "native_crop_center": [
+            730,
+            315
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9551576967592592,
+            0.9731129436728395,
+            1.8861853780864197
+          ]
+        },
+        {
+          "frame": 245,
+          "seconds": 4.083333333333333,
+          "title": "源已停用",
+          "native_crop_center": [
+            955,
+            285
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9595698302469136,
+            0.9693610146604938,
+            1.801796875
+          ]
+        }
+      ],
+      "sha256": "238617bf4769f095347b894a5613329a3c914c9c83e4a896b84f13ad44fa8918"
+    },
+    "R5": {
+      "decoded_frames": 318,
+      "decoded_duration_seconds": 5.3,
+      "fps": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "decoder_exit": 0,
+      "distinct_rgb320x180_frames": 301,
+      "changed_adjacent_pairs": 300,
+      "subtitle_count": 7,
+      "samples": [
+        {
+          "frame": 101,
+          "seconds": 1.6833333333333333,
+          "title": "拦截余屑与后续 Y",
+          "native_crop_center": [
+            960,
+            450
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9651311728395062,
+            0.9763570601851852,
+            1.9384645061728396
+          ]
+        },
+        {
+          "frame": 152,
+          "seconds": 2.533333333333333,
+          "title": "节点 1/6",
+          "native_crop_center": [
+            957,
+            614
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9668552276234568,
+            0.9743942901234568,
+            1.9449377893518518
+          ]
+        },
+        {
+          "frame": 211,
+          "seconds": 3.5166666666666666,
+          "title": "毁坏 · 供能撤销",
+          "native_crop_center": [
+            937,
+            651
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9393913966049383,
+            0.9699672067901235,
+            1.7765576774691358
+          ]
+        }
+      ],
+      "sha256": "52ab8ff8b6dbf7388764ff765b2bb0221e1ea1074160547a89161a94ce5d3d89"
+    },
+    "R6": {
+      "decoded_frames": 243,
+      "decoded_duration_seconds": 4.05,
+      "fps": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "decoder_exit": 0,
+      "distinct_rgb320x180_frames": 243,
+      "changed_adjacent_pairs": 242,
+      "subtitle_count": 4,
+      "samples": [
+        {
+          "frame": 71,
+          "seconds": 1.1833333333333333,
+          "title": "空中保护传输",
+          "native_crop_center": [
+            960,
+            264
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9458738425925926,
+            0.9670134066358025,
+            1.8242655285493827
+          ]
+        },
+        {
+          "frame": 131,
+          "seconds": 2.183333333333333,
+          "title": "N04 与复制源",
+          "native_crop_center": [
+            1200,
+            380
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9460016396604938,
+            0.9694386574074074,
+            1.8295597029320987
+          ]
+        },
+        {
+          "frame": 182,
+          "seconds": 3.033333333333333,
+          "title": "解保 · 黑色机体",
+          "native_crop_center": [
+            1177,
+            294
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9454451195987654,
+            0.9677035108024692,
+            1.8233159722222223
+          ]
+        }
+      ],
+      "sha256": "4d43c4661fd3bdb6796060e973220331934672f364cce89dcafec2eea1ee7839"
+    },
+    "B": {
+      "decoded_frames": 369,
+      "decoded_duration_seconds": 6.15,
+      "fps": 60,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "decoder_exit": 0,
+      "distinct_rgb320x180_frames": 369,
+      "changed_adjacent_pairs": 368,
+      "subtitle_count": 8,
+      "samples": [
+        {
+          "frame": 113,
+          "seconds": 1.8833333333333333,
+          "title": "II · 有效保护",
+          "native_crop_center": [
+            877,
+            336
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9440354938271605,
+            0.9614626736111112,
+            1.781177662037037
+          ]
+        },
+        {
+          "frame": 227,
+          "seconds": 3.783333333333333,
+          "title": "III · 三路锁线",
+          "native_crop_center": [
+            1044,
+            435
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9872926311728395,
+            0.9798514660493827,
+            1.8675144675925925
+          ]
+        },
+        {
+          "frame": 319,
+          "seconds": 5.316666666666666,
+          "title": "三轮已发 · 九颗 YNY",
+          "native_crop_center": [
+            1125,
+            546
+          ],
+          "mean_abs_rgb8_difference_vs_gpu_jpeg": [
+            0.9429108796296296,
+            0.9538667052469135,
+            1.790126350308642
+          ]
+        }
+      ],
+      "sha256": "948739779ab1046e6e51ecefe3a0981f08c4a1702e6cd10edeff396a2bf023ed"
+    }
+  },
+  "total_frames": 1251,
+  "total_seconds": 20.85
+}

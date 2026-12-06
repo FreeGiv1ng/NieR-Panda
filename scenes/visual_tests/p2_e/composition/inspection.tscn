@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/visual_tests/p2_b/inspection.tscn" id="1"]
+[ext_resource type="Script" path="res://scenes/visual_tests/p2_e/composition/inspection.gd" id="2"]
+[ext_resource type="Script" path="res://scenes/visual_tests/p2_e/composition/envelopes.gd" id="3"]
+
+[node name="RoomComposition" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Envelopes" type="Control" parent="Stage"]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+visible = false
+script = ExtResource("3")
+
+[node name="Controls" type="Label" parent="."]
+offset_left = 14.0
+offset_top = 8.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.1, 0.09, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 16
+

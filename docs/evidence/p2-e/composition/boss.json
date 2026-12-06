@@ -1,0 +1,604 @@
+{
+  "checks": 253,
+  "failures": [],
+  "poses": [
+    {
+      "core": false,
+      "model_state": 0,
+      "peripheral": false,
+      "ring_count": 20,
+      "t": 0.3,
+      "transfer_chips": 0
+    },
+    {
+      "core": false,
+      "model_state": 1,
+      "peripheral": false,
+      "ring_count": 0,
+      "t": 1.1,
+      "transfer_chips": 0
+    },
+    {
+      "core": true,
+      "model_state": 2,
+      "peripheral": true,
+      "ring_count": 0,
+      "t": 1.82,
+      "transfer_chips": 6
+    },
+    {
+      "core": false,
+      "model_state": 3,
+      "peripheral": true,
+      "ring_count": 0,
+      "t": 2.85,
+      "transfer_chips": 0
+    },
+    {
+      "core": false,
+      "model_state": 4,
+      "peripheral": false,
+      "ring_count": 0,
+      "t": 3.37,
+      "transfer_chips": 0
+    }
+  ],
+  "probes": {
+    "B": [
+      {
+        "description": "房卡时间切片中的玩家",
+        "index": 0,
+        "placement": "room_card",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          10.0
+        ]
+      },
+      {
+        "description": "Boss 正后：1.50 格诊断圆与玩家网格相切，中心距 1.99 格",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          -3.99000000953674
+        ]
+      },
+      {
+        "description": "故意进入 Boss 参考圆，中心距 1.05 格",
+        "index": 2,
+        "placement": "artificial",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          -3.04999995231628
+        ]
+      }
+    ],
+    "CORE": [
+      {
+        "description": "房卡功能位置 / 查看器安装位",
+        "index": 0,
+        "placement": "room_card",
+        "target": "CP-BOSS",
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "description": "功能实体附近的接近参考",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          1.5
+        ]
+      },
+      {
+        "description": "玩家平面中心故意与实体模型中心重叠",
+        "index": 2,
+        "placement": "artificial",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "CP03": [
+      {
+        "description": "房卡功能位置 / 查看器安装位",
+        "index": 0,
+        "placement": "room_card",
+        "target": "CP-03",
+        "xyz": [
+          -2.20000004768372,
+          1.0,
+          -10.0
+        ]
+      },
+      {
+        "description": "功能实体附近的接近参考",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          -10.0
+        ]
+      },
+      {
+        "description": "玩家平面中心故意与实体模型中心重叠",
+        "index": 2,
+        "placement": "artificial",
+        "target": "CLEANER",
+        "xyz": [
+          -2.20000004768372,
+          0.0,
+          -10.0
+        ]
+      }
+    ],
+    "H": [
+      {
+        "description": "房卡功能位置 / 查看器安装位",
+        "index": 0,
+        "placement": "room_card",
+        "target": "H-01",
+        "xyz": [
+          -3.0,
+          0.0,
+          -11.0
+        ]
+      },
+      {
+        "description": "功能实体附近的接近参考",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          -1.95000004768372,
+          0.0,
+          -11.0
+        ]
+      },
+      {
+        "description": "玩家平面中心故意与实体模型中心重叠",
+        "index": 2,
+        "placement": "artificial",
+        "target": "CLEANER",
+        "xyz": [
+          -3.0,
+          0.0,
+          -11.0
+        ]
+      }
+    ],
+    "R1": [
+      {
+        "description": "房卡功能位置 / 查看器安装位",
+        "index": 0,
+        "placement": "room_card",
+        "target": "A",
+        "xyz": [
+          -4.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "description": "功能实体附近的接近参考",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          -4.0,
+          0.0,
+          2.25
+        ]
+      },
+      {
+        "description": "玩家平面中心故意与实体模型中心重叠",
+        "index": 2,
+        "placement": "artificial",
+        "target": "CLEANER",
+        "xyz": [
+          -4.0,
+          0.0,
+          1.0
+        ]
+      }
+    ],
+    "R2": [
+      {
+        "description": "房卡时间切片中的玩家",
+        "index": 0,
+        "placement": "room_card",
+        "target": "CLEANER",
+        "xyz": [
+          -1.0,
+          0.0,
+          6.0
+        ]
+      },
+      {
+        "description": "靠近完整白墙，网格整体留在可见地板内",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          3.79999995231628,
+          0.0,
+          7.75
+        ]
+      },
+      {
+        "description": "白弹近侧墙交界人工样位，弹丸包络跨边",
+        "index": 2,
+        "placement": "artificial",
+        "target": "WallWhite",
+        "xyz": [
+          3.79999995231628,
+          0.579999983310699,
+          8.38000011444092
+        ]
+      }
+    ],
+    "R3": [
+      {
+        "description": "房卡时间切片中的玩家",
+        "index": 0,
+        "placement": "room_card",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      {
+        "description": "CLEANER 位于普通感染 A 内的移动参考",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          -5.59999990463257,
+          0.0,
+          -5.0
+        ]
+      },
+      {
+        "description": "N 弹对照于惯性 D；另在普通感染 A 加入非房卡黑球",
+        "extra": {
+          "DarkSphere": [
+            -6,
+            0,
+            -5
+          ]
+        },
+        "index": 2,
+        "placement": "artificial",
+        "target": "InertiaN",
+        "xyz": [
+          6.0,
+          0.579999983310699,
+          2.0
+        ]
+      }
+    ],
+    "R4": [
+      {
+        "description": "房卡时间切片中的玩家",
+        "index": 0,
+        "placement": "room_card",
+        "target": "CLEANER",
+        "xyz": [
+          -1.0,
+          0.0,
+          6.0
+        ]
+      },
+      {
+        "description": "靠近完整白墙，网格整体留在可见地板内",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          3.79999995231628,
+          0.0,
+          7.75
+        ]
+      },
+      {
+        "description": "白弹近侧墙交界人工样位，弹丸包络跨边",
+        "index": 2,
+        "placement": "artificial",
+        "target": "WallWhite",
+        "xyz": [
+          3.79999995231628,
+          0.579999983310699,
+          8.38000011444092
+        ]
+      }
+    ],
+    "R5": [
+      {
+        "description": "房卡功能位置 / 查看器安装位",
+        "index": 0,
+        "placement": "room_card",
+        "target": "Guardian",
+        "xyz": [
+          0.0,
+          0.0,
+          4.0
+        ]
+      },
+      {
+        "description": "功能实体附近的接近参考",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          1.5,
+          0.0,
+          4.0
+        ]
+      },
+      {
+        "description": "玩家平面中心故意与实体模型中心重叠",
+        "index": 2,
+        "placement": "artificial",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          4.0
+        ]
+      }
+    ],
+    "R6": [
+      {
+        "description": "房卡时间切片中的玩家",
+        "index": 0,
+        "placement": "room_card",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          8.0
+        ]
+      },
+      {
+        "description": "靠近完整白墙，网格整体留在可见地板内",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          3.79999995231628,
+          0.0,
+          9.75
+        ]
+      },
+      {
+        "description": "白弹近侧墙交界人工样位，弹丸包络跨边",
+        "index": 2,
+        "placement": "artificial",
+        "target": "WallWhite",
+        "xyz": [
+          3.79999995231628,
+          0.579999983310699,
+          10.3800001144409
+        ]
+      }
+    ],
+    "REST": [
+      {
+        "description": "房卡功能位置 / 查看器安装位",
+        "index": 0,
+        "placement": "room_card",
+        "target": "F",
+        "xyz": [
+          -2.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "description": "功能实体附近的接近参考",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          -2.0,
+          0.0,
+          1.25
+        ]
+      },
+      {
+        "description": "玩家平面中心故意与实体模型中心重叠",
+        "index": 2,
+        "placement": "artificial",
+        "target": "CLEANER",
+        "xyz": [
+          -2.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "STORY": [
+      {
+        "description": "房卡功能位置 / 查看器安装位",
+        "index": 0,
+        "placement": "room_card",
+        "target": "CP-01",
+        "xyz": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "description": "功能实体附近的接近参考",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          1.5
+        ]
+      },
+      {
+        "description": "玩家平面中心故意与实体模型中心重叠",
+        "index": 2,
+        "placement": "artificial",
+        "target": "CLEANER",
+        "xyz": [
+          -1.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "T1": [
+      {
+        "description": "房卡时间切片中的玩家",
+        "index": 0,
+        "placement": "room_card",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          4.0
+        ]
+      },
+      {
+        "description": "靠近完整白墙，网格整体留在可见地板内",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          3.79999995231628,
+          0.0,
+          5.75
+        ]
+      },
+      {
+        "description": "白弹近侧墙交界人工样位，弹丸包络跨边",
+        "index": 2,
+        "placement": "artificial",
+        "target": "WallWhite",
+        "xyz": [
+          3.79999995231628,
+          0.579999983310699,
+          6.38000011444092
+        ]
+      }
+    ],
+    "T2": [
+      {
+        "description": "房卡时间切片中的玩家",
+        "index": 0,
+        "placement": "room_card",
+        "target": "CLEANER",
+        "xyz": [
+          0.0,
+          0.0,
+          4.0
+        ]
+      },
+      {
+        "description": "靠近完整白墙，网格整体留在可见地板内",
+        "index": 1,
+        "placement": "movement_reference",
+        "target": "CLEANER",
+        "xyz": [
+          3.79999995231628,
+          0.0,
+          5.75
+        ]
+      },
+      {
+        "description": "白弹近侧墙交界人工样位，弹丸包络跨边",
+        "index": 2,
+        "placement": "artificial",
+        "target": "WallWhite",
+        "xyz": [
+          3.79999995231628,
+          0.579999983310699,
+          6.38000011444092
+        ]
+      }
+    ]
+  },
+  "scope": "Visual preset, reference stands and intentional overlaps. Native camera and actual shared meshes. Navigation, combat and fairness remain open.",
+  "third_phase": [
+    {
+      "B03_shots": 6,
+      "B05_shots": 0,
+      "B05_warnings": 0,
+      "phase_time": 5.67,
+      "t": 3.37,
+      "white": true
+    },
+    {
+      "B03_shots": 6,
+      "B05_shots": 0,
+      "B05_warnings": 3,
+      "phase_time": 5.8,
+      "t": 3.5,
+      "white": true
+    },
+    {
+      "B03_shots": 3,
+      "B05_shots": 0,
+      "B05_warnings": 3,
+      "phase_time": 6.08,
+      "t": 3.78,
+      "white": true
+    },
+    {
+      "B03_shots": 0,
+      "B05_shots": 3,
+      "B05_warnings": 3,
+      "phase_time": 7.0,
+      "t": 4.7,
+      "white": false
+    },
+    {
+      "B03_shots": 0,
+      "B05_shots": 6,
+      "B05_warnings": 3,
+      "phase_time": 7.16,
+      "t": 4.86,
+      "white": false
+    },
+    {
+      "B03_shots": 0,
+      "B05_shots": 6,
+      "B05_warnings": 3,
+      "phase_time": 7.21,
+      "t": 4.91,
+      "white": false
+    },
+    {
+      "B03_shots": 0,
+      "B05_shots": 9,
+      "B05_warnings": 0,
+      "phase_time": 7.32,
+      "t": 5.02,
+      "white": false
+    }
+  ]
+}
