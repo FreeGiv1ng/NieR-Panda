@@ -1,0 +1,446 @@
+{
+	"checks": [
+		[
+			"surviving emitter / control / 0.008000000000",
+			"install",
+			true
+		],
+		[
+			"surviving emitter / control / 0.008000000000",
+			"source survived",
+			true
+		],
+		[
+			"surviving emitter / control / 0.008000000000",
+			"active mission",
+			true
+		],
+		[
+			"surviving emitter / control / 0.008000000000",
+			"new Y cancels the original white",
+			true
+		],
+		[
+			"surviving emitter / control / 0.008000000000",
+			"independent target unharmed",
+			true
+		],
+		[
+			"surviving emitter / control / 0.008000000000",
+			"remaining projectile identities",
+			true
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			"install",
+			true
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			"source survived",
+			true
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			"active mission",
+			true
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			"1 HP and immune contact",
+			true
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			"new Y cancels the original white",
+			false
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			"independent target unharmed",
+			false
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			"remaining projectile identities",
+			false
+		]
+	],
+	"events": [
+		[
+			"surviving emitter / control / 0.008000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.608,
+				"faction": "player",
+				"id": 1,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-2.55, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"surviving emitter / control / 0.008000000000",
+			{
+				"damage": 1,
+				"direction": "(0.242536, 0.0, 0.970143)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 2,
+				"interceptable": true,
+				"kind": "y",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 5.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"surviving emitter / control / 0.008000000000",
+			{
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"other": 2,
+				"other_position": "(-3.0, 0.58, -2.0)",
+				"position": "(-2.55, 0.58, -2.0)",
+				"relative_velocity": "(14.78732, 0.0, -4.850713)",
+				"time": 0.008,
+				"type": "cancel",
+				"witness_xz": "(-2.81, -2.0)"
+			}
+		],
+		[
+			"surviving emitter / control / 0.008000000000",
+			{
+				"id": 1,
+				"kind": "player",
+				"position": "(-2.55, 0.58, -2.0)",
+				"reason": "cancel",
+				"time": 0.008,
+				"type": "exit"
+			}
+		],
+		[
+			"surviving emitter / control / 0.008000000000",
+			{
+				"id": 2,
+				"kind": "y",
+				"position": "(-3.0, 0.58, -2.0)",
+				"reason": "cancel",
+				"time": 0.008,
+				"type": "exit"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"damage": 4,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 4.801,
+				"faction": "enemy",
+				"id": 1,
+				"interceptable": false,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"speed": 0.0,
+				"time": 0.001,
+				"type": "shot"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 2,
+				"interceptable": false,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"speed": 0.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"damage": 1,
+				"direction": "(1.0, 0.0, 0.0)",
+				"expires": 1.608,
+				"faction": "player",
+				"id": 3,
+				"interceptable": false,
+				"kind": "player",
+				"position": "(-2.55, 0.58, -2.0)",
+				"speed": 16.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"id": 1,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"time": 0.001,
+				"type": "graze_enter"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"amount": 4,
+				"id": 1,
+				"initial_overlap_or_touch": true,
+				"part": "player_hurt",
+				"position": "(-1.0, 0.0, 6.0)",
+				"relative_velocity": "(0.0, 0.0, 0.0)",
+				"shot_position": "(-1.0, 0.0, 6.0)",
+				"source_center": "(-1.0, 0.0, 6.0)",
+				"target": "",
+				"time": 0.001,
+				"type": "contact",
+				"witness_xz": "(-1.0, 6.0)"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"amount": 4,
+				"hp": 1,
+				"sources": [
+					{
+						"damage": 4,
+						"shot": 1,
+						"target": ""
+					}
+				],
+				"time": 0.001,
+				"type": "damage"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"entered": 0.001,
+				"id": 1,
+				"kind": "n",
+				"reason": "player_hit",
+				"time": 0.001,
+				"type": "graze_rejected"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"id": 1,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"reason": "player_hit",
+				"time": 0.001,
+				"type": "exit"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"id": 2,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"time": 0.008,
+				"type": "graze_enter"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"amount": 1,
+				"born_inside": false,
+				"hp": 7,
+				"id": 3,
+				"initial_overlap_or_touch": true,
+				"part": "black",
+				"parts": [
+					"black"
+				],
+				"position": "(-2.55, 0.58, -2.0)",
+				"protected": false,
+				"relative_velocity_by_part": {
+					"black": "(16.0, 0.0, 0.0)"
+				},
+				"root_relative_velocity": "(16.0, 0.0, 0.0)",
+				"target": "anchor",
+				"target_angular_velocity": "(0.0, 0.0, 0.0)",
+				"target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (-2.2, 0.0, -2.0)]",
+				"time": 0.008,
+				"type": "target_hit",
+				"witness_xz_by_part": {
+					"black": "(-2.29, -2.0)"
+				}
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"id": 3,
+				"kind": "player",
+				"position": "(-2.55, 0.58, -2.0)",
+				"reason": "black",
+				"time": 0.008,
+				"type": "exit"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"amount": 1,
+				"id": 2,
+				"initial_overlap_or_touch": true,
+				"part": "player_hurt",
+				"position": "(-1.0, 0.0, 6.0)",
+				"relative_velocity": "(0.0, 0.0, 0.0)",
+				"shot_position": "(-1.0, 0.0, 6.0)",
+				"source_center": "(-1.0, 0.0, 6.0)",
+				"target": "",
+				"time": 0.008,
+				"type": "contact",
+				"witness_xz": "(-1.0, 6.0)"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"entered": 0.008,
+				"id": 2,
+				"kind": "n",
+				"reason": "immune_contact",
+				"time": 0.008,
+				"type": "graze_rejected"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"amount": 1,
+				"id": 2,
+				"initial_overlap_or_touch": true,
+				"part": "player_hurt",
+				"position": "(-1.0, 0.0, 6.0)",
+				"relative_velocity": "(0.0, 0.0, 0.0)",
+				"shot_position": "(-1.0, 0.0, 6.0)",
+				"source_center": "(-1.0, 0.0, 6.0)",
+				"target": "",
+				"time": 0.008,
+				"type": "immune",
+				"witness_xz": "(-1.0, 6.0)"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"damage": 1,
+				"direction": "(0.242536, 0.0, 0.970143)",
+				"expires": 4.808,
+				"faction": "enemy",
+				"id": 4,
+				"interceptable": true,
+				"kind": "y",
+				"position": "(-3.0, 0.58, -2.0)",
+				"speed": 5.0,
+				"time": 0.008,
+				"type": "shot"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"id": 2,
+				"kind": "n",
+				"position": "(-1.0, 0.0, 6.0)",
+				"reason": "session_exit",
+				"time": 0.016666666666666666,
+				"type": "exit"
+			}
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			{
+				"id": 4,
+				"kind": "y",
+				"position": "(-2.98949, 0.58, -1.95796)",
+				"reason": "session_exit",
+				"time": 0.016666666666666666,
+				"type": "exit"
+			}
+		]
+	],
+	"failed": [
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			"new Y cancels the original white",
+			false
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			"independent target unharmed",
+			false
+		],
+		[
+			"surviving emitter / hurt protection / 0.008000000000",
+			"remaining projectile identities",
+			false
+		]
+	],
+	"observations": [
+		{
+			"dash_until": -1e99999,
+			"hp": 5,
+			"protected_until": -1e99999,
+			"required": [
+				"source",
+				"anchor"
+			],
+			"scenario": "surviving emitter / control / 0.008000000000",
+			"shots": {},
+			"status": "active",
+			"targets": {
+				"anchor": 8,
+				"source": 2
+			}
+		},
+		{
+			"dash_until": -1e99999,
+			"hp": 1,
+			"protected_until": 1.001,
+			"required": [
+				"source",
+				"anchor"
+			],
+			"scenario": "surviving emitter / hurt protection / 0.008000000000",
+			"shots": {
+				"2": {
+					"born": 0.008,
+					"kind": "n",
+					"source": ""
+				},
+				"4": {
+					"born": 0.008,
+					"kind": "y",
+					"source": "source"
+				}
+			},
+			"status": "active",
+			"targets": {
+				"anchor": 7,
+				"source": 2
+			}
+		}
+	]
+}

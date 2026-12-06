@@ -1,0 +1,248 @@
+{
+  "clean_project_build_existed_before_first_invocation": false,
+  "driver_git_blob": "49866a733b59f7f8c8853e629bfa9666f7d357ed",
+  "runs": [
+    {
+      "probe": "cp01",
+      "processes": [
+        {
+          "case": "confirm",
+          "exit": 0,
+          "checks": 10,
+          "steps": 28,
+          "real_denied_renames": 1,
+          "actual_file_sha256": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58",
+          "record": "commit-0000000000000001"
+        },
+        {
+          "case": "restart-confirm",
+          "exit": 0,
+          "checks": 2,
+          "steps": 0,
+          "real_denied_renames": 0,
+          "actual_file_sha256": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58",
+          "record": "commit-0000000000000001"
+        }
+      ],
+      "files": [
+        {
+          "path": "confirm/engine.log",
+          "matches_archive": true,
+          "sha256": "171652d326163911055dc1016f70cacbdb51785b32977f78c328f50e36920c5e",
+          "bytes": 466
+        },
+        {
+          "path": "confirm/results.json",
+          "matches_archive": false,
+          "sha256": "7a1254e88aaec7055f476a70d32c97677ac1c5223ce25beca3e7b1ebc2ef4c37",
+          "bytes": 4498
+        },
+        {
+          "path": "confirm/trace.jsonl.gz",
+          "matches_archive": true,
+          "sha256": "2f88ecb77131ccf1f0290156b0d2af6aa953e4a4f65c790ba84058ba2cedc466",
+          "bytes": 22801
+        },
+        {
+          "path": "processes.json",
+          "matches_archive": true,
+          "sha256": "a4b3f0f826af6ab34c0288c6afbb81c46378fff10a0776c4c870fb4178f1895b",
+          "bytes": 521
+        },
+        {
+          "path": "restart-confirm/engine.log",
+          "matches_archive": true,
+          "sha256": "3864cc5be6b92671f3b1713f77825fbd6df51431ed6a126c34c97ed4fb8c9e79",
+          "bytes": 123
+        },
+        {
+          "path": "restart-confirm/results.json",
+          "matches_archive": false,
+          "sha256": "5e0512a581800b201510143218e6a5873594395df720c3f34e45607d83dd7735",
+          "bytes": 1146
+        },
+        {
+          "path": "restart-confirm/trace.jsonl.gz",
+          "matches_archive": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        }
+      ]
+    },
+    {
+      "probe": "cp03",
+      "processes": [
+        {
+          "case": "confirm",
+          "exit": 0,
+          "checks": 50,
+          "steps": 2767,
+          "real_denied_renames": 2,
+          "actual_file_sha256": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+          "record": "commit-0000000000000003"
+        },
+        {
+          "case": "restart-confirm",
+          "exit": 0,
+          "checks": 2,
+          "steps": 0,
+          "real_denied_renames": 0,
+          "actual_file_sha256": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+          "record": "commit-0000000000000003"
+        },
+        {
+          "case": "cancel",
+          "exit": 0,
+          "checks": 42,
+          "steps": 2767,
+          "real_denied_renames": 1,
+          "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+          "record": "commit-0000000000000002"
+        },
+        {
+          "case": "restart-cancel",
+          "exit": 0,
+          "checks": 2,
+          "steps": 0,
+          "real_denied_renames": 0,
+          "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+          "record": "commit-0000000000000002"
+        },
+        {
+          "case": "skip",
+          "exit": 0,
+          "checks": 43,
+          "steps": 2767,
+          "real_denied_renames": 1,
+          "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+          "record": "commit-0000000000000002"
+        },
+        {
+          "case": "restart-skip",
+          "exit": 0,
+          "checks": 2,
+          "steps": 0,
+          "real_denied_renames": 0,
+          "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+          "record": "commit-0000000000000002"
+        }
+      ],
+      "files": [
+        {
+          "path": "cancel/engine.log",
+          "matches_archive": true,
+          "sha256": "dd6f9d7f18ab39af3091d92b44923c8835511917805db91fb13d8f658cd3a6a2",
+          "bytes": 603
+        },
+        {
+          "path": "cancel/results.json",
+          "matches_archive": true,
+          "sha256": "04daa1ef1b70f3bebf2cab00e101afab540ce438ccb04fba6329bad18520b9d5",
+          "bytes": 5898
+        },
+        {
+          "path": "cancel/trace.jsonl.gz",
+          "matches_archive": true,
+          "sha256": "5353c64e541f834f7fe0ef25dc92583941df9fa3f27a5dedb56f63544bcd0a6c",
+          "bytes": 2442642
+        },
+        {
+          "path": "confirm/engine.log",
+          "matches_archive": true,
+          "sha256": "99bfcd58748c4864cb3855a04f4ba8c33dbb0ad2b7fc2e7daffb0a36a0f4e443",
+          "bytes": 1092
+        },
+        {
+          "path": "confirm/results.json",
+          "matches_archive": true,
+          "sha256": "967d4e726b3b69bd8d6b6755bf54e4c97a0e171960cf8858b3ac435b252bff8b",
+          "bytes": 8927
+        },
+        {
+          "path": "confirm/trace.jsonl.gz",
+          "matches_archive": true,
+          "sha256": "0fa4c5b15b7a773052015e4fba356a73cd64851ca7bc9070bf6cef8098204030",
+          "bytes": 2445414
+        },
+        {
+          "path": "processes.json",
+          "matches_archive": true,
+          "sha256": "3b53be0ee4af756a669d43c9ab01f38025457f0490913b721a9eb724494c6339",
+          "bytes": 1551
+        },
+        {
+          "path": "restart-cancel/engine.log",
+          "matches_archive": true,
+          "sha256": "7062f1780d3f6d051df389804831397e33c1440a8a212b39d512c49e7ccb8183",
+          "bytes": 122
+        },
+        {
+          "path": "restart-cancel/results.json",
+          "matches_archive": true,
+          "sha256": "70a580010362bd2f614c7638bdf56621cdc2507fbacddd5706d95f2424e7dbd9",
+          "bytes": 935
+        },
+        {
+          "path": "restart-cancel/trace.jsonl.gz",
+          "matches_archive": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "restart-confirm/engine.log",
+          "matches_archive": true,
+          "sha256": "3864cc5be6b92671f3b1713f77825fbd6df51431ed6a126c34c97ed4fb8c9e79",
+          "bytes": 123
+        },
+        {
+          "path": "restart-confirm/results.json",
+          "matches_archive": true,
+          "sha256": "3f9b4e6adf6f783b672912f6c8f59e7e6c8fa658464107bbab56aa3b0c81e01d",
+          "bytes": 940
+        },
+        {
+          "path": "restart-confirm/trace.jsonl.gz",
+          "matches_archive": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "restart-skip/engine.log",
+          "matches_archive": true,
+          "sha256": "93955602d156167cfbe2a8171f55fc33562aa0ca53e99d15b876e104005a761c",
+          "bytes": 120
+        },
+        {
+          "path": "restart-skip/results.json",
+          "matches_archive": true,
+          "sha256": "bcca7bf8d967205e2f9d701b47b4d601517e800556015768c3b6a7ac0cb7b12d",
+          "bytes": 931
+        },
+        {
+          "path": "restart-skip/trace.jsonl.gz",
+          "matches_archive": true,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        {
+          "path": "skip/engine.log",
+          "matches_archive": true,
+          "sha256": "3cf2207b1e32c6251d79158f16793617b2e5e7549ca8eb184739227fd56e0093",
+          "bytes": 601
+        },
+        {
+          "path": "skip/results.json",
+          "matches_archive": true,
+          "sha256": "291db70518d7b47321d8d3109232a4e8b4f1b7d463113a5ed8d0b8cf690ae1c4",
+          "bytes": 6090
+        },
+        {
+          "path": "skip/trace.jsonl.gz",
+          "matches_archive": true,
+          "sha256": "d148d8c44d5526191ecf75a3e3b96cc9c326b798a40836b28e608d42ac207ad1",
+          "bytes": 2437098
+        }
+      ]
+    }
+  ]
+}

@@ -38,3 +38,7 @@ docs/evidence/p4-a/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-e
 docs/evidence/p4-a/**/*.csv -text whitespace=cr-at-eol
 docs/evidence/p4-a/**/*.json -text whitespace=cr-at-eol
 docs/evidence/p4-a/**/*.jsonl -text whitespace=cr-at-eol
+docs/evidence/p4-a-final/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+docs/evidence/p4-a-final/**/*.csv -text whitespace=cr-at-eol
+docs/evidence/p4-a-final/**/*.json -text whitespace=cr-at-eol
+docs/evidence/p4-a-final/**/*.jsonl -text whitespace=cr-at-eol

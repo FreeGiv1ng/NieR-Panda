@@ -1,0 +1,83 @@
+{
+  "ref": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+  "noninjected_verified_runtime_inputs": 504,
+  "reference_trace": "docs/evidence/p4-a/regression/f-dash-independent/30/trace.jsonl.gz",
+  "runs": [
+    {
+      "path": "batch/30",
+      "bytes": 2368776,
+      "lines": 2629,
+      "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+      "raw_equal_to_fixed_ref": true,
+      "saves": [
+        {
+          "name": "CP-01 saved",
+          "slot_state": "checkpoint",
+          "fingerprint": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58"
+        },
+        {
+          "name": "CP-02 saved",
+          "slot_state": "checkpoint",
+          "fingerprint": "3cacd15adc8624dc26f48180d0efc01b949fa95abc707f0511bd1d41c7ce42a2"
+        }
+      ]
+    },
+    {
+      "path": "batch/144",
+      "bytes": 2368776,
+      "lines": 2629,
+      "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+      "raw_equal_to_fixed_ref": true,
+      "saves": [
+        {
+          "name": "CP-01 saved",
+          "slot_state": "checkpoint",
+          "fingerprint": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58"
+        },
+        {
+          "name": "CP-02 saved",
+          "slot_state": "checkpoint",
+          "fingerprint": "3cacd15adc8624dc26f48180d0efc01b949fa95abc707f0511bd1d41c7ce42a2"
+        }
+      ]
+    },
+    {
+      "path": "standalone/30",
+      "bytes": 2368776,
+      "lines": 2629,
+      "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+      "raw_equal_to_fixed_ref": true,
+      "saves": [
+        {
+          "name": "CP-01 saved",
+          "slot_state": "checkpoint",
+          "fingerprint": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58"
+        },
+        {
+          "name": "CP-02 saved",
+          "slot_state": "checkpoint",
+          "fingerprint": "3cacd15adc8624dc26f48180d0efc01b949fa95abc707f0511bd1d41c7ce42a2"
+        }
+      ]
+    },
+    {
+      "path": "standalone/144",
+      "bytes": 2368776,
+      "lines": 2629,
+      "sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+      "raw_equal_to_fixed_ref": true,
+      "saves": [
+        {
+          "name": "CP-01 saved",
+          "slot_state": "checkpoint",
+          "fingerprint": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58"
+        },
+        {
+          "name": "CP-02 saved",
+          "slot_state": "checkpoint",
+          "fingerprint": "3cacd15adc8624dc26f48180d0efc01b949fa95abc707f0511bd1d41c7ce42a2"
+        }
+      ]
+    }
+  ]
+}

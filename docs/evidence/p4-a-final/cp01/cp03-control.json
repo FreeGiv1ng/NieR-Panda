@@ -1,0 +1,74 @@
+[
+  {
+    "case": "confirm",
+    "exit": 0,
+    "checks": 50,
+    "steps": 2767,
+    "real_denied_renames": 2,
+    "actual_file_sha256": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+    "record": "commit-0000000000000003",
+    "raw_equal": true,
+    "lines": 2772,
+    "sha256": "0fa4c5b15b7a773052015e4fba356a73cd64851ca7bc9070bf6cef8098204030"
+  },
+  {
+    "case": "restart-confirm",
+    "exit": 0,
+    "checks": 2,
+    "steps": 0,
+    "real_denied_renames": 0,
+    "actual_file_sha256": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+    "record": "commit-0000000000000003",
+    "raw_equal": true,
+    "lines": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "case": "cancel",
+    "exit": 0,
+    "checks": 42,
+    "steps": 2767,
+    "real_denied_renames": 1,
+    "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+    "record": "commit-0000000000000002",
+    "raw_equal": true,
+    "lines": 2772,
+    "sha256": "5353c64e541f834f7fe0ef25dc92583941df9fa3f27a5dedb56f63544bcd0a6c"
+  },
+  {
+    "case": "restart-cancel",
+    "exit": 0,
+    "checks": 2,
+    "steps": 0,
+    "real_denied_renames": 0,
+    "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+    "record": "commit-0000000000000002",
+    "raw_equal": true,
+    "lines": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "case": "skip",
+    "exit": 0,
+    "checks": 43,
+    "steps": 2767,
+    "real_denied_renames": 1,
+    "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+    "record": "commit-0000000000000002",
+    "raw_equal": true,
+    "lines": 2772,
+    "sha256": "d148d8c44d5526191ecf75a3e3b96cc9c326b798a40836b28e608d42ac207ad1"
+  },
+  {
+    "case": "restart-skip",
+    "exit": 0,
+    "checks": 2,
+    "steps": 0,
+    "real_denied_renames": 0,
+    "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+    "record": "commit-0000000000000002",
+    "raw_equal": true,
+    "lines": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

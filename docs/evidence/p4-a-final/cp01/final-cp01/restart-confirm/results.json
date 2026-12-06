@@ -1,0 +1,54 @@
+{
+  "checks": [
+    [
+      "restart-confirm",
+      "fresh process validates first generation",
+      true
+    ],
+    [
+      "restart-confirm",
+      "reloaded STORY checkpoint, life, energy, gate and spawn",
+      true
+    ]
+  ],
+  "combat_events": [],
+  "events": [],
+  "failures": [],
+  "observations": [
+    {
+      "after_restart": {
+        "choice_valid": false,
+        "clock": 0.0,
+        "cp01": "active",
+        "disk": {
+          "checkpoint": "CP-01",
+          "fingerprint": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58",
+          "generation": 1,
+          "state": "checkpoint"
+        },
+        "energy": 100.0,
+        "generation": 1,
+        "hp": 5,
+        "max_hp": 5,
+        "modal": "",
+        "p01": true,
+        "room": "STORY",
+        "suspended": false
+      },
+      "directories": [
+        {
+          "files": [
+            "checkpoint.bin"
+          ],
+          "name": "commit-0000000000000001"
+        },
+        {
+          "files": [],
+          "name": "pending-5c9d9e2d6f4b039c7ac7499a1ae99551"
+        }
+      ]
+    }
+  ],
+  "physics_steps": 0,
+  "resource_events": []
+}

@@ -1,0 +1,99 @@
+{
+  "abcde": 0,
+  "cp03": 1,
+  "f-chain": 0,
+  "f-edges": 0,
+  "f-dash-independent": 0,
+  "g-chain": 0,
+  "p4-dual": 0,
+  "g-audit": 0,
+  "cp03-second": 0,
+  "production_blobs": {
+    "scripts/combat/combat_world.gd": "fef5fffe93cfde1f1643cd26abbee0bed4c40e59",
+    "scripts/combat/room_mission.gd": "af1102a5648ce43af0258c5d10c9d629110d5701",
+    "scripts/core/game_session.gd": "83b8f490bb39cacf077503b2940e7faedf3a14ca",
+    "scripts/enemies/enemy_actor.gd": "527ada7c13da5b2d8035ad617211844941e31bd2"
+  },
+  "cp03_prelaunch": "The Windows Python temporary-directory creation failed before Godot started. An isolated project build/ directory was then present for the six-process rerun.",
+  "p4_dual": {
+    "runs": [
+      {
+        "fps": 30,
+        "exit": 0,
+        "issues": [],
+        "sha256": "ad1c1dc342e9a8b2d367683f73e5b4469bfc68b1e2708905d0d52eac95b41aaa",
+        "checks": 40,
+        "failures": [],
+        "steps": 3793,
+        "frames": 1897
+      },
+      {
+        "fps": 144,
+        "exit": 0,
+        "issues": [],
+        "sha256": "ad1c1dc342e9a8b2d367683f73e5b4469bfc68b1e2708905d0d52eac95b41aaa",
+        "checks": 40,
+        "failures": [],
+        "steps": 3793,
+        "frames": 9104
+      }
+    ],
+    "passed": true
+  },
+  "cp03_second": [
+    {
+      "case": "confirm",
+      "exit": 0,
+      "checks": 50,
+      "steps": 2767,
+      "real_denied_renames": 2,
+      "actual_file_sha256": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+      "record": "commit-0000000000000003"
+    },
+    {
+      "case": "restart-confirm",
+      "exit": 0,
+      "checks": 2,
+      "steps": 0,
+      "real_denied_renames": 0,
+      "actual_file_sha256": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+      "record": "commit-0000000000000003"
+    },
+    {
+      "case": "cancel",
+      "exit": 0,
+      "checks": 42,
+      "steps": 2767,
+      "real_denied_renames": 1,
+      "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+      "record": "commit-0000000000000002"
+    },
+    {
+      "case": "restart-cancel",
+      "exit": 0,
+      "checks": 2,
+      "steps": 0,
+      "real_denied_renames": 0,
+      "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+      "record": "commit-0000000000000002"
+    },
+    {
+      "case": "skip",
+      "exit": 0,
+      "checks": 43,
+      "steps": 2767,
+      "real_denied_renames": 1,
+      "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+      "record": "commit-0000000000000002"
+    },
+    {
+      "case": "restart-skip",
+      "exit": 0,
+      "checks": 2,
+      "steps": 0,
+      "real_denied_renames": 0,
+      "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+      "record": "commit-0000000000000002"
+    }
+  ]
+}

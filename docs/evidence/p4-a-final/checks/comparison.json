@@ -1,0 +1,138 @@
+{
+  "baseline": "0609d4b4318f0e7d40d15346d1ea135070adcd2c",
+  "files": [
+    {
+      "path": "actors/checks.json",
+      "identical": true,
+      "old_bytes": 46200,
+      "new_bytes": 46200,
+      "old_sha256": "57d549a5388f731a82fad2fdb3e9696ef473dbe7ab49d1dd24ab56ee9a7bf0b7",
+      "new_sha256": "57d549a5388f731a82fad2fdb3e9696ef473dbe7ab49d1dd24ab56ee9a7bf0b7"
+    },
+    {
+      "path": "actors/events.jsonl",
+      "identical": true,
+      "old_bytes": 304452,
+      "new_bytes": 304452,
+      "old_sha256": "45dff0d5c375d42043b99e4b7b26a4a81e8b1228e48cccc6439cb8d0e2a1189e",
+      "new_sha256": "45dff0d5c375d42043b99e4b7b26a4a81e8b1228e48cccc6439cb8d0e2a1189e"
+    },
+    {
+      "path": "boundaries/boundaries.json",
+      "identical": false,
+      "old_bytes": 52392,
+      "new_bytes": 52392,
+      "old_sha256": "6b6622d37ee0b365edac6899172840f85db52b9124abc6e5861c28fa3f24fd5a",
+      "new_sha256": "94f738f2f01d09757acd38ecbf7243791ed13aafa05488d4113e6f6d044405c3",
+      "changed_events": [
+        {
+          "index_zero_based": 142,
+          "before": [
+            "pulse vs actual birth 0.0000",
+            {
+              "damage": 1,
+              "direction": "(0.242536, 0.0, 0.970143)",
+              "expires": 4.808,
+              "faction": "enemy",
+              "id": 1,
+              "interceptable": true,
+              "kind": "y",
+              "position": "(-3.0, 0.58, -2.0)",
+              "speed": 5.0,
+              "time": 0.008,
+              "type": "shot"
+            }
+          ],
+          "after": [
+            "pulse vs actual birth 0.0000",
+            {
+              "change": {
+                "changed": [],
+                "direct": [],
+                "removed": {},
+                "visited": []
+              },
+              "id": -1,
+              "time": 0.008,
+              "type": "infection_pulse"
+            }
+          ]
+        },
+        {
+          "index_zero_based": 143,
+          "before": [
+            "pulse vs actual birth 0.0000",
+            {
+              "id": 1,
+              "kind": "y",
+              "position": "(-3.0, 0.58, -2.0)",
+              "reason": "pulse",
+              "time": 0.008,
+              "type": "exit"
+            }
+          ],
+          "after": [
+            "pulse vs actual birth 0.0000",
+            {
+              "damage": 1,
+              "direction": "(0.242536, 0.0, 0.970143)",
+              "expires": 4.808,
+              "faction": "enemy",
+              "id": 1,
+              "interceptable": true,
+              "kind": "y",
+              "position": "(-3.0, 0.58, -2.0)",
+              "speed": 5.0,
+              "time": 0.008,
+              "type": "shot"
+            }
+          ]
+        },
+        {
+          "index_zero_based": 144,
+          "before": [
+            "pulse vs actual birth 0.0000",
+            {
+              "change": {
+                "changed": [],
+                "direct": [],
+                "removed": {},
+                "visited": []
+              },
+              "id": -1,
+              "time": 0.008,
+              "type": "infection_pulse"
+            }
+          ],
+          "after": [
+            "pulse vs actual birth 0.0000",
+            {
+              "id": 1,
+              "kind": "y",
+              "position": "(-3.0, 0.58, -2.0)",
+              "reason": "pulse",
+              "time": 0.008,
+              "type": "exit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "deployment/deployment-events.jsonl",
+      "identical": true,
+      "old_bytes": 60620,
+      "new_bytes": 60620,
+      "old_sha256": "42aa9b062cd90736e34a2d193ac2d9cf7b3c08caf00164fd1d46adfe02191867",
+      "new_sha256": "42aa9b062cd90736e34a2d193ac2d9cf7b3c08caf00164fd1d46adfe02191867"
+    },
+    {
+      "path": "deployment/deployment-results.json",
+      "identical": true,
+      "old_bytes": 16086,
+      "new_bytes": 16086,
+      "old_sha256": "1c4e83f668f065dfc6aac4ab0d7d199cabd13e1d9474ecc59aa36cd560da63d4",
+      "new_sha256": "1c4e83f668f065dfc6aac4ab0d7d199cabd13e1d9474ecc59aa36cd560da63d4"
+    }
+  ]
+}

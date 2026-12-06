@@ -1,0 +1,195 @@
+{
+  "checks": [
+    [
+      "CP03 high speed prompt",
+      "CP-01 legal proximity",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "CP-01 preview",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "CP-01 committed",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "transition R1",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "inherited life/energy R1",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "cross-wall H conditional",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "R1 terminal opens H",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "transition LINK-02",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "inherited life/energy LINK-02",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "real damage and H claim",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "transition R2",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "inherited life/energy R2",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "transition LINK-03",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "inherited life/energy LINK-03",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "transition R3",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "inherited life/energy R3",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "R3 met required percentage",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "transition REST",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "inherited life/energy REST",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "CP-02 legal proximity",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "CP-02 preview",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "CP-02 committed",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "transition R4",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "inherited life/energy R4",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "transition LINK-04",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "inherited life/energy LINK-04",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "transition R5",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "inherited life/energy R5",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "transition LINK-05",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "inherited life/energy LINK-05",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "dash swept across the entire central band",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "dash paid energy, did not record or skip",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "far side retains visible interaction prompt",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "fresh E opened real CP03 confirmation",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "optional point offers repair, immediate skip, cancel",
+      true
+    ],
+    [
+      "CP03 high speed prompt",
+      "explicit skip opened R6; CP02 retained",
+      true
+    ]
+  ],
+  "display_frames": 1312,
+  "failures": [],
+  "from": "(0.0, 0.0, 1.5)",
+  "response_buttons": [
+    "修复并记录",
+    "跳过此点",
+    "取消"
+  ],
+  "steps": 2624,
+  "to": "(0.0, 0.0, -2.069)",
+  "top_speed": 20.000001907348633
+}

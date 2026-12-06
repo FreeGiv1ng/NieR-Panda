@@ -1,0 +1,20 @@
+[
+  {
+    "case": "confirm",
+    "exit": 0,
+    "checks": 10,
+    "steps": 28,
+    "real_denied_renames": 1,
+    "actual_file_sha256": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58",
+    "record": "commit-0000000000000001"
+  },
+  {
+    "case": "restart-confirm",
+    "exit": 0,
+    "checks": 2,
+    "steps": 0,
+    "real_denied_renames": 0,
+    "actual_file_sha256": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58",
+    "record": "commit-0000000000000001"
+  }
+]

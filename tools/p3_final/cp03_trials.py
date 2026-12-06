@@ -25,9 +25,10 @@ def run_process(args, case, scratch, destination):
                                 ctypes.c_void_p, wintypes.DWORD, wintypes.DWORD, wintypes.HANDLE]
     dll.CreateFileW.restype = wintypes.HANDLE
     dll.CloseHandle.argtypes = [wintypes.HANDLE]
+    script = "res://tools/p4_a/cp01_probe.gd" if args.cp01 else "res://tools/p3_final/cp03_probe.gd"
     options = [str(args.godot), "--headless", "--path", str(args.project.resolve()),
-               "--log-file", str(scratch / "runtime.log"), "--fixed-fps", "144",
-               "--script", "res://tools/p3_final/cp03_probe.gd", "--",
+               "--log-file", str(scratch / "runtime.log"), "--fixed-fps", "30" if args.cp01 else "144",
+               "--script", script, "--",
                destination.as_posix(), scratch.as_posix(), case]
     attempted = 0
     with tempfile.TemporaryFile(dir=scratch) as stream:
@@ -91,12 +92,15 @@ def main():
     parser.add_argument("--godot", required=True, type=Path)
     parser.add_argument("--project", default=ROOT, type=Path)
     parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument("--cp01", action="store_true", help="Probe first CP-01 publication and restart at 30 FPS")
     args = parser.parse_args()
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=False)
+    scratch_root = ROOT / "build"
+    scratch_root.mkdir(exist_ok=True)
     records = []
-    for case in ("confirm","cancel","skip"):
-        with tempfile.TemporaryDirectory(dir=ROOT / "build", prefix="cp03-") as work:
+    for case in (("confirm",) if args.cp01 else ("confirm","cancel","skip")):
+        with tempfile.TemporaryDirectory(dir=scratch_root, prefix="cp01-" if args.cp01 else "cp03-") as work:
             scratch = Path(work)
             attempt = run_process(args, case, scratch, out / case)
             restart = run_process(args, "restart-"+case, scratch, out / ("restart-"+case))

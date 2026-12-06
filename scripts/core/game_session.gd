@@ -226,10 +226,12 @@ func next_enemy_action() -> float:
 
 # Only guaranteed survivors can contribute new contacts before a group is
 # settled. Actual damage, death and terminal decisions belong to CombatWorld.
-func fire_survivors(at: float, point: Vector3, incoming: Dictionary) -> void:
+func surviving_emitters(at: float, hp_after: Dictionary) -> Array:
+	var emitters := []
 	for actor in deployment.actors.values():
-		if actor.next_fire == at and combat.targets[actor.key].hp > incoming.get(actor.key,0):
-			actor.fire(at,point)
+		if actor.next_fire == at and hp_after.get(actor.key, combat.targets[actor.key].hp) > 0:
+			emitters.append(actor)
+	return emitters
 
 
 func dispatch_enemy_action(at: float, point: Vector3, end: float) -> void:

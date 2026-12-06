@@ -1,0 +1,139 @@
+{
+  "actor_peak": 7,
+  "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cap": 60,
+  "driver": "vulkan",
+  "failures": [],
+  "frames": 418,
+  "msaa": 2,
+  "p100_ms": 32.457,
+  "p50_ms": 15.707,
+  "p95_ms": 29.994,
+  "p99_ms": 30.747,
+  "physics_hz": 60,
+  "refresh": 143.91200256347656,
+  "releases": [
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 1,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    },
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 2,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    },
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 3,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    },
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 4,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    },
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 5,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    },
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 6,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    },
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 7,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    },
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 8,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    },
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 9,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    },
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 10,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    },
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 11,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    },
+    {
+      "account_closed": true,
+      "combat_gone": true,
+      "cycle": 12,
+      "nodes": 9.0,
+      "orphans": 0.0,
+      "room_gone": true,
+      "runtime_gone": true
+    }
+  ],
+  "renderer": "forward_plus",
+  "sample_ticks": 420,
+  "shot_peak": 40,
+  "texture": [
+    1920,
+    1080
+  ],
+  "version": "4.7.2-stable (official)",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "vsync": 1,
+  "warmup": 120
+}

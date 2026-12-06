@@ -333,38 +333,112 @@ func _collect_volley(first_id: int) -> void:
 		_collect_shots(batch, _player_path, true)
 
 
-# If this group cannot end combat or kill an emitter, its due volley is
-# unconditional. Collect that volley before resolving interception, even
-# when an independent white shot would otherwise be consumed by a target.
-func _collect_surviving_emitters(group: Array[Dictionary], at: float) -> bool:
+# Pulse and spread have already changed the grid. Read the outcome of the
+# currently present contacts without paying damage or consuming projectiles.
+# New Y identities follow all existing opponents in each white shot's contest.
+func _collect_surviving_emitters(group: Array[Dictionary], at: float, group_end: float, pulses: Array[Dictionary]) -> void:
 	if enemy_clock == null or failed or mission.status != "active":
-		return false
-	var incoming := {}
-	var node_hits := 0
+		return
+	var hp_after := {}
+	var spent := _project_hits(group, hp_after)
+	var node_shots := {}
 	for e: Dictionary in group:
-		if e.kind == "target" and shots.has(e.id):
-			incoming[e.target] = incoming.get(e.target,0) + shots[e.id].damage
-		elif e.kind == "danger" and e.amount >= hp:
-			return false
-		elif e.kind == "node_hit" and shots.has(e.id):
-			node_hits += 1
+		if e.kind == "node_hit" and shots.has(e.id) and not spent.has(e.id):
+			node_shots[e.id] = true
+	var conditional_bodies := {}
+	for e: Dictionary in group:
+		if e.kind != "danger" or spent.has(e.id) or not _danger_present(e):
+			continue
+		if mission.node_first and node_shots.has(e.id):
+			continue
+		var vulnerable := _group_vulnerable_at(e.at, group_end)
+		if vulnerable > e.at and vulnerable > minf(e.end, group_end):
+			continue
+		if e.id == 0 and not e.has("cell") and hp_after.get(e.target, targets[e.target].hp) == 0:
+			if e.amount >= hp:
+				conditional_bodies[e.target] = true
+			continue
+		if e.amount >= hp:
+			return
+		node_shots.erase(e.id)
 	if mission.room == "R5":
-		if node_hits >= mission.integrity or mission.deadline <= at + T.TIME_EPS:
-			return false
-	elif mission.roster_sealed:
-		var remains := false
-		for key: String in mission.required:
-			if targets[key].hp > incoming.get(key,0):
-				remains = true
-				break
-		if not remains:
-			return false
-	var first_id := _next_id
-	enemy_clock.fire_survivors(at, _player_at(at), incoming)
-	if first_id == _next_id:
-		return false
-	_collect_volley(first_id)
-	return true
+		if node_shots.size() >= mission.integrity or mission.deadline <= group_end:
+			return
+	elif mission.goals_completed(targets, hp_after):
+		return
+	var emitters: Array = enemy_clock.surviving_emitters(at, hp_after)
+	var point := _player_at(at)
+	if not conditional_bodies.is_empty() and not emitters.is_empty():
+		# A volley could save the body whose contact would kill the player.
+		# Keep that circular case on the existing settle-then-dispatch path.
+		var with_volley := _hp_with_volley(group, emitters, at, point, group_end, pulses)
+		for key: String in conditional_bodies:
+			if with_volley.get(key, targets[key].hp) > 0:
+				return
+	for actor in emitters:
+		actor.fire(at, point)
+
+
+func _project_hits(group: Array[Dictionary], hp_after: Dictionary, proposed_y: Dictionary = {}) -> Dictionary:
+	var spent := {}
+	_cancel_pairs(group, spent, proposed_y)
+	for e in group:
+		if e.kind == "wall":
+			spent[e.id] = true
+	_target_hits(group, spent, hp_after)
+	return spent
+
+
+# Only a potentially lethal body that would already die requires this
+# counterfactual. It allocates no shot IDs, nodes, events or actor time.
+func _hp_with_volley(group: Array[Dictionary], emitters: Array, at: float, point: Vector3,
+		group_end: float, pulses: Array[Dictionary]) -> Dictionary:
+	var contacts := group.duplicate()
+	var proposed_y := {}
+	var next_id := _next_id
+	for actor in emitters:
+		for shot: Dictionary in actor.volley_plan(at, point):
+			var id := next_id
+			next_id += 1
+			if shot.kind != "y":
+				continue
+			var orb := {"id":id,"origin":shot.origin,"born":at,"dir":Vector3(shot.dir).normalized(),
+					"speed":T.ENEMY_SPEED,"expires":at+T.ENEMY_LIFE}
+			if pulses.any(func(p): return _pulse_hits(p,orb)):
+				continue
+			proposed_y[orb.id] = true
+			for white: Dictionary in shots.values():
+				if white.kind != "player":
+					continue
+				var contact := _intercept_contact(white, orb)
+				if not contact.is_empty() and contact.at <= group_end:
+					contacts.append(contact)
+	contacts.sort_custom(_identity_order)
+	var hp_after := {}
+	_project_hits(contacts, hp_after, proposed_y)
+	return hp_after
+
+
+func _expand_due_group(group: Array[Dictionary], at: float, group_end: float, pulses: Array[Dictionary]) -> void:
+	# Each pass advances real shooters' individual clocks. A newly resolved
+	# interception may allow a second shooter to survive an independent hit.
+	while true:
+		var first_id := _next_id
+		_collect_surviving_emitters(group, at, group_end, pulses)
+		if first_id == _next_id:
+			return
+		_collect_volley(first_id)
+		_queue.sort_custom(func(a,b): return a.at < b.at)
+		var additions: Array[Dictionary] = []
+		while not _queue.is_empty() and _queue.front().at <= group_end:
+			additions.append(_queue.pop_front())
+		for e in _unique_contacts(additions):
+			if e.kind == "graze_enter" and shots.has(e.id):
+				_enter_graze(shots[e.id],e.at,group_end)
+			group.append(e)
+		for pulse in pulses:
+			pulse.cleared.append_array(_clear_pulse_shots(pulse, first_id))
+		group.sort_custom(_identity_order)
 
 
 func _dispatch_enemy(at: float) -> void:
@@ -442,20 +516,27 @@ func _target_contacts(s: Dictionary, begin: float, end: float, keys: Array = [])
 
 
 func _intercept(a: Dictionary, b: Dictionary) -> void:
+	var contact := _intercept_contact(a, b)
+	if not contact.is_empty():
+		_queue.append(contact)
+
+
+func _intercept_contact(a: Dictionary, b: Dictionary) -> Dictionary:
 	var begin := maxf(_start,maxf(a.born,b.born))
 	var end := minf(_start+_duration,minf(a.expires,b.expires))
 	if begin > end:
-		return
+		return {}
 	var p := _xz(_position(a,begin))
 	var q := _xz(_position(b,begin))
 	var ad: Vector2 = _xz(a.dir)*a.speed*(end-begin)
 	var bd: Vector2 = _xz(b.dir)*b.speed*(end-begin)
 	if not _near_bounds(p-q,ad-bd,Rect2(Vector2.ZERO,Vector2.ZERO),0.74):
-		return
+		return {}
 	last_checks += 1
 	var f := G.box_circle_entry(p,ad,_xz(a.dir),q,bd,T.ENEMY_RADIUS)
 	if f >= 0:
-		_schedule("cancel",lerpf(begin,end,f),{"id":a.id,"other":b.id,"initial_overlap_or_touch":f==0})
+		return {"kind":"cancel","at":lerpf(begin,end,f),"id":a.id,"other":b.id,"initial_overlap_or_touch":f==0}
+	return {}
 
 
 # Obtain both entry and exit of each convex overlap. A transition out of immunity
@@ -546,12 +627,16 @@ func _complete_graze(s: Dictionary, at: float) -> void:
 			"reward":T.GRAZE_REWARD,"position":_position(s,at)})
 
 
+func _pulse_hits(pulse: Dictionary, shot: Dictionary) -> bool:
+	return shot.born <= pulse.at and shot.expires + T.TIME_EPS >= pulse.at and pulse_contains(
+			pulse.center, _position(shot, pulse.at), T.ENEMY_RADIUS)
+
+
 func _clear_pulse_shots(e: Dictionary, first_id := 0) -> Array[int]:
 	var cleared: Array[int] = []
 	for s: Dictionary in shots.values():
-		if s.id >= first_id and s.kind == "y" and s.interceptable and s.born <= e.at and s.expires+T.TIME_EPS >= e.at:
-			if pulse_contains(e.center,_position(s,e.at),T.ENEMY_RADIUS):
-				cleared.append(s.id)
+		if s.id >= first_id and s.kind == "y" and s.interceptable and _pulse_hits(e,s):
+			cleared.append(s.id)
 	cleared.sort()
 	for id in cleared:
 		_exit(id,e.at,"pulse")
@@ -602,16 +687,6 @@ func _settle(open_end: float = INF) -> void:
 		while not _queue.is_empty() and _queue.front().at <= time + T.TIME_EPS:
 			group.append(_queue.pop_front())
 		group = _unique_contacts(group)
-		if _enemy_pending and deferred_pulses.is_empty():
-			var expanded := false
-			for e: Dictionary in group:
-				if e.kind == "enemy_due":
-					expanded = _collect_surviving_emitters(group,e.at)
-					break
-			if expanded:
-				_queue.append_array(group)
-				_queue.sort_custom(func(a,b): return a.at < b.at)
-				continue
 		# Stable identity breaks geometrically equivalent contests, never node order.
 		group.sort_custom(_identity_order)
 		for e: Dictionary in group:
@@ -623,18 +698,22 @@ func _settle(open_end: float = INF) -> void:
 		for e: Dictionary in group:
 			if e.kind == "pulse":
 				_resolve_pulse(e, has_dispatch)
+				if has_dispatch:
+					deferred_pulses.append(e)
 		if mission != null and mission.d04 == "B":
 			_settle_spread(group)
-		for e: Dictionary in group:
-			if e.kind == "cancel" and shots.has(e.id) and shots.has(e.other):
-				var a: Dictionary = shots[e.id]
-				var b: Dictionary = shots[e.other]
-				var at: float = e.at
-				_emit("cancel",at,{"id":a.id,"other":b.id,"position":_position(a,at),
-						"other_position":_position(b,at),"relative_velocity":a.dir*a.speed-b.dir*b.speed,
-						"initial_overlap_or_touch":e.initial_overlap_or_touch,"witness_xz":_box_witness(a,_position(b,at),at)})
-				_exit(a.id,at,"cancel")
-				_exit(b.id,at,"cancel")
+		if has_dispatch:
+			var due: Dictionary = group.filter(func(e): return e.kind == "enemy_due").front()
+			_expand_due_group(group, due.at, time + T.TIME_EPS, deferred_pulses)
+		for e: Dictionary in _cancel_pairs(group, {}):
+			var a: Dictionary = shots[e.id]
+			var b: Dictionary = shots[e.other]
+			var at: float = e.at
+			_emit("cancel",at,{"id":a.id,"other":b.id,"position":_position(a,at),
+					"other_position":_position(b,at),"relative_velocity":a.dir*a.speed-b.dir*b.speed,
+					"initial_overlap_or_touch":e.initial_overlap_or_touch,"witness_xz":_box_witness(a,_position(b,at),at)})
+			_exit(a.id,at,"cancel")
+			_exit(b.id,at,"cancel")
 		for e: Dictionary in group:
 			if e.kind == "wall" and shots.has(e.id):
 				var s: Dictionary = shots[e.id]
@@ -662,9 +741,6 @@ func _settle(open_end: float = INF) -> void:
 			if e.kind == "graze_leave" and shots.has(e.id):
 				_complete_graze(shots[e.id],e.at)
 		if has_dispatch:
-			for e: Dictionary in group:
-				if e.kind == "pulse":
-					deferred_pulses.append(e)
 			var first_birth := _next_id
 			for e: Dictionary in group:
 				if e.kind == "enemy_due":
@@ -722,26 +798,28 @@ static func _identity_order(a: Dictionary,b: Dictionary) -> bool:
 	return a.get("target","") < b.get("target","")
 
 
-func _settle_targets(group: Array[Dictionary]) -> void:
+func _cancel_pairs(group: Array[Dictionary], spent: Dictionary, proposed_y: Dictionary = {}) -> Array[Dictionary]:
+	var pairs: Array[Dictionary] = []
+	for e in group:
+		if e.kind == "cancel" and shots.has(e.id) and (shots.has(e.other) or proposed_y.has(e.other)) and not spent.has(e.id) and not spent.has(e.other):
+			spent[e.id] = true
+			spent[e.other] = true
+			pairs.append(e)
+	return pairs
+
+
+func _target_hits(group: Array[Dictionary], spent: Dictionary, hp_after: Dictionary) -> Array[Dictionary]:
 	# Snapshot living recipients so two simultaneous hits both meet a body even
 	# when one is lethal. DEC-055 breaks ordinary protection at this instant;
 	# DEC-064 consults the protection source's state at the start of the instant.
-	var live := {}
-	for e: Dictionary in group:
-		if e.kind == "target" and targets.has(e.target):
-			live[e.target] = targets[e.target].hp > 0
-			var source: String = targets[e.target].protector
-			if targets.has(source):
-				live[source] = targets[source].hp > 0
+	var hits: Array[Dictionary] = []
 	for protected_recipient: bool in [false,true]:
 		for e: Dictionary in group:
-			if e.kind != "target" or not shots.has(e.id) or not live.get(e.target,false):
+			if e.kind != "target" or spent.has(e.id) or not shots.has(e.id) or not targets.has(e.target):
 				continue
 			var a: Dictionary = targets[e.target]
-			if (a.protector != "") != protected_recipient:
+			if a.hp <= 0 or (a.protector != "") != protected_recipient:
 				continue
-			var s: Dictionary = shots[e.id]
-			var time: float = e.at
 			var part := ""
 			if e.born_inside and a.policy == "reject_birth":
 				part = "birth_rejected"
@@ -752,33 +830,48 @@ func _settle_targets(group: Array[Dictionary]) -> void:
 					part = a.policy
 			var blocked := false
 			if protected_recipient and targets.has(a.protector):
-				blocked = live[a.protector] if a.protection == "boss" else targets[a.protector].hp > 0
-			var amount: int = s.damage if part == "black" and not blocked else 0
-			var alive: bool = a.hp > 0
-			a.hp = maxi(0,a.hp-amount)
-			var pose: Transform3D = e.pose
-			var witnesses := {}
-			var relative_by_part := {}
-			var root_relative: Vector3 = s.dir*s.speed-e.linear_velocity
-			for hit_part: String in e.parts:
-				witnesses[hit_part] = _box_witness(s,pose.origin,time) if a.parts.is_empty() else _xz(e.witnesses[hit_part])
-				var w: Vector2 = witnesses[hit_part]
-				var arm := Vector3(w.x-pose.origin.x,0,w.y-pose.origin.z)
-				relative_by_part[hit_part] = root_relative-e.angular_velocity.cross(arm)
-			var fields := {"id":s.id,"target":e.target,"parts":e.parts,"part":part,"hp":a.hp,
-					"amount":amount,"position":_position(s,time),"protected":blocked,
-					"root_relative_velocity":root_relative,"target_angular_velocity":e.angular_velocity,
-					"relative_velocity_by_part":relative_by_part,
-					"target_pose":pose,"witness_xz_by_part":witnesses,"born_inside":e.born_inside,
-					"initial_overlap_or_touch":e.initial_overlap_or_touch}
-			if not e.witnesses.is_empty():
-				fields.witness_xyz_by_part = e.witnesses
-			_emit("part_pending" if part.is_empty() else "target_hit",time,fields)
-			_exit(s.id,time,"part_pending" if part.is_empty() else ("protected" if blocked else part))
-			if alive and a.hp == 0:
-				if enemy_clock != null:
-					a.death_pose = pose
-				_emit("target_death",time,{"target":e.target})
+				var core_hp: int = targets[a.protector].hp
+				blocked = (core_hp if a.protection == "boss" else hp_after.get(a.protector, core_hp)) > 0
+			var amount: int = shots[e.id].damage if part == "black" and not blocked else 0
+			var before: int = hp_after.get(e.target, a.hp)
+			hp_after[e.target] = maxi(0, before - amount)
+			spent[e.id] = true
+			hits.append({"contact":e,"part":part,"amount":amount,"blocked":blocked,"hp":hp_after[e.target]})
+	return hits
+
+
+func _settle_targets(group: Array[Dictionary]) -> void:
+	for hit: Dictionary in _target_hits(group, {}, {}):
+		var e: Dictionary = hit.contact
+		var a: Dictionary = targets[e.target]
+		var s: Dictionary = shots[e.id]
+		var alive: bool = a.hp > 0
+		var part: String = hit.part
+		var time: float = e.at
+		var pose: Transform3D = e.pose
+		a.hp = hit.hp
+		var witnesses := {}
+		var relative_by_part := {}
+		var root_relative: Vector3 = s.dir*s.speed-e.linear_velocity
+		for hit_part: String in e.parts:
+			witnesses[hit_part] = _box_witness(s,pose.origin,time) if a.parts.is_empty() else _xz(e.witnesses[hit_part])
+			var w: Vector2 = witnesses[hit_part]
+			var arm := Vector3(w.x-pose.origin.x,0,w.y-pose.origin.z)
+			relative_by_part[hit_part] = root_relative-e.angular_velocity.cross(arm)
+		var fields := {"id":s.id,"target":e.target,"parts":e.parts,"part":part,"hp":a.hp,
+				"amount":hit.amount,"position":_position(s,time),"protected":hit.blocked,
+				"root_relative_velocity":root_relative,"target_angular_velocity":e.angular_velocity,
+				"relative_velocity_by_part":relative_by_part,
+				"target_pose":pose,"witness_xz_by_part":witnesses,"born_inside":e.born_inside,
+				"initial_overlap_or_touch":e.initial_overlap_or_touch}
+		if not e.witnesses.is_empty():
+			fields.witness_xyz_by_part = e.witnesses
+		_emit("part_pending" if part.is_empty() else "target_hit",time,fields)
+		_exit(s.id,time,"part_pending" if part.is_empty() else ("protected" if hit.blocked else part))
+		if alive and a.hp == 0:
+			if enemy_clock != null:
+				a.death_pose = pose
+			_emit("target_death",time,{"target":e.target})
 
 
 func _next_vulnerable(time: float) -> float:
@@ -805,21 +898,22 @@ func _group_vulnerable_at(at: float, group_end: float) -> float:
 	return _next_vulnerable(at)
 
 
+func _danger_present(e: Dictionary, hp_after: Dictionary = {}) -> bool:
+	if mission != null and mission.status != "active":
+		return false
+	if e.id != 0:
+		return shots.has(e.id)
+	if e.has("cell"):
+		return mission.grid.remaining(e.cell.id).has(e.cell.offset)
+	return targets.has(e.target) and hp_after.get(e.target, targets[e.target].hp) > 0
+
+
 func _settle_danger(group: Array[Dictionary], group_end: float) -> void:
 	var candidates: Array[Dictionary] = []
 	var pending := group.duplicate()
 	while not pending.is_empty():
 		var e: Dictionary = pending.pop_front()
-		if e.kind != "danger":
-			continue
-		if e.id != 0 and not shots.has(e.id):
-			continue
-		if mission != null and mission.status != "active":
-			continue
-		if e.has("cell"):
-			if not mission.grid.remaining(e.cell.id).has(e.cell.offset):
-				continue
-		elif e.id == 0 and (not targets.has(e.target) or targets[e.target].hp <= 0):
+		if e.kind != "danger" or not _danger_present(e):
 			continue
 		var at: float = e.at
 		var next := _group_vulnerable_at(at,group_end)

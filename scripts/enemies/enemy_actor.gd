@@ -89,12 +89,8 @@ func plan_motion(dt: float, player_point: Vector3) -> void:
 	body.next_pose = Transform3D(Basis(Vector3.UP, yaw), end)
 
 
-# Called only after combat has settled surviving actors at this boundary.
-func fire(at: float, player_point: Vector3) -> void:
-	if not live() or combat.failed or combat.mission.status != "active" or not is_finite(next_fire):
-		return
-	if absf(at - next_fire) > T.TIME_EPS:
-		return
+func volley_plan(at: float, player_point: Vector3) -> Array[Dictionary]:
+	var plan: Array[Dictionary] = []
 	var pose: Transform3D = combat.target_pose_at(key, at)
 	var heading := Vector3.FORWARD.rotated(Vector3.UP, deg_to_rad(cfg.yaw_degrees))
 	if kind in ["N01", "N02"]:
@@ -112,13 +108,23 @@ func fire(at: float, player_point: Vector3) -> void:
 		if kind == "N02":
 			angle = deg_to_rad(cfg.fan_degrees) * (float(i) / maxi(1, cfg.count - 1) - 0.5) if cfg.count > 1 else 0.0
 		var direction := heading.rotated(Vector3.UP, angle)
-		var id: int = combat.spawn_shot(Catalog.bullet_kind(cfg.pattern, i, volley),
-				pose.origin + Vector3.UP * T.SHOT_HEIGHT, direction, at, T.ENEMY_SPEED, 1, T.ENEMY_LIFE,
+		plan.append({"kind":Catalog.bullet_kind(cfg.pattern,i,volley),"origin":pose.origin + Vector3.UP * T.SHOT_HEIGHT,
+				"dir":direction,"slot":i})
+	return plan
+
+
+func fire(at: float, player_point: Vector3) -> void:
+	if not live() or combat.failed or combat.mission.status != "active" or not is_finite(next_fire):
+		return
+	if absf(at - next_fire) > T.TIME_EPS:
+		return
+	for shot in volley_plan(at, player_point):
+		var id: int = combat.spawn_shot(shot.kind, shot.origin, shot.dir, at, T.ENEMY_SPEED, 1, T.ENEMY_LIFE,
 				true, cfg.get("node_damage_allowed", false), cfg.get("intended_target", "player"))
 		if id > 0:
 			combat.shots[id].source_key = key
 			combat.shots[id].volley = volley
-			combat.shots[id].slot = i
+			combat.shots[id].slot = shot.slot
 	volley += 1
 	next_fire += cfg.period
 	if kind == "N03-R" and next_fire >= _cycle_start + cfg.active_time - 1e-12:

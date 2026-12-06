@@ -1,0 +1,203 @@
+{
+  "checks": [
+    [
+      "confirm",
+      "legitimate story",
+      true
+    ],
+    [
+      "confirm",
+      "empty slot at original dash step 28",
+      true
+    ],
+    [
+      "confirm",
+      "mandatory confirmation visible, suspended and eligible",
+      true
+    ],
+    [
+      "confirm",
+      "actual rename denied at generation one",
+      true
+    ],
+    [
+      "confirm",
+      "source present, target absent, disk identity stays empty",
+      true
+    ],
+    [
+      "confirm",
+      "real cleanup removed file and locked empty directory remains",
+      true
+    ],
+    [
+      "confirm",
+      "live fields, disk and eligible confirmation unchanged",
+      true
+    ],
+    [
+      "confirm",
+      "failed action emitted no resource or recovery receipt",
+      true
+    ],
+    [
+      "confirm",
+      "same button legally published CP-01 after release",
+      true
+    ],
+    [
+      "confirm",
+      "single matching resource and commit receipt",
+      true
+    ]
+  ],
+  "combat_events": [],
+  "events": [
+    {
+      "detail": {
+        "energy": 100.0,
+        "fingerprint": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58",
+        "hp": 5,
+        "id": "CP-01",
+        "max_hp": 5,
+        "resource_sequence": 29
+      },
+      "generation": 1,
+      "kind": "checkpoint_committed",
+      "time": 0.4666666666666666
+    }
+  ],
+  "failures": [],
+  "observations": [
+    {
+      "before": {
+        "choice_valid": true,
+        "clock": 0.4666666666666666,
+        "cp01": "ready",
+        "disk": {
+          "checkpoint": null,
+          "fingerprint": "",
+          "generation": 0,
+          "state": "empty"
+        },
+        "energy": 100.0,
+        "generation": 1,
+        "hp": 5,
+        "max_hp": 5,
+        "modal": "checkpoint",
+        "p01": false,
+        "room": "STORY",
+        "suspended": true
+      },
+      "buttons": [
+        "修复并记录",
+        "取消"
+      ],
+      "directories": []
+    },
+    {
+      "after_failure": {
+        "choice_valid": true,
+        "clock": 0.4666666666666666,
+        "cp01": "ready",
+        "disk": {
+          "checkpoint": null,
+          "fingerprint": "",
+          "generation": 0,
+          "state": "empty"
+        },
+        "energy": 100.0,
+        "generation": 1,
+        "hp": 5,
+        "max_hp": 5,
+        "modal": "checkpoint",
+        "p01": false,
+        "room": "STORY",
+        "suspended": true
+      },
+      "diagnostic": {
+        "after": {
+          "error": "",
+          "fingerprint": "",
+          "generation": 0,
+          "state": "empty"
+        },
+        "before": {
+          "error": "",
+          "fingerprint": "",
+          "generation": 0,
+          "state": "empty"
+        },
+        "cleanup": {
+          "directory_error": 1,
+          "record_error": 0,
+          "source_remains": true
+        },
+        "expected_generation": 1,
+        "godot_error": 1,
+        "source_exists": true,
+        "stage": "publish_candidate",
+        "target_exists": false
+      },
+      "directories": [
+        {
+          "files": [],
+          "name": "pending-5c9d9e2d6f4b039c7ac7499a1ae99551"
+        }
+      ],
+      "feedback": "操作未完成  ·  publish_candidate"
+    },
+    {
+      "directories": [
+        {
+          "files": [
+            "checkpoint.bin"
+          ],
+          "name": "commit-0000000000000001"
+        },
+        {
+          "files": [],
+          "name": "pending-5c9d9e2d6f4b039c7ac7499a1ae99551"
+        }
+      ],
+      "final": {
+        "choice_valid": false,
+        "clock": 0.4666666666666666,
+        "cp01": "active",
+        "disk": {
+          "checkpoint": "CP-01",
+          "fingerprint": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58",
+          "generation": 1,
+          "state": "checkpoint"
+        },
+        "energy": 100.0,
+        "generation": 1,
+        "hp": 5,
+        "max_hp": 5,
+        "modal": "",
+        "p01": true,
+        "room": "STORY",
+        "suspended": false
+      }
+    }
+  ],
+  "physics_steps": 28,
+  "resource_events": [
+    {
+      "accepted": true,
+      "actual": 0.0,
+      "balance": 100.0,
+      "before": 100.0,
+      "checkpoint": "CP-01",
+      "fingerprint": "15f6d54bbfe26445a55a9b3b672dd84c22d3a525bf656aea3f09890ded396a58",
+      "generation": 1,
+      "kind": "checkpoint_reset",
+      "nominal": 0.0,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 29,
+      "target": 100.0,
+      "time": 0.4666666666666666
+    }
+  ]
+}

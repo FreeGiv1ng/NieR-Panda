@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<workspace>\build\r01rg-public\tools\p3_final\cp03_trials.py", line 112, in <module>
+    main()
+  File "<workspace>\build\r01rg-public\tools\p3_final\cp03_trials.py", line 101, in main
+    with tempfile.TemporaryDirectory(dir=ROOT / "build", prefix="cp01-" if args.cp01 else "cp03-") as work:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<profile>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 886, in __init__
+    self.name = mkdtemp(suffix, prefix, dir)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<profile>\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 384, in mkdtemp
+    _os.mkdir(file, 0o700)
+FileNotFoundError: [WinError 3] 系统找不到指定的路径。: '<workspace>\\build\\r01rg-public\\build\\cp03-iyybjsnw'

@@ -85,6 +85,15 @@ func optional_state() -> Dictionary:
 	return {}
 
 
+func goals_completed(targets: Dictionary, hp_after: Dictionary = {}) -> bool:
+	if room not in ["T1", "T2", "R1", "R2", "R3", "R4", "R6"] or not roster_sealed:
+		return false
+	for key: String in required:
+		if not targets.has(key) or hp_after.get(key, targets[key].hp) > 0:
+			return false
+	return purification_goal_met()
+
+
 func decide(at: float, group_end: float, player_hp: int, targets: Dictionary) -> bool:
 	if status != "active":
 		return false
@@ -98,12 +107,7 @@ func decide(at: float, group_end: float, player_hp: int, targets: Dictionary) ->
 		reason = "guard_completed"
 		at = deadline
 	else:
-		if room not in ["T1", "T2", "R1", "R2", "R3", "R4", "R6"] or not roster_sealed:
-			return false
-		for key: String in required:
-			if not targets.has(key) or targets[key].hp > 0:
-				return false
-		if not purification_goal_met():
+		if not goals_completed(targets):
 			return false
 		reason = "goals_completed"
 	status = "failure" if reason in ["player_dead", "node_destroyed"] else "success"
