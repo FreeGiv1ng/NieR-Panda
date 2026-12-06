@@ -78,7 +78,7 @@ func add_target(key: String, point: Vector3, radius: float, health: int, contact
 
 
 func add_parts_target(key: String, parts: Dictionary, pose: Transform3D, health: int,
-		policy: String = "", contact_radius: float = 0.0, contact_damage: int = 0) -> void:
+		policy: String = "white", contact_radius: float = 0.0, contact_damage: int = 0) -> void:
 	add_target(key, pose.origin, contact_radius, health, contact_damage)
 	targets[key].merge({"pose":pose,"next_pose":pose,"parts":parts,"policy":policy}, true)
 
@@ -197,6 +197,7 @@ func _target_contacts(s: Dictionary, begin: float, end: float) -> void:
 		var last: Transform3D = a.pose.interpolate_with(a.next_pose,(end-_start)/_duration)
 		var contact_time := INF
 		var parts: Array = []
+		var witnesses := {}
 		var born_inside := false
 		last_checks += 1
 		if a.parts.is_empty():
@@ -205,19 +206,20 @@ func _target_contacts(s: Dictionary, begin: float, end: float) -> void:
 				contact_time = lerpf(begin,end,entry)
 				parts = ["black"]
 		else:
-			var hits := Parts.contacts(a.parts,first,last,p,d,_xz(s.dir))
+			var hits := Parts.contacts(a.parts,first,last,p,d,_xz(s.dir),s.origin.y)
 			for hit: Dictionary in hits:
 				contact_time = minf(contact_time,lerpf(begin,end,hit.t))
 			for hit: Dictionary in hits:
 				if lerpf(begin,end,hit.t) <= contact_time + T.TIME_EPS:
 					parts.append(hit.part)
+					witnesses[hit.part] = hit.witness
 					if begin == s.born and hit.initial and hit.center_inside:
 						born_inside = true
 			if begin == s.born and parts.size() == 2 and hits.all(func(h): return h.initial and h.center_on_edge):
 				born_inside = true
 		if not parts.is_empty():
 			_schedule("target",contact_time,{"id":s.id,"target":key,"parts":parts,
-					"born_inside":born_inside,"initial_overlap_or_touch":contact_time==begin,
+					"witnesses":witnesses,"born_inside":born_inside,"initial_overlap_or_touch":contact_time==begin,
 					"pose":a.pose.interpolate_with(a.next_pose,(contact_time-_start)/_duration),
 					"linear_velocity":(a.next_pose.origin-a.pose.origin)/_duration,
 					"angular_velocity":Vector3.UP*a.pose.basis.z.signed_angle_to(a.next_pose.basis.z,Vector3.UP)/_duration})
@@ -352,6 +354,7 @@ static func _unique_contacts(group: Array[Dictionary]) -> Array[Dictionary]:
 			for part in e.parts:
 				if not old.parts.has(part):
 					old.parts.append(part)
+					old.witnesses[part] = e.witnesses[part]
 			old.born_inside = old.born_inside or e.born_inside
 	return result
 
@@ -402,9 +405,8 @@ func _settle_targets(group: Array[Dictionary]) -> void:
 			var witnesses := {}
 			var relative_by_part := {}
 			var root_relative: Vector3 = s.dir*s.speed-e.linear_velocity
-			var shape := G.shot_polygon(_xz(_position(s,time)),_xz(s.dir))
 			for hit_part: String in e.parts:
-				witnesses[hit_part] = _box_witness(s,pose.origin,time) if a.parts.is_empty() else G.witness(shape,Parts.world_poly(a.parts[hit_part],pose))
+				witnesses[hit_part] = _box_witness(s,pose.origin,time) if a.parts.is_empty() else _xz(e.witnesses[hit_part])
 				var w: Vector2 = witnesses[hit_part]
 				var arm := Vector3(w.x-pose.origin.x,0,w.y-pose.origin.z)
 				relative_by_part[hit_part] = root_relative-e.angular_velocity.cross(arm)
@@ -414,6 +416,8 @@ func _settle_targets(group: Array[Dictionary]) -> void:
 					"relative_velocity_by_part":relative_by_part,
 					"target_pose":pose,"witness_xz_by_part":witnesses,"born_inside":e.born_inside,
 					"initial_overlap_or_touch":e.initial_overlap_or_touch}
+			if not e.witnesses.is_empty():
+				fields.witness_xyz_by_part = e.witnesses
 			_emit("part_pending" if part.is_empty() else "target_hit",time,fields)
 			_exit(s.id,time,"part_pending" if part.is_empty() else ("protected" if blocked else part))
 			if alive and a.hp == 0:

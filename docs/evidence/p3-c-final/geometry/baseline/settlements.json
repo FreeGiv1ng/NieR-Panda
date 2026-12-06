@@ -1,0 +1,916 @@
+[
+  {
+    "case": "reported_side_z_minus_034",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-2.0, 0.58, -0.34)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": true
+  },
+  {
+    "case": "tip_inside",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-2.0, 0.58, -0.38115)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": true
+  },
+  {
+    "case": "tip_tangent",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-2.0, 0.58, -0.38125)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": true
+  },
+  {
+    "case": "tip_outside",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-2.0, 0.58, -0.38135)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": true
+  },
+  {
+    "case": "whole_silhouette_false_hit",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-2.0, 0.58, -0.5)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": true
+  },
+  {
+    "case": "side_joint_exact",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-2.0, 0.58, -0.105)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 0,
+        "born_inside": false,
+        "hp": 5,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "",
+        "parts": [
+          "black",
+          "white"
+        ],
+        "position": "(-0.67, 0.58, -0.105)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(16.0, 0.0, 0.0)",
+          "white": "(16.0, 0.0, 0.0)"
+        },
+        "root_relative_velocity": "(16.0, 0.0, 0.0)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "time": 0.08312499832361926,
+        "type": "part_pending",
+        "witness_xz_by_part": {
+          "black": "(-0.41, -0.105)",
+          "white": "(-0.41, -0.105)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(-0.67, 0.58, -0.105)",
+        "reason": "part_pending",
+        "time": 0.08312499832361926,
+        "type": "exit"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "side_black",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-2.0, 0.58, 0.35)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 4,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(-0.67, 0.58, 0.35)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(16.0, 0.0, 0.0)"
+        },
+        "root_relative_velocity": "(16.0, 0.0, 0.0)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "time": 0.08312499832361926,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(-0.41, 0.24)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(-0.67, 0.58, 0.35)",
+        "reason": "black",
+        "time": 0.08312499832361926,
+        "type": "exit"
+      }
+    ],
+    "hp": 4,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "front_then_black",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(0.0, 0.0, 1.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, -2.0)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 0,
+        "born_inside": false,
+        "hp": 5,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "white",
+        "parts": [
+          "white"
+        ],
+        "position": "(0.0, 0.58, -0.4625)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "white": "(0.0, 0.0, 16.0)"
+        },
+        "root_relative_velocity": "(0.0, 0.0, 16.0)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "time": 0.09609374976716933,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "white": "(0.11, -0.2025)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(0.0, 0.58, -0.4625)",
+        "reason": "white",
+        "time": 0.09609374976716933,
+        "type": "exit"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "rear_then_white",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(0.0, 0.0, -1.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, 2.0)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 4,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(0.0, 0.58, 0.885)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(0.0, 0.0, -16.0)"
+        },
+        "root_relative_velocity": "(0.0, 0.0, -16.0)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "time": 0.06968749729916437,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(-0.11, 0.625)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(0.0, 0.58, 0.885)",
+        "reason": "black",
+        "time": 0.06968749729916437,
+        "type": "exit"
+      }
+    ],
+    "hp": 4,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "front_true_tangent",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(0.0, 0.0, 1.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.52, 0.58, -2.0)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 0,
+        "born_inside": false,
+        "hp": 5,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "",
+        "parts": [
+          "black",
+          "white"
+        ],
+        "position": "(0.52, 0.58, -0.365)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(0.0, 0.0, 16.0)",
+          "white": "(0.0, 0.0, 16.0)"
+        },
+        "root_relative_velocity": "(0.0, 0.0, 16.0)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "time": 0.10218749661558456,
+        "type": "part_pending",
+        "witness_xz_by_part": {
+          "black": "(0.41, -0.105)",
+          "white": "(0.41, -0.105)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(0.52, 0.58, -0.365)",
+        "reason": "part_pending",
+        "time": 0.10218749661558456,
+        "type": "exit"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "front_outside",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(0.0, 0.0, 1.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.5202, 0.58, -2.0)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": true
+  },
+  {
+    "case": "front_micro_lead",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(0.0, 0.0, 1.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.51999, 0.58, -2.0)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 0,
+        "born_inside": false,
+        "hp": 5,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "white",
+        "parts": [
+          "white"
+        ],
+        "position": "(0.51999, 0.58, -0.365013)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "white": "(0.0, 0.0, 16.0)"
+        },
+        "root_relative_velocity": "(0.0, 0.0, 16.0)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "time": 0.10218670842283233,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "white": "(0.40999, -0.105013)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(0.51999, 0.58, -0.365013)",
+        "reason": "white",
+        "time": 0.10218670842283233,
+        "type": "exit"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "front_subgroup_lead",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(0.0, 0.0, 1.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.52, 0.58, -2.0)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 0,
+        "born_inside": false,
+        "hp": 5,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "",
+        "parts": [
+          "black",
+          "white"
+        ],
+        "position": "(0.52, 0.58, -0.365001)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(0.0, 0.0, 16.0)",
+          "white": "(0.0, 0.0, 16.0)"
+        },
+        "root_relative_velocity": "(0.0, 0.0, 16.0)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "time": 0.10218746051515316,
+        "type": "part_pending",
+        "witness_xz_by_part": {
+          "black": "(0.41, -0.105001)",
+          "white": "(0.409999, -0.105001)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(0.52, 0.58, -0.365001)",
+        "reason": "part_pending",
+        "time": 0.10218746051515316,
+        "type": "exit"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "birth_only_black",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, 0.35)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 0,
+        "born_inside": true,
+        "hp": 5,
+        "id": 1,
+        "initial_overlap_or_touch": true,
+        "part": "",
+        "parts": [
+          "black"
+        ],
+        "position": "(0.0, 0.58, 0.35)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(16.0, 0.0, 0.0)"
+        },
+        "root_relative_velocity": "(16.0, 0.0, 0.0)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "time": 0.0,
+        "type": "part_pending",
+        "witness_xz_by_part": {
+          "black": "(0.26, 0.24)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(0.0, 0.58, 0.35)",
+        "reason": "part_pending",
+        "time": 0.0,
+        "type": "exit"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "birth_only_white_low_contact",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, -0.34)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": true
+  },
+  {
+    "case": "birth_both",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, -0.105)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 0,
+        "born_inside": true,
+        "hp": 5,
+        "id": 1,
+        "initial_overlap_or_touch": true,
+        "part": "",
+        "parts": [
+          "black",
+          "white"
+        ],
+        "position": "(0.0, 0.58, -0.105)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(16.0, 0.0, 0.0)",
+          "white": "(16.0, 0.0, 0.0)"
+        },
+        "root_relative_velocity": "(16.0, 0.0, 0.0)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "time": 0.0,
+        "type": "part_pending",
+        "witness_xz_by_part": {
+          "black": "(0.26, -0.105)",
+          "white": "(0.26, -0.2025)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(0.0, 0.58, -0.105)",
+        "reason": "part_pending",
+        "time": 0.0,
+        "type": "exit"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "initial_edge_black",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-0.67, 0.58, 0.35)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 4,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(-0.67, 0.58, 0.35)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(16.0, 0.0, 0.0)"
+        },
+        "root_relative_velocity": "(16.0, 0.0, 0.0)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+        "time": 1.8626450520864473e-09,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(-0.41, 0.24)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(-0.67, 0.58, 0.35)",
+        "reason": "black",
+        "time": 1.8626450520864473e-09,
+        "type": "exit"
+      }
+    ],
+    "hp": 4,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "birth_outside",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, -0.5)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": true
+  },
+  {
+    "case": "swept_high_speed",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-2.0, 0.58, -0.34)",
+        "speed": 1500.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 0,
+    "still_flying": true
+  },
+  {
+    "case": "turning_low_contact",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-2.0, 0.58, -0.34)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 0,
+        "born_inside": false,
+        "hp": 5,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "white",
+        "parts": [
+          "white"
+        ],
+        "position": "(0.038467, 0.58, -0.34)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "white": "(16.161, 0.0, 0.208927)"
+        },
+        "root_relative_velocity": "(16.0, 0.0, 0.0)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 0.7, 0.0)",
+        "target_pose": "[X: (0.996026, 0.0, -0.089065), Y: (0.0, 1.0, 0.0), Z: (0.089065, 0.0, 0.996026), O: (0.0, 0.0, 0.0)]",
+        "time": 0.12740421295166016,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "white": "(0.298467, -0.23)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(0.038467, 0.58, -0.34)",
+        "reason": "white",
+        "time": 0.12740421295166016,
+        "type": "exit"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "turning_translating",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-2.0, 0.58, 0.32)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      },
+      {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 4,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(-0.596784, 0.58, 0.32)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(15.06616, 0.0, -1.246857)"
+        },
+        "root_relative_velocity": "(15.5, 0.0, -0.333333)",
+        "target": "shield",
+        "target_angular_velocity": "(0.0, 2.4, 0.0)",
+        "target_pose": "[X: (0.97793, 0.0, -0.208932), Y: (0.0, 1.0, 0.0), Z: (0.208932, 0.0, 0.97793), O: (0.04385, 0.0, 0.029234)]",
+        "time": 0.08770097096761068,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(-0.336784, 0.21)"
+        }
+      },
+      {
+        "id": 1,
+        "kind": "player",
+        "position": "(-0.596784, 0.58, 0.32)",
+        "reason": "black",
+        "time": 0.08770097096761068,
+        "type": "exit"
+      }
+    ],
+    "hp": 4,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": false
+  },
+  {
+    "case": "moving_target",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(1.0, 0.0, 0.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-2.0, 0.58, -0.34)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": true
+  },
+  {
+    "case": "rotated_90_low_contact",
+    "events": [
+      {
+        "damage": 1,
+        "direction": "(0.0, 0.0, -1.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-0.34, 0.58, 2.0)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    ],
+    "hp": 5,
+    "id": 1,
+    "paid_count": 1,
+    "still_flying": true
+  }
+]

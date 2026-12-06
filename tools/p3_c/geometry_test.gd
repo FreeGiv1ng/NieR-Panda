@@ -57,7 +57,7 @@ func run() -> void:
 		var part: MeshInstance3D = model.find_child(P.NAMES[key], true, false)
 		var info := mesh_report(part)
 		info.section = []
-		for p in parts.get(key, []):
+		for p in parts[key].section:
 			info.section.append(xy(p))
 		report.parts[key] = info
 		ck(key + " mesh watertight after welding coincident verts", info.closed)
@@ -202,7 +202,7 @@ func card(label: String, start: Vector2, direction: Vector2, speed: float,
 			var s := float(n)/40000
 			var pose := before.interpolate_with(after,s/(duration*STEP))
 			var shot := G.shot_polygon(start+direction*speed*s,direction)
-			if not Geometry2D.intersect_polygons(shot,P.world_poly(parts.black,pose)).is_empty():
+			if not Geometry2D.intersect_polygons(shot,P.world_poly(parts.black.section,pose)).is_empty():
 				oracle = s
 				break
 		ck("turning contact independently bracketed at 40 kHz", oracle >= 0 and absf(oracle-black)<0.00005)

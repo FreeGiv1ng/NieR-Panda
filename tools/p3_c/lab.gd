@@ -9,13 +9,13 @@ const INSTRUCTIONS := [
 	"向球形黑靶射击。R 重置生命与靶。",
 	"橙色 Y 可与白弹抵消，紫色 N 穿过白弹。持续移动躲开。",
 	"穿过黑色球体，或留在其中检查保护到期后的再次受伤。",
-	"绕行观察锥面、侧面及背面。Q 切换候选，F 重放接面侧射，G 重放黑体内出生，T 切换移动及转向。",
+	"绕行观察锥面、侧面及背面。Q 切换正式规则和历史对照，F 重放接面侧射，G 重放黑体内出生，T 切换移动及转向。",
 	"F 重放三组试件：高速穿墙方向、两白争一橙、靠墙出生。观察实际退出。"
 ]
 
 var mode := 0
 const CANDIDATES := ["white", "black", "reject_birth"]
-const CANDIDATE_NAMES := ["同刻白优先", "同刻黑优先", "体内拒绝"]
+const CANDIDATE_NAMES := ["正式 · 同刻白优先、按实际初始接触", "历史试件 · 同刻黑优先", "历史试件 · 体内拒绝"]
 var candidate_index := 0
 var moving := false
 var next_wave := 0.0
@@ -153,7 +153,7 @@ func _process(_delta: float) -> void:
 	var world = session.combat
 	if mode == 3 and is_instance_valid(body) and world.targets.has("target"):
 		body.global_transform = world.targets.target.pose
-	var policy := ("   候选 · %s" % CANDIDATE_NAMES[candidate_index]) if mode == 3 else ""
+	var policy := ("   %s" % CANDIDATE_NAMES[candidate_index]) if mode == 3 else ""
 	var status := "玩家 0 HP · 失败 · R 重来" if world.failed else "玩家 %d HP" % world.hp
 	details.text = "%s   %s   %s%s\n%s\nWASD 移动 · 鼠标左键按住射击（逐发测试许可） · 1–5 切场 · R 重置\n玩家支付发射 %d   消弹 %d   退出 %d   %s" % [
 		mode + 1, TITLES[mode], status, policy, INSTRUCTIONS[mode], shots_paid, cancel_count, exits, last_result]

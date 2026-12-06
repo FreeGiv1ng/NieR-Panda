@@ -364,7 +364,9 @@ func tick_boundaries() -> void:
 	world.clear_combat("session_exit",STEP)
 	check(world.failed and of("death").size()==1 and absf(world.failed_at-STEP)<T.TIME_EPS,"terminal hazard committed when no more inputs can arrive")
 	reset("rotating rigid part witness")
-	var parts := {"black":PackedVector2Array([Vector2(-.5,-.5),Vector2(.5,-.5),Vector2(.5,.5),Vector2(-.5,.5)])}
+	var shield := preload("res://assets/models/p2_c/block_shield.tscn").instantiate()
+	var parts := preload("res://scripts/combat/parts.gd").read_parts(shield, H)
+	shield.free()
 	world.add_parts_target("turn",parts,Transform3D.IDENTITY,4,"black")
 	world.targets.turn.next_pose = Transform3D(Basis(Vector3.UP,0.04),Vector3(0.05,0,0))
 	white(-0.7,0.35)

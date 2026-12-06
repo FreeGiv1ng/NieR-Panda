@@ -22,3 +22,9 @@ docs/evidence/p3-c/**/*.csv -text whitespace=cr-at-eol
 docs/evidence/p3-c/**/*.json -text whitespace=cr-at-eol
 docs/evidence/p3-c/**/*.jsonl -text whitespace=cr-at-eol
 docs/evidence/p3-c/**/*.html -text whitespace=cr-at-eol
+# Preserve C-Final geometry witnesses, raw engine output and replay hashes.
+docs/evidence/p3-c-final/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+docs/evidence/p3-c-final/**/*.csv -text whitespace=cr-at-eol
+docs/evidence/p3-c-final/**/*.json -text whitespace=cr-at-eol
+docs/evidence/p3-c-final/**/*.jsonl -text whitespace=cr-at-eol
+docs/evidence/p3-c-final/**/*.html -text whitespace=cr-at-eol

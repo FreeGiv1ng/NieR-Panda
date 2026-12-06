@@ -4,9 +4,9 @@
 <style>
 :root{font:16px/1.6 system-ui,sans-serif;color:#23292e;background:#ecebe7}body{max-width:1000px;margin:2rem auto;padding:0 1rem}h1{font-size:1.55rem}button,select,input{font:inherit}button,select{padding:.3rem .6rem}label,button{margin-right:.6rem}input{width:min(24rem,75%);vertical-align:middle}canvas{width:100%;height:auto;background:#a8b2b3;border:1px solid #4b5556}table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:.28rem .5rem;border-bottom:1px solid #b4b6b5}output{font-variant-numeric:tabular-nums}
 </style>
-<h1>N04-S 黑白部位 · D03 待裁决</h1>
-<p>俯视图显示 Y=0.58 的模型截面与玩家弹主体。时间轴包含 60 Hz 物理步端点及步内接触时刻。白弹在实际退出时刻显示轮廓，之后消失。</p>
-<label>轨迹 <select id="card"></select></label><label>图中候选 <select id="policy"><option value="white">同刻白优先</option><option value="black">同刻黑优先</option><option value="reject_birth">拒绝体内出生</option><option value="unselected">未选择</option></select></label>
+<h1>N04-S 黑白部位 · D03 正式规则与历史对照</h1>
+<p>俯视图显示 Y=0.58 的模型截面及玩家弹的俯视轮廓。时间轴记录有限高度实体的三维首接触，锥面接触可以发生在图示截面以外。白弹在实际退出时刻显示轮廓，之后消失。</p>
+<label>轨迹 <select id="card"></select></label><label>图中策略 <select id="policy"><option value="white">正式 · 同刻白优先</option><option value="black">历史 · 同刻黑优先</option><option value="reject_birth">历史 · 拒绝体内出生</option><option value="unselected">历史 · 未选择</option></select></label>
 <p><button id="prev">上一帧</button><button id="next">下一帧</button><button id="hit">首接触</button><input id="time" type="range" min="0" value="0" aria-label="逻辑时刻"><output id="caption"></output></p>
 <canvas id="view" width="920" height="410" aria-label="XZ 俯视截面"></canvas>
 <table><thead><tr><th>同一输入</th><th>本时刻 HP</th><th>实际退出秒数</th><th>退出原因</th></tr></thead><tbody id="rows"></tbody></table>

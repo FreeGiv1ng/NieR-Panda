@@ -1,0 +1,625 @@
+{
+  "half_length": 0.26,
+  "cross_section_diamond_radius": 0.11000000575511347,
+  "mesh_sha256": "7358636b3775c30b6aafb6060bf49542ea57df33cfd36102c32b057efba6cfb4",
+  "projectile_scene_sha256": "f5ae04977008b9b2f88ba2cd9f5a27594b6e23538d8520e90e493f6d5d1854b4",
+  "combat_sources_sha256": {
+    "combat_world.gd": "cd7bbb290b1bac89ecf294f74c884b95a3280bd62b07413c96244cc8bb2c30de",
+    "geometry.gd": "c9abba39516a1a2dfd68c3834457d4dee6df78081bae7200decfae62d854d665",
+    "parts.gd": "c0ea2bbdcbbec26bcc30fa89fc2ddd345e4432cc45e69cb5c0d0f44d4db2ba7b",
+    "tuning.gd": "3443333174cabd03393c43bcdac153a091dc8513eba6be140ac8ea0c28fe6578"
+  },
+  "assertions": 207,
+  "failed_cases": [
+    "reported_side_z_minus_034",
+    "tip_inside",
+    "tip_tangent",
+    "side_joint_exact",
+    "front_then_black",
+    "front_true_tangent",
+    "front_subgroup_lead",
+    "birth_only_black",
+    "birth_only_white_low_contact",
+    "birth_both",
+    "swept_high_speed",
+    "turning_low_contact",
+    "moving_target",
+    "rotated_90_low_contact"
+  ],
+  "cases": [
+    {
+      "case": "reported_side_z_minus_034",
+      "oracle_part_entries": {
+        "black": null,
+        "white": 0.09145312623202402
+      },
+      "expected_group": [
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": null,
+      "actual_time": null,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": false,
+        "hp": true,
+        "still_flying": false,
+        "exit_reason": false,
+        "group": false,
+        "hit_count": false,
+        "first_time": false
+      }
+    },
+    {
+      "case": "tip_inside",
+      "oracle_part_entries": {
+        "black": null,
+        "white": 0.09672546966106116
+      },
+      "expected_group": [
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": null,
+      "actual_time": null,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": false,
+        "hp": true,
+        "still_flying": false,
+        "exit_reason": false,
+        "group": false,
+        "hit_count": false,
+        "first_time": false
+      }
+    },
+    {
+      "case": "tip_tangent",
+      "oracle_part_entries": {
+        "black": null,
+        "white": 0.0967382812567422
+      },
+      "expected_group": [
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": null,
+      "actual_time": null,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": false,
+        "hp": true,
+        "still_flying": false,
+        "exit_reason": false,
+        "group": false,
+        "hit_count": false,
+        "first_time": false
+      }
+    },
+    {
+      "case": "tip_outside",
+      "oracle_part_entries": {
+        "black": null,
+        "white": null
+      },
+      "expected_group": [],
+      "expected_hp": 5,
+      "expected_exit": null,
+      "actual_exit": null,
+      "actual_time": null,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": true,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "whole_silhouette_false_hit",
+      "oracle_part_entries": {
+        "black": null,
+        "white": null
+      },
+      "expected_group": [],
+      "expected_hp": 5,
+      "expected_exit": null,
+      "actual_exit": null,
+      "actual_time": null,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": true,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "side_joint_exact",
+      "oracle_part_entries": {
+        "black": 0.08312500022351742,
+        "white": 0.08312500022351742
+      },
+      "expected_group": [
+        "black",
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": "part_pending",
+      "actual_time": 0.08312499832361926,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": false,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "side_black",
+      "oracle_part_entries": {
+        "black": 0.08312500022351742,
+        "white": null
+      },
+      "expected_group": [
+        "black"
+      ],
+      "expected_hp": 4,
+      "expected_exit": "black",
+      "actual_exit": "black",
+      "actual_time": 0.08312499832361926,
+      "actual_hp": 4,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": true,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "front_then_black",
+      "oracle_part_entries": {
+        "black": 0.10218750020489097,
+        "white": 0.08492187557848536
+      },
+      "expected_group": [
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": "white",
+      "actual_time": 0.09609374976716933,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": true,
+        "group": true,
+        "hit_count": true,
+        "first_time": false
+      }
+    },
+    {
+      "case": "rear_then_white",
+      "oracle_part_entries": {
+        "black": 0.0696875,
+        "white": 0.11531249979510903
+      },
+      "expected_group": [
+        "black"
+      ],
+      "expected_hp": 4,
+      "expected_exit": "black",
+      "actual_exit": "black",
+      "actual_time": 0.06968749729916437,
+      "actual_hp": 4,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": true,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "front_true_tangent",
+      "oracle_part_entries": {
+        "black": 0.10218750020489097,
+        "white": 0.10218750020489097
+      },
+      "expected_group": [
+        "black",
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": "part_pending",
+      "actual_time": 0.10218749661558456,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": false,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "front_outside",
+      "oracle_part_entries": {
+        "black": null,
+        "white": null
+      },
+      "expected_group": [],
+      "expected_hp": 5,
+      "expected_exit": null,
+      "actual_exit": null,
+      "actual_time": null,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": true,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "front_micro_lead",
+      "oracle_part_entries": {
+        "black": 0.10218750020489097,
+        "white": 0.10218670734923971
+      },
+      "expected_group": [
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": "white",
+      "actual_time": 0.10218670842283233,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": true,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "front_subgroup_lead",
+      "oracle_part_entries": {
+        "black": 0.10218750020489097,
+        "white": 0.1021874603980315
+      },
+      "expected_group": [
+        "black",
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": "part_pending",
+      "actual_time": 0.10218746051515316,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": false,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "birth_only_black",
+      "oracle_part_entries": {
+        "black": 0,
+        "white": null
+      },
+      "expected_group": [
+        "black"
+      ],
+      "expected_hp": 4,
+      "expected_exit": "black",
+      "actual_exit": "part_pending",
+      "actual_time": 0.0,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": false,
+        "still_flying": true,
+        "exit_reason": false,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "birth_only_white_low_contact",
+      "oracle_part_entries": {
+        "black": null,
+        "white": 0
+      },
+      "expected_group": [
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": null,
+      "actual_time": null,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": false,
+        "hp": true,
+        "still_flying": false,
+        "exit_reason": false,
+        "group": false,
+        "hit_count": false,
+        "first_time": false
+      }
+    },
+    {
+      "case": "birth_both",
+      "oracle_part_entries": {
+        "black": 0,
+        "white": 0
+      },
+      "expected_group": [
+        "black",
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": "part_pending",
+      "actual_time": 0.0,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": false,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "initial_edge_black",
+      "oracle_part_entries": {
+        "black": 2.2351741985060514e-10,
+        "white": null
+      },
+      "expected_group": [
+        "black"
+      ],
+      "expected_hp": 4,
+      "expected_exit": "black",
+      "actual_exit": "black",
+      "actual_time": 1.8626450520864473e-09,
+      "actual_hp": 4,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": true,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "birth_outside",
+      "oracle_part_entries": {
+        "black": null,
+        "white": null
+      },
+      "expected_group": [],
+      "expected_hp": 5,
+      "expected_exit": null,
+      "actual_exit": null,
+      "actual_time": null,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": true,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "swept_high_speed",
+      "oracle_part_entries": {
+        "black": null,
+        "white": 0.0009755000131415895
+      },
+      "expected_group": [
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": null,
+      "actual_time": null,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": false,
+        "hp": true,
+        "still_flying": false,
+        "exit_reason": false,
+        "group": false,
+        "hit_count": false,
+        "first_time": false
+      }
+    },
+    {
+      "case": "turning_low_contact",
+      "oracle_part_entries": {
+        "black": null,
+        "white": 0.09230402805248739
+      },
+      "expected_group": [
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": "white",
+      "actual_time": 0.12740421295166016,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": true,
+        "group": true,
+        "hit_count": true,
+        "first_time": false
+      }
+    },
+    {
+      "case": "turning_translating",
+      "oracle_part_entries": {
+        "black": 0.08770112028387375,
+        "white": null
+      },
+      "expected_group": [
+        "black"
+      ],
+      "expected_hp": 4,
+      "expected_exit": "black",
+      "actual_exit": "black",
+      "actual_time": 0.08770097096761068,
+      "actual_hp": 4,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": true,
+        "hp": true,
+        "still_flying": true,
+        "exit_reason": true,
+        "group": true,
+        "hit_count": true,
+        "first_time": true
+      }
+    },
+    {
+      "case": "moving_target",
+      "oracle_part_entries": {
+        "black": null,
+        "white": 0.09428157343508209
+      },
+      "expected_group": [
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": null,
+      "actual_time": null,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": false,
+        "hp": true,
+        "still_flying": false,
+        "exit_reason": false,
+        "group": false,
+        "hit_count": false,
+        "first_time": false
+      }
+    },
+    {
+      "case": "rotated_90_low_contact",
+      "oracle_part_entries": {
+        "black": null,
+        "white": 0.09145312623202402
+      },
+      "expected_group": [
+        "white"
+      ],
+      "expected_hp": 5,
+      "expected_exit": "white",
+      "actual_exit": null,
+      "actual_time": null,
+      "actual_hp": 5,
+      "checks": {
+        "one_payment_per_ordinary_shot": true,
+        "one_identity": true,
+        "exit_count": false,
+        "hp": true,
+        "still_flying": false,
+        "exit_reason": false,
+        "group": false,
+        "hit_count": false,
+        "first_time": false
+      }
+    }
+  ]
+}

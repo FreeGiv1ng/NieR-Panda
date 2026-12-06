@@ -9,7 +9,7 @@
 | P0 | 环境搭建与 MCP 验收 | 已完成，见[测试日志](TEST_LOG.md) |
 | P1 | 游戏策划与 GDD | 已完成。GDD v1.0 独立复审通过，首版制作范围正式冻结。 |
 | P2 | 三维视觉原型 | 正式结项。A～F 各批验收及固定提交独立复审通过。F.6 零阻塞项、零必要修订项，最终工程归档基线为 [179aabf07e2377d2dc8e31219a9c37fba470a415](https://github.com/FreeGiv1ng/NieR-Panda/commit/179aabf07e2377d2dc8e31219a9c37fba470a415)。F.3 限 60 时 P95 未达标，用户按 DEC-114 接受 P2 风险。P6-C 按原门槛复验正式负载。[全阶段索引](evidence/p2/ARCHIVE.md) · [F.6 归档](evidence/p2-f/ARCHIVE.md) · [用户验收单](evidence/p2-f/USER_REVIEW.md) |
-| P3 | 核心玩法实现 | P3-B 用户实玩与固定提交复审通过。P3-C 获准交付实体弹丸、战斗结算及 D03 候选，D03 裁决、用户集中试玩与本批独立复审待办。P3-D 待授权。[工程架构](GAME_ARCHITECTURE.md) · [P3-C 验收矩阵](evidence/p3-c/README.md) |
+| P3 | 核心玩法实现 | P3-C 主体复审零阻塞，用户五项实玩通过。D03 已裁决。C-Final 有限高度专项与已授权的 P3-D 连续实施，两次固定提交分别复审。[工程架构](GAME_ARCHITECTURE.md) · [C-Final](evidence/p3-c-final/README.md) |
 | P4 | 敌人、关卡与 Boss | 待开展 |
 | P5 | 剧情、UI、音效与视觉特效 | 待开展 |
 | P6 | 测试与打磨 | 待开展 |
@@ -145,7 +145,7 @@ P2-B 固定提交 `3d56a14dc0a527591e7ac6183e0a777b2d6505b0` 已通过 ChatGPT �
 | PV-RISK-009 | 普通 Alt+Tab 及窗外松键已有付费射击事件和 Win32 时标。程序化激活特殊工具窗的结果随试次记录，保留 P3-B 曾保持捕获的风险。[P3-C 实窗](evidence/p3-c/native/) · [P3-B 历次记录](evidence/p3-b/native/README.md) |
 | PV-RISK-010 | P3-C 测实墙、关闭门、双移动体及 1500 格/s 薄墙的连续接触与落点。已测范围见[几何证据](evidence/p3-c/geometry/)，后续弹种、关卡实装及更复杂轨迹扩展时继续复验。 |
 | PV-RISK-011 | 用户接受当前原型限 60 的 P95 偏差和高密试件危险辨识，回收证据限于受测试件。P6-C 按原门槛验证正式负载的帧稳定性、P95/P99、完整流程及长期回收；可感知卡顿按具体场景定位。 |
-| PV-RISK-018 | P3-C 对同一真实 N04-S 网格比较黑白同触及体内出生，记录可绕行窗口。D03 待用户与 ChatGPT 裁决，P4 高压阵容与停发节奏另验。[候选对照](evidence/p3-c/geometry/) |
+| PV-RISK-018 | D03 采用真实初始重叠、同刻白优先。P4 高压阵容的绕侧输出窗口与停发节奏继续跟踪。[候选对照](evidence/p3-c/geometry/) · [有限高度专项](evidence/p3-c-final/) |
 
 阶段交付为可以打开、观察和操作的视觉原型，具备工具链与视觉压力证据，由用户确认基础画面、角色、敌人与 Boss 方向。独立玩法原型保持冻结。P2 已归档九房视觉组合；正式九房连续游玩、玩法规则及完整资源接入由后续批次验证。
 

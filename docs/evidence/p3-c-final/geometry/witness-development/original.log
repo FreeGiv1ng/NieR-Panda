@@ -1,0 +1,16 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+-0.34: [{ "part": "white", "t": 0.36581243850839, "initial": false, "center_inside": false, "center_on_edge": false, "witness": (-0.27675, 0.536, -0.274) }]
+-0.53: []
+-0.625: []
+-0.105: [{ "part": "black", "t": 0.33250000089407, "initial": false, "center_inside": false, "center_on_edge": false, "witness": (-0.41, 0.47, -0.105) }, { "part": "white", "t": 0.33250000089407, "initial": false, "center_inside": false, "center_on_edge": false, "witness": (-0.41, 0.47, -0.105) }]
+0.35: [{ "part": "black", "t": 0.33250000089407, "initial": false, "center_inside": false, "center_on_edge": false, "witness": (-0.41, 0.64, 0.3) }]
+0.52: [{ "part": "black", "t": 0.40875000081956, "initial": false, "center_inside": false, "center_on_edge": false, "witness": (0.41, 0.58, -0.105) }, { "part": "white", "t": 0.40875000440609, "initial": false, "center_inside": false, "center_on_edge": false, "witness": (0.41, 0.58, -0.105) }]
+0.5202: []
+ERROR: N04-S contact witness outside both convex bodies
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _witness (res://scripts/combat/parts.gd:248)
+       [1] contacts (res://scripts/combat/parts.gd:175)
+       [2] _initialize (<temp>/c-final-height-smoke.gd:10)
+0.519: [{ "part": "black", "t": 0.40875000081956, "initial": false, "center_inside": false, "center_on_edge": false, "witness": (0.41, 0.579, -0.105) }, { "part": "white", "t": 0.40843289829299, "initial": false, "center_inside": false, "center_on_edge": false, "witness": (nan, nan, nan) }]

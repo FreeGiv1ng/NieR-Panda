@@ -1,5 +1,7 @@
 # P3-C 弹丸及战斗结算
 
+**2026-12-06 主体结论补记。** ChatGPT 已独立复审核验固定提交 `86cc601029abb2166cf10a6046cee35d4aa916b3`，主体工程零阻塞；P3C-17 的候选技术证据通过，P3C-16 转入有限高度专项。用户实际 F6 试玩五项均通过，涵盖射速与瞄准、Y 拦截与 N 辨识、伤害与失败、N04-S 绕侧输出，以及失焦与重置。无补充意见。双方已裁决 D03。以下保留主体提交当时的记录。[最终收束与复审边界](../p3-c-final/README.md)
+
 2026-12-06。Godot 4.7.2 Stable，Windows x64，GDScript。交付对象为 P3-C 主体和 D03 候选。用户集中试玩、D03 正式裁决及 ChatGPT 固定提交独立复审待办。
 
 开工时本地 HEAD、origin/main 及直接查询的 GitHub main 均为 `321e1af0229af131fd139bfe54d5dc6c3fb169f4`，唯一父提交为 `4ba2b0d0e10300c31fa879be8163696eef6f0621`。已有的本地协作说明与私有插件配置留在工作区。P3-B 用户六项实玩通过，无补充意见，独立复审零技术阻塞、零必要修订，沿用 B 档。P3-C 独立提交可由 `git log -1 --diff-filter=A --format="%H %P" -- docs/evidence/p3-c/README.md` 定位。[受审父基线](https://github.com/FreeGiv1ng/NieR-Panda/commit/321e1af0229af131fd139bfe54d5dc6c3fb169f4) · [P3-B 完整补记](../p3-b/README.md)
