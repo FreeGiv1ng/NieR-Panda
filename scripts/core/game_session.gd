@@ -6,6 +6,9 @@ const CombatWorld := preload("res://scripts/combat/combat_world.gd")
 const CombatTuning := preload("res://scripts/combat/tuning.gd")
 const SharedEnergy := preload("res://scripts/combat/shared_energy.gd")
 const Cleaner := preload("res://scripts/player/cleaner.gd")
+const InfectionWorld := preload("res://scripts/world/infection_world.gd")
+const InfectionView := preload("res://scripts/world/infection_view.gd")
+const RoomMission := preload("res://scripts/combat/room_mission.gd")
 
 # The sender plus generation identifies one run. Sequence orders observations
 # at the same instant; it is never a priority for gameplay decisions.
@@ -43,6 +46,11 @@ var _last_step_duration := 0.0
 var _transitioning := false
 var combat: CombatWorld
 var resources: SharedEnergy
+var grid: InfectionWorld
+var infection_view: InfectionView
+var mission: RoomMission
+var last_view_usec := 0
+var _paid_pulse := Vector3.INF
 # Optional extra veto for isolated P3-C fixtures. Every grant still pays
 # from this generation's real balance inside the validated spawn transaction.
 var shot_permit: Callable
@@ -58,11 +66,11 @@ func active() -> bool:
 	return _room != null
 
 
-func start(spec: RoomSpec, seed_value: int) -> bool:
+func start(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null) -> bool:
 	if not is_inside_tree() or _transitioning or active() or spec == null or not spec.is_valid():
 		return false
 	_transitioning = true
-	var started := _begin(spec.duplicate() as RoomSpec, seed_value)
+	var started := _begin(spec.duplicate() as RoomSpec, seed_value, world_state)
 	_transitioning = false
 	return started
 
@@ -90,7 +98,7 @@ func reset_for_test() -> bool:
 	return started
 
 
-func _begin(spec: RoomSpec, seed_value: int) -> bool:
+func _begin(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null) -> bool:
 	var candidate := WorldRoom.create(spec)
 	if candidate == null:
 		return false
@@ -102,12 +110,21 @@ func _begin(spec: RoomSpec, seed_value: int) -> bool:
 	add_child(_room)
 	_player = _room.get_node("Cleaner")
 	_player.set_physics_process(false)
+	grid = world_state if world_state != null else InfectionWorld.new()
+	mission = RoomMission.new(str(spec.card), grid, 0.0)
+	_player.ordinary_response = _floor_response
 	combat = CombatWorld.new()
 	resources = SharedEnergy.new(get_instance_id(), _generation)
 	combat.resources = resources
+	combat.mission = mission
 	combat.name = "Combat"
 	_room.add_child(combat)
 	combat.set_room_walls(_room)
+	infection_view = InfectionView.new()
+	infection_view.name = "Infection"
+	_room.add_child(infection_view)
+	infection_view.setup(grid, str(spec.card))
+	_sync_view(0.0)
 	set_physics_process(true)
 	_publish(&"room_ready")
 	_publish(&"session_ready")
@@ -123,6 +140,10 @@ func _release() -> void:
 	resources.close(combat.failed_at if combat.failed else _logic_seconds)
 	resources = null
 	combat = null
+	mission = null
+	grid = null
+	infection_view = null
+	_paid_pulse = Vector3.INF
 	_player = null
 	_room.free()
 	_room = null
@@ -139,26 +160,48 @@ func _exit_tree() -> void:
 
 
 func _physics_process(delta: float) -> void:
-	if not active() or combat.failed:
+	if not active() or combat.failed or mission.status == "failure":
 		return
 	_transitioning = true
 	_last_step_start = _logic_seconds
 	_last_step_duration = delta
 	_physics_step += 1
+	_paid_pulse = Vector3.INF
 	combat.settle_before_requests(_last_step_start)
-	if not combat.failed:
+	if not combat.failed and mission.status != "failure":
 		_arbitrate(_last_step_start)
 		_player.advance_motion(delta, _last_step_start)
 	combat.step(_last_step_start, delta, _player.motion_path)
-	if combat.failed:
-		_last_step_duration = clampf(combat.failed_at - _last_step_start, 0.0, delta)
+	if combat.failed or mission.status == "failure":
+		var ended := combat.failed_at if combat.failed else mission.terminal_at
+		_last_step_duration = clampf(ended - _last_step_start, 0.0, delta)
 		_player.stop_at_defeat(_last_step_duration / delta)
-		resources.close(combat.failed_at)
+		resources.close(ended)
 		set_physics_process(false)
 	else:
 		resources.advance_to(combat.settled_until(_last_step_start + delta))
-	_logic_seconds = combat.failed_at if combat.failed else _last_step_start + _last_step_duration
+	_logic_seconds = _last_step_start + _last_step_duration
+	if combat.failed:
+		_logic_seconds = combat.failed_at
+	elif mission.status == "failure":
+		_logic_seconds = mission.terminal_at
+	_sync_view(_logic_seconds)
 	_transitioning = false
+
+
+func _sync_view(at: float) -> void:
+	var start_usec := Time.get_ticks_usec()
+	infection_view.sync(at, mission.integrity, mission.status, _player.position, mission.supply_active)
+	last_view_usec = Time.get_ticks_usec() - start_usec
+
+
+func _floor_response(point: Vector3) -> float:
+	# The paid pulse is at the motion origin. Every cell touching a sample
+	# within this inner disk has its center inside the pulse, even at a corner.
+	# R3's dynamic zones are ordinary. Re-infection cannot add inertia here.
+	if _paid_pulse.is_finite() and point.distance_to(_paid_pulse) <= CombatTuning.PULSE_RADIUS - sqrt(0.5):
+		return 1.0
+	return 0.45 if grid.floor_at(str(card), point) & InfectionWorld.INERTIA else 1.0
 
 
 func _arbitrate(now: float) -> void:
@@ -177,6 +220,7 @@ func _arbitrate(now: float) -> void:
 			combat.dash_until = _player.dash_until
 	for i in int(requests.pulse):
 		if resources.request("pulse", now, "", frontier):
+			_paid_pulse = _player.global_position
 			combat.request_pulse(now, _player.global_position)
 	if not resources.attacking or now + 1e-12 < _next_shot or not _player.aim_point.is_finite():
 		return

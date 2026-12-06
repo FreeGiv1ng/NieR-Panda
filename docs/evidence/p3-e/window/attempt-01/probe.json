@@ -1,0 +1,72 @@
+{
+  "config": {
+    "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "client": [
+      1920,
+      1080
+    ],
+    "driver": "vulkan",
+    "engine": "4.7.2-stable (official)",
+    "frames": 1151,
+    "msaa": 2,
+    "renderer": "forward_plus",
+    "spread_period": 2.0,
+    "target_live": 36,
+    "texture": [
+      1920,
+      1080
+    ],
+    "ticks": 479
+  },
+  "events": [
+    {
+      "energy": 70.53333333333336,
+      "remaining_A": 0,
+      "window_pair": "A"
+    },
+    {
+      "energy": 70.6666666666667,
+      "remaining_A": 21,
+      "window_pair": "B"
+    },
+    {
+      "at_28": "(-0.15, 0.0, 4.0)",
+      "blocking": false
+    },
+    {
+      "at_28": "(-1.031, 0.0, 4.0)",
+      "blocking": true
+    },
+    {
+      "A": 21,
+      "C": 13,
+      "tick": 120,
+      "time": 2.0166666666666644
+    },
+    {
+      "A": 0,
+      "C": 0,
+      "tick": 211,
+      "time": 3.5333333333333257
+    },
+    {
+      "A": 21,
+      "C": 13,
+      "tick": 240,
+      "time": 4.016666666666658
+    },
+    {
+      "A": 0,
+      "C": 0,
+      "tick": 391,
+      "time": 6.5333333333333155
+    },
+    {
+      "A": 21,
+      "C": 13,
+      "tick": 480,
+      "time": 8.016666666666644
+    }
+  ],
+  "failures": []
+}

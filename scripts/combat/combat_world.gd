@@ -1,6 +1,7 @@
 extends Node3D
 
 const T := preload("res://scripts/combat/tuning.gd")
+const Mission := preload("res://scripts/combat/room_mission.gd")
 const G := preload("res://scripts/combat/geometry.gd")
 const Parts := preload("res://scripts/combat/parts.gd")
 const VIEWS := {
@@ -22,7 +23,9 @@ var dash_from := -INF
 var dash_until := -INF
 # Bound only to this CombatWorld's generation, independently of observers.
 var resources: RefCounted
+var mission: Mission
 var last_graze_queries := 0
+var _supply_sequence := 0
 var _pulse_sequence := 0
 # Optional independently timed immunity. P3-C supplies this only in fixtures.
 var immunity_intervals: Array[Vector2] = []
@@ -45,11 +48,12 @@ func spawn_paid_player(origin: Vector3, direction: Vector3, born: float, permit:
 
 
 func spawn_shot(kind: String, origin: Vector3, direction: Vector3, born: float,
-		speed: float = -1.0, damage: int = 1, lifetime: float = -1.0, graze_allowed: bool = true) -> int:
-	if kind != "y" and kind != "n":
+		speed: float = -1.0, damage: int = 1, lifetime: float = -1.0, graze_allowed: bool = true,
+		node_damage_allowed: bool = false, intended_target: String = "player") -> int:
+	if (kind != "y" and kind != "n") or (mission != null and mission.status != "active"):
 		return 0
 	return _spawn(kind, origin, direction, born, T.ENEMY_SPEED if speed == -1.0 else speed,
-			damage, T.ENEMY_LIFE if lifetime == -1.0 else lifetime, graze_allowed)
+			damage, T.ENEMY_LIFE if lifetime == -1.0 else lifetime, graze_allowed, node_damage_allowed, intended_target)
 
 
 func _valid_origin(origin: Vector3, direction: Vector3, born: float) -> bool:
@@ -57,7 +61,8 @@ func _valid_origin(origin: Vector3, direction: Vector3, born: float) -> bool:
 
 
 func _spawn(kind: String, origin: Vector3, direction: Vector3, born: float,
-		speed: float, damage: int, lifetime: float, graze_allowed: bool = true) -> int:
+		speed: float, damage: int, lifetime: float, graze_allowed: bool = true,
+		node_damage_allowed: bool = false, intended_target: String = "player") -> int:
 	if failed or not _valid_origin(origin, direction, born) or damage <= 0 or not is_finite(speed) or not is_finite(lifetime) or speed < 0 or lifetime <= 0:
 		return 0
 	var id := _next_id
@@ -72,6 +77,8 @@ func _spawn(kind: String, origin: Vector3, direction: Vector3, born: float,
 			"interceptable":kind == "y", "origin":origin, "born":born, "pos":origin,
 			"dir":direction, "speed":speed, "damage":damage, "expires":born+lifetime, "view":view}
 	shot.graze_state = "fresh" if kind != "player" and graze_allowed and resources != null else "disabled"
+	shot.node_damage_allowed = node_damage_allowed
+	shot.intended_target = intended_target if kind != "player" else "aim"
 	shots[id] = shot
 	_emit("shot", born, {"id":id,"kind":kind,"position":origin,"direction":direction,"speed":speed,
 			"damage":damage,"faction":shot.faction,"interceptable":shot.interceptable,"expires":shot.expires})
@@ -79,6 +86,8 @@ func _spawn(kind: String, origin: Vector3, direction: Vector3, born: float,
 
 
 func add_target(key: String, point: Vector3, radius: float, health: int, contact_damage: int = 0) -> void:
+	if mission != null and mission.status != "active":
+		return
 	var pose := Transform3D(Basis.IDENTITY, point)
 	targets[key] = {"point":point,"pose":pose,"next_pose":pose,"hp":health,"radius":radius,
 			"contact_damage":contact_damage,"parts":{},"policy":"","protector":"","protection":""}
@@ -87,6 +96,8 @@ func add_target(key: String, point: Vector3, radius: float, health: int, contact
 func add_parts_target(key: String, parts: Dictionary, pose: Transform3D, health: int,
 		policy: String = "white", contact_radius: float = 0.0, contact_damage: int = 0) -> void:
 	add_target(key, pose.origin, contact_radius, health, contact_damage)
+	if not targets.has(key):
+		return
 	targets[key].merge({"pose":pose,"next_pose":pose,"parts":parts,"policy":policy}, true)
 
 
@@ -100,6 +111,8 @@ func clear_combat(reason: String, time: float) -> void:
 	immunity_intervals.clear()
 	dash_from = -INF
 	dash_until = -INF
+	if mission != null:
+		_set_supply(false, time)
 	resources = null
 
 
@@ -115,6 +128,8 @@ func settle_before_requests(at: float) -> void:
 func settled_until(end_time: float) -> float:
 	if failed:
 		return minf(end_time,failed_at)
+	if mission != null and mission.status == "failure":
+		return minf(end_time, mission.terminal_at)
 	var limit := end_time
 	for e: Dictionary in _queue:
 		limit = minf(limit,e.at)
@@ -160,7 +175,7 @@ func _exit(id: int, time: float, reason: String) -> void:
 # Every candidate is scheduled at its earliest swept contact in absolute seconds.
 # Inactive interval endpoints (birth, expiry and protection end) are explicit.
 func step(start: float, dt: float, player_path: Array) -> void:
-	if failed or dt <= 0:
+	if failed or dt <= 0 or (mission != null and mission.status == "failure"):
 		return
 	var timer := Time.get_ticks_usec()
 	_start = start
@@ -170,6 +185,8 @@ func step(start: float, dt: float, player_path: Array) -> void:
 	last_graze_queries = 0
 	if dash_from == start and dash_until > start:
 		_extend_graze_coverage(start)
+	if mission != null and mission.status == "active":
+		_mission_candidates(start, dt, player_path)
 	var allies: Array[Dictionary] = []
 	var interceptable: Array[Dictionary] = []
 	for s: Dictionary in shots.values():
@@ -192,6 +209,10 @@ func step(start: float, dt: float, player_path: Array) -> void:
 			allies.append(s)
 			_target_contacts(s, begin, end)
 		else:
+			if mission != null and mission.room == "R5" and mission.status == "active" and s.node_damage_allowed:
+				var entry := G.circle_entry(p - Mission.GUARD_CENTER, d, Mission.GUARD_RADIUS + T.ENEMY_RADIUS)
+				if entry >= 0.0:
+					_schedule("node_hit", lerpf(begin, end, entry), {"id":s.id})
 			if s.interceptable:
 				interceptable.append(s)
 			_path_danger(s.id, "", s.damage, s.origin, s.dir*s.speed, s.born,
@@ -203,7 +224,7 @@ func step(start: float, dt: float, player_path: Array) -> void:
 			_intercept(ally,enemy)
 	for key: String in targets:
 		var target: Dictionary = targets[key]
-		if target.hp > 0 and target.contact_damage > 0:
+		if target.hp > 0 and target.contact_damage > 0 and (mission == null or mission.status == "active"):
 			_path_danger(0,key,target.contact_damage,target.point,
 					(target.next_pose.origin-target.point)/dt,start,target.radius,start,start+dt,player_path)
 	_settle(start + dt)
@@ -234,7 +255,7 @@ func _target_contacts(s: Dictionary, begin: float, end: float) -> void:
 	var d := _xz(_position(s,end))-p
 	for key: String in targets:
 		var a: Dictionary = targets[key]
-		if a.hp <= 0:
+		if a.hp <= 0 or (mission != null and mission.status != "active"):
 			continue
 		var first: Transform3D = a.pose.interpolate_with(a.next_pose,(begin-_start)/_duration)
 		var last: Transform3D = a.pose.interpolate_with(a.next_pose,(end-_start)/_duration)
@@ -382,6 +403,9 @@ func _resolve_pulse(e: Dictionary) -> void:
 	cleared.sort()
 	for id in cleared:
 		_exit(id,e.at,"pulse")
+	if mission != null:
+		var change: Dictionary = mission.grid.pulse(mission.room, e.center, T.PULSE_RADIUS)
+		_emit("infection_pulse", e.at, {"change":change, "id":e.id})
 	_emit("pulse",e.at,{"center":e.center,"radius":T.PULSE_RADIUS,"cleared_ids":cleared})
 
 
@@ -406,7 +430,7 @@ static func _orb_wall_witness(center: Vector2, poly: PackedVector2Array) -> Vect
 
 func _settle(open_end: float = INF) -> void:
 	_queue.sort_custom(func(a,b): return a.at < b.at)
-	while not _queue.is_empty() and not failed:
+	while not _queue.is_empty() and not failed and (mission == null or mission.status != "failure"):
 		var time: float = _queue.front().at
 		# Only the next tick can supply all births at this very instant. Anchor
 		# each group at its earliest TOI: close neighbours cannot chain a
@@ -422,9 +446,13 @@ func _settle(open_end: float = INF) -> void:
 		for e: Dictionary in group:
 			if e.kind == "graze_enter" and shots.has(e.id):
 				_enter_graze(shots[e.id],e.at,time+T.TIME_EPS)
+		if mission != null and mission.d04 == "A":
+			_settle_spread(group)
 		for e: Dictionary in group:
 			if e.kind == "pulse":
 				_resolve_pulse(e)
+		if mission != null and mission.d04 == "B":
+			_settle_spread(group)
 		for e: Dictionary in group:
 			if e.kind == "cancel" and shots.has(e.id) and shots.has(e.other):
 				var a: Dictionary = shots[e.id]
@@ -446,14 +474,20 @@ func _settle(open_end: float = INF) -> void:
 						"initial_overlap_or_touch":e.initial_overlap_or_touch})
 				_exit(e.id,at,"wall")
 		_settle_targets(group)
+		if mission != null and mission.node_first:
+			_settle_node(group)
 		_settle_danger(group,time+T.TIME_EPS)
+		if mission != null:
+			if not mission.node_first:
+				_settle_node(group)
+			_settle_mission(group, time)
 		for e: Dictionary in group:
 			if e.kind == "expiry":
 				_exit(e.id,e.at,"lifetime")
 		for e: Dictionary in group:
 			if e.kind == "graze_leave" and shots.has(e.id):
 				_complete_graze(shots[e.id],e.at)
-	if failed:
+	if failed or (mission != null and mission.status == "failure"):
 		_queue.clear()
 
 
@@ -581,7 +615,12 @@ func _settle_danger(group: Array[Dictionary], group_end: float) -> void:
 			continue
 		if e.id != 0 and not shots.has(e.id):
 			continue
-		if e.id == 0 and (not targets.has(e.target) or targets[e.target].hp <= 0):
+		if mission != null and mission.status != "active":
+			continue
+		if e.has("cell"):
+			if not mission.grid.remaining(e.cell.id).has(e.cell.offset):
+				continue
+		elif e.id == 0 and (not targets.has(e.target) or targets[e.target].hp <= 0):
 			continue
 		var at: float = e.at
 		var next := _group_vulnerable_at(at,group_end)
@@ -633,8 +672,9 @@ func _settle_danger(group: Array[Dictionary], group_end: float) -> void:
 		dash_from = -INF
 		dash_until = -INF
 		_emit("death",time,{"hp":0})
-		for id: int in shots.keys():
-			_exit(id,time,"failure")
+		if mission == null:
+			for id: int in shots.keys():
+				_exit(id,time,"failure")
 
 
 func _resume_contact(e: Dictionary, at: float) -> Dictionary:
@@ -651,3 +691,103 @@ func _resume_contact(e: Dictionary, at: float) -> Dictionary:
 
 func _insert_contact(follow: Dictionary) -> void:
 	_queue.insert(_queue.bsearch_custom(follow,func(a,b): return a.at < b.at),follow)
+
+
+func _mission_candidates(start: float, dt: float, path: Array) -> void:
+	var end := start + dt
+	# A deployment or external room entry can have changed real objectives.
+	if mission.roster_sealed:
+		_schedule("goals", start, {"id":0})
+	if mission.deadline >= start - T.TIME_EPS and mission.deadline <= end:
+		_schedule("deadline", mission.deadline, {"id":0})
+	if mission.room == "R3" and mission.grid.source_active(mission.room) and mission.spread_period > T.TIME_EPS:
+		while mission.next_spread <= end:
+			_schedule("spread", maxf(start, mission.next_spread), {"id":0})
+			mission.next_spread += mission.spread_period
+	for seg: Dictionary in path:
+		var begin: float = start + seg.t0 * dt
+		var finish: float = start + seg.t1 * dt
+		if finish <= begin:
+			continue
+		if mission.room == "R5":
+			_supply_candidates(seg.from, seg.to, begin, finish)
+		for cell: Dictionary in mission.damage_cells:
+			var center := Vector2(cell.center)
+			var bounds := Rect2(center - Vector2(0.5, 0.5), Vector2.ONE)
+			var span := Mission.clip(seg.from, seg.to, bounds)
+			if span.is_empty():
+				continue
+			var position_at_entry: Vector3 = seg.from.lerp(seg.to, span[0])
+			var velocity: Vector3 = (seg.to - seg.from) / (finish - begin)
+			_schedule("danger", lerpf(begin, finish, span[0]), {
+				"id":0, "target":str(cell.id, "/", cell.offset), "cell":cell,
+				"amount":1, "end":lerpf(begin, finish, span[1]),
+				"relative_velocity":-velocity, "player_position":position_at_entry,
+				"player_velocity":velocity, "source_center":position_at_entry,
+				"source_velocity":Vector3.ZERO, "initial_overlap_or_touch":span[0] == 0.0})
+
+
+func _supply_candidates(a: Vector3, b: Vector3, begin: float, end: float) -> void:
+	var span := Mission.clip(a, b, Mission.SUPPLY)
+	var inside := not span.is_empty() and span[0] == 0.0 and span[1] > 0.0
+	# The outgoing segment owns the right-hand rate at a shared endpoint.
+	_supply_boundary(begin, inside)
+	if not span.is_empty() and span[0] < span[1]:
+		if span[0] > 0.0:
+			_supply_boundary(lerpf(begin, end, span[0]), true)
+		if span[1] < 1.0:
+			_supply_boundary(lerpf(begin, end, span[1]), false)
+
+
+func _supply_boundary(at: float, inside: bool) -> void:
+	_supply_sequence += 1
+	_schedule("supply", at, {"id":0, "target":str(_supply_sequence),
+			"order":_supply_sequence, "inside":inside})
+
+
+func _set_supply(inside: bool, at: float) -> void:
+	if inside == mission.supply_active:
+		return
+	if resources != null:
+		# Contacts within TIME_EPS form one instant; a previously settled
+		# member may already have credited into this same instant.
+		if not resources.set_supply(&"R5/node", Mission.SUPPLY_RATE if inside else 0.0, maxf(at, resources.clock)):
+			return
+	mission.supply_active = inside
+	_emit("supply", at, {"active":inside})
+
+
+func _settle_spread(group: Array[Dictionary]) -> void:
+	for e: Dictionary in group:
+		if e.kind == "spread" and mission.status == "active" and mission.grid.source_active(mission.room):
+			var change: Dictionary = mission.grid.reinfect(mission.room)
+			_emit("reinfection", e.at, {"change":change, "candidate":mission.d04})
+
+
+func _settle_node(group: Array[Dictionary]) -> void:
+	if mission.status != "active":
+		return
+	for e: Dictionary in group:
+		if e.kind == "node_hit" and shots.has(e.id):
+			mission.integrity = maxi(0, mission.integrity - 1)
+			_emit("node_hit", e.at, {"id":e.id, "integrity":mission.integrity, "amount":1})
+			_exit(e.id, e.at, "node_hit")
+
+
+func _settle_mission(group: Array[Dictionary], at: float) -> void:
+	if mission.status != "active":
+		return
+	var last_supply := {}
+	var settled_at := at
+	for e: Dictionary in group:
+		settled_at = maxf(settled_at, e.at)
+		if e.kind == "supply" and e.order > last_supply.get("order", 0):
+			last_supply = e
+	if mission.decide(settled_at, at + T.TIME_EPS, hp, targets):
+		_set_supply(false, mission.terminal_at)
+		for id: int in shots.keys():
+			_exit(id, mission.terminal_at, "failure" if failed else "task_" + mission.status)
+		_emit("mission_terminal", mission.terminal_at, {"status":mission.status,
+				"room":mission.room, "reason":mission.reason, "integrity":mission.integrity})
+	elif not last_supply.is_empty():
+		_set_supply(last_supply.inside, last_supply.at)

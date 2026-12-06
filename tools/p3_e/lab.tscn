@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://main.tscn" id="main"]
+[ext_resource type="Script" path="res://tools/p3_e/lab.gd" id="lab"]
+
+[node name="MissionLab" instance=ExtResource("main")]
+script = ExtResource("lab")

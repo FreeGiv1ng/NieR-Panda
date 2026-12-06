@@ -1,0 +1,40 @@
+{
+  "d_session_by_simulated_fps": {
+    "30": {
+      "baseline_sha256": "1b4b76924a568f195e62a5b9feaf4f671dc3e60d677bbe908bb97341e0ef4cf6",
+      "new_sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+      "baseline_rows": 502,
+      "new_rows": 502,
+      "new_event_counts": {
+        "infection_pulse": 7,
+        "mission_terminal": 2
+      },
+      "different_rows_after_filter": []
+    },
+    "144": {
+      "baseline_sha256": "1b4b76924a568f195e62a5b9feaf4f671dc3e60d677bbe908bb97341e0ef4cf6",
+      "new_sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+      "baseline_rows": 502,
+      "new_rows": 502,
+      "new_event_counts": {
+        "infection_pulse": 7,
+        "mission_terminal": 2
+      },
+      "different_rows_after_filter": []
+    }
+  },
+  "unchanged_files_sha256": {
+    "dash": {
+      "current": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+      "baseline": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0"
+    },
+    "combat": {
+      "current": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+      "baseline": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60"
+    },
+    "move": {
+      "current": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+      "baseline": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d"
+    }
+  }
+}

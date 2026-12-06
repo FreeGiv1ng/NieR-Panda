@@ -1,0 +1,21 @@
+{
+  "runs": [
+    {
+      "fps": 30,
+      "exit": 1,
+      "errors": [],
+      "total_errors": 0,
+      "trace_sha256": "a1b90aa1b90c4a99f8fad45bec27895aa87f9dafde00372cffda21f0dc241277",
+      "checks": 271,
+      "failures": [
+        [
+          "dash_into_inertia",
+          "normal motion exits inertia without clamping to zero"
+        ]
+      ],
+      "display_frames": 6752,
+      "steps": 13393
+    }
+  ],
+  "passed": false
+}

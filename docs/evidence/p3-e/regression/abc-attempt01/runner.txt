@@ -1,0 +1,9 @@
+Godot 检查共 25 个进程，退出状态及错误逐项记录于 checks.json。
+封装脚本随后退出 1，构建前后索引之间新增 tools/p3_e/guard_camera.gd。
+以下为控制台末段，库外临时目录与用户名已替换。
+
+  File "<project>/tools/p3_a/verify.py", line 178, in run
+    after = source_inventory(project)
+  File "<project>/tools/p3_a/verify.py", line 35, in source_inventory
+    return {name: hashlib.sha256((project / name).read_bytes()).hexdigest()
+FileNotFoundError: [Errno 2] No such file or directory: '<temporary>/project/tools/p3_e/guard_camera.gd'

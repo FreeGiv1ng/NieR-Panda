@@ -20,8 +20,10 @@ var pointer_valid := false
 var primary_held := false
 var dash_until := -1.0
 var dash_direction := Vector3.ZERO
-# PF-006 trial choices: reset, retain normal velocity, short transition.
+# PF-006 A is the accepted release. Other values belong to the historical lab.
 var dash_end_mode := 0
+var ordinary_response: Callable
+var response_scale := 1.0
 var contacts: Array[KinematicCollision3D] = []
 # Fractions of the last physical interval in traversal order, including rests.
 var motion_path: Array[Dictionary] = []
@@ -239,13 +241,14 @@ func advance_motion(delta: float, start_clock := 0.0) -> void:
 		_finish_dash()
 	var ordinary_time := delta - fast_time
 	if ordinary_time > 0.0:
+		response_scale = ordinary_response.call(global_position) if ordinary_response.is_valid() else 1.0
 		var desired := move_direction * max_speed
 		if _transition_left > 0.0:
 			velocity = velocity.lerp(desired, minf(1.0, ordinary_time / _transition_left))
 			_transition_left = maxf(0.0, _transition_left - ordinary_time)
 		else:
 			var rate := deceleration if move_direction == Vector3.ZERO else acceleration
-			velocity = velocity.move_toward(desired, rate * ordinary_time)
+			velocity = velocity.move_toward(desired, rate * response_scale * ordinary_time)
 		_sweep(ordinary_time, fast_time / delta, 1.0)
 	motion_velocity = (global_position - start) / delta
 	# A stationary mouse still describes a different direction after movement.

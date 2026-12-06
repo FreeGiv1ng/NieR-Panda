@@ -1,0 +1,33 @@
+{
+  "import": {
+    "exit": 0,
+    "issues": []
+  },
+  "new_uids": [
+    "scenes/visual_tests/p2_a/check_import.gd.uid",
+    "scenes/visual_tests/p2_b/check_display.gd.uid",
+    "scenes/visual_tests/p2_b/check_room.gd.uid",
+    "scenes/visual_tests/p2_b/hud.gd.uid",
+    "scenes/visual_tests/p2_b/inspection.gd.uid",
+    "scenes/visual_tests/p2_b/room.gd.uid",
+    "scripts/combat/room_mission.gd.uid",
+    "scripts/world/infection_config.gd.uid",
+    "scripts/world/infection_view.gd.uid",
+    "scripts/world/infection_world.gd.uid",
+    "tools/p2_f/r1_measure.gd.uid",
+    "tools/p3_e/grid_checks.gd.uid",
+    "tools/p3_e/guard_camera.gd.uid",
+    "tools/p3_e/lab.gd.uid",
+    "tools/p3_e/mission_trials.gd.uid",
+    "tools/p3_e/timeline_trials.gd.uid",
+    "tools/p3_e/window_probe.gd.uid"
+  ],
+  "grid_checks": {
+    "exit": 0,
+    "issues": []
+  },
+  "timeline_trials": {
+    "exit": 0,
+    "issues": []
+  }
+}

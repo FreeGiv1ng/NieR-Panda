@@ -10,13 +10,29 @@ const ENERGY := Color("#88a99b")
 var session: Session
 var _hp := -1
 var _energy := -1.0
+var _room := ""
+var _progress := -1.0
+var _tenths := -1
+var _warning := false
 
 
 func _process(_delta: float) -> void:
 	visible = is_instance_valid(session) and session.active()
-	if visible and (_hp != session.combat.hp or _energy != session.resources.energy):
+	if not visible:
+		return
+	var card := str(session.card)
+	var progress := session.grid.progress(card) if card == "R3" else 0.0
+	var tenths := 0
+	if card == "R5" and is_finite(session.mission.deadline):
+		tenths = ceili(maxf(0.0, session.mission.deadline - session.logic_seconds) * 10)
+	var warning := card == "R3" and session.mission.status == "active" and session.grid.infected("R3.S") and session.mission.next_spread - session.logic_seconds <= session.mission.spread_warning
+	if _hp != session.combat.hp or _energy != session.resources.energy or card != _room or progress != _progress or tenths != _tenths or warning != _warning:
 		_hp = session.combat.hp
 		_energy = session.resources.energy
+		_room = card
+		_progress = progress
+		_tenths = tenths
+		_warning = warning
 		queue_redraw()
 
 
@@ -31,3 +47,14 @@ func _draw() -> void:
 	draw_rect(fill, EMPTY)
 	fill.size.x *= clampf(_energy / T.ENERGY_MAX, 0.0, 1.0)
 	draw_rect(fill, ENERGY)
+	if _room == "R3":
+		var meter := Rect2(size.x * 0.5 - 130.0, 35.0, 260.0, 9.0)
+		draw_rect(meter, FRAME)
+		var fraction := meter.grow(-2)
+		fraction.size.x *= _progress
+		draw_rect(fraction, ENERGY)
+		if _warning:
+			draw_string(ThemeDB.fallback_font, Vector2(meter.position.x, 70), "传播将至", HORIZONTAL_ALIGNMENT_CENTER, 260, 17, FRAME)
+	elif _room == "R5":
+		draw_string(ThemeDB.fallback_font, Vector2(size.x * 0.5 - 90, 52),
+			"%.1f s" % (float(_tenths) / 10.0), HORIZONTAL_ALIGNMENT_CENTER, 180, 28, FRAME)

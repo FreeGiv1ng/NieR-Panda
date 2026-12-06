@@ -1,0 +1,10 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+{"baseline_player_pixels":1098,"candidate":"A","crop":"[P: (895, 524), S: (130, 130)]","player_pixels_with_guard":27,"position":"(0.0, 0.0, 3.225)","step":14,"view_center_px":"(960.0, 589.95)","visible_ratio":0.0245901639344262}
+{"baseline_player_pixels":1115,"candidate":"A","crop":"[P: (895, 560), S: (130, 130)]","player_pixels_with_guard":0,"position":"(0.0, 0.0, 3.975)","step":20,"view_center_px":"(960.0, 625.2398)","visible_ratio":0.0}
+{"baseline_player_pixels":1152,"candidate":"A","crop":"[P: (895, 626), S: (130, 130)]","player_pixels_with_guard":1152,"position":"(0.0, 0.0, 5.349999)","step":31,"view_center_px":"(960.0, 691.4459)","visible_ratio":1.0}
+{"baseline_player_pixels":1092,"candidate":"B","crop":"[P: (895, 513), S: (130, 130)]","player_pixels_with_guard":273,"position":"(0.0, 0.0, 2.969)","step":14,"view_center_px":"(960.0, 578.0339)","visible_ratio":0.25}
+{"baseline_player_pixels":1092,"candidate":"B","crop":"[P: (895, 513), S: (130, 130)]","player_pixels_with_guard":273,"position":"(0.0, 0.0, 2.969)","step":20,"view_center_px":"(960.0, 578.0339)","visible_ratio":0.25}
+{"baseline_player_pixels":1092,"candidate":"B","crop":"[P: (895, 513), S: (130, 130)]","player_pixels_with_guard":273,"position":"(0.0, 0.0, 2.969)","step":31,"view_center_px":"(960.0, 578.0339)","visible_ratio":0.25}
+{"driver":"vulkan","failed":0,"method":"forward_plus","msaa":2,"window":"(1920, 1080)"}

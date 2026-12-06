@@ -1,5 +1,7 @@
 # P3-D　共享能量、闪避、净化、擦弹
 
+2026-12-06 后续结案。固定版 P3D-01～24 独立复审及用户六项实玩通过，接受 P3-D 为最终基线。PF-006 A 与三项擦弹边界已正式确认。下文保留技术交付时点的记录。[前序验收与限制](../p3-e/prior.md) · [DEC-116](../../DECISIONS.md)
+
 本批从独立的 [P3-C-Final 提交 d494bc903993b78d9f91f3bceae01b05101338df](https://github.com/FreeGiv1ng/NieR-Panda/commit/d494bc903993b78d9f91f3bceae01b05101338df) 开始。该提交的唯一父提交为 P3-C 主体 `86cc601029abb2166cf10a6046cee35d4aa916b3`。P3-C 用户五项试玩已通过。C-Final 与 P3-D 的固定提交各待 ChatGPT 独立复审，P3-D 集中试玩与 PF-006 末速取舍待用户确认。P3-D 工程提交可用 `git log -1 --diff-filter=A --format="%H %P" -- docs/evidence/p3-d/README.md` 定位。
 
 ## 运行与集中试玩
