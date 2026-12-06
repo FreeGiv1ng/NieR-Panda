@@ -22,7 +22,7 @@
 | 用户实际观看 R1 | 接受三格尺度与增强失稳，无其他艺术修改要求，确认 E.2 最终艺术验收通过。 |
 | Codex 工程与图形实测 | Godot 4.7.2 Vulkan 实渲，18 项回归通过，舞台专项 GPU 78 项通过。29 个表面共 6,301 个顶点逐一验证，同尺度旧材质与 R1 的正常黑体全幅逐像素一致。原版四格、旧材质三格与 R1 三格 I／III 差分达阈值分别为 144、93、285 像素。[回归](r1/regression.json) · [舞台](r1/stage.json) · [像素与媒体](r1/media.json) · [继承检查](r1/inheritance.json) |
 | ChatGPT 独立材料复核 | 首轮认可持香造型及 B05，提出增强失稳与后方遮挡问题。R1 核验 REVIEW、xl、size-control、critical、critical-xl、states 及相关模型、状态、几何、回归和媒体 JSON。独立复算 I／III 全幅 RGB8 任一通道差 ≥24 的像素数为 285，完整解码并检查 B05 关键帧（1920×1080、60 fps、204 帧、3.4 秒，解码无错误）。三格主体在 XL 全场的视觉权重足够，面具、耳、爪和三香可辨，失稳对同尺度旧材质有明显增强，原有状态及 B05 继承正确。ChatGPT 未独立运行 Godot，源码审阅未覆盖本地工程全量。 |
-| 固定提交 | E.2 固定提交独立复审通过，详见下节。前序 E.1 固定提交已通过复审，受审 SHA 为 [dde97ca900a9733c5ef41a96f514feb0445c4b1f](https://github.com/FreeGiv1ng/NieR-Panda/commit/dde97ca900a9733c5ef41a96f514feb0445c4b1f)。P2-D 固定提交 88aedfc13d9c575946beecfa29f545acfca1da6e 的独立复审结论仍待可追溯记录。[E.1 归档](../ARCHIVE.md) · [P2-D 归档](../../p2-d/ARCHIVE.md) |
+| 固定提交 | E.2 固定提交独立复审通过，详见下节。前序 E.1 固定提交已通过复审，受审 SHA 为 [dde97ca900a9733c5ef41a96f514feb0445c4b1f](https://github.com/FreeGiv1ng/NieR-Panda/commit/dde97ca900a9733c5ef41a96f514feb0445c4b1f)。本批归档时尚未收录 P2-D 原复审结论。现已补记通过，无必改项。[E.1 归档](../ARCHIVE.md) · [P2-D 归档](../../p2-d/ARCHIVE.md) |
 
 ## PV-RISK-007
 

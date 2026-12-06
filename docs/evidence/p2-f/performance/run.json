@@ -1,0 +1,61 @@
+{
+  "fixed_commit": "b6dd82c5567a3b735a500474c667ea1585a0b0dc",
+  "fixed_files": 206,
+  "clean_import_s": 5.6268257000010635,
+  "local_fixture_sha256": {
+    "tools/p2_f/audio_check.gd": "b982816dc75994ba7ec67ca858dafdc29dbc9185079699d5908beb7cb7eec43d",
+    "tools/p2_f/audio_sample.py": "d1fc30231166a0147354f5a05ee1005acae87d0f2486ede7eca8c5db8ae78666",
+    "tools/p2_f/events_capture.gd": "e91b29c72939e3df97d0c7e1cb696f1be0b540d66d8d2b116bb45ca388270f9d",
+    "tools/p2_f/events_media.py": "d880f58d3a1f2a1a544a3920f9609d796cf79639e233d4b0a3280c7cd3dc68eb",
+    "tools/p2_f/events_run.py": "a78c65a4ee379725b1cefc7b5864a2f42b46e760760a47438351b5b7cb5c1b42",
+    "tools/p2_f/input_audio_run.py": "60b485fc1edeaed66b09335792cb6b6091940a4c9aa51984d4467d205d4e8fb5",
+    "tools/p2_f/input_check.gd": "2f11355f01f9c0f9536b6d802e7bb9213bf62b79687dc31fd46439bf9661c8d4",
+    "tools/p2_f/input_manual.gd": "bcd104f49d3e0b5ff0a14e6fa95cba9dddf1891fb9bba834c6967795a7f224ae",
+    "tools/p2_f/measure.gd": "63a92e44b730d7f0bfed2c8b396bd4303cb60a74f551699d4a2c5594d2605f59",
+    "tools/p2_f/open_review.ps1": "6ff2ccb4d488effa03be6c0083596b25ab9f3f9e1f4133cdac25e73c66fff9cc",
+    "tools/p2_f/package.py": "4a64ce7dce4e8af4d7a387da72c2c8e74696c39f02fbf49d39d872a1a550eb58",
+    "tools/p2_f/performance_report.py": "6c46381dda22e63de8a4e1202890c1cbd5a90ed8dc1ca82f69730dd445946179",
+    "tools/p2_f/recovery.gd": "0c571c025907c8532fbc0dac98c67c87e25eef5d563e03901117afed592cf6ac",
+    "tools/p2_f/regression.py": "12a5ed2c08badcd007fcc188ae91cc85c6111a091540ad05f93fc05d6bfa12a3",
+    "tools/p2_f/run_target.py": "f820495de55e233f26c5d169ac15aebc463ca2a79b9e3e641ad9d786c536674b",
+    "tools/p2_f/visual_report.py": "667e165d6fb7da89a159e993de890fff0d457d7ca22334442cf4da0991c205ec",
+    "tools/p2_f/visual_run.py": "0e24b39e8e15f5a499a9c98b3d380ca5d5271b8dd08035607d6acc5b37df6db9",
+    "scenes/visual_tests/p2_f/audio/f5-tone.wav": "455b175a65c7ef9f052be797060fff7ea201cf9db557e74c19c608052d0a2290",
+    "scenes/visual_tests/p2_f/audio/preview.gd": "1fafd328ff471ade949da6832bf829d1a8f863b49bf0f132ac67f04d1291df6b",
+    "scenes/visual_tests/p2_f/audio/preview.tscn": "eeab1d958db20f97d54122af91f717a7c9567413c44493b8e52b161512a28df1",
+    "scenes/visual_tests/p2_f/audio/track.gd": "909aca862c0baef765a6b73d3eb564c682e1e1659a556d8ebede1c191002891f",
+    "scenes/visual_tests/p2_f/concurrency.gd": "4a52b011e21c371da4fa72e00615d06248c6eabc64bc288096368670aaaf2f82",
+    "scenes/visual_tests/p2_f/concurrency.tscn": "b8d885634c436892f48821f755add022311581fdf9f4cfb1c3f054c5cb79769b",
+    "scenes/visual_tests/p2_f/inspection.tscn": "f38f12c3d06cab4942db0b9b7c69232d145b7caa7fba20618d4d31e06ec1f359",
+    "scenes/visual_tests/p2_f/pressure.gd": "98fc7020fe738c5a34530a441e21af91162f4d0fa6405879124077ba967b24e7",
+    "scenes/visual_tests/p2_f/visual_capture.gd": "8dfbe26886899663387b77768f9a949420ba9a38f78c62e4bc075ad210d98579",
+    "scenes/visual_tests/p2_f/visual_supplement.gd": "ab68798c5e55ddebc0dd0097c99467ed7db0bc14d7c368e9624198c766926c6a"
+  },
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i7-14650HX",
+    "ram_bytes": 33943121920,
+    "os": "Microsoft Windows 11 专业版",
+    "displays": [
+      {
+        "Name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "CurrentHorizontalResolution": 2560,
+        "CurrentVerticalResolution": 1440,
+        "CurrentRefreshRate": 143
+      },
+      {
+        "Name": "Intel(R) UHD Graphics",
+        "CurrentHorizontalResolution": null,
+        "CurrentVerticalResolution": null,
+        "CurrentRefreshRate": null
+      }
+    ],
+    "power_scheme": "GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)",
+    "ac_line_status": 1,
+    "gpu": "name, driver_version, memory.total [MiB]\nNVIDIA GeForce RTX 5060 Laptop GPU, 591.91, 8151 MiB"
+  },
+  "started_local": "2026-12-06 11:04:05 +0800",
+  "altered_fixed_files": [],
+  "ended_local": "2026-12-06 11:10:35 +0800",
+  "exit": 4294967295,
+  "diagnostics": []
+}

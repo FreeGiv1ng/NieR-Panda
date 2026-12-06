@@ -1,0 +1,486 @@
+{
+  "checks": [
+    {
+      "evidence": [
+        {
+          "result": "accepted",
+          "slot": "builtin"
+        }
+      ],
+      "label": "builtin valid and playing",
+      "pass": true
+    },
+    {
+      "evidence": {
+        "paused_wall_us": 1299808
+      },
+      "label": "Esc pause continues audio",
+      "pass": true
+    },
+    {
+      "evidence": [
+        0.815999984741211,
+        0.815999984741211
+      ],
+      "label": "resume retains position",
+      "pass": true
+    },
+    {
+      "evidence": {
+        "starts": 1,
+        "toggles": 18
+      },
+      "label": "rapid pause resume, singleton",
+      "pass": true
+    },
+    {
+      "evidence": {
+        "loop_frames": 48000,
+        "max_sampled_step_sec": 0.0639999806880951,
+        "wraps": 2
+      },
+      "label": "forward loop boundaries",
+      "pass": true
+    },
+    {
+      "evidence": [
+        {
+          "result": "missing",
+          "slot": "builtin"
+        },
+        {
+          "result": "accepted",
+          "slot": "external"
+        }
+      ],
+      "label": "missing -> local",
+      "pass": true
+    },
+    {
+      "evidence": [
+        {
+          "result": "digest",
+          "slot": "builtin"
+        },
+        {
+          "result": "accepted",
+          "slot": "external"
+        }
+      ],
+      "label": "invalid -> local",
+      "pass": true
+    },
+    {
+      "evidence": [
+        {
+          "result": "identity",
+          "slot": "builtin"
+        },
+        {
+          "result": "accepted",
+          "slot": "external"
+        }
+      ],
+      "label": "identity -> local",
+      "pass": true
+    },
+    {
+      "evidence": [
+        {
+          "result": "missing",
+          "slot": "builtin"
+        },
+        {
+          "result": "digest",
+          "slot": "external"
+        }
+      ],
+      "label": "invalid external -> silent",
+      "pass": true
+    },
+    {
+      "evidence": [
+        {
+          "result": "missing",
+          "slot": "builtin"
+        },
+        {
+          "result": "missing",
+          "slot": "external"
+        }
+      ],
+      "label": "both missing -> silent",
+      "pass": true
+    },
+    {
+      "evidence": [
+        {
+          "result": "identity",
+          "slot": "builtin"
+        },
+        {
+          "result": "permission",
+          "slot": "external"
+        }
+      ],
+      "label": "identity + unlicensed -> silent",
+      "pass": true
+    },
+    {
+      "evidence": {
+        "frames": 8
+      },
+      "label": "silent viewer keeps processing",
+      "pass": true
+    }
+  ],
+  "driver": "WASAPI",
+  "failures": [],
+  "mix_rate": 48000.0,
+  "output_device": "Default",
+  "position_samples": [
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.00266666663810611,
+      "usec": 2168014
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.0240000002086163,
+      "usec": 2198316
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.0666666701436043,
+      "usec": 2242573
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.119999997317791,
+      "usec": 2292745
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.162666663527489,
+      "usec": 2342561
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.216000005602837,
+      "usec": 2392580
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.269333332777023,
+      "usec": 2442557
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.322666674852371,
+      "usec": 2492554
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.365333318710327,
+      "usec": 2542554
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.418666660785675,
+      "usec": 2592843
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.472000002861023,
+      "usec": 2642578
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.514666676521301,
+      "usec": 2692597
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.568000018596649,
+      "usec": 2742562
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.621333360671997,
+      "usec": 2792564
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.663999974727631,
+      "usec": 2842538
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.717333316802979,
+      "usec": 2892538
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.770666658878326,
+      "usec": 2942557
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.813333332538605,
+      "usec": 2992532
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.866666674613953,
+      "usec": 3042534
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.920000016689301,
+      "usec": 3092527
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.962666690349579,
+      "usec": 3142527
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.0160000007599592,
+      "usec": 3192541
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.0693333297967911,
+      "usec": 3242540
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.122666664421558,
+      "usec": 3292525
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.165333330631256,
+      "usec": 3342518
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.218666672706604,
+      "usec": 3392677
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.272000014781952,
+      "usec": 3442528
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.314666658639908,
+      "usec": 3492539
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.368000000715256,
+      "usec": 3542525
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.421333342790604,
+      "usec": 3592589
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.46399998664856,
+      "usec": 3642528
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.517333328723907,
+      "usec": 3692509
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.570666670799255,
+      "usec": 3742527
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.613333344459534,
+      "usec": 3792532
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.666666686534882,
+      "usec": 3842505
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.720000028610229,
+      "usec": 3892520
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.762666642665863,
+      "usec": 3942507
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.815999984741211,
+      "usec": 3992544
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.869333326816559,
+      "usec": 4042506
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.922666668891907,
+      "usec": 4092493
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.965333342552185,
+      "usec": 4142493
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.0186666660010815,
+      "usec": 4192533
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.0719999969005585,
+      "usec": 4242500
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.114666663110256,
+      "usec": 4292486
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.167999997735024,
+      "usec": 4342507
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.221333339810371,
+      "usec": 4392477
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.263999998569489,
+      "usec": 4442491
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.317333340644836,
+      "usec": 4492541
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.370666652917862,
+      "usec": 4542492
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.41333332657814,
+      "usec": 4592460
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.466666668653488,
+      "usec": 4642467
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.530666649341583,
+      "usec": 4693201
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.562666654586792,
+      "usec": 4742523
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.61599999666214,
+      "usec": 4792463
+    },
+    {
+      "paused": true,
+      "playing": true,
+      "position": 0.669333338737488,
+      "usec": 4842459
+    },
+    {
+      "paused": false,
+      "playing": true,
+      "position": 0.722666680812836,
+      "usec": 4892496
+    }
+  ],
+  "baseline": "b6dd82c5567a3b735a500474c667ea1585a0b0dc",
+  "baseline_files": 206,
+  "engine": "4.7.2.stable.official.ed1daf0bf",
+  "exit": 0,
+  "renderer": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+  "messages": [],
+  "changed_fixed_files": []
+}

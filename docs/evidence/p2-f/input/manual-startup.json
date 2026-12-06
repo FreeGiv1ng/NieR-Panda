@@ -1,0 +1,37 @@
+{
+  "scope": "F.4 Windows 窗口启动及诊断日志读取；六项物理操作由用户实际验收。",
+  "code_base": "b6dd82c5567a3b735a500474c667ea1585a0b0dc",
+  "entry": "res://tools/p2_f/input_review.gd",
+  "script_sha256": "4ca091bc127ae438d44f9ae28ded6dd772282fb8c07f33a795fad8360d6608c8",
+  "engine": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org",
+  "renderer": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+  "method": "固定提交独立导出并导入，加载人工脚本，原生窗口显示 90 帧后自动关闭。未发送鼠标或按键。",
+  "native_ready": {
+    "accepted_clicks": 0,
+    "client_px": [
+      1920,
+      1080
+    ],
+    "cursor_px": [
+      1158.0,
+      443.0
+    ],
+    "dpi": 120,
+    "engine_ms": 1465,
+    "event": "ready",
+    "focus": true,
+    "last_valid_xz": [
+      4.19320297241211,
+      -0.315579414367676
+    ],
+    "left_down": false,
+    "window_mode": "窗口",
+    "xz": [
+      4.19320297241211,
+      -0.315579414367676
+    ]
+  },
+  "exit_code": 0,
+  "diagnostics": [],
+  "user_verdict": "未验证"
+}

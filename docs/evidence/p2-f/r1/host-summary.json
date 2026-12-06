@@ -1,0 +1,2224 @@
+{
+  "key_order": [
+    "level",
+    "cap",
+    "vsync",
+    "repeat (trial only)"
+  ],
+  "trials": [
+    {
+      "id": "r1-load0-cap0-vs0",
+      "key": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "pid": 35868,
+      "window_tids": [
+        32884
+      ],
+      "eligible_utc_epoch_s": [
+        1796540026.066,
+        1796540086.0640001
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56120613900,
+        "period_s_range": [
+          4.0012452,
+          4.0148432
+        ],
+        "window_kernel_100ns": 49843750,
+        "window_user_100ns": 184687500,
+        "process_kernel_100ns": 53281250,
+        "process_user_100ns": 193593750,
+        "window_thread_cpu_pct": 41.790571004427306,
+        "process_core_equivalents": 0.4399007474150243
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.004999876022339,
+          5.01800012588501
+        ],
+        "pstates": [
+          "P2"
+        ],
+        "temperature_c": [
+          62.0,
+          78.0
+        ],
+        "clock_mhz": [
+          2700.0,
+          2730.0
+        ],
+        "utilization_pct": [
+          99.0,
+          99.0
+        ],
+        "memory_mib": [
+          2414.0,
+          2552.0
+        ],
+        "power_w": [
+          98.12,
+          103.89
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.021176099777222,
+          5.039318799972534
+        ],
+        "readable_counts": [
+          181,
+          190
+        ],
+        "process_counts": [
+          358,
+          366
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 10.78125,
+          "QQ": 2.6875,
+          "uu": 1.921875,
+          "codex": 1.21875,
+          "oopz": 0.5625,
+          "msedge": 0.46875,
+          "steamwebhelper": 0.453125,
+          "audiodg": 0.375,
+          "NVIDIA Overlay": 0.3125,
+          "HipsTray": 0.28125
+        }
+      }
+    },
+    {
+      "id": "r1-load3-cap60-vs0",
+      "key": [
+        3,
+        60,
+        0,
+        1
+      ],
+      "pid": 13728,
+      "window_tids": [
+        24816
+      ],
+      "eligible_utc_epoch_s": [
+        1796540093.182,
+        1796540153.194
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56096906200,
+        "period_s_range": [
+          4.0003344,
+          4.015071
+        ],
+        "window_kernel_100ns": 6718750,
+        "window_user_100ns": 51406250,
+        "process_kernel_100ns": 9375000,
+        "process_user_100ns": 54062500,
+        "window_thread_cpu_pct": 10.361533984203927,
+        "process_core_equivalents": 0.11308555907491383
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.002000093460083,
+          5.016000032424927
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          47.0,
+          61.0
+        ],
+        "clock_mhz": [
+          637.0,
+          892.0
+        ],
+        "utilization_pct": [
+          8.0,
+          9.0
+        ],
+        "memory_mib": [
+          2431.0,
+          2509.0
+        ],
+        "power_w": [
+          15.0,
+          19.21
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.022623777389526,
+          5.034731864929199
+        ],
+        "readable_counts": [
+          181,
+          185
+        ],
+        "process_counts": [
+          358,
+          362
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 6.15625,
+          "codex": 2.8125,
+          "uu": 1.421875,
+          "QQ": 0.71875,
+          "oopz": 0.5625,
+          "audiodg": 0.5,
+          "wallpaper32": 0.375,
+          "msedge": 0.234375,
+          "steamwebhelper": 0.21875,
+          "steam": 0.203125
+        }
+      }
+    },
+    {
+      "id": "r1-load0-cap60-vs1",
+      "key": [
+        0,
+        60,
+        1,
+        1
+      ],
+      "pid": 36508,
+      "window_tids": [
+        33036
+      ],
+      "eligible_utc_epoch_s": [
+        1796540160.0609999,
+        1796540220.073
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56156072500,
+        "period_s_range": [
+          4.0033793,
+          4.0151821
+        ],
+        "window_kernel_100ns": 6406250,
+        "window_user_100ns": 41093750,
+        "process_kernel_100ns": 13593750,
+        "process_user_100ns": 48750000,
+        "window_thread_cpu_pct": 8.458568750512244,
+        "process_core_equivalents": 0.11101871485047321
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.003999948501587,
+          5.015999794006348
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          46.0,
+          47.0
+        ],
+        "clock_mhz": [
+          870.0,
+          1222.0
+        ],
+        "utilization_pct": [
+          9.0,
+          12.0
+        ],
+        "memory_mib": [
+          2458.0,
+          2535.0
+        ],
+        "power_w": [
+          16.29,
+          18.5
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.019944906234741,
+          5.036816120147705
+        ],
+        "readable_counts": [
+          181,
+          183
+        ],
+        "process_counts": [
+          358,
+          360
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 5.515625,
+          "codex": 1.75,
+          "uu": 1.640625,
+          "audiodg": 0.875,
+          "QQ": 0.859375,
+          "oopz": 0.6875,
+          "msedge": 0.53125,
+          "NVIDIA Overlay": 0.3125,
+          "steamwebhelper": 0.296875,
+          "wallpaper32": 0.234375
+        }
+      }
+    },
+    {
+      "id": "r1-load3-cap0-vs0",
+      "key": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "pid": 32684,
+      "window_tids": [
+        31488
+      ],
+      "eligible_utc_epoch_s": [
+        1796540226.872,
+        1796540286.8706732
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56102527500,
+        "period_s_range": [
+          4.0001774,
+          4.0152974
+        ],
+        "window_kernel_100ns": 57187500,
+        "window_user_100ns": 234531250,
+        "process_kernel_100ns": 60781250,
+        "process_user_100ns": 243750000,
+        "window_thread_cpu_pct": 51.99743451843591,
+        "process_core_equivalents": 0.54281199719567
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.003999948501587,
+          5.016000032424927
+        ],
+        "pstates": [
+          "P2"
+        ],
+        "temperature_c": [
+          64.0,
+          80.0
+        ],
+        "clock_mhz": [
+          2692.0,
+          2715.0
+        ],
+        "utilization_pct": [
+          93.0,
+          99.0
+        ],
+        "memory_mib": [
+          2432.0,
+          2504.0
+        ],
+        "power_w": [
+          94.31,
+          105.97
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.021018028259277,
+          5.036158084869385
+        ],
+        "readable_counts": [
+          181,
+          188
+        ],
+        "process_counts": [
+          358,
+          365
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 5.53125,
+          "codex": 2.3125,
+          "uu": 1.203125,
+          "oopz": 0.40625,
+          "QQ": 0.3125,
+          "nvcontainer": 0.3125,
+          "msedge": 0.296875,
+          "wallpaper32": 0.265625,
+          "HipsTray": 0.1875,
+          "powershell": 0.171875
+        }
+      }
+    },
+    {
+      "id": "r1-load0-cap60-vs0",
+      "key": [
+        0,
+        60,
+        0,
+        1
+      ],
+      "pid": 28204,
+      "window_tids": [
+        18488
+      ],
+      "eligible_utc_epoch_s": [
+        1796540293.579,
+        1796540353.591
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56109032700,
+        "period_s_range": [
+          4.0005868,
+          4.015196
+        ],
+        "window_kernel_100ns": 8906250,
+        "window_user_100ns": 50312500,
+        "process_kernel_100ns": 12500000,
+        "process_user_100ns": 54687500,
+        "window_thread_cpu_pct": 10.55422757270239,
+        "process_core_equivalents": 0.11974453446601656
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.001000165939331,
+          5.015000104904175
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          48.0,
+          62.0
+        ],
+        "clock_mhz": [
+          690.0,
+          1417.0
+        ],
+        "utilization_pct": [
+          8.0,
+          13.0
+        ],
+        "memory_mib": [
+          2424.0,
+          2553.0
+        ],
+        "power_w": [
+          15.42,
+          18.97
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.019363880157471,
+          5.046924829483032
+        ],
+        "readable_counts": [
+          181,
+          183
+        ],
+        "process_counts": [
+          358,
+          360
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 9.390625,
+          "uu": 1.53125,
+          "QQ": 1.140625,
+          "audiodg": 1.015625,
+          "sihost": 0.625,
+          "wallpaper32": 0.515625,
+          "oopz": 0.4375,
+          "codex": 0.375,
+          "msedge": 0.359375,
+          "steamwebhelper": 0.359375
+        }
+      }
+    },
+    {
+      "id": "r1-load3-cap60-vs1",
+      "key": [
+        3,
+        60,
+        1,
+        1
+      ],
+      "pid": 25148,
+      "window_tids": [
+        34332
+      ],
+      "eligible_utc_epoch_s": [
+        1796540360.51,
+        1796540420.522
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56147601000,
+        "period_s_range": [
+          4.0032325,
+          4.015397
+        ],
+        "window_kernel_100ns": 5312500,
+        "window_user_100ns": 64531250,
+        "process_kernel_100ns": 10781250,
+        "process_user_100ns": 71562500,
+        "window_thread_cpu_pct": 12.439311521074604,
+        "process_core_equivalents": 0.14665586513660664
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.003999948501587,
+          5.016999959945679
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          46.0,
+          48.0
+        ],
+        "clock_mhz": [
+          907.0,
+          1042.0
+        ],
+        "utilization_pct": [
+          10.0,
+          11.0
+        ],
+        "memory_mib": [
+          2459.0,
+          2539.0
+        ],
+        "power_w": [
+          16.65,
+          18.38
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.019082069396973,
+          5.039287090301514
+        ],
+        "readable_counts": [
+          181,
+          183
+        ],
+        "process_counts": [
+          359,
+          366
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 6.59375,
+          "uu": 1.453125,
+          "audiodg": 0.921875,
+          "codex": 0.90625,
+          "steamwebhelper": 0.625,
+          "oopz": 0.609375,
+          "QQ": 0.53125,
+          "OneDrive": 0.5,
+          "NVIDIA Overlay": 0.34375,
+          "OneDrive.Sync.Service": 0.328125
+        }
+      }
+    },
+    {
+      "id": "r2-load0-cap60-vs1",
+      "key": [
+        0,
+        60,
+        1,
+        2
+      ],
+      "pid": 34904,
+      "window_tids": [
+        7588
+      ],
+      "eligible_utc_epoch_s": [
+        1796540427.386,
+        1796540487.398276
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56112607800,
+        "period_s_range": [
+          4.0001737,
+          4.0152195
+        ],
+        "window_kernel_100ns": 6093750,
+        "window_user_100ns": 38437500,
+        "process_kernel_100ns": 12656250,
+        "process_user_100ns": 48281250,
+        "window_thread_cpu_pct": 7.936050692692989,
+        "process_core_equivalents": 0.10859858842632511
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.003000020980835,
+          5.016000032424927
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          46.0,
+          47.0
+        ],
+        "clock_mhz": [
+          802.0,
+          1117.0
+        ],
+        "utilization_pct": [
+          10.0,
+          13.0
+        ],
+        "memory_mib": [
+          2454.0,
+          2651.0
+        ],
+        "power_w": [
+          15.61,
+          20.32
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.021580934524536,
+          5.04177188873291
+        ],
+        "readable_counts": [
+          181,
+          182
+        ],
+        "process_counts": [
+          358,
+          360
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 9.46875,
+          "uu": 1.625,
+          "steamwebhelper": 1.25,
+          "audiodg": 0.890625,
+          "wallpaper32": 0.6875,
+          "QQ": 0.5,
+          "oopz": 0.4375,
+          "msedge": 0.359375,
+          "nvcontainer": 0.328125,
+          "codex": 0.15625
+        }
+      }
+    },
+    {
+      "id": "r2-load3-cap0-vs0",
+      "key": [
+        3,
+        0,
+        0,
+        2
+      ],
+      "pid": 35360,
+      "window_tids": [
+        27652
+      ],
+      "eligible_utc_epoch_s": [
+        1796540494.135,
+        1796540554.1338582
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56079556200,
+        "period_s_range": [
+          4.0003263,
+          4.0106831
+        ],
+        "window_kernel_100ns": 47968750,
+        "window_user_100ns": 238593750,
+        "process_kernel_100ns": 50937500,
+        "process_user_100ns": 243906250,
+        "window_thread_cpu_pct": 51.099280988960466,
+        "process_core_equivalents": 0.5257597776781265
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.000999927520752,
+          5.013000011444092
+        ],
+        "pstates": [
+          "P2"
+        ],
+        "temperature_c": [
+          62.0,
+          78.0
+        ],
+        "clock_mhz": [
+          2670.0,
+          2722.0
+        ],
+        "utilization_pct": [
+          96.0,
+          99.0
+        ],
+        "memory_mib": [
+          2433.0,
+          2521.0
+        ],
+        "power_w": [
+          92.71,
+          105.01
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.020511865615845,
+          5.03699517250061
+        ],
+        "readable_counts": [
+          181,
+          182
+        ],
+        "process_counts": [
+          358,
+          359
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 6.09375,
+          "uu": 1.734375,
+          "QQ": 0.78125,
+          "wallpaper32": 0.671875,
+          "oopz": 0.640625,
+          "msedge": 0.484375,
+          "audiodg": 0.46875,
+          "AcPowerNotification": 0.28125,
+          "nvcontainer": 0.265625,
+          "steamwebhelper": 0.203125
+        }
+      }
+    },
+    {
+      "id": "r2-load0-cap60-vs0",
+      "key": [
+        0,
+        60,
+        0,
+        2
+      ],
+      "pid": 24824,
+      "window_tids": [
+        7884
+      ],
+      "eligible_utc_epoch_s": [
+        1796540560.8479998,
+        1796540620.8602679
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56124754200,
+        "period_s_range": [
+          4.0000652,
+          4.0151541
+        ],
+        "window_kernel_100ns": 9062500,
+        "window_user_100ns": 47500000,
+        "process_kernel_100ns": 12656250,
+        "process_user_100ns": 50625000,
+        "window_thread_cpu_pct": 10.077995138907887,
+        "process_core_equivalents": 0.11275105058722912
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.003000020980835,
+          5.013000011444092
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          48.0,
+          60.0
+        ],
+        "clock_mhz": [
+          637.0,
+          802.0
+        ],
+        "utilization_pct": [
+          8.0,
+          8.0
+        ],
+        "memory_mib": [
+          2434.0,
+          2504.0
+        ],
+        "power_w": [
+          14.76,
+          15.91
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.021118879318237,
+          5.036943197250366
+        ],
+        "readable_counts": [
+          181,
+          188
+        ],
+        "process_counts": [
+          358,
+          365
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 6.421875,
+          "uu": 2.0625,
+          "audiodg": 1.734375,
+          "oopz": 1.046875,
+          "QQ": 0.703125,
+          "wallpaper32": 0.640625,
+          "steamwebhelper": 0.4375,
+          "msedge": 0.421875,
+          "nvcontainer": 0.234375,
+          "steam": 0.203125
+        }
+      }
+    },
+    {
+      "id": "r2-load3-cap60-vs1",
+      "key": [
+        3,
+        60,
+        1,
+        2
+      ],
+      "pid": 32836,
+      "window_tids": [
+        612
+      ],
+      "eligible_utc_epoch_s": [
+        1796540627.7389998,
+        1796540687.7510002
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56103445900,
+        "period_s_range": [
+          4.001236,
+          4.0149561
+        ],
+        "window_kernel_100ns": 6406250,
+        "window_user_100ns": 65000000,
+        "process_kernel_100ns": 13437500,
+        "process_user_100ns": 72031250,
+        "window_thread_cpu_pct": 12.72760502577258,
+        "process_core_equivalents": 0.15234135556012254
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.000999927520752,
+          5.014000177383423
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          46.0,
+          48.0
+        ],
+        "clock_mhz": [
+          915.0,
+          1432.0
+        ],
+        "utilization_pct": [
+          10.0,
+          13.0
+        ],
+        "memory_mib": [
+          2461.0,
+          2537.0
+        ],
+        "power_w": [
+          16.63,
+          20.3
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.021952867507935,
+          5.03260612487793
+        ],
+        "readable_counts": [
+          181,
+          182
+        ],
+        "process_counts": [
+          357,
+          359
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 6.75,
+          "uu": 1.515625,
+          "wallpaper32": 1.046875,
+          "audiodg": 1.0,
+          "oopz": 0.640625,
+          "codex": 0.5625,
+          "QQ": 0.46875,
+          "msedge": 0.4375,
+          "NVIDIA Overlay": 0.390625,
+          "nvcontainer": 0.328125
+        }
+      }
+    },
+    {
+      "id": "r2-load0-cap0-vs0",
+      "key": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "pid": 33868,
+      "window_tids": [
+        13436
+      ],
+      "eligible_utc_epoch_s": [
+        1796540694.4199998,
+        1796540754.419468
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56086606600,
+        "period_s_range": [
+          4.0005131,
+          4.0140856
+        ],
+        "window_kernel_100ns": 50312500,
+        "window_user_100ns": 180312500,
+        "process_kernel_100ns": 53906250,
+        "process_user_100ns": 188593750,
+        "window_thread_cpu_pct": 41.11944258720762,
+        "process_core_equivalents": 0.43236703858635656
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.000999927520752,
+          5.016000032424927
+        ],
+        "pstates": [
+          "P2"
+        ],
+        "temperature_c": [
+          64.0,
+          79.0
+        ],
+        "clock_mhz": [
+          2700.0,
+          2730.0
+        ],
+        "utilization_pct": [
+          99.0,
+          99.0
+        ],
+        "memory_mib": [
+          2434.0,
+          2509.0
+        ],
+        "power_w": [
+          97.43,
+          104.62
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.02026104927063,
+          5.034984827041626
+        ],
+        "readable_counts": [
+          181,
+          182
+        ],
+        "process_counts": [
+          358,
+          359
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 5.984375,
+          "uu": 1.578125,
+          "audiodg": 0.875,
+          "wallpaper32": 0.859375,
+          "oopz": 0.78125,
+          "QQ": 0.734375,
+          "codex": 0.484375,
+          "msedge": 0.375,
+          "steamwebhelper": 0.3125,
+          "HipsTray": 0.25
+        }
+      }
+    },
+    {
+      "id": "r2-load3-cap60-vs0",
+      "key": [
+        3,
+        60,
+        0,
+        2
+      ],
+      "pid": 31248,
+      "window_tids": [
+        35464
+      ],
+      "eligible_utc_epoch_s": [
+        1796540761.21,
+        1796540821.2220001
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56093241900,
+        "period_s_range": [
+          4.0004029,
+          4.0153456
+        ],
+        "window_kernel_100ns": 8906250,
+        "window_user_100ns": 57500000,
+        "process_kernel_100ns": 11562500,
+        "process_user_100ns": 59687500,
+        "window_thread_cpu_pct": 11.838547345576044,
+        "process_core_equivalents": 0.1270206491666512
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.001999855041504,
+          5.015999794006348
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          48.0,
+          59.0
+        ],
+        "clock_mhz": [
+          705.0,
+          1125.0
+        ],
+        "utilization_pct": [
+          8.0,
+          11.0
+        ],
+        "memory_mib": [
+          2427.0,
+          2508.0
+        ],
+        "power_w": [
+          15.61,
+          17.05
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.02000093460083,
+          5.035955905914307
+        ],
+        "readable_counts": [
+          181,
+          182
+        ],
+        "process_counts": [
+          358,
+          359
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 7.90625,
+          "audiodg": 2.921875,
+          "uu": 2.046875,
+          "oopz": 1.0625,
+          "QQ": 0.71875,
+          "steamwebhelper": 0.484375,
+          "wallpaper32": 0.46875,
+          "codex": 0.40625,
+          "msedge": 0.390625,
+          "nvcontainer": 0.328125
+        }
+      }
+    },
+    {
+      "id": "r3-load0-cap60-vs0",
+      "key": [
+        0,
+        60,
+        0,
+        3
+      ],
+      "pid": 34904,
+      "window_tids": [
+        11296
+      ],
+      "eligible_utc_epoch_s": [
+        1796540827.8479998,
+        1796540887.859
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56100755500,
+        "period_s_range": [
+          4.000503,
+          4.0148077
+        ],
+        "window_kernel_100ns": 8281250,
+        "window_user_100ns": 52500000,
+        "process_kernel_100ns": 11406250,
+        "process_user_100ns": 54687500,
+        "window_thread_cpu_pct": 10.834301509540277,
+        "process_core_equivalents": 0.11781258453818862
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.003999948501587,
+          5.015999794006348
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          46.0,
+          47.0
+        ],
+        "clock_mhz": [
+          630.0,
+          802.0
+        ],
+        "utilization_pct": [
+          7.0,
+          8.0
+        ],
+        "memory_mib": [
+          2436.0,
+          2513.0
+        ],
+        "power_w": [
+          14.72,
+          16.22
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.022233009338379,
+          5.03482985496521
+        ],
+        "readable_counts": [
+          181,
+          182
+        ],
+        "process_counts": [
+          358,
+          359
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 6.6875,
+          "audiodg": 2.953125,
+          "uu": 1.390625,
+          "oopz": 0.71875,
+          "wallpaper32": 0.625,
+          "QQ": 0.578125,
+          "msedge": 0.40625,
+          "nvcontainer": 0.296875,
+          "steamwebhelper": 0.265625,
+          "codex": 0.25
+        }
+      }
+    },
+    {
+      "id": "r3-load3-cap60-vs1",
+      "key": [
+        3,
+        60,
+        1,
+        3
+      ],
+      "pid": 2264,
+      "window_tids": [
+        34672
+      ],
+      "eligible_utc_epoch_s": [
+        1796540894.76,
+        1796540954.772
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56121500000,
+        "period_s_range": [
+          4.0024816,
+          4.0155937
+        ],
+        "window_kernel_100ns": 6406250,
+        "window_user_100ns": 57500000,
+        "process_kernel_100ns": 12187500,
+        "process_user_100ns": 65000000,
+        "window_thread_cpu_pct": 11.387124364102885,
+        "process_core_equivalents": 0.13753641652486123
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.003000020980835,
+          5.015000104904175
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          46.0,
+          47.0
+        ],
+        "clock_mhz": [
+          862.0,
+          1065.0
+        ],
+        "utilization_pct": [
+          10.0,
+          11.0
+        ],
+        "memory_mib": [
+          2468.0,
+          2559.0
+        ],
+        "power_w": [
+          16.58,
+          17.2
+        ]
+      },
+      "background": {
+        "points": 11,
+        "cpu_delta_periods": 10,
+        "period_s_range": [
+          5.020006895065308,
+          5.034708023071289
+        ],
+        "readable_counts": [
+          181,
+          182
+        ],
+        "process_counts": [
+          358,
+          359
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 6.53125,
+          "audiodg": 3.09375,
+          "uu": 1.53125,
+          "QQ": 0.921875,
+          "oopz": 0.609375,
+          "codex": 0.375,
+          "msedge": 0.328125,
+          "nvcontainer": 0.265625,
+          "wallpaper32": 0.25,
+          "steamwebhelper": 0.1875
+        }
+      }
+    },
+    {
+      "id": "r3-load0-cap0-vs0",
+      "key": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "pid": 33068,
+      "window_tids": [
+        30828
+      ],
+      "eligible_utc_epoch_s": [
+        1796540961.506,
+        1796541021.5040002
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56092342600,
+        "period_s_range": [
+          4.0005104,
+          4.0142985
+        ],
+        "window_kernel_100ns": 50937500,
+        "window_user_100ns": 175625000,
+        "process_kernel_100ns": 55000000,
+        "process_user_100ns": 182343750,
+        "window_thread_cpu_pct": 40.39098556029999,
+        "process_core_equivalents": 0.42313039355928056
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.000999927520752,
+          5.016000032424927
+        ],
+        "pstates": [
+          "P2"
+        ],
+        "temperature_c": [
+          66.0,
+          79.0
+        ],
+        "clock_mhz": [
+          2685.0,
+          2715.0
+        ],
+        "utilization_pct": [
+          97.0,
+          99.0
+        ],
+        "memory_mib": [
+          2442.0,
+          2517.0
+        ],
+        "power_w": [
+          99.8,
+          104.54
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.021823883056641,
+          5.038204908370972
+        ],
+        "readable_counts": [
+          181,
+          182
+        ],
+        "process_counts": [
+          358,
+          359
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 5.609375,
+          "audiodg": 3.203125,
+          "uu": 1.984375,
+          "steamwebhelper": 1.859375,
+          "QQ": 0.96875,
+          "msedgewebview2": 0.859375,
+          "oopz": 0.8125,
+          "msedge": 0.8125,
+          "wallpaper32": 0.46875,
+          "nvcontainer": 0.328125
+        }
+      }
+    },
+    {
+      "id": "r3-load3-cap60-vs0",
+      "key": [
+        3,
+        60,
+        0,
+        3
+      ],
+      "pid": 10264,
+      "window_tids": [
+        34804
+      ],
+      "eligible_utc_epoch_s": [
+        1796541028.296,
+        1796541088.308
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56119087900,
+        "period_s_range": [
+          4.0000898,
+          4.0159296
+        ],
+        "window_kernel_100ns": 8437500,
+        "window_user_100ns": 62343750,
+        "process_kernel_100ns": 14531250,
+        "process_user_100ns": 64843750,
+        "window_thread_cpu_pct": 12.612687170918898,
+        "process_core_equivalents": 0.14144028880412363
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.002000093460083,
+          5.016000032424927
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          49.0,
+          60.0
+        ],
+        "clock_mhz": [
+          660.0,
+          1590.0
+        ],
+        "utilization_pct": [
+          8.0,
+          12.0
+        ],
+        "memory_mib": [
+          2445.0,
+          2619.0
+        ],
+        "power_w": [
+          15.51,
+          18.73
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.022427082061768,
+          5.039306163787842
+        ],
+        "readable_counts": [
+          181,
+          186
+        ],
+        "process_counts": [
+          358,
+          363
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "QQ": 8.421875,
+          "ChatGPT": 6.390625,
+          "audiodg": 3.53125,
+          "uu": 1.40625,
+          "oopz": 0.625,
+          "wallpaper32": 0.453125,
+          "steamwebhelper": 0.328125,
+          "nvcontainer": 0.3125,
+          "explorer": 0.265625,
+          "msedge": 0.21875
+        }
+      }
+    },
+    {
+      "id": "r3-load0-cap60-vs1",
+      "key": [
+        0,
+        60,
+        1,
+        3
+      ],
+      "pid": 13524,
+      "window_tids": [
+        22040
+      ],
+      "eligible_utc_epoch_s": [
+        1796541095.1,
+        1796541155.112
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56125691700,
+        "period_s_range": [
+          4.0007259,
+          4.0187769
+        ],
+        "window_kernel_100ns": 5781250,
+        "window_user_100ns": 44218750,
+        "process_kernel_100ns": 13593750,
+        "process_user_100ns": 51718750,
+        "window_thread_cpu_pct": 8.908576177066518,
+        "process_core_equivalents": 0.1163682763129314
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.004999876022339,
+          5.016000032424927
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          48.0,
+          50.0
+        ],
+        "clock_mhz": [
+          660.0,
+          1500.0
+        ],
+        "utilization_pct": [
+          8.0,
+          21.0
+        ],
+        "memory_mib": [
+          2533.0,
+          2884.0
+        ],
+        "power_w": [
+          15.15,
+          23.77
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.024688005447388,
+          5.058961868286133
+        ],
+        "readable_counts": [
+          181,
+          185
+        ],
+        "process_counts": [
+          358,
+          362
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "msedge": 20.328125,
+          "audiodg": 6.203125,
+          "ChatGPT": 3.96875,
+          "oopz": 3.578125,
+          "QQ": 3.171875,
+          "uu": 1.34375,
+          "steamwebhelper": 0.671875,
+          "wallpaper32": 0.671875,
+          "explorer": 0.421875,
+          "HipsTray": 0.359375
+        }
+      }
+    },
+    {
+      "id": "r3-load3-cap0-vs0",
+      "key": [
+        3,
+        0,
+        0,
+        3
+      ],
+      "pid": 17988,
+      "window_tids": [
+        33932
+      ],
+      "eligible_utc_epoch_s": [
+        1796541161.8769999,
+        1796541221.875
+      ],
+      "host_samples_in_window": 15,
+      "rejected_in_window_pairs": {},
+      "cpu": {
+        "accepted_pairs": 14,
+        "covered_qpc_ns": 56103502000,
+        "period_s_range": [
+          3.9999931,
+          4.0152741
+        ],
+        "window_kernel_100ns": 57656250,
+        "window_user_100ns": 250937500,
+        "process_kernel_100ns": 59843750,
+        "process_user_100ns": 269843750,
+        "window_thread_cpu_pct": 55.00436496816188,
+        "process_core_equivalents": 0.5876415700396028
+      },
+      "gpu": {
+        "points": 12,
+        "period_s_range": [
+          5.0,
+          5.015000104904175
+        ],
+        "pstates": [
+          "P2"
+        ],
+        "temperature_c": [
+          68.0,
+          79.0
+        ],
+        "clock_mhz": [
+          2700.0,
+          2715.0
+        ],
+        "utilization_pct": [
+          96.0,
+          99.0
+        ],
+        "memory_mib": [
+          2503.0,
+          2588.0
+        ],
+        "power_w": [
+          96.61,
+          106.3
+        ]
+      },
+      "background": {
+        "points": 12,
+        "cpu_delta_periods": 11,
+        "period_s_range": [
+          5.021921873092651,
+          5.051403045654297
+        ],
+        "readable_counts": [
+          183,
+          186
+        ],
+        "process_counts": [
+          361,
+          364
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "QQ": 23.171875,
+          "audiodg": 6.421875,
+          "oopz": 4.34375,
+          "msedge": 3.34375,
+          "uu": 1.8125,
+          "codex": 1.09375,
+          "ChatGPT": 0.671875,
+          "wallpaper32": 0.4375,
+          "steamwebhelper": 0.265625,
+          "nvcontainer": 0.234375
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "key": [
+        0,
+        0,
+        0
+      ],
+      "cpu": {
+        "accepted_pairs": 42,
+        "covered_qpc_ns": 168299563100,
+        "period_s_range": [
+          4.0005104,
+          4.0148432
+        ],
+        "window_kernel_100ns": 151093750,
+        "window_user_100ns": 540625000,
+        "process_kernel_100ns": 162187500,
+        "process_user_100ns": 564531250,
+        "window_thread_cpu_pct": 41.10044834691553,
+        "process_core_equivalents": 0.43180073472216873
+      },
+      "gpu": {
+        "points": 36,
+        "period_s_range": [
+          5.000999927520752,
+          5.01800012588501
+        ],
+        "pstates": [
+          "P2"
+        ],
+        "temperature_c": [
+          62.0,
+          79.0
+        ],
+        "clock_mhz": [
+          2685.0,
+          2730.0
+        ],
+        "utilization_pct": [
+          97.0,
+          99.0
+        ],
+        "memory_mib": [
+          2414.0,
+          2552.0
+        ],
+        "power_w": [
+          97.43,
+          104.62
+        ]
+      },
+      "background": {
+        "points": 36,
+        "cpu_delta_periods": 33,
+        "period_s_range": [
+          5.02026104927063,
+          5.039318799972534
+        ],
+        "readable_counts": [
+          181,
+          190
+        ],
+        "process_counts": [
+          358,
+          366
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 22.375,
+          "uu": 5.484375,
+          "audiodg": 4.453125,
+          "QQ": 4.390625,
+          "steamwebhelper": 2.625,
+          "oopz": 2.15625,
+          "codex": 2.0,
+          "msedge": 1.65625,
+          "wallpaper32": 1.546875,
+          "msedgewebview2": 1.015625
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        60,
+        0
+      ],
+      "cpu": {
+        "accepted_pairs": 42,
+        "covered_qpc_ns": 168334542400,
+        "period_s_range": [
+          4.0000652,
+          4.015196
+        ],
+        "window_kernel_100ns": 26250000,
+        "window_user_100ns": 150312500,
+        "process_kernel_100ns": 36562500,
+        "process_user_100ns": 160000000,
+        "window_thread_cpu_pct": 10.488786049653942,
+        "process_core_equivalents": 0.11676896327844831
+      },
+      "gpu": {
+        "points": 36,
+        "period_s_range": [
+          5.001000165939331,
+          5.015999794006348
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          46.0,
+          62.0
+        ],
+        "clock_mhz": [
+          630.0,
+          1417.0
+        ],
+        "utilization_pct": [
+          7.0,
+          13.0
+        ],
+        "memory_mib": [
+          2424.0,
+          2553.0
+        ],
+        "power_w": [
+          14.72,
+          18.97
+        ]
+      },
+      "background": {
+        "points": 36,
+        "cpu_delta_periods": 33,
+        "period_s_range": [
+          5.019363880157471,
+          5.046924829483032
+        ],
+        "readable_counts": [
+          181,
+          188
+        ],
+        "process_counts": [
+          358,
+          365
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 22.5,
+          "audiodg": 5.703125,
+          "uu": 4.984375,
+          "QQ": 2.421875,
+          "oopz": 2.203125,
+          "wallpaper32": 1.78125,
+          "msedge": 1.1875,
+          "steamwebhelper": 1.0625,
+          "nvcontainer": 0.84375,
+          "codex": 0.765625
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        60,
+        1
+      ],
+      "cpu": {
+        "accepted_pairs": 42,
+        "covered_qpc_ns": 168394372000,
+        "period_s_range": [
+          4.0001737,
+          4.0187769
+        ],
+        "window_kernel_100ns": 18281250,
+        "window_user_100ns": 123750000,
+        "process_kernel_100ns": 39843750,
+        "process_user_100ns": 148750000,
+        "window_thread_cpu_pct": 8.4344416213625,
+        "process_core_equivalents": 0.1119952809349234
+      },
+      "gpu": {
+        "points": 36,
+        "period_s_range": [
+          5.003000020980835,
+          5.016000032424927
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          46.0,
+          50.0
+        ],
+        "clock_mhz": [
+          660.0,
+          1500.0
+        ],
+        "utilization_pct": [
+          8.0,
+          21.0
+        ],
+        "memory_mib": [
+          2454.0,
+          2884.0
+        ],
+        "power_w": [
+          15.15,
+          23.77
+        ]
+      },
+      "background": {
+        "points": 36,
+        "cpu_delta_periods": 33,
+        "period_s_range": [
+          5.019944906234741,
+          5.058961868286133
+        ],
+        "readable_counts": [
+          181,
+          185
+        ],
+        "process_counts": [
+          358,
+          362
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "msedge": 21.21875,
+          "ChatGPT": 18.953125,
+          "audiodg": 7.96875,
+          "oopz": 4.703125,
+          "uu": 4.609375,
+          "QQ": 4.53125,
+          "steamwebhelper": 2.21875,
+          "codex": 1.953125,
+          "wallpaper32": 1.59375,
+          "nvcontainer": 0.78125
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        0,
+        0
+      ],
+      "cpu": {
+        "accepted_pairs": 42,
+        "covered_qpc_ns": 168285585700,
+        "period_s_range": [
+          3.9999931,
+          4.0152974
+        ],
+        "window_kernel_100ns": 162812500,
+        "window_user_100ns": 724062500,
+        "process_kernel_100ns": 171562500,
+        "process_user_100ns": 757500000,
+        "window_thread_cpu_pct": 52.700592050766474,
+        "process_core_equivalents": 0.552074912497987
+      },
+      "gpu": {
+        "points": 36,
+        "period_s_range": [
+          5.0,
+          5.016000032424927
+        ],
+        "pstates": [
+          "P2"
+        ],
+        "temperature_c": [
+          62.0,
+          80.0
+        ],
+        "clock_mhz": [
+          2670.0,
+          2722.0
+        ],
+        "utilization_pct": [
+          93.0,
+          99.0
+        ],
+        "memory_mib": [
+          2432.0,
+          2588.0
+        ],
+        "power_w": [
+          92.71,
+          106.3
+        ]
+      },
+      "background": {
+        "points": 36,
+        "cpu_delta_periods": 33,
+        "period_s_range": [
+          5.020511865615845,
+          5.051403045654297
+        ],
+        "readable_counts": [
+          181,
+          188
+        ],
+        "process_counts": [
+          358,
+          365
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "QQ": 24.265625,
+          "ChatGPT": 12.296875,
+          "audiodg": 6.984375,
+          "oopz": 5.390625,
+          "uu": 4.75,
+          "msedge": 4.125,
+          "codex": 3.484375,
+          "wallpaper32": 1.375,
+          "nvcontainer": 0.8125,
+          "HipsTray": 0.59375
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        60,
+        0
+      ],
+      "cpu": {
+        "accepted_pairs": 42,
+        "covered_qpc_ns": 168309236000,
+        "period_s_range": [
+          4.0000898,
+          4.0159296
+        ],
+        "window_kernel_100ns": 24062500,
+        "window_user_100ns": 171250000,
+        "process_kernel_100ns": 35468750,
+        "process_user_100ns": 178593750,
+        "window_thread_cpu_pct": 11.60438396856605,
+        "process_core_equivalents": 0.1271840482954839
+      },
+      "gpu": {
+        "points": 36,
+        "period_s_range": [
+          5.001999855041504,
+          5.016000032424927
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          47.0,
+          61.0
+        ],
+        "clock_mhz": [
+          637.0,
+          1590.0
+        ],
+        "utilization_pct": [
+          8.0,
+          12.0
+        ],
+        "memory_mib": [
+          2427.0,
+          2619.0
+        ],
+        "power_w": [
+          15.0,
+          19.21
+        ]
+      },
+      "background": {
+        "points": 36,
+        "cpu_delta_periods": 33,
+        "period_s_range": [
+          5.02000093460083,
+          5.039306163787842
+        ],
+        "readable_counts": [
+          181,
+          186
+        ],
+        "process_counts": [
+          358,
+          363
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 20.453125,
+          "QQ": 9.859375,
+          "audiodg": 6.953125,
+          "uu": 4.875,
+          "codex": 3.359375,
+          "oopz": 2.25,
+          "wallpaper32": 1.296875,
+          "steamwebhelper": 1.03125,
+          "msedge": 0.84375,
+          "nvcontainer": 0.734375
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        60,
+        1
+      ],
+      "cpu": {
+        "accepted_pairs": 42,
+        "covered_qpc_ns": 168372546900,
+        "period_s_range": [
+          4.001236,
+          4.0155937
+        ],
+        "window_kernel_100ns": 18125000,
+        "window_user_100ns": 187031250,
+        "process_kernel_100ns": 36406250,
+        "process_user_100ns": 208593750,
+        "window_thread_cpu_pct": 12.184661560167918,
+        "process_core_equivalents": 0.14551065747405403
+      },
+      "gpu": {
+        "points": 36,
+        "period_s_range": [
+          5.000999927520752,
+          5.016999959945679
+        ],
+        "pstates": [
+          "P4"
+        ],
+        "temperature_c": [
+          46.0,
+          48.0
+        ],
+        "clock_mhz": [
+          862.0,
+          1432.0
+        ],
+        "utilization_pct": [
+          10.0,
+          13.0
+        ],
+        "memory_mib": [
+          2459.0,
+          2559.0
+        ],
+        "power_w": [
+          16.58,
+          20.3
+        ]
+      },
+      "background": {
+        "points": 35,
+        "cpu_delta_periods": 32,
+        "period_s_range": [
+          5.019082069396973,
+          5.039287090301514
+        ],
+        "readable_counts": [
+          181,
+          183
+        ],
+        "process_counts": [
+          357,
+          366
+        ],
+        "helldivers2_present_points": 0,
+        "top10_background_cpu_s": {
+          "ChatGPT": 19.875,
+          "audiodg": 5.015625,
+          "uu": 4.5,
+          "QQ": 1.921875,
+          "oopz": 1.859375,
+          "codex": 1.84375,
+          "wallpaper32": 1.59375,
+          "steamwebhelper": 1.109375,
+          "msedge": 1.03125,
+          "nvcontainer": 0.875
+        }
+      }
+    }
+  ],
+  "overall": {
+    "cpu": {
+      "accepted_pairs": 252,
+      "covered_qpc_ns": 1009995846100,
+      "period_s_range": [
+        3.9999931,
+        4.0187769
+      ],
+      "window_kernel_100ns": 400625000,
+      "window_user_100ns": 1897031250,
+      "process_kernel_100ns": 482031250,
+      "process_user_100ns": 2017968750,
+      "window_thread_cpu_pct": 22.749165344314775,
+      "process_core_equivalents": 0.24752577049237431
+    },
+    "gpu": {
+      "points": 216,
+      "period_s_range": [
+        5.0,
+        5.01800012588501
+      ],
+      "pstates": [
+        "P2",
+        "P4"
+      ],
+      "temperature_c": [
+        46.0,
+        80.0
+      ],
+      "clock_mhz": [
+        630.0,
+        2730.0
+      ],
+      "utilization_pct": [
+        7.0,
+        99.0
+      ],
+      "memory_mib": [
+        2414.0,
+        2884.0
+      ],
+      "power_w": [
+        14.72,
+        106.3
+      ]
+    },
+    "background": {
+      "points": 215,
+      "cpu_delta_periods": 197,
+      "period_s_range": [
+        5.019082069396973,
+        5.058961868286133
+      ],
+      "readable_counts": [
+        181,
+        190
+      ],
+      "process_counts": [
+        357,
+        366
+      ],
+      "helldivers2_present_points": 0,
+      "top10_background_cpu_s": {
+        "ChatGPT": 116.453125,
+        "QQ": 47.390625,
+        "audiodg": 37.078125,
+        "msedge": 30.0625,
+        "uu": 29.203125,
+        "oopz": 18.5625,
+        "codex": 13.40625,
+        "wallpaper32": 9.1875,
+        "steamwebhelper": 8.625,
+        "nvcontainer": 4.515625
+      }
+    }
+  }
+}

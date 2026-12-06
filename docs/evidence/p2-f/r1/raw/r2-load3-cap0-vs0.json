@@ -1,0 +1,890 @@
+{
+	"cap": 0,
+	"config": {
+		"adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+		"client": [
+			1920,
+			1080
+		],
+		"driver": "vulkan",
+		"engine": "4.7.2-stable (official)",
+		"low_processor_usage_mode": false,
+		"max_fps": 0,
+		"msaa_enum": 2,
+		"refresh_hz": 143.912002563477,
+		"renderer": "forward_plus",
+		"screen": 0,
+		"stage": [
+			1920,
+			1080
+		],
+		"vsync_enum": 0,
+		"window_mode": 0
+	},
+	"end_epoch_s": 1796540554.135,
+	"end_us": 66356024,
+	"fixture_instance_id": 64206407126,
+	"frames": 49028,
+	"guard_frames": 49028,
+	"id": "r2-load3-cap0-vs0",
+	"identity": {
+		"at_us": 821777,
+		"caller_tid": 1,
+		"epoch_s": 1796540488.601,
+		"hwnd": 1510872,
+		"id": "r2-load3-cap0-vs0",
+		"main_tid": 1,
+		"pid": 35360
+	},
+	"level": 3,
+	"metrics": [
+		{
+			"at_us": 7355548,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.956,
+			"stage_render_cpu_ms": 0.155000001192093,
+			"stage_render_gpu_ms": 1.14400005340576,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 8356326,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.363,
+			"stage_render_cpu_ms": 0.149000003933907,
+			"stage_render_gpu_ms": 1.14199995994568,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 9355787,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.356,
+			"stage_render_cpu_ms": 0.20100000500679,
+			"stage_render_gpu_ms": 1.37699997425079,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 10355890,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.279,
+			"stage_render_cpu_ms": 0.167999997735024,
+			"stage_render_gpu_ms": 1.10800004005432,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 11355938,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.117,
+			"stage_render_cpu_ms": 0.157000005245209,
+			"stage_render_gpu_ms": 1.10300004482269,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 12355335,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.336,
+			"stage_render_cpu_ms": 0.187999993562698,
+			"stage_render_gpu_ms": 1.09599995613098,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 13356491,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.638,
+			"stage_render_cpu_ms": 0.185000002384186,
+			"stage_render_gpu_ms": 1.61600005626678,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 14355953,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.317,
+			"stage_render_cpu_ms": 0.180999994277954,
+			"stage_render_gpu_ms": 1.09899997711182,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 15355840,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 3.022,
+			"stage_render_cpu_ms": 0.160999998450279,
+			"stage_render_gpu_ms": 1.10000002384186,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 16356771,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.071,
+			"stage_render_cpu_ms": 0.159999996423721,
+			"stage_render_gpu_ms": 1.10399997234344,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 17356040,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.285,
+			"stage_render_cpu_ms": 0.163000002503395,
+			"stage_render_gpu_ms": 1.09800004959106,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 18356533,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.126,
+			"stage_render_cpu_ms": 0.168999999761581,
+			"stage_render_gpu_ms": 1.14699995517731,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 19357377,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.406,
+			"stage_render_cpu_ms": 0.186000004410744,
+			"stage_render_gpu_ms": 1.1690000295639,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 20356512,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.24,
+			"stage_render_cpu_ms": 0.174999997019768,
+			"stage_render_gpu_ms": 1.14499998092651,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 21355837,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.442,
+			"stage_render_cpu_ms": 0.178000003099442,
+			"stage_render_gpu_ms": 1.14900004863739,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 22356123,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.616,
+			"stage_render_cpu_ms": 0.153999999165535,
+			"stage_render_gpu_ms": 1.14900004863739,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 23355380,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.695,
+			"stage_render_cpu_ms": 0.170000001788139,
+			"stage_render_gpu_ms": 1.12300002574921,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 24356434,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.534,
+			"stage_render_cpu_ms": 0.204999998211861,
+			"stage_render_gpu_ms": 1.14300000667572,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 25356048,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.35,
+			"stage_render_cpu_ms": 0.17399999499321,
+			"stage_render_gpu_ms": 1.14900004863739,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 26356399,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.615,
+			"stage_render_cpu_ms": 0.164000004529953,
+			"stage_render_gpu_ms": 1.14699995517731,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 27356779,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.332,
+			"stage_render_cpu_ms": 0.172999992966652,
+			"stage_render_gpu_ms": 1.14999997615814,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 28355832,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.702,
+			"stage_render_cpu_ms": 0.180000007152557,
+			"stage_render_gpu_ms": 1.14900004863739,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 29355319,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.148,
+			"stage_render_cpu_ms": 0.160999998450279,
+			"stage_render_gpu_ms": 1.15100002288818,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 30355820,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.349,
+			"stage_render_cpu_ms": 0.166999995708466,
+			"stage_render_gpu_ms": 1.09899997711182,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 31355813,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.112,
+			"stage_render_cpu_ms": 0.164000004529953,
+			"stage_render_gpu_ms": 1.10199999809265,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 32355226,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.832,
+			"stage_render_cpu_ms": 0.207000002264977,
+			"stage_render_gpu_ms": 1.10099995136261,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 33355576,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.74,
+			"stage_render_cpu_ms": 0.174999997019768,
+			"stage_render_gpu_ms": 1.10399997234344,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 34356613,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.929,
+			"stage_render_cpu_ms": 0.218999996781349,
+			"stage_render_gpu_ms": 1.09599995613098,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 35356529,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.16,
+			"stage_render_cpu_ms": 0.177000001072884,
+			"stage_render_gpu_ms": 1.10099995136261,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 36355246,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.739,
+			"stage_render_cpu_ms": 0.155000001192093,
+			"stage_render_gpu_ms": 1.09800004959106,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 37356002,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.693,
+			"stage_render_cpu_ms": 0.163000002503395,
+			"stage_render_gpu_ms": 1.10500001907349,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 38355871,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.396,
+			"stage_render_cpu_ms": 0.174999997019768,
+			"stage_render_gpu_ms": 1.09899997711182,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 39355769,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.999,
+			"stage_render_cpu_ms": 0.162000000476837,
+			"stage_render_gpu_ms": 1.10399997234344,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 40355937,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.755,
+			"stage_render_cpu_ms": 0.165000006556511,
+			"stage_render_gpu_ms": 1.10199999809265,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 41356203,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.964,
+			"stage_render_cpu_ms": 0.166999995708466,
+			"stage_render_gpu_ms": 1.10500001907349,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 42355517,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.994,
+			"stage_render_cpu_ms": 0.165000006556511,
+			"stage_render_gpu_ms": 1.15100002288818,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 43355377,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.496,
+			"stage_render_cpu_ms": 0.19200000166893,
+			"stage_render_gpu_ms": 1.10399997234344,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 44355672,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.3,
+			"stage_render_cpu_ms": 0.159999996423721,
+			"stage_render_gpu_ms": 1.10599994659424,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 45356006,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.936,
+			"stage_render_cpu_ms": 0.180000007152557,
+			"stage_render_gpu_ms": 1.10500001907349,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 46355781,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.637,
+			"stage_render_cpu_ms": 0.158000007271767,
+			"stage_render_gpu_ms": 1.34500002861023,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 47355678,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.019,
+			"stage_render_cpu_ms": 0.168999999761581,
+			"stage_render_gpu_ms": 1.10899996757507,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 48355509,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.037,
+			"stage_render_cpu_ms": 0.152999997138977,
+			"stage_render_gpu_ms": 1.10000002384186,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 49355886,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.892,
+			"stage_render_cpu_ms": 0.163000002503395,
+			"stage_render_gpu_ms": 1.10399997234344,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 50355838,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.105,
+			"stage_render_cpu_ms": 0.175999999046326,
+			"stage_render_gpu_ms": 1.10899996757507,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 51356012,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.947,
+			"stage_render_cpu_ms": 0.17399999499321,
+			"stage_render_gpu_ms": 1.10599994659424,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 52356016,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.674,
+			"stage_render_cpu_ms": 0.172999992966652,
+			"stage_render_gpu_ms": 1.10300004482269,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 53356229,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.324,
+			"stage_render_cpu_ms": 0.165999993681908,
+			"stage_render_gpu_ms": 1.10899996757507,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 54355878,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.853,
+			"stage_render_cpu_ms": 0.17399999499321,
+			"stage_render_gpu_ms": 1.10099995136261,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 55356031,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.307,
+			"stage_render_cpu_ms": 0.168999999761581,
+			"stage_render_gpu_ms": 1.10500001907349,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 56355933,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.709,
+			"stage_render_cpu_ms": 0.179000005125999,
+			"stage_render_gpu_ms": 1.46300005912781,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 57356455,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.658,
+			"stage_render_cpu_ms": 0.171000003814697,
+			"stage_render_gpu_ms": 1.10800004005432,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 58356327,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.047,
+			"stage_render_cpu_ms": 0.162000000476837,
+			"stage_render_gpu_ms": 1.11099994182587,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 59356196,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.025,
+			"stage_render_cpu_ms": 0.157000005245209,
+			"stage_render_gpu_ms": 1.31299996376038,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 60356422,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.95,
+			"stage_render_cpu_ms": 0.153999999165535,
+			"stage_render_gpu_ms": 1.32000005245209,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 61355624,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.017,
+			"stage_render_cpu_ms": 0.159999996423721,
+			"stage_render_gpu_ms": 1.15299999713898,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 62356485,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.488,
+			"stage_render_cpu_ms": 0.170000001788139,
+			"stage_render_gpu_ms": 1.33200001716614,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 63355277,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.786,
+			"stage_render_cpu_ms": 0.244000002741814,
+			"stage_render_gpu_ms": 1.10599994659424,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 64356015,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.038,
+			"stage_render_cpu_ms": 0.287999987602234,
+			"stage_render_gpu_ms": 1.10099995136261,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		},
+		{
+			"at_us": 65356274,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.111,
+			"stage_render_cpu_ms": 0.194999992847443,
+			"stage_render_gpu_ms": 1.10800004005432,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 66356038,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 2.448,
+			"stage_render_cpu_ms": 0.153999999165535,
+			"stage_render_gpu_ms": 1.42599999904633,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		}
+	],
+	"repeat": 2,
+	"seconds_requested": 60.0,
+	"start_epoch_s": 1796540494.134,
+	"start_us": 6355166,
+	"status": "complete",
+	"vsync": 0,
+	"warmup_actual_us": 5002243,
+	"warmup_us": 5000000
+}

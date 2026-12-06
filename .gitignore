@@ -34,6 +34,7 @@ bridge.json.tmp
 
 # 构建、导出和临时文件
 /build/
+/tools/p2_f/__pycache__/
 /dist/
 /exports/
 *.pck

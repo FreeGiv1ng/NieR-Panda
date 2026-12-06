@@ -1,0 +1,576 @@
+{
+  "fixed_commit": "b6dd82c5567a3b735a500474c667ea1585a0b0dc",
+  "config_sha256": "f03f123d2ecdd7c7abe6fea1f4196fd6d82893567646c8489c6c597d4a495f2f",
+  "runtime_files": 206,
+  "suite_source": "docs/evidence/p2-e/composition/regression.json",
+  "engine": "4.7.2.stable.official.ed1daf0bf",
+  "isolation": "Fresh git archive of assets, scenes, main.tscn, project.godot. Only the E.6 probe is added. Fresh .godot and per-run app data/cache/config. Per-check output directories.",
+  "checks": [
+    {
+      "check": "clean_import",
+      "mode": "headless",
+      "args": [
+        "--import"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "Main",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://main.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "p2_a",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_a/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "p2_b",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_b/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "p2_c",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_c/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "p2_d",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_d/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "p2_e",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_e/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "C-wall",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_c/wall.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "E1-mixed",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "25",
+        "res://scenes/visual_tests/p2_e/mixed.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "A-import",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_a/check_import.gd"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "B-room",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_b/check_room.gd"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "C-models",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_models.gd"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "D-events",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_events.gd"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E1-rooms",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/check_rooms.gd"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E2-entry",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "40",
+        "res://scenes/visual_tests/p2_e/boss/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "E2-model",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/boss/check_model.gd",
+        "--",
+        "REGRESSION_OUT/model.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "reports": {
+        "model.json": {
+          "sha256": "a0fff96a552d514f996206bc03f48e659596d09b65c7c3bb378d21ef1d2ea55f",
+          "failures": []
+        }
+      }
+    },
+    {
+      "check": "E2-stage",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/boss/check_stage.gd",
+        "--",
+        "REGRESSION_OUT/stage.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "reports": {
+        "stage.json": {
+          "sha256": "f94e5c01f6c280ceea7ac5ad7222df500eaa849bb80eb583db7d0cdd361576b1",
+          "failures": [],
+          "checks": 74
+        }
+      }
+    },
+    {
+      "check": "E2-scan",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/boss/check_scan.gd",
+        "--",
+        "--report=REGRESSION_OUT/scan.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "scan.json": {
+          "sha256": "0ab8f1f7b2e734ede78dad6dcf4227c61a547925aeebb3ed6ec87d86a5eeaaaa",
+          "failures": []
+        }
+      }
+    },
+    {
+      "check": "E3-entry",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "24",
+        "res://scenes/visual_tests/p2_e/infection/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "E3-geometry-and-state",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/infection/check_state.gd",
+        "--",
+        "REGRESSION_OUT"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "geometry.json": {
+          "sha256": "1f991c0d00b67c5a14453159d25867ebadd27992826c8c4463d451f42dc43785",
+          "failures": [],
+          "checks": 44
+        },
+        "state.json": {
+          "sha256": "2796b8a943d9d6e5ede737888a9cb3b2c51eef77942f9a905aa313a9389e1808",
+          "failures": [],
+          "checks": 49
+        }
+      }
+    },
+    {
+      "check": "E3-stage",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/infection/check_view.gd",
+        "--",
+        "REGRESSION_OUT\\view.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "view.json": {
+          "sha256": "bfc093f35e6e209508ed7514a0e8c4bc98d84cb525abd38d668dd5acc7bfadfe",
+          "failures": [],
+          "checks": 57
+        }
+      }
+    },
+    {
+      "check": "E4-entry",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "35",
+        "res://scenes/visual_tests/p2_e/functions/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "E4-check_models",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/functions/check_models.gd",
+        "--",
+        "REGRESSION_OUT\\geometry.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "geometry.json": {
+          "sha256": "eccb5333ebe7efb87af513057dc546f55291f9383b51b3482ce2caa257a97650",
+          "failures": [],
+          "checks": 115
+        }
+      }
+    },
+    {
+      "check": "E4-check_stage",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/functions/check_stage.gd",
+        "--",
+        "REGRESSION_OUT\\state.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "state.json": {
+          "sha256": "69f4ebd1f309b3f280d4f9561c6308030e3c676208dca6c05a129313e8a6dccd",
+          "failures": [],
+          "checks": 109
+        }
+      }
+    },
+    {
+      "check": "E4-check_layout",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/functions/check_layout.gd",
+        "--",
+        "REGRESSION_OUT\\layout.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "layout.json": {
+          "sha256": "7a59d00d2c737945ed43df1a9e757b1d0b666ab24a8f29a32d72cebea39fae38",
+          "failures": [],
+          "checks": 114
+        }
+      }
+    },
+    {
+      "check": "E5-import",
+      "mode": "headless",
+      "args": [
+        "--import"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "E5-entry",
+      "mode": "Vulkan",
+      "args": [
+        "--quit-after",
+        "30",
+        "res://scenes/visual_tests/p2_e/composition/inspection.tscn"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "E5-check_layout",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/composition/check_layout.gd",
+        "--",
+        "E5_EVIDENCE\\layout.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "layout.json": {
+          "sha256": "adc147b061103f639e2b4220573f4ec2993ef375b90642202dfebd1dd3c9b8c8",
+          "failures": [],
+          "checks": 472,
+          "matches_fixed_json_content": true
+        }
+      }
+    },
+    {
+      "check": "E5-check_events",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/composition/check_events.gd",
+        "--",
+        "E5_EVIDENCE\\events.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "events.json": {
+          "sha256": "801ff4bf5f67011c8c212a1fcd5dcc75ed3676ddf8c8ea55fabda1a5d4daf052",
+          "failures": [],
+          "checks": 71,
+          "matches_fixed_json_content": true
+        }
+      }
+    },
+    {
+      "check": "E5-check_boss",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/composition/check_boss.gd",
+        "--",
+        "E5_EVIDENCE\\boss.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "boss.json": {
+          "sha256": "ffea4881f05f888d84c377de433e59a5e09dae2d3869faf131f3d82801e6feae",
+          "failures": [],
+          "checks": 253,
+          "matches_fixed_json_content": true
+        }
+      }
+    },
+    {
+      "check": "E5-check_view",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_e/composition/check_view.gd",
+        "--",
+        "E5_EVIDENCE\\viewer.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "viewer.json": {
+          "sha256": "7f834b58db9c24ec51239e005b9bebe1e24273b73b8febda68ad9af815726bf3",
+          "failures": [],
+          "checks": 226,
+          "matches_fixed_json_content": true
+        }
+      }
+    },
+    {
+      "check": "B-display-input",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_b/check_display.gd"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "C-gallery-controls",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_gallery.gd"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "C-shared-rounds",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_c/check_projectiles.gd",
+        "--",
+        "CHECK_OUT"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "geometry.json": {
+          "sha256": "947fa142cfcf29c213fd8d80edfdc2f71fc920168893172852a8c07c633ef364",
+          "failures": []
+        }
+      }
+    },
+    {
+      "check": "D-cleaner-cleanup",
+      "mode": "headless",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_cleaner.gd"
+      ],
+      "exit": 0,
+      "messages": []
+    },
+    {
+      "check": "D-shared-effects",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_shared.gd"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    {
+      "check": "D-display-controls",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://scenes/visual_tests/p2_d/check_display.gd",
+        "--",
+        "CHECK_OUT/depth.json"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "reports": {
+        "depth.json": {
+          "sha256": "780e9c714df3c9becef7ad8b7af3e1fc98c46a404d215263cb00e56e9a355769",
+          "failures": []
+        }
+      }
+    },
+    {
+      "check": "E6-resource-graph-and-mixed-controls",
+      "mode": "Vulkan",
+      "args": [
+        "--script",
+        "res://tools/p2_e/check_phase_controls.gd"
+      ],
+      "exit": 0,
+      "messages": [],
+      "renderer_startup": "Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU",
+      "resource_probe": {
+        "controls": {
+          "22 shared shots": true,
+          "cycle returns to start": true,
+          "pause holds world position": true,
+          "resume advances center at authored velocity": true,
+          "scene released": true
+        },
+        "dependency_edges": 48,
+        "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "engine": "4.7.2-stable (official)",
+        "failures": [],
+        "renderer": "forward_plus",
+        "resources_loaded": 119
+      }
+    }
+  ],
+  "altered_fixed_runtime_files": []
+}

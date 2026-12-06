@@ -1,0 +1,82 @@
+{
+  "checks": {
+    "F2 entered concurrency": true,
+    "F9 returned to hub": true,
+    "R5 mapped": true,
+    "R6 default": true,
+    "UID res://scenes/visual_tests/p2_f/concurrency.gd": true,
+    "UID res://tools/p2_f/events_capture.gd": true,
+    "UID res://tools/p2_f/events_navigation.gd": true,
+    "counts match scene instances": true,
+    "empty after return": true,
+    "grade Q": true,
+    "help toggles after return": true,
+    "hub loaded": true,
+    "paused after return": true,
+    "representative level responds": true,
+    "single projectile present": true
+  },
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "frames": {
+    "representative": {
+      "clock": 0.0300483333333333,
+      "counts": {
+        "N": 10,
+        "W": 6,
+        "Y": 10
+      },
+      "visible_by_type": {
+        "N": 10,
+        "W": 6,
+        "Y": 10
+      }
+    },
+    "single": {
+      "counts": {
+        "N": 0,
+        "W": 1,
+        "Y": 0
+      },
+      "node": "/root/PressureInspector/Inspection/Stage/Room/@Node3D@65/PlayerShot",
+      "visible_in_tree": true
+    }
+  },
+  "input": "headless Window.push_input key press and release",
+  "uids": {
+    "res://scenes/visual_tests/p2_f/concurrency.gd": "uid://dgb3n87ugui7o",
+    "res://tools/p2_f/events_capture.gd": "uid://i6pmyi6274wb",
+    "res://tools/p2_f/events_navigation.gd": "uid://dcy73xt05dokp"
+  },
+  "commit": "b6dd82c5567a3b735a500474c667ea1585a0b0dc",
+  "overlay_sha256": {
+    "scenes/visual_tests/p2_f/audio/f5-tone.wav": "455b175a65c7ef9f052be797060fff7ea201cf9db557e74c19c608052d0a2290",
+    "scenes/visual_tests/p2_f/audio/f5-tone.wav.import": "a54f5f68c75c50c6ca0b899ff504b170f309d8fcedf118334cbcfc3581b9869b",
+    "scenes/visual_tests/p2_f/audio/preview.gd": "1fafd328ff471ade949da6832bf829d1a8f863b49bf0f132ac67f04d1291df6b",
+    "scenes/visual_tests/p2_f/audio/preview.gd.uid": "686a4863a1a161b86fba8121df4eba215b03781b738da3fb602e9be3fa0399e9",
+    "scenes/visual_tests/p2_f/audio/preview.tscn": "eeab1d958db20f97d54122af91f717a7c9567413c44493b8e52b161512a28df1",
+    "scenes/visual_tests/p2_f/audio/track.gd": "909aca862c0baef765a6b73d3eb564c682e1e1659a556d8ebede1c191002891f",
+    "scenes/visual_tests/p2_f/audio/track.gd.uid": "a1778756143f65ab0dc0407b03aaef618949ab56ecff164b2a136c5c2b0e0e0c",
+    "scenes/visual_tests/p2_f/concurrency.gd": "4a52b011e21c371da4fa72e00615d06248c6eabc64bc288096368670aaaf2f82",
+    "scenes/visual_tests/p2_f/concurrency.gd.uid": "b2cc6b4e69d6b223a48b3a3daac35bd4b1f27384a4e37624190ba1fdfe875387",
+    "scenes/visual_tests/p2_f/concurrency.tscn": "b8d885634c436892f48821f755add022311581fdf9f4cfb1c3f054c5cb79769b",
+    "scenes/visual_tests/p2_f/inspection.tscn": "f38f12c3d06cab4942db0b9b7c69232d145b7caa7fba20618d4d31e06ec1f359",
+    "scenes/visual_tests/p2_f/pressure.gd": "98fc7020fe738c5a34530a441e21af91162f4d0fa6405879124077ba967b24e7",
+    "scenes/visual_tests/p2_f/pressure.gd.uid": "fe1c10039c696acbff7a599e414b61dc4366eb5983cc21d25b9041d828ad949f",
+    "scenes/visual_tests/p2_f/visual_capture.gd": "8dfbe26886899663387b77768f9a949420ba9a38f78c62e4bc075ad210d98579",
+    "scenes/visual_tests/p2_f/visual_supplement.gd": "ab68798c5e55ddebc0dd0097c99467ed7db0bc14d7c368e9624198c766926c6a",
+    "tools/p2_f/audio_check.gd": "b982816dc75994ba7ec67ca858dafdc29dbc9185079699d5908beb7cb7eec43d",
+    "tools/p2_f/audio_check.gd.uid": "29bb4bd33a97e42dca55446a159b5c8f6f6d7bb73ab5bef01c4e9ef5e962f8c8",
+    "tools/p2_f/events_capture.gd": "e91b29c72939e3df97d0c7e1cb696f1be0b540d66d8d2b116bb45ca388270f9d",
+    "tools/p2_f/events_capture.gd.uid": "293875204f101973c649de4e490842ce485b1a6f00873ebe37c38fa8e29b49d0",
+    "tools/p2_f/events_navigation.gd": "6881309938d25055febca9123abaa303c63be49d12ef05b43bb1b433506b7d14",
+    "tools/p2_f/input_check.gd": "2f11355f01f9c0f9536b6d802e7bb9213bf62b79687dc31fd46439bf9661c8d4",
+    "tools/p2_f/input_check.gd.uid": "95142f82a3b64b36df3af96b84801bc3471c9a1b715f329bd24794cd72e75cf3",
+    "tools/p2_f/input_manual.gd": "bcd104f49d3e0b5ff0a14e6fa95cba9dddf1891fb9bba834c6967795a7f224ae",
+    "tools/p2_f/measure.gd": "63a92e44b730d7f0bfed2c8b396bd4303cb60a74f551699d4a2c5594d2605f59",
+    "tools/p2_f/measure.gd.uid": "624500020c7a102700d5a97945a87bee50b3c19d6c8407ca3b37a49fb2935ea9",
+    "tools/p2_f/recovery.gd": "0c571c025907c8532fbc0dac98c67c87e25eef5d563e03901117afed592cf6ac",
+    "tools/p2_f/recovery.gd.uid": "d69ae2e7504317a5b6594811e99951d7bc58c0f2d920053966c47289e8acb18b"
+  },
+  "fresh_headless_import": true
+}

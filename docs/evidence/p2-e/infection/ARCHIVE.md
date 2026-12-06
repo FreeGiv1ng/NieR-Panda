@@ -26,7 +26,7 @@ AS-I01～07 在本批覆盖格体、三纹样、两种锚点及区域级污染�
 | Codex 归档一致性核对 | 132 个继承文件及 20 个 E.3 运行文件与干净实测副本相符。首轮包 26 个文件逐字节核对一致，三段媒体再次完整解码，共 582 帧。首轮 FIRST_LOOK、图片、媒体与检测记录保留送验时版本。 |
 | ChatGPT 固定提交独立复审 | 通过。复审时 GitHub 实时 main 指向 095f7fc93b6ed8279debe5ba6e27017bca079527，唯一父提交为 b87d9a6905d10149e7090b3e7ad5e27513a5fe8b。核验 56 个变更路径、DEC-111、E.2 复审补记及关键源码。独立复算五种整数格心模板、五房的 13 区 225 格、格边与格心边界，核对整区及递归净化、S 直接再感染 A/B/C、停源后停止恢复。正式玩法、同刻结算和跨房快照继续由后续阶段负责。 |
 
-固定提交复审还将首轮包 26 件与 Git blob 逐件比对。22 件原始字节相同，cues.json、inheritance.json、media.json、regression.json 仅 CRLF/LF 换行不同。三段媒体均与对应 blob 一致，ChatGPT 在本次复审独立完整解码 whole 108 帧／1.8 秒、recursive 138 帧／2.3 秒、reinfection 336 帧／5.6 秒，共 582 帧，无解码错误。此次未重新运行 Godot，44/49/57 项断言和 21 项回归的执行者为 Codex。P2-D 原固定提交的复审结论仍待独立可追溯来源。
+固定提交复审还将首轮包 26 件与 Git blob 逐件比对。22 件原始字节相同，cues.json、inheritance.json、media.json、regression.json 仅 CRLF/LF 换行不同。三段媒体均与对应 blob 一致，ChatGPT 在本次复审独立完整解码 whole 108 帧／1.8 秒、recursive 138 帧／2.3 秒、reinfection 336 帧／5.6 秒，共 582 帧，无解码错误。此次未重新运行 Godot，44/49/57 项断言和 21 项回归的执行者为 Codex。本批归档时尚未收录 P2-D 原复审结论。现已补记通过，无必改项。[P2-D 正式归档](../../p2-d/ARCHIVE.md)
 
 ## 复验事项
 

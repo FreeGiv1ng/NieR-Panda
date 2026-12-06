@@ -47,4 +47,4 @@ ChatGPT 未重新运行 Godot，也未穷尽审读 69 个变更路径中的全�
 
 使用 Godot 打开查看器场景并按 F6。数字 1～9 选场，左右键选状态，空格暂停或播放，R 重播，Esc 重置，F1 显示帮助。可从共享模型、布局与事件脚本追溯到各检测记录。[查看器](../../../../scenes/visual_tests/p2_e/functions/inspection.tscn) · [模型及状态](../../../../assets/functions/entity.gd) · [几何](../../../../assets/functions/geometry.gd) · [空间配置](../../../../scenes/visual_tests/p2_e/functions/layout.gd) · [事件](../../../../scenes/visual_tests/p2_e/functions/events.gd) · [供能区域](../../../../scenes/visual_tests/p2_e/functions/supply.gd)
 
-E.5 核对正式部署下的关键实体遮挡。满血保留小标记、紧凑 CP-03 的远距状态、R5 六段与局部供能标记在混合弹幕中的辨识，以及 Boss／近侧白墙遮挡沿 PV-RISK-007 跟踪。P2-F 复验危险叠加与实际显示尺度，P3 结合真实移动和公平性复验。P2-D 固定提交仍待独立可追溯的复审结论。[路线图](../../../ROADMAP.md)
+E.5 核对正式部署下的关键实体遮挡。满血保留小标记、紧凑 CP-03 的远距状态、R5 六段与局部供能标记在混合弹幕中的辨识，以及 Boss／近侧白墙遮挡沿 PV-RISK-007 跟踪。P2-F 复验危险叠加与实际显示尺度，P3 结合真实移动和公平性复验。本批归档时尚未收录 P2-D 原复审结论。现已补记通过，无必改项。[P2-D 正式归档](../../p2-d/ARCHIVE.md)[路线图](../../../ROADMAP.md)

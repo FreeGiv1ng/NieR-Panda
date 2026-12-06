@@ -1,3 +1,7 @@
 * text=auto eol=lf
 # Markdown 的行尾双空格可用作显式换行。
 *.md whitespace=-blank-at-eol
+# P2-F 取证包同时记录试件、采集工具及原始输出的字节散列。
+docs/evidence/p2-f/** -text whitespace=cr-at-eol,-blank-at-eof
+scenes/visual_tests/p2_f/** -text whitespace=cr-at-eol,-blank-at-eof
+tools/p2_f/** -text whitespace=cr-at-eol,-blank-at-eof

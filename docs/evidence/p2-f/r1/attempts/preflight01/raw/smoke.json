@@ -1,0 +1,78 @@
+{
+	"cap": 60,
+	"config": {
+		"adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+		"client": [
+			1920,
+			1080
+		],
+		"driver": "vulkan",
+		"engine": "4.7.2-stable (official)",
+		"low_processor_usage_mode": false,
+		"max_fps": 60,
+		"msaa_enum": 2,
+		"refresh_hz": 143.912002563477,
+		"renderer": "forward_plus",
+		"screen": 0,
+		"stage": [
+			1920,
+			1080
+		],
+		"vsync_enum": 1,
+		"window_mode": 0
+	},
+	"end_epoch_s": 1796539954.101,
+	"end_us": 9370090,
+	"fixture_instance_id": 71101842900,
+	"frames": 121,
+	"guard_frames": 121,
+	"id": "smoke",
+	"identity": {
+		"at_us": 1370660,
+		"caller_tid": 1,
+		"epoch_s": 1796539946.102,
+		"hwnd": 2165770,
+		"id": "smoke",
+		"main_tid": 1,
+		"pid": 7888
+	},
+	"level": 3,
+	"metrics": [
+		{
+			"at_us": 8370159,
+			"draw_calls": 204.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.43,
+			"stage_render_cpu_ms": 0.314999997615814,
+			"stage_render_gpu_ms": 1.18799996376038,
+			"visible_shots": {
+				"N": 16,
+				"W": 6,
+				"Y": 14
+			}
+		},
+		{
+			"at_us": 9370117,
+			"draw_calls": 195.0,
+			"focus": true,
+			"nodes": 610,
+			"process_previous_ms": 1.653,
+			"stage_render_cpu_ms": 0.32600000500679,
+			"stage_render_gpu_ms": 1.41100001335144,
+			"visible_shots": {
+				"N": 10,
+				"W": 6,
+				"Y": 10
+			}
+		}
+	],
+	"repeat": 1,
+	"seconds_requested": 2.0,
+	"start_epoch_s": 1796539952.084,
+	"start_us": 7353496,
+	"status": "complete",
+	"vsync": 1,
+	"warmup_actual_us": 5033200,
+	"warmup_us": 5000000
+}

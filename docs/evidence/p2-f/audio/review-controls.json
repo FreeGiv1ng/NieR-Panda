@@ -1,0 +1,89 @@
+{
+  "decode_control": {
+    "authenticated": true,
+    "cleared_stream": true,
+    "decisions": [
+      {
+        "result": "decode",
+        "slot": "builtin"
+      },
+      {
+        "result": "missing",
+        "slot": "external"
+      }
+    ],
+    "id": "P2F-WAV-NEGATIVE-CONTROL",
+    "ok": true,
+    "playing": false,
+    "selected": "silent",
+    "sha256": "d0409e3c8fdb99b3ac3c4c8e113e77ccd94bae5c1f0a4d6bfbacf2c367bd9574",
+    "starts": 0
+  },
+  "driver": "Dummy",
+  "engine": "4.7.2-stable (official)",
+  "esc_pause_resume_smoke": true,
+  "manual_judgment": "pending",
+  "menu_routes": [
+    {
+      "loader_decisions": [
+        {
+          "result": "accepted",
+          "slot": "builtin"
+        }
+      ],
+      "ok": true,
+      "playing": true,
+      "source": "builtin"
+    },
+    {
+      "loader_decisions": [
+        {
+          "result": "missing",
+          "slot": "builtin"
+        },
+        {
+          "result": "accepted",
+          "slot": "external"
+        }
+      ],
+      "ok": true,
+      "playing": true,
+      "source": "external"
+    },
+    {
+      "loader_decisions": [
+        {
+          "result": "missing",
+          "slot": "builtin"
+        },
+        {
+          "result": "missing",
+          "slot": "external"
+        }
+      ],
+      "ok": true,
+      "playing": false,
+      "source": "silent"
+    },
+    {
+      "loader_decisions": [
+        {
+          "result": "accepted",
+          "slot": "builtin"
+        }
+      ],
+      "ok": true,
+      "playing": true,
+      "source": "builtin"
+    }
+  ],
+  "fixed_commit": "b6dd82c5567a3b735a500474c667ea1585a0b0dc",
+  "fixed_files_verified": 206,
+  "expected_decoder_diagnostic": [
+    "ERROR: Not a WAV file. File should start with 'RIFF', but found 'TEST', in file of size 96044 bytes"
+  ],
+  "original_sample_sha256": "455b175a65c7ef9f052be797060fff7ea201cf9db557e74c19c608052d0a2290",
+  "original_loader_sha256": "909aca862c0baef765a6b73d3eb564c682e1e1659a556d8ebede1c191002891f",
+  "control_loader_sha256": "55e73593e5af6ef31b7c09c54735d585fa12a08f0d7ac63358acaca1a62d83ec",
+  "control_changes": "Original PCM with RIFF signature replaced by TEST. Isolated loader copy differs only in sample ID and SHA-256 constants."
+}

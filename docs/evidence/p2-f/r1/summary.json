@@ -1,0 +1,4664 @@
+{
+  "key_order": [
+    "level",
+    "cap",
+    "vsync",
+    "repeat (trial only)"
+  ],
+  "thresholds_us": {
+    "p95_upper_inclusive": 16670,
+    "p99_upper_inclusive": 25000
+  },
+  "trials": [
+    {
+      "key": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "source_csv": "r1-load0-cap0-vs0.csv",
+      "csv_sha256": "e714062fdff626e0a37708ebfe858cedfb47a409168e6eebdb4242654ac31e4e",
+      "metadata_sha256": "26e208722ed0fb6bf823738099114a8dce30908df3da1b1bfdffa96c3688566f",
+      "interval_us": {
+        "n": 51545,
+        "min": 380,
+        "p50": 1139,
+        "p95": 1463,
+        "p99": 1705,
+        "max": 7064
+      },
+      "wall_us": 60000397,
+      "average_fps": 859.0776491028885,
+      "strictly_over_us_counts": {
+        "16670": 0,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": true,
+      "matched_hook_pairs": 51545,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 51545,
+          "min": 14,
+          "p50": 26,
+          "p95": 134,
+          "p99": 208,
+          "max": 1725
+        },
+        "pre_to_post_draw": {
+          "n": 51545,
+          "min": 314,
+          "p50": 1084,
+          "p95": 1376,
+          "p99": 1590,
+          "max": 4170
+        },
+        "post_draw_to_next_process": {
+          "n": 51545,
+          "min": 8,
+          "p50": 20,
+          "p95": 108,
+          "p99": 177,
+          "max": 5774
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 51545,
+          "min": 14,
+          "p50": 26,
+          "p95": 134,
+          "p99": 208,
+          "max": 1725
+        },
+        "pre_to_post_draw": {
+          "n": 51545,
+          "min": 314,
+          "p50": 1084,
+          "p95": 1376,
+          "p99": 1590,
+          "max": 4170
+        },
+        "post_draw_to_next_process": {
+          "n": 51545,
+          "min": 8,
+          "p50": 20,
+          "p95": 108,
+          "p99": 177,
+          "max": 5774
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 0
+        },
+        "pre_to_post_draw": {
+          "n": 0
+        },
+        "post_draw_to_next_process": {
+          "n": 0
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.101000003516674,
+          "p50": 0.115000002086163,
+          "p95": 0.244000002741814,
+          "p99": 0.523000001907349,
+          "max": 0.523000001907349
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.03900003433228,
+          "p50": 1.04900002479553,
+          "p95": 1.2940000295639,
+          "p99": 1.36500000953674,
+          "max": 1.36500000953674
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.563,
+          "p50": 1.951,
+          "p95": 2.823,
+          "p99": 4.203,
+          "max": 4.203
+        },
+        "nodes": {
+          "n": 60,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "source_csv": "r2-load0-cap0-vs0.csv",
+      "csv_sha256": "8bf9df7689e81bf2201585c6a6ea6170baf9ae04bdb73a36cb9db653c9c07cae",
+      "metadata_sha256": "d06e8613c2247070f9ae86595a650a920c7ff2e792ef7d3b0ca7ab45f14f3c2e",
+      "interval_us": {
+        "n": 52311,
+        "min": 365,
+        "p50": 1133,
+        "p95": 1457,
+        "p99": 1686,
+        "max": 3284
+      },
+      "wall_us": 60001468,
+      "average_fps": 871.8286692585588,
+      "strictly_over_us_counts": {
+        "16670": 0,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": true,
+      "matched_hook_pairs": 52311,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 52311,
+          "min": 13,
+          "p50": 25,
+          "p95": 135,
+          "p99": 195,
+          "max": 1854
+        },
+        "pre_to_post_draw": {
+          "n": 52311,
+          "min": 305,
+          "p50": 1083,
+          "p95": 1374,
+          "p99": 1575,
+          "max": 3216
+        },
+        "post_draw_to_next_process": {
+          "n": 52311,
+          "min": 8,
+          "p50": 20,
+          "p95": 109,
+          "p99": 174,
+          "max": 1057
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 52311,
+          "min": 13,
+          "p50": 25,
+          "p95": 135,
+          "p99": 195,
+          "max": 1854
+        },
+        "pre_to_post_draw": {
+          "n": 52311,
+          "min": 305,
+          "p50": 1083,
+          "p95": 1374,
+          "p99": 1575,
+          "max": 3216
+        },
+        "post_draw_to_next_process": {
+          "n": 52311,
+          "min": 8,
+          "p50": 20,
+          "p95": 109,
+          "p99": 174,
+          "max": 1057
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 0
+        },
+        "pre_to_post_draw": {
+          "n": 0
+        },
+        "post_draw_to_next_process": {
+          "n": 0
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.0970000028610229,
+          "p50": 0.118000000715256,
+          "p95": 0.160999998450279,
+          "p99": 0.256000012159348,
+          "max": 0.256000012159348
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.04700005054474,
+          "p50": 1.05099999904633,
+          "p95": 1.057000041008,
+          "p99": 1.057000041008,
+          "max": 1.057000041008
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.582,
+          "p50": 2.096,
+          "p95": 2.552,
+          "p99": 3.247,
+          "max": 3.247
+        },
+        "nodes": {
+          "n": 60,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "source_csv": "r3-load0-cap0-vs0.csv",
+      "csv_sha256": "e7684db916f275379ae8336c263d21345980e2c3eb79c36b27f9cb89f9aa0c30",
+      "metadata_sha256": "1f851ea766aa6897000b1fa724618cb7be0ab2cb60c76a1afac13af14318090e",
+      "interval_us": {
+        "n": 52010,
+        "min": 361,
+        "p50": 1140,
+        "p95": 1488,
+        "p99": 1753,
+        "max": 3567
+      },
+      "wall_us": 60000527,
+      "average_fps": 866.8257197140952,
+      "strictly_over_us_counts": {
+        "16670": 0,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": true,
+      "matched_hook_pairs": 52010,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 52010,
+          "min": 13,
+          "p50": 25,
+          "p95": 133,
+          "p99": 200,
+          "max": 983
+        },
+        "pre_to_post_draw": {
+          "n": 52010,
+          "min": 294,
+          "p50": 1088,
+          "p95": 1405,
+          "p99": 1637,
+          "max": 3500
+        },
+        "post_draw_to_next_process": {
+          "n": 52010,
+          "min": 8,
+          "p50": 20,
+          "p95": 109,
+          "p99": 189,
+          "max": 753
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 52010,
+          "min": 13,
+          "p50": 25,
+          "p95": 133,
+          "p99": 200,
+          "max": 983
+        },
+        "pre_to_post_draw": {
+          "n": 52010,
+          "min": 294,
+          "p50": 1088,
+          "p95": 1405,
+          "p99": 1637,
+          "max": 3500
+        },
+        "post_draw_to_next_process": {
+          "n": 52010,
+          "min": 8,
+          "p50": 20,
+          "p95": 109,
+          "p99": 189,
+          "max": 753
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 0
+        },
+        "pre_to_post_draw": {
+          "n": 0
+        },
+        "post_draw_to_next_process": {
+          "n": 0
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.100000001490116,
+          "p50": 0.114000000059605,
+          "p95": 0.216999992728233,
+          "p99": 0.407000005245209,
+          "max": 0.407000005245209
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.05099999904633,
+          "p50": 1.05799996852875,
+          "p95": 1.27600002288818,
+          "p99": 1.49899995326996,
+          "max": 1.49899995326996
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.603,
+          "p50": 2.074,
+          "p95": 2.74,
+          "p99": 3.551,
+          "max": 3.551
+        },
+        "nodes": {
+          "n": 60,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        60,
+        0,
+        1
+      ],
+      "source_csv": "r1-load0-cap60-vs0.csv",
+      "csv_sha256": "b9a2d67d24758d7fc4c052fc15b9f572e6b15dd1ad168a97dd5df120f51baa7f",
+      "metadata_sha256": "e9ca2b9a9d6f0d4191f8422d19837fec205fb7bb9fe2b9e10beb9b57581d8ab7",
+      "interval_us": {
+        "n": 3601,
+        "min": 15615,
+        "p50": 16665,
+        "p95": 16750,
+        "p99": 17008,
+        "max": 17737
+      },
+      "wall_us": 60014146,
+      "average_fps": 60.00252007251757,
+      "strictly_over_us_counts": {
+        "16670": 1190,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 30,
+          "p50": 57,
+          "p95": 153,
+          "p99": 289,
+          "max": 575
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 380,
+          "p50": 598,
+          "p95": 892,
+          "p99": 1108,
+          "max": 1689
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 14735,
+          "p50": 15997,
+          "p95": 16190,
+          "p99": 16422,
+          "max": 17170
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2411,
+          "min": 33,
+          "p50": 61,
+          "p95": 182,
+          "p99": 315,
+          "max": 575
+        },
+        "pre_to_post_draw": {
+          "n": 2411,
+          "min": 404,
+          "p50": 619,
+          "p95": 897,
+          "p99": 1121,
+          "max": 1689
+        },
+        "post_draw_to_next_process": {
+          "n": 2411,
+          "min": 14735,
+          "p50": 15960,
+          "p95": 16123,
+          "p99": 16173,
+          "max": 16206
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1190,
+          "min": 30,
+          "p50": 51,
+          "p95": 81,
+          "p99": 253,
+          "max": 500
+        },
+        "pre_to_post_draw": {
+          "n": 1190,
+          "min": 380,
+          "p50": 553,
+          "p95": 870,
+          "p99": 1093,
+          "max": 1478
+        },
+        "post_draw_to_next_process": {
+          "n": 1190,
+          "min": 15089,
+          "p50": 16086,
+          "p95": 16333,
+          "p99": 16588,
+          "max": 17170
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.128999993205071,
+          "p50": 0.170000001788139,
+          "p95": 0.202999994158745,
+          "p99": 0.247999995946884,
+          "max": 0.247999995946884
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.06599998474121,
+          "p50": 1.07299995422363,
+          "p95": 1.23399996757507,
+          "p99": 1.31500005722046,
+          "max": 1.31500005722046
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 0.991,
+          "p50": 1.28,
+          "p95": 1.63,
+          "p99": 1.911,
+          "max": 1.911
+        },
+        "nodes": {
+          "n": 60,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1190,
+            "min": 15615,
+            "p50": 16656,
+            "p95": 16686,
+            "p99": 16799,
+            "max": 17737
+          },
+          "next_shorter_than_one_sixtieth_s": 916
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2410,
+            "min": 16523,
+            "p50": 16668,
+            "p95": 16767,
+            "p99": 17033,
+            "max": 17345
+          },
+          "next_shorter_than_one_sixtieth_s": 1026
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1190,
+          "at_most": 2411
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 19888587,
+            "process_to_pre_draw": 67588,
+            "pre_to_post_draw": 701645,
+            "post_draw_to_next_process": 19119354
+          },
+          "at_most": {
+            "matched_intervals": 40125559,
+            "process_to_pre_draw": 180342,
+            "pre_to_post_draw": 1559358,
+            "post_draw_to_next_process": 38385859
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16713.09831932773,
+            "process_to_pre_draw": 56.79663865546218,
+            "pre_to_post_draw": 589.6176470588235,
+            "post_draw_to_next_process": 16066.684033613445
+          },
+          "at_most": {
+            "matched_intervals": 16642.703857320615,
+            "process_to_pre_draw": 74.79966818747408,
+            "pre_to_post_draw": 646.7681459975114,
+            "post_draw_to_next_process": 15921.136043135628
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 70.39446200711609,
+          "process_to_pre_draw": -18.0030295320119,
+          "pre_to_post_draw": -57.15049893868786,
+          "post_draw_to_next_process": 145.5479904778167
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        60,
+        0,
+        2
+      ],
+      "source_csv": "r2-load0-cap60-vs0.csv",
+      "csv_sha256": "65afa527b27d7e16cd35075f134b3c3ecfdf443fc627634f87ac778859b92335",
+      "metadata_sha256": "91190e4eeae9dc01cfed3c3550bebd62a625450c54fcd418c7b2118b4e1aef0c",
+      "interval_us": {
+        "n": 3601,
+        "min": 16027,
+        "p50": 16666,
+        "p95": 16735,
+        "p99": 16909,
+        "max": 17325
+      },
+      "wall_us": 60014268,
+      "average_fps": 60.00239809639934,
+      "strictly_over_us_counts": {
+        "16670": 1259,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 31,
+          "p50": 59,
+          "p95": 145,
+          "p99": 318,
+          "max": 1104
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 367,
+          "p50": 608,
+          "p95": 939,
+          "p99": 1187,
+          "max": 1743
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 14203,
+          "p50": 15989,
+          "p95": 16199,
+          "p99": 16326,
+          "max": 16846
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2342,
+          "min": 31,
+          "p50": 63,
+          "p95": 178,
+          "p99": 344,
+          "max": 1104
+        },
+        "pre_to_post_draw": {
+          "n": 2342,
+          "min": 386,
+          "p50": 630,
+          "p95": 951,
+          "p99": 1177,
+          "max": 1743
+        },
+        "post_draw_to_next_process": {
+          "n": 2342,
+          "min": 14203,
+          "p50": 15947,
+          "p95": 16134,
+          "p99": 16184,
+          "max": 16252
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1259,
+          "min": 31,
+          "p50": 52,
+          "p95": 85,
+          "p99": 188,
+          "max": 952
+        },
+        "pre_to_post_draw": {
+          "n": 1259,
+          "min": 367,
+          "p50": 555,
+          "p95": 894,
+          "p99": 1219,
+          "max": 1711
+        },
+        "post_draw_to_next_process": {
+          "n": 1259,
+          "min": 14488,
+          "p50": 16076,
+          "p95": 16262,
+          "p99": 16526,
+          "max": 16846
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.123999997973442,
+          "p50": 0.189999997615814,
+          "p95": 0.282999992370605,
+          "p99": 0.291999995708466,
+          "max": 0.291999995708466
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.06700003147125,
+          "p50": 1.07299995422363,
+          "p95": 1.26199996471405,
+          "p99": 1.32799994945526,
+          "max": 1.32799994945526
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 0.955,
+          "p50": 1.315,
+          "p95": 1.844,
+          "p99": 2.427,
+          "max": 2.427
+        },
+        "nodes": {
+          "n": 60,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1259,
+            "min": 16027,
+            "p50": 16658,
+            "p95": 16688,
+            "p99": 16829,
+            "max": 17178
+          },
+          "next_shorter_than_one_sixtieth_s": 927
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2341,
+            "min": 16590,
+            "p50": 16669,
+            "p95": 16749,
+            "p99": 16959,
+            "max": 17325
+          },
+          "next_shorter_than_one_sixtieth_s": 987
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1259,
+          "at_most": 2342
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 21029476,
+            "process_to_pre_draw": 73105,
+            "pre_to_post_draw": 753806,
+            "post_draw_to_next_process": 20202565
+          },
+          "at_most": {
+            "matched_intervals": 38984792,
+            "process_to_pre_draw": 181129,
+            "pre_to_post_draw": 1566736,
+            "post_draw_to_next_process": 37236927
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16703.31691818904,
+            "process_to_pre_draw": 58.0659253375695,
+            "pre_to_post_draw": 598.7339158061953,
+            "post_draw_to_next_process": 16046.517077045273
+          },
+          "at_most": {
+            "matched_intervals": 16645.940222032452,
+            "process_to_pre_draw": 77.33945345858241,
+            "pre_to_post_draw": 668.9735269000854,
+            "post_draw_to_next_process": 15899.627241673783
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 57.37669615658888,
+          "process_to_pre_draw": -19.27352812101291,
+          "pre_to_post_draw": -70.23961109389006,
+          "post_draw_to_next_process": 146.88983537149034
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        60,
+        0,
+        3
+      ],
+      "source_csv": "r3-load0-cap60-vs0.csv",
+      "csv_sha256": "f91bdc69e4c40fdc771cfc511ce053bf98852cab15884291376897a9cdb8434c",
+      "metadata_sha256": "55a7c49468c733367f3fae01d7d321faa76551da2f4082101b2f182a3c0ade6c",
+      "interval_us": {
+        "n": 3601,
+        "min": 15996,
+        "p50": 16666,
+        "p95": 16732,
+        "p99": 16965,
+        "max": 17341
+      },
+      "wall_us": 60014259,
+      "average_fps": 60.00240709462063,
+      "strictly_over_us_counts": {
+        "16670": 1230,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 30,
+          "p50": 60,
+          "p95": 134,
+          "p99": 317,
+          "max": 683
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 383,
+          "p50": 614,
+          "p95": 933,
+          "p99": 1223,
+          "max": 1778
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 14677,
+          "p50": 15980,
+          "p95": 16194,
+          "p99": 16395,
+          "max": 16797
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2371,
+          "min": 33,
+          "p50": 64,
+          "p95": 180,
+          "p99": 328,
+          "max": 683
+        },
+        "pre_to_post_draw": {
+          "n": 2371,
+          "min": 396,
+          "p50": 641,
+          "p95": 953,
+          "p99": 1223,
+          "max": 1778
+        },
+        "post_draw_to_next_process": {
+          "n": 2371,
+          "min": 14677,
+          "p50": 15931,
+          "p95": 16133,
+          "p99": 16178,
+          "max": 16232
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1230,
+          "min": 30,
+          "p50": 53,
+          "p95": 85,
+          "p99": 236,
+          "max": 517
+        },
+        "pre_to_post_draw": {
+          "n": 1230,
+          "min": 383,
+          "p50": 563,
+          "p95": 881,
+          "p99": 1224,
+          "max": 1504
+        },
+        "post_draw_to_next_process": {
+          "n": 1230,
+          "min": 15044,
+          "p50": 16066,
+          "p95": 16279,
+          "p99": 16575,
+          "max": 16797
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.148000001907349,
+          "p50": 0.185000002384186,
+          "p95": 0.287999987602234,
+          "p99": 0.324999988079071,
+          "max": 0.324999988079071
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.06400001049042,
+          "p50": 1.07200002670288,
+          "p95": 1.13199996948242,
+          "p99": 1.15400004386902,
+          "max": 1.15400004386902
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 0.915,
+          "p50": 1.381,
+          "p95": 1.689,
+          "p99": 1.878,
+          "max": 1.878
+        },
+        "nodes": {
+          "n": 60,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1230,
+            "min": 15996,
+            "p50": 16658,
+            "p95": 16692,
+            "p99": 16863,
+            "max": 17133
+          },
+          "next_shorter_than_one_sixtieth_s": 899
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2370,
+            "min": 16424,
+            "p50": 16668,
+            "p95": 16756,
+            "p99": 16986,
+            "max": 17341
+          },
+          "next_shorter_than_one_sixtieth_s": 1015
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1230,
+          "at_most": 2371
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 20549670,
+            "process_to_pre_draw": 72889,
+            "pre_to_post_draw": 741695,
+            "post_draw_to_next_process": 19735086
+          },
+          "at_most": {
+            "matched_intervals": 39464589,
+            "process_to_pre_draw": 184518,
+            "pre_to_post_draw": 1610119,
+            "post_draw_to_next_process": 37669952
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16707.048780487807,
+            "process_to_pre_draw": 59.259349593495934,
+            "pre_to_post_draw": 603.0040650406504,
+            "post_draw_to_next_process": 16044.785365853659
+          },
+          "at_most": {
+            "matched_intervals": 16644.702235343735,
+            "process_to_pre_draw": 77.82285955293125,
+            "pre_to_post_draw": 679.0885702235344,
+            "post_draw_to_next_process": 15887.79080556727
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 62.34654514407157,
+          "process_to_pre_draw": -18.563509959435315,
+          "pre_to_post_draw": -76.08450518288396,
+          "post_draw_to_next_process": 156.99456028638815
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        60,
+        1,
+        1
+      ],
+      "source_csv": "r1-load0-cap60-vs1.csv",
+      "csv_sha256": "21071eb80a01a4caffd2f41c1aeca80a14d5b2b6eb772565e65d172b7b7d3ce6",
+      "metadata_sha256": "f6ceb8240b593b58ca5046381aa008cfa8026ad0838c1e3f27a85e5a9d1f23ea",
+      "interval_us": {
+        "n": 3601,
+        "min": 15561,
+        "p50": 16666,
+        "p95": 16765,
+        "p99": 17060,
+        "max": 17780
+      },
+      "wall_us": 60014271,
+      "average_fps": 60.00239509699285,
+      "strictly_over_us_counts": {
+        "16670": 1203,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 37,
+          "p50": 61,
+          "p95": 166,
+          "p99": 316,
+          "max": 948
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 338,
+          "p50": 494,
+          "p95": 686,
+          "p99": 830,
+          "max": 1291
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 14850,
+          "p50": 16106,
+          "p95": 16264,
+          "p99": 16525,
+          "max": 17298
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2398,
+          "min": 37,
+          "p50": 64,
+          "p95": 196,
+          "p99": 343,
+          "max": 948
+        },
+        "pre_to_post_draw": {
+          "n": 2398,
+          "min": 353,
+          "p50": 506,
+          "p95": 700,
+          "p99": 857,
+          "max": 1291
+        },
+        "post_draw_to_next_process": {
+          "n": 2398,
+          "min": 14850,
+          "p50": 16072,
+          "p95": 16200,
+          "p99": 16232,
+          "max": 16277
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1203,
+          "min": 38,
+          "p50": 55,
+          "p95": 77,
+          "p99": 171,
+          "max": 567
+        },
+        "pre_to_post_draw": {
+          "n": 1203,
+          "min": 338,
+          "p50": 474,
+          "p95": 637,
+          "p99": 759,
+          "max": 1130
+        },
+        "post_draw_to_next_process": {
+          "n": 1203,
+          "min": 15529,
+          "p50": 16177,
+          "p95": 16424,
+          "p99": 16677,
+          "max": 17298
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.148000001907349,
+          "p50": 0.188999995589256,
+          "p95": 0.234999999403954,
+          "p99": 0.291999995708466,
+          "max": 0.291999995708466
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.08299994468689,
+          "p50": 1.08899998664856,
+          "p95": 1.10500001907349,
+          "p99": 1.11500000953674,
+          "max": 1.11500000953674
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 0.776,
+          "p50": 1.028,
+          "p95": 1.351,
+          "p99": 1.602,
+          "max": 1.602
+        },
+        "nodes": {
+          "n": 60,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1203,
+            "min": 15561,
+            "p50": 16655,
+            "p95": 16736,
+            "p99": 16933,
+            "max": 17262
+          },
+          "next_shorter_than_one_sixtieth_s": 901
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2397,
+            "min": 16406,
+            "p50": 16668,
+            "p95": 16772,
+            "p99": 17093,
+            "max": 17780
+          },
+          "next_shorter_than_one_sixtieth_s": 985
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1203,
+          "at_most": 2398
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 20121772,
+            "process_to_pre_draw": 71928,
+            "pre_to_post_draw": 584905,
+            "post_draw_to_next_process": 19464939
+          },
+          "at_most": {
+            "matched_intervals": 39892499,
+            "process_to_pre_draw": 191283,
+            "pre_to_post_draw": 1257453,
+            "post_draw_to_next_process": 38443763
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16726.327514546967,
+            "process_to_pre_draw": 59.790523690773064,
+            "pre_to_post_draw": 486.2053200332502,
+            "post_draw_to_next_process": 16180.331670822943
+          },
+          "at_most": {
+            "matched_intervals": 16635.737698081735,
+            "process_to_pre_draw": 79.76772310258549,
+            "pre_to_post_draw": 524.3757297748124,
+            "post_draw_to_next_process": 16031.594245204336
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 90.5898164652317,
+          "process_to_pre_draw": -19.97719941181243,
+          "pre_to_post_draw": -38.170409741562196,
+          "post_draw_to_next_process": 148.73742561860672
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        60,
+        1,
+        2
+      ],
+      "source_csv": "r2-load0-cap60-vs1.csv",
+      "csv_sha256": "98e55410a26cd6b897d443786a591fbd947447751ed11836d59f4d500d37840c",
+      "metadata_sha256": "abef73099220d2c389e4d0bd7da6656e2c1f0ea7662b65ea8fba0ad3c8d7bc5f",
+      "interval_us": {
+        "n": 3601,
+        "min": 15919,
+        "p50": 16666,
+        "p95": 16750,
+        "p99": 16971,
+        "max": 17430
+      },
+      "wall_us": 60014276,
+      "average_fps": 60.00239009798268,
+      "strictly_over_us_counts": {
+        "16670": 1179,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 34,
+          "p50": 61,
+          "p95": 180,
+          "p99": 289,
+          "max": 842
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 333,
+          "p50": 489,
+          "p95": 708,
+          "p99": 836,
+          "max": 1341
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 15104,
+          "p50": 16107,
+          "p95": 16261,
+          "p99": 16435,
+          "max": 16954
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2422,
+          "min": 37,
+          "p50": 64,
+          "p95": 202,
+          "p99": 309,
+          "max": 842
+        },
+        "pre_to_post_draw": {
+          "n": 2422,
+          "min": 342,
+          "p50": 502,
+          "p95": 723,
+          "p99": 869,
+          "max": 1341
+        },
+        "post_draw_to_next_process": {
+          "n": 2422,
+          "min": 15104,
+          "p50": 16074,
+          "p95": 16214,
+          "p99": 16249,
+          "max": 16288
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1179,
+          "min": 34,
+          "p50": 56,
+          "p95": 85,
+          "p99": 198,
+          "max": 369
+        },
+        "pre_to_post_draw": {
+          "n": 1179,
+          "min": 333,
+          "p50": 469,
+          "p95": 650,
+          "p99": 766,
+          "max": 976
+        },
+        "post_draw_to_next_process": {
+          "n": 1179,
+          "min": 15628,
+          "p50": 16173,
+          "p95": 16351,
+          "p99": 16626,
+          "max": 16954
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.140000000596046,
+          "p50": 0.186000004410744,
+          "p95": 0.270999997854233,
+          "p99": 0.395000010728836,
+          "max": 0.395000010728836
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.07799994945526,
+          "p50": 1.08399999141693,
+          "p95": 1.0900000333786,
+          "p99": 1.09399998188019,
+          "max": 1.09399998188019
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 0.701,
+          "p50": 0.991,
+          "p95": 1.29,
+          "p99": 1.556,
+          "max": 1.556
+        },
+        "nodes": {
+          "n": 60,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1179,
+            "min": 15919,
+            "p50": 16656,
+            "p95": 16732,
+            "p99": 16949,
+            "max": 17430
+          },
+          "next_shorter_than_one_sixtieth_s": 890
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2421,
+            "min": 16464,
+            "p50": 16668,
+            "p95": 16755,
+            "p99": 16979,
+            "max": 17420
+          },
+          "next_shorter_than_one_sixtieth_s": 1016
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1179,
+          "at_most": 2422
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 19705817,
+            "process_to_pre_draw": 70862,
+            "pre_to_post_draw": 573111,
+            "post_draw_to_next_process": 19061844
+          },
+          "at_most": {
+            "matched_intervals": 40308459,
+            "process_to_pre_draw": 195293,
+            "pre_to_post_draw": 1269114,
+            "post_draw_to_next_process": 38844052
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16714.00932994063,
+            "process_to_pre_draw": 60.10347752332485,
+            "pre_to_post_draw": 486.09923664122135,
+            "post_draw_to_next_process": 16167.806615776082
+          },
+          "at_most": {
+            "matched_intervals": 16642.63377374071,
+            "process_to_pre_draw": 80.63294797687861,
+            "pre_to_post_draw": 523.9942196531792,
+            "post_draw_to_next_process": 16038.006606110652
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 71.37555619992054,
+          "process_to_pre_draw": -20.529470453553763,
+          "pre_to_post_draw": -37.89498301195789,
+          "post_draw_to_next_process": 129.80000966543048
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        60,
+        1,
+        3
+      ],
+      "source_csv": "r3-load0-cap60-vs1.csv",
+      "csv_sha256": "eaff2d421c739f99aee64730516ff7632fc415fc049c832d4bd2ca09e92e15eb",
+      "metadata_sha256": "8d17a0b84320494fe6ffd07f0afa4d68e65684c0764b850b2a781a3a6934704c",
+      "interval_us": {
+        "n": 3601,
+        "min": 15828,
+        "p50": 16666,
+        "p95": 16745,
+        "p99": 16920,
+        "max": 17505
+      },
+      "wall_us": 60014251,
+      "average_fps": 60.00241509304182,
+      "strictly_over_us_counts": {
+        "16670": 1052,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 32,
+          "p50": 67,
+          "p95": 187,
+          "p99": 319,
+          "max": 1111
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 309,
+          "p50": 503,
+          "p95": 694,
+          "p99": 802,
+          "max": 1192
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 15033,
+          "p50": 16087,
+          "p95": 16235,
+          "p99": 16390,
+          "max": 16976
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2549,
+          "min": 36,
+          "p50": 70,
+          "p95": 202,
+          "p99": 340,
+          "max": 980
+        },
+        "pre_to_post_draw": {
+          "n": 2549,
+          "min": 347,
+          "p50": 510,
+          "p95": 702,
+          "p99": 813,
+          "max": 1192
+        },
+        "post_draw_to_next_process": {
+          "n": 2549,
+          "min": 15076,
+          "p50": 16068,
+          "p95": 16184,
+          "p99": 16221,
+          "max": 16286
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1052,
+          "min": 32,
+          "p50": 62,
+          "p95": 125,
+          "p99": 264,
+          "max": 1111
+        },
+        "pre_to_post_draw": {
+          "n": 1052,
+          "min": 309,
+          "p50": 485,
+          "p95": 656,
+          "p99": 757,
+          "max": 933
+        },
+        "post_draw_to_next_process": {
+          "n": 1052,
+          "min": 15033,
+          "p50": 16151,
+          "p95": 16317,
+          "p99": 16641,
+          "max": 16976
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.142000004649162,
+          "p50": 0.187000006437302,
+          "p95": 0.25900000333786,
+          "p99": 0.266999989748001,
+          "max": 0.266999989748001
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.06099998950958,
+          "p50": 1.08299994468689,
+          "p95": 1.15600001811981,
+          "p99": 1.2940000295639,
+          "max": 1.2940000295639
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 0.702,
+          "p50": 0.984,
+          "p95": 1.323,
+          "p99": 1.654,
+          "max": 1.654
+        },
+        "nodes": {
+          "n": 60,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1052,
+            "min": 15828,
+            "p50": 16658,
+            "p95": 16711,
+            "p99": 16875,
+            "max": 17375
+          },
+          "next_shorter_than_one_sixtieth_s": 814
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2548,
+            "min": 16563,
+            "p50": 16667,
+            "p95": 16749,
+            "p99": 16943,
+            "max": 17505
+          },
+          "next_shorter_than_one_sixtieth_s": 1120
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1052,
+          "at_most": 2549
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 17579816,
+            "process_to_pre_draw": 74049,
+            "pre_to_post_draw": 521006,
+            "post_draw_to_next_process": 16984761
+          },
+          "at_most": {
+            "matched_intervals": 42434435,
+            "process_to_pre_draw": 223818,
+            "pre_to_post_draw": 1342189,
+            "post_draw_to_next_process": 40868428
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16710.851711026615,
+            "process_to_pre_draw": 70.38878326996198,
+            "pre_to_post_draw": 495.2528517110266,
+            "post_draw_to_next_process": 16145.210076045627
+          },
+          "at_most": {
+            "matched_intervals": 16647.48332679482,
+            "process_to_pre_draw": 87.8061985092193,
+            "pre_to_post_draw": 526.5551196547666,
+            "post_draw_to_next_process": 16033.122008630835
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 63.36838423179506,
+          "process_to_pre_draw": -17.417415239257323,
+          "pre_to_post_draw": -31.30226794373999,
+          "post_draw_to_next_process": 112.08806741479202
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "source_csv": "r1-load3-cap0-vs0.csv",
+      "csv_sha256": "584ab575ba1389915f918f0b825fdbc33aae50f87d6da11efb2c55ad376c7a2d",
+      "metadata_sha256": "62f255fb55a2fca1967cbbbf25fe08e9ff3939451d328422df0f6d10909765dd",
+      "interval_us": {
+        "n": 49561,
+        "min": 516,
+        "p50": 1192,
+        "p95": 1528,
+        "p99": 1873,
+        "max": 3296
+      },
+      "wall_us": 60000673,
+      "average_fps": 826.0074016169785,
+      "strictly_over_us_counts": {
+        "16670": 0,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": true,
+      "matched_hook_pairs": 49561,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 49561,
+          "min": 87,
+          "p50": 110,
+          "p95": 240,
+          "p99": 481,
+          "max": 1117
+        },
+        "pre_to_post_draw": {
+          "n": 49561,
+          "min": 401,
+          "p50": 1055,
+          "p95": 1365,
+          "p99": 1669,
+          "max": 3164
+        },
+        "post_draw_to_next_process": {
+          "n": 49561,
+          "min": 11,
+          "p50": 20,
+          "p95": 101,
+          "p99": 155,
+          "max": 1624
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 49561,
+          "min": 87,
+          "p50": 110,
+          "p95": 240,
+          "p99": 481,
+          "max": 1117
+        },
+        "pre_to_post_draw": {
+          "n": 49561,
+          "min": 401,
+          "p50": 1055,
+          "p95": 1365,
+          "p99": 1669,
+          "max": 3164
+        },
+        "post_draw_to_next_process": {
+          "n": 49561,
+          "min": 11,
+          "p50": 20,
+          "p95": 101,
+          "p99": 155,
+          "max": 1624
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 0
+        },
+        "pre_to_post_draw": {
+          "n": 0
+        },
+        "post_draw_to_next_process": {
+          "n": 0
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.152999997138977,
+          "p50": 0.177000001072884,
+          "p95": 0.24099999666214,
+          "p99": 0.428999990224838,
+          "max": 0.428999990224838
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.09300005435944,
+          "p50": 1.10199999809265,
+          "p95": 1.16199994087219,
+          "p99": 1.3400000333786,
+          "max": 1.3400000333786
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.636,
+          "p50": 2.15,
+          "p95": 2.778,
+          "p99": 3.278,
+          "max": 3.278
+        },
+        "nodes": {
+          "n": 60,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 195.0,
+          "p50": 195.0,
+          "p95": 204.0,
+          "p99": 204.0,
+          "max": 204.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 26,
+          "p50": 26,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        0,
+        0,
+        2
+      ],
+      "source_csv": "r2-load3-cap0-vs0.csv",
+      "csv_sha256": "8172c1f4be316f3395f553630ed95b59e5c31ebf3f5ca746f63d1cbffd3d645f",
+      "metadata_sha256": "374e3a624fd82536b5bd1532dc14f3abd7efed67aef5e567bcfeae2e0a7a0412",
+      "interval_us": {
+        "n": 49028,
+        "min": 508,
+        "p50": 1198,
+        "p95": 1697,
+        "p99": 2045,
+        "max": 3224
+      },
+      "wall_us": 60000858,
+      "average_fps": 817.1216484937598,
+      "strictly_over_us_counts": {
+        "16670": 0,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": true,
+      "matched_hook_pairs": 49028,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 49028,
+          "min": 89,
+          "p50": 108,
+          "p95": 261,
+          "p99": 531,
+          "max": 1071
+        },
+        "pre_to_post_draw": {
+          "n": 49028,
+          "min": 386,
+          "p50": 1064,
+          "p95": 1505,
+          "p99": 1885,
+          "max": 2882
+        },
+        "post_draw_to_next_process": {
+          "n": 49028,
+          "min": 9,
+          "p50": 20,
+          "p95": 105,
+          "p99": 160,
+          "max": 695
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 49028,
+          "min": 89,
+          "p50": 108,
+          "p95": 261,
+          "p99": 531,
+          "max": 1071
+        },
+        "pre_to_post_draw": {
+          "n": 49028,
+          "min": 386,
+          "p50": 1064,
+          "p95": 1505,
+          "p99": 1885,
+          "max": 2882
+        },
+        "post_draw_to_next_process": {
+          "n": 49028,
+          "min": 9,
+          "p50": 20,
+          "p95": 105,
+          "p99": 160,
+          "max": 695
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 0
+        },
+        "pre_to_post_draw": {
+          "n": 0
+        },
+        "post_draw_to_next_process": {
+          "n": 0
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.149000003933907,
+          "p50": 0.168999999761581,
+          "p95": 0.207000002264977,
+          "p99": 0.287999987602234,
+          "max": 0.287999987602234
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.09599995613098,
+          "p50": 1.10800004005432,
+          "p95": 1.37699997425079,
+          "p99": 1.61600005626678,
+          "max": 1.61600005626678
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.658,
+          "p50": 2.148,
+          "p95": 2.702,
+          "p99": 3.022,
+          "max": 3.022
+        },
+        "nodes": {
+          "n": 60,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 195.0,
+          "p50": 195.0,
+          "p95": 204.0,
+          "p99": 204.0,
+          "max": 204.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 26,
+          "p50": 26,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        0,
+        0,
+        3
+      ],
+      "source_csv": "r3-load3-cap0-vs0.csv",
+      "csv_sha256": "82865cf0ab5783e06b9a2a157f0fff662e276862318844e7cc2b34d006d9bfba",
+      "metadata_sha256": "f4b28b886aea7a33ccb6270870d88e5e4dc27d444a1f0f8e064916364247e5b0",
+      "interval_us": {
+        "n": 48453,
+        "min": 535,
+        "p50": 1205,
+        "p95": 1543,
+        "p99": 1858,
+        "max": 4132
+      },
+      "wall_us": 60000219,
+      "average_fps": 807.5470524532585,
+      "strictly_over_us_counts": {
+        "16670": 0,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": true,
+      "matched_hook_pairs": 48453,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 48453,
+          "min": 85,
+          "p50": 113,
+          "p95": 208,
+          "p99": 449,
+          "max": 1768
+        },
+        "pre_to_post_draw": {
+          "n": 48453,
+          "min": 403,
+          "p50": 1062,
+          "p95": 1382,
+          "p99": 1653,
+          "max": 3419
+        },
+        "post_draw_to_next_process": {
+          "n": 48453,
+          "min": 9,
+          "p50": 21,
+          "p95": 96,
+          "p99": 141,
+          "max": 1452
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 48453,
+          "min": 85,
+          "p50": 113,
+          "p95": 208,
+          "p99": 449,
+          "max": 1768
+        },
+        "pre_to_post_draw": {
+          "n": 48453,
+          "min": 403,
+          "p50": 1062,
+          "p95": 1382,
+          "p99": 1653,
+          "max": 3419
+        },
+        "post_draw_to_next_process": {
+          "n": 48453,
+          "min": 9,
+          "p50": 21,
+          "p95": 96,
+          "p99": 141,
+          "max": 1452
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 0
+        },
+        "pre_to_post_draw": {
+          "n": 0
+        },
+        "post_draw_to_next_process": {
+          "n": 0
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.156000003218651,
+          "p50": 0.18299999833107,
+          "p95": 0.217999994754791,
+          "p99": 0.257999986410141,
+          "max": 0.257999986410141
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.08899998664856,
+          "p50": 1.10599994659424,
+          "p95": 1.44599997997284,
+          "p99": 1.57799994945526,
+          "max": 1.57799994945526
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.621,
+          "p50": 2.047,
+          "p95": 3.455,
+          "p99": 3.809,
+          "max": 3.809
+        },
+        "nodes": {
+          "n": 60,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 195.0,
+          "p50": 204.0,
+          "p95": 204.0,
+          "p99": 205.0,
+          "max": 205.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 26,
+          "p50": 36,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        60,
+        0,
+        1
+      ],
+      "source_csv": "r1-load3-cap60-vs0.csv",
+      "csv_sha256": "b65a877c24d14b71272bf90117d2175135323c02574254ce23c275199f106908",
+      "metadata_sha256": "7b6eeb91103af468a2b7f50b8f0616c17597b336c3c262fd384c79f1ec68c55d",
+      "interval_us": {
+        "n": 3601,
+        "min": 15918,
+        "p50": 16666,
+        "p95": 16687,
+        "p99": 16756,
+        "max": 17426
+      },
+      "wall_us": 60014282,
+      "average_fps": 60.00238409917159,
+      "strictly_over_us_counts": {
+        "16670": 1131,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 117,
+          "p50": 208,
+          "p95": 334,
+          "p99": 504,
+          "max": 1985
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 504,
+          "p50": 754,
+          "p95": 1098,
+          "p99": 1314,
+          "max": 1902
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 13112,
+          "p50": 15698,
+          "p95": 15918,
+          "p99": 15983,
+          "max": 16218
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2470,
+          "min": 129,
+          "p50": 213,
+          "p95": 351,
+          "p99": 534,
+          "max": 1985
+        },
+        "pre_to_post_draw": {
+          "n": 2470,
+          "min": 504,
+          "p50": 766,
+          "p95": 1104,
+          "p99": 1305,
+          "max": 1902
+        },
+        "post_draw_to_next_process": {
+          "n": 2470,
+          "min": 13112,
+          "p50": 15676,
+          "p95": 15885,
+          "p99": 15947,
+          "max": 16018
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1131,
+          "min": 117,
+          "p50": 193,
+          "p95": 295,
+          "p99": 424,
+          "max": 596
+        },
+        "pre_to_post_draw": {
+          "n": 1131,
+          "min": 504,
+          "p50": 727,
+          "p95": 1085,
+          "p99": 1320,
+          "max": 1808
+        },
+        "post_draw_to_next_process": {
+          "n": 1131,
+          "min": 14579,
+          "p50": 15757,
+          "p95": 15961,
+          "p99": 16012,
+          "max": 16218
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.203999996185303,
+          "p50": 0.275000005960464,
+          "p95": 0.46000000834465,
+          "p99": 0.513999998569489,
+          "max": 0.513999998569489
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.15699994564056,
+          "p50": 1.16700005531311,
+          "p95": 1.19099998474121,
+          "p99": 1.23699998855591,
+          "max": 1.23699998855591
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.311,
+          "p50": 1.638,
+          "p95": 2.059,
+          "p99": 3.555,
+          "max": 3.555
+        },
+        "nodes": {
+          "n": 60,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 195.0,
+          "p50": 195.0,
+          "p95": 204.0,
+          "p99": 204.0,
+          "max": 204.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 26,
+          "p50": 26,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1130,
+            "min": 15918,
+            "p50": 16661,
+            "p95": 16685,
+            "p99": 16766,
+            "max": 17048
+          },
+          "next_shorter_than_one_sixtieth_s": 816
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2470,
+            "min": 16446,
+            "p50": 16668,
+            "p95": 16687,
+            "p99": 16755,
+            "max": 17426
+          },
+          "next_shorter_than_one_sixtieth_s": 1101
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1131,
+          "at_most": 2470
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 18871011,
+            "process_to_pre_draw": 230895,
+            "pre_to_post_draw": 865239,
+            "post_draw_to_next_process": 17774877
+          },
+          "at_most": {
+            "matched_intervals": 41143271,
+            "process_to_pre_draw": 565244,
+            "pre_to_post_draw": 1958998,
+            "post_draw_to_next_process": 38619029
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16685.24403183024,
+            "process_to_pre_draw": 204.15119363395226,
+            "pre_to_post_draw": 765.0212201591512,
+            "post_draw_to_next_process": 15716.071618037135
+          },
+          "at_most": {
+            "matched_intervals": 16657.194736842106,
+            "process_to_pre_draw": 228.84372469635628,
+            "pre_to_post_draw": 793.1165991902834,
+            "post_draw_to_next_process": 15635.234412955466
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 28.049294988133624,
+          "process_to_pre_draw": -24.692531062404015,
+          "pre_to_post_draw": -28.09537903113221,
+          "post_draw_to_next_process": 80.8372050816688
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        60,
+        0,
+        2
+      ],
+      "source_csv": "r2-load3-cap60-vs0.csv",
+      "csv_sha256": "b1dee58c5b1093c495ef76f6808fe6e1f6959f3bffe931329838319d76e0b53b",
+      "metadata_sha256": "ec4237de65a16c870106cb9cbf7a27eeb5b465bf53eb33e2506b95b14ff32258",
+      "interval_us": {
+        "n": 3601,
+        "min": 15675,
+        "p50": 16666,
+        "p95": 16688,
+        "p99": 16785,
+        "max": 18008
+      },
+      "wall_us": 60014263,
+      "average_fps": 60.002403095410834,
+      "strictly_over_us_counts": {
+        "16670": 1077,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 125,
+          "p50": 196,
+          "p95": 326,
+          "p99": 459,
+          "max": 1083
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 490,
+          "p50": 729,
+          "p95": 1018,
+          "p99": 1214,
+          "max": 1785
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 13816,
+          "p50": 15732,
+          "p95": 15931,
+          "p99": 15992,
+          "max": 16653
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2524,
+          "min": 133,
+          "p50": 201,
+          "p95": 345,
+          "p99": 481,
+          "max": 1083
+        },
+        "pre_to_post_draw": {
+          "n": 2524,
+          "min": 512,
+          "p50": 742,
+          "p95": 1026,
+          "p99": 1233,
+          "max": 1785
+        },
+        "post_draw_to_next_process": {
+          "n": 2524,
+          "min": 13816,
+          "p50": 15706,
+          "p95": 15897,
+          "p99": 15956,
+          "max": 16003
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1077,
+          "min": 125,
+          "p50": 183,
+          "p95": 278,
+          "p99": 411,
+          "max": 698
+        },
+        "pre_to_post_draw": {
+          "n": 1077,
+          "min": 490,
+          "p50": 696,
+          "p95": 1000,
+          "p99": 1168,
+          "max": 1294
+        },
+        "post_draw_to_next_process": {
+          "n": 1077,
+          "min": 14964,
+          "p50": 15798,
+          "p95": 15974,
+          "p99": 16027,
+          "max": 16653
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.187000006437302,
+          "p50": 0.273000001907349,
+          "p95": 0.382999986410141,
+          "p99": 0.442999988794327,
+          "max": 0.442999988794327
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.15699994564056,
+          "p50": 1.16700005531311,
+          "p95": 1.29999995231628,
+          "p99": 1.52900004386902,
+          "max": 1.52900004386902
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.242,
+          "p50": 1.506,
+          "p95": 2.016,
+          "p99": 2.195,
+          "max": 2.195
+        },
+        "nodes": {
+          "n": 60,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 195.0,
+          "p50": 195.0,
+          "p95": 204.0,
+          "p99": 204.0,
+          "max": 204.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 26,
+          "p50": 26,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1076,
+            "min": 15675,
+            "p50": 16660,
+            "p95": 16685,
+            "p99": 16792,
+            "max": 18008
+          },
+          "next_shorter_than_one_sixtieth_s": 799
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2524,
+            "min": 16322,
+            "p50": 16667,
+            "p95": 16689,
+            "p99": 16774,
+            "max": 17050
+          },
+          "next_shorter_than_one_sixtieth_s": 1135
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1077,
+          "at_most": 2524
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 17972514,
+            "process_to_pre_draw": 208158,
+            "pre_to_post_draw": 779228,
+            "post_draw_to_next_process": 16985128
+          },
+          "at_most": {
+            "matched_intervals": 42041749,
+            "process_to_pre_draw": 548500,
+            "pre_to_post_draw": 1934938,
+            "post_draw_to_next_process": 39558311
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16687.57103064067,
+            "process_to_pre_draw": 193.27576601671308,
+            "pre_to_post_draw": 723.5171773444754,
+            "post_draw_to_next_process": 15770.77808727948
+          },
+          "at_most": {
+            "matched_intervals": 16656.794374009507,
+            "process_to_pre_draw": 217.31378763866877,
+            "pre_to_post_draw": 766.6156893819334,
+            "post_draw_to_next_process": 15672.864896988907
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 30.77665663116204,
+          "process_to_pre_draw": -24.038021621955693,
+          "pre_to_post_draw": -43.09851203745802,
+          "post_draw_to_next_process": 97.91319029057195
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        60,
+        0,
+        3
+      ],
+      "source_csv": "r3-load3-cap60-vs0.csv",
+      "csv_sha256": "cfaf94bbd2f9092ba2d605001e9c128be524c9c849940674e8c9885666dc4d77",
+      "metadata_sha256": "a3ada2d22a4f5d879882c6518a942187a2ce1ed2918b2c86ca4e5a877a4be64c",
+      "interval_us": {
+        "n": 3601,
+        "min": 11690,
+        "p50": 16666,
+        "p95": 16691,
+        "p99": 16777,
+        "max": 21656
+      },
+      "wall_us": 60014276,
+      "average_fps": 60.00239009798268,
+      "strictly_over_us_counts": {
+        "16670": 1090,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 113,
+          "p50": 202,
+          "p95": 328,
+          "p99": 486,
+          "max": 871
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 473,
+          "p50": 757,
+          "p95": 1032,
+          "p99": 1264,
+          "max": 1545
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 9909,
+          "p50": 15696,
+          "p95": 15917,
+          "p99": 15997,
+          "max": 20675
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2511,
+          "min": 123,
+          "p50": 207,
+          "p95": 343,
+          "p99": 493,
+          "max": 871
+        },
+        "pre_to_post_draw": {
+          "n": 2511,
+          "min": 501,
+          "p50": 765,
+          "p95": 1030,
+          "p99": 1258,
+          "max": 1545
+        },
+        "post_draw_to_next_process": {
+          "n": 2511,
+          "min": 9909,
+          "p50": 15679,
+          "p95": 15877,
+          "p99": 15938,
+          "max": 16045
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1090,
+          "min": 113,
+          "p50": 191,
+          "p95": 292,
+          "p99": 464,
+          "max": 709
+        },
+        "pre_to_post_draw": {
+          "n": 1090,
+          "min": 473,
+          "p50": 733,
+          "p95": 1037,
+          "p99": 1301,
+          "max": 1542
+        },
+        "post_draw_to_next_process": {
+          "n": 1090,
+          "min": 14469,
+          "p50": 15755,
+          "p95": 15967,
+          "p99": 16042,
+          "max": 20675
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.193000003695488,
+          "p50": 0.261999994516373,
+          "p95": 0.372000008821487,
+          "p99": 0.592000007629395,
+          "max": 0.592000007629395
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.15600001811981,
+          "p50": 1.16799998283386,
+          "p95": 1.19200003147125,
+          "p99": 1.36199998855591,
+          "max": 1.36199998855591
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.225,
+          "p50": 1.621,
+          "p95": 1.819,
+          "p99": 2.243,
+          "max": 2.243
+        },
+        "nodes": {
+          "n": 60,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 195.0,
+          "p50": 195.0,
+          "p95": 204.0,
+          "p99": 204.0,
+          "max": 204.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 26,
+          "p50": 26,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1089,
+            "min": 11690,
+            "p50": 16660,
+            "p95": 16684,
+            "p99": 16758,
+            "max": 17911
+          },
+          "next_shorter_than_one_sixtieth_s": 788
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2511,
+            "min": 16588,
+            "p50": 16668,
+            "p95": 16692,
+            "p99": 16788,
+            "max": 21656
+          },
+          "next_shorter_than_one_sixtieth_s": 1088
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1090,
+          "at_most": 2511
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 18195039,
+            "process_to_pre_draw": 220006,
+            "pre_to_post_draw": 821010,
+            "post_draw_to_next_process": 17154023
+          },
+          "at_most": {
+            "matched_intervals": 41819237,
+            "process_to_pre_draw": 554826,
+            "pre_to_post_draw": 1963930,
+            "post_draw_to_next_process": 39300481
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16692.69633027523,
+            "process_to_pre_draw": 201.84036697247706,
+            "pre_to_post_draw": 753.2201834862385,
+            "post_draw_to_next_process": 15737.635779816514
+          },
+          "at_most": {
+            "matched_intervals": 16654.415372361607,
+            "process_to_pre_draw": 220.95818399044205,
+            "pre_to_post_draw": 782.1306252489048,
+            "post_draw_to_next_process": 15651.326563122262
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 38.28095791362284,
+          "process_to_pre_draw": -19.117817017964995,
+          "pre_to_post_draw": -28.910441762666323,
+          "post_draw_to_next_process": 86.30921669425152
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        60,
+        1,
+        1
+      ],
+      "source_csv": "r1-load3-cap60-vs1.csv",
+      "csv_sha256": "dfef3359e3cc0b42d381858742f4f95f6cd5db0d889f948d1be0c201211b6d57",
+      "metadata_sha256": "45651d58b09c6b460f65b40a17fc0c14bf3fecf50df673c01b27569eff1b843f",
+      "interval_us": {
+        "n": 3601,
+        "min": 16064,
+        "p50": 16666,
+        "p95": 16683,
+        "p99": 16748,
+        "max": 17248
+      },
+      "wall_us": 60014267,
+      "average_fps": 60.00239909620157,
+      "strictly_over_us_counts": {
+        "16670": 1004,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 127,
+          "p50": 198,
+          "p95": 312,
+          "p99": 454,
+          "max": 1011
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 454,
+          "p50": 631,
+          "p95": 838,
+          "p99": 1009,
+          "max": 1269
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 14653,
+          "p50": 15831,
+          "p95": 15996,
+          "p99": 16054,
+          "max": 16319
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2597,
+          "min": 135,
+          "p50": 202,
+          "p95": 319,
+          "p99": 458,
+          "max": 1011
+        },
+        "pre_to_post_draw": {
+          "n": 2597,
+          "min": 469,
+          "p50": 640,
+          "p95": 843,
+          "p99": 1009,
+          "max": 1247
+        },
+        "post_draw_to_next_process": {
+          "n": 2597,
+          "min": 14653,
+          "p50": 15813,
+          "p95": 15967,
+          "p99": 16016,
+          "max": 16062
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1004,
+          "min": 127,
+          "p50": 187,
+          "p95": 276,
+          "p99": 429,
+          "max": 833
+        },
+        "pre_to_post_draw": {
+          "n": 1004,
+          "min": 454,
+          "p50": 608,
+          "p95": 815,
+          "p99": 1012,
+          "max": 1269
+        },
+        "post_draw_to_next_process": {
+          "n": 1004,
+          "min": 15032,
+          "p50": 15880,
+          "p95": 16038,
+          "p99": 16141,
+          "max": 16319
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.215000003576279,
+          "p50": 0.266999989748001,
+          "p95": 0.354000002145767,
+          "p99": 0.405000001192093,
+          "max": 0.405000001192093
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.16100001335144,
+          "p50": 1.17799997329712,
+          "p95": 1.18599998950958,
+          "p99": 1.31599998474121,
+          "max": 1.31599998474121
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.002,
+          "p50": 1.317,
+          "p95": 1.592,
+          "p99": 2.024,
+          "max": 2.024
+        },
+        "nodes": {
+          "n": 60,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 195.0,
+          "p50": 195.0,
+          "p95": 204.0,
+          "p99": 204.0,
+          "max": 204.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 26,
+          "p50": 26,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1004,
+            "min": 16064,
+            "p50": 16661,
+            "p95": 16679,
+            "p99": 16730,
+            "max": 16876
+          },
+          "next_shorter_than_one_sixtieth_s": 758
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2596,
+            "min": 16635,
+            "p50": 16667,
+            "p95": 16684,
+            "p99": 16752,
+            "max": 17248
+          },
+          "next_shorter_than_one_sixtieth_s": 1179
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1004,
+          "at_most": 2597
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 16750021,
+            "process_to_pre_draw": 199036,
+            "pre_to_post_draw": 629338,
+            "post_draw_to_next_process": 15921647
+          },
+          "at_most": {
+            "matched_intervals": 43264246,
+            "process_to_pre_draw": 561875,
+            "pre_to_post_draw": 1704054,
+            "post_draw_to_next_process": 40998317
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16683.287848605578,
+            "process_to_pre_draw": 198.24302788844622,
+            "pre_to_post_draw": 626.8306772908367,
+            "post_draw_to_next_process": 15858.214143426294
+          },
+          "at_most": {
+            "matched_intervals": 16659.31690412014,
+            "process_to_pre_draw": 216.35541008856373,
+            "pre_to_post_draw": 656.162495186754,
+            "post_draw_to_next_process": 15786.79899884482
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 23.97094448543794,
+          "process_to_pre_draw": -18.11238220011751,
+          "pre_to_post_draw": -29.33181789591731,
+          "post_draw_to_next_process": 71.41514458147321
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        60,
+        1,
+        2
+      ],
+      "source_csv": "r2-load3-cap60-vs1.csv",
+      "csv_sha256": "40232114bba9a22463ae9731e11d89205bd161b575e7402739df19f8aa182ba2",
+      "metadata_sha256": "b0db2519fb2091a518d4c8c8773f9e2b4843e9419109031c4226aa0bf7b70d9d",
+      "interval_us": {
+        "n": 3601,
+        "min": 16007,
+        "p50": 16666,
+        "p95": 16688,
+        "p99": 16773,
+        "max": 17321
+      },
+      "wall_us": 60014235,
+      "average_fps": 60.00243108989059,
+      "strictly_over_us_counts": {
+        "16670": 1038,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 129,
+          "p50": 190,
+          "p95": 307,
+          "p99": 450,
+          "max": 1098
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 453,
+          "p50": 608,
+          "p95": 786,
+          "p99": 901,
+          "max": 1369
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 14878,
+          "p50": 15862,
+          "p95": 16005,
+          "p99": 16059,
+          "max": 16471
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2563,
+          "min": 136,
+          "p50": 196,
+          "p95": 325,
+          "p99": 459,
+          "max": 1098
+        },
+        "pre_to_post_draw": {
+          "n": 2563,
+          "min": 453,
+          "p50": 615,
+          "p95": 792,
+          "p99": 913,
+          "max": 1122
+        },
+        "post_draw_to_next_process": {
+          "n": 2563,
+          "min": 14878,
+          "p50": 15841,
+          "p95": 15982,
+          "p99": 16020,
+          "max": 16074
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1038,
+          "min": 129,
+          "p50": 179,
+          "p95": 264,
+          "p99": 407,
+          "max": 949
+        },
+        "pre_to_post_draw": {
+          "n": 1038,
+          "min": 454,
+          "p50": 588,
+          "p95": 765,
+          "p99": 858,
+          "max": 1369
+        },
+        "post_draw_to_next_process": {
+          "n": 1038,
+          "min": 14919,
+          "p50": 15911,
+          "p95": 16041,
+          "p99": 16127,
+          "max": 16471
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.194999992847443,
+          "p50": 0.245000004768372,
+          "p95": 0.314000010490417,
+          "p99": 0.439000010490417,
+          "max": 0.439000010490417
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.15799999237061,
+          "p50": 1.17799997329712,
+          "p95": 1.18299996852875,
+          "p99": 1.88800001144409,
+          "max": 1.88800001144409
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.019,
+          "p50": 1.227,
+          "p95": 1.64,
+          "p99": 1.79,
+          "max": 1.79
+        },
+        "nodes": {
+          "n": 60,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 195.0,
+          "p50": 195.0,
+          "p95": 204.0,
+          "p99": 204.0,
+          "max": 204.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 26,
+          "p50": 26,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1038,
+            "min": 16007,
+            "p50": 16660,
+            "p95": 16678,
+            "p99": 16746,
+            "max": 17321
+          },
+          "next_shorter_than_one_sixtieth_s": 804
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2562,
+            "min": 16620,
+            "p50": 16668,
+            "p95": 16691,
+            "p99": 16778,
+            "max": 17130
+          },
+          "next_shorter_than_one_sixtieth_s": 1126
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1038,
+          "at_most": 2563
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 17321388,
+            "process_to_pre_draw": 198675,
+            "pre_to_post_draw": 626887,
+            "post_draw_to_next_process": 16495826
+          },
+          "at_most": {
+            "matched_intervals": 42692847,
+            "process_to_pre_draw": 537086,
+            "pre_to_post_draw": 1608795,
+            "post_draw_to_next_process": 40546966
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16687.271676300577,
+            "process_to_pre_draw": 191.40173410404626,
+            "pre_to_post_draw": 603.9373795761079,
+            "post_draw_to_next_process": 15891.932562620425
+          },
+          "at_most": {
+            "matched_intervals": 16657.37300039017,
+            "process_to_pre_draw": 209.55364806866953,
+            "pre_to_post_draw": 627.6999609832228,
+            "post_draw_to_next_process": 15820.119391338276
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 29.8986759104082,
+          "process_to_pre_draw": -18.151913964623276,
+          "pre_to_post_draw": -23.762581407114908,
+          "post_draw_to_next_process": 71.81317128214869
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        60,
+        1,
+        3
+      ],
+      "source_csv": "r3-load3-cap60-vs1.csv",
+      "csv_sha256": "66e0087a156397fe852eb4857a1524108e51ddc2d324d01e2f1cc7b23a6d1fbf",
+      "metadata_sha256": "4a243e99840c18462080f2d5d4909ee61fe1b7ab3350f7c3339a7cd187d32ea2",
+      "interval_us": {
+        "n": 3601,
+        "min": 16228,
+        "p50": 16666,
+        "p95": 16688,
+        "p99": 16772,
+        "max": 17112
+      },
+      "wall_us": 60014262,
+      "average_fps": 60.00240409521324,
+      "strictly_over_us_counts": {
+        "16670": 1097,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 3601,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 3601,
+          "min": 125,
+          "p50": 191,
+          "p95": 309,
+          "p99": 441,
+          "max": 1229
+        },
+        "pre_to_post_draw": {
+          "n": 3601,
+          "min": 450,
+          "p50": 616,
+          "p95": 814,
+          "p99": 950,
+          "max": 2253
+        },
+        "post_draw_to_next_process": {
+          "n": 3601,
+          "min": 14230,
+          "p50": 15850,
+          "p95": 16007,
+          "p99": 16059,
+          "max": 16513
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 2504,
+          "min": 137,
+          "p50": 196,
+          "p95": 320,
+          "p99": 451,
+          "max": 1229
+        },
+        "pre_to_post_draw": {
+          "n": 2504,
+          "min": 464,
+          "p50": 624,
+          "p95": 820,
+          "p99": 956,
+          "max": 2253
+        },
+        "post_draw_to_next_process": {
+          "n": 2504,
+          "min": 14230,
+          "p50": 15829,
+          "p95": 15983,
+          "p99": 16023,
+          "max": 16044
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 1097,
+          "min": 125,
+          "p50": 181,
+          "p95": 270,
+          "p99": 423,
+          "max": 581
+        },
+        "pre_to_post_draw": {
+          "n": 1097,
+          "min": 450,
+          "p50": 595,
+          "p95": 786,
+          "p99": 948,
+          "max": 1137
+        },
+        "post_draw_to_next_process": {
+          "n": 1097,
+          "min": 15295,
+          "p50": 15902,
+          "p95": 16051,
+          "p99": 16172,
+          "max": 16513
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 60,
+          "min": 0.208000004291534,
+          "p50": 0.247999995946884,
+          "p95": 0.368999987840652,
+          "p99": 0.493000000715256,
+          "max": 0.493000000715256
+        },
+        "stage_render_gpu_ms": {
+          "n": 60,
+          "min": 1.15799999237061,
+          "p50": 1.17900002002716,
+          "p95": 1.18700003623962,
+          "p99": 1.20000004768372,
+          "max": 1.20000004768372
+        },
+        "process_previous_ms": {
+          "n": 60,
+          "min": 1.056,
+          "p50": 1.232,
+          "p95": 1.502,
+          "p99": 2.449,
+          "max": 2.449
+        },
+        "nodes": {
+          "n": 60,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 60,
+          "min": 195.0,
+          "p50": 195.0,
+          "p95": 204.0,
+          "p99": 204.0,
+          "max": 204.0
+        },
+        "visible_shots": {
+          "n": 60,
+          "min": 26,
+          "p50": 26,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 1097,
+            "min": 16228,
+            "p50": 16660,
+            "p95": 16679,
+            "p99": 16747,
+            "max": 17092
+          },
+          "next_shorter_than_one_sixtieth_s": 811
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 2503,
+            "min": 16592,
+            "p50": 16668,
+            "p95": 16691,
+            "p99": 16785,
+            "max": 17112
+          },
+          "next_shorter_than_one_sixtieth_s": 1087
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 1097,
+          "at_most": 2504
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 18304463,
+            "process_to_pre_draw": 209215,
+            "pre_to_post_draw": 673432,
+            "post_draw_to_next_process": 17421816
+          },
+          "at_most": {
+            "matched_intervals": 41709799,
+            "process_to_pre_draw": 524471,
+            "pre_to_post_draw": 1597645,
+            "post_draw_to_next_process": 39587683
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16685.927985414768,
+            "process_to_pre_draw": 190.71558796718324,
+            "pre_to_post_draw": 613.8851412944393,
+            "post_draw_to_next_process": 15881.327256153145
+          },
+          "at_most": {
+            "matched_intervals": 16657.267971246005,
+            "process_to_pre_draw": 209.45327476038338,
+            "pre_to_post_draw": 638.0371405750799,
+            "post_draw_to_next_process": 15809.777555910543
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 28.660014168763155,
+          "process_to_pre_draw": -18.73768679320014,
+          "pre_to_post_draw": -24.151999280640553,
+          "post_draw_to_next_process": 71.54970024260183
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "key": [
+        0,
+        0,
+        0
+      ],
+      "interval_us": {
+        "n": 155866,
+        "min": 361,
+        "p50": 1137,
+        "p95": 1469,
+        "p99": 1716,
+        "max": 7064
+      },
+      "wall_us": 180002392,
+      "average_fps": 865.9107152309398,
+      "strictly_over_us_counts": {
+        "16670": 0,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": true,
+      "matched_hook_pairs": 155866,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 155866,
+          "min": 13,
+          "p50": 25,
+          "p95": 134,
+          "p99": 201,
+          "max": 1854
+        },
+        "pre_to_post_draw": {
+          "n": 155866,
+          "min": 294,
+          "p50": 1085,
+          "p95": 1385,
+          "p99": 1602,
+          "max": 4170
+        },
+        "post_draw_to_next_process": {
+          "n": 155866,
+          "min": 8,
+          "p50": 20,
+          "p95": 109,
+          "p99": 179,
+          "max": 5774
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 155866,
+          "min": 13,
+          "p50": 25,
+          "p95": 134,
+          "p99": 201,
+          "max": 1854
+        },
+        "pre_to_post_draw": {
+          "n": 155866,
+          "min": 294,
+          "p50": 1085,
+          "p95": 1385,
+          "p99": 1602,
+          "max": 4170
+        },
+        "post_draw_to_next_process": {
+          "n": 155866,
+          "min": 8,
+          "p50": 20,
+          "p95": 109,
+          "p99": 179,
+          "max": 5774
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 0
+        },
+        "pre_to_post_draw": {
+          "n": 0
+        },
+        "post_draw_to_next_process": {
+          "n": 0
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 180,
+          "min": 0.0970000028610229,
+          "p50": 0.115000002086163,
+          "p95": 0.216999992728233,
+          "p99": 0.42399999499321,
+          "max": 0.523000001907349
+        },
+        "stage_render_gpu_ms": {
+          "n": 180,
+          "min": 1.03900003433228,
+          "p50": 1.05299997329712,
+          "p95": 1.26400005817413,
+          "p99": 1.43099999427795,
+          "max": 1.49899995326996
+        },
+        "process_previous_ms": {
+          "n": 180,
+          "min": 1.563,
+          "p50": 2.048,
+          "p95": 2.74,
+          "p99": 3.551,
+          "max": 4.203
+        },
+        "nodes": {
+          "n": 180,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 180,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 180,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        60,
+        0
+      ],
+      "interval_us": {
+        "n": 10803,
+        "min": 15615,
+        "p50": 16666,
+        "p95": 16741,
+        "p99": 16960,
+        "max": 17737
+      },
+      "wall_us": 180042673,
+      "average_fps": 60.002441754461174,
+      "strictly_over_us_counts": {
+        "16670": 3679,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 10803,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 10803,
+          "min": 30,
+          "p50": 59,
+          "p95": 144,
+          "p99": 314,
+          "max": 1104
+        },
+        "pre_to_post_draw": {
+          "n": 10803,
+          "min": 367,
+          "p50": 606,
+          "p95": 925,
+          "p99": 1170,
+          "max": 1778
+        },
+        "post_draw_to_next_process": {
+          "n": 10803,
+          "min": 14203,
+          "p50": 15988,
+          "p95": 16194,
+          "p99": 16392,
+          "max": 17170
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 7124,
+          "min": 31,
+          "p50": 63,
+          "p95": 180,
+          "p99": 328,
+          "max": 1104
+        },
+        "pre_to_post_draw": {
+          "n": 7124,
+          "min": 386,
+          "p50": 629,
+          "p95": 937,
+          "p99": 1178,
+          "max": 1778
+        },
+        "post_draw_to_next_process": {
+          "n": 7124,
+          "min": 14203,
+          "p50": 15948,
+          "p95": 16130,
+          "p99": 16179,
+          "max": 16252
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 3679,
+          "min": 30,
+          "p50": 52,
+          "p95": 84,
+          "p99": 204,
+          "max": 952
+        },
+        "pre_to_post_draw": {
+          "n": 3679,
+          "min": 367,
+          "p50": 556,
+          "p95": 880,
+          "p99": 1156,
+          "max": 1711
+        },
+        "post_draw_to_next_process": {
+          "n": 3679,
+          "min": 14488,
+          "p50": 16077,
+          "p95": 16285,
+          "p99": 16565,
+          "max": 17170
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 180,
+          "min": 0.123999997973442,
+          "p50": 0.18299999833107,
+          "p95": 0.282999992370605,
+          "p99": 0.312000006437302,
+          "max": 0.324999988079071
+        },
+        "stage_render_gpu_ms": {
+          "n": 180,
+          "min": 1.06400001049042,
+          "p50": 1.07299995422363,
+          "p95": 1.15400004386902,
+          "p99": 1.31500005722046,
+          "max": 1.32799994945526
+        },
+        "process_previous_ms": {
+          "n": 180,
+          "min": 0.915,
+          "p50": 1.325,
+          "p95": 1.769,
+          "p99": 2.21,
+          "max": 2.427
+        },
+        "nodes": {
+          "n": 180,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 180,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 180,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 3679,
+            "min": 15615,
+            "p50": 16657,
+            "p95": 16687,
+            "p99": 16818,
+            "max": 17737
+          },
+          "next_shorter_than_one_sixtieth_s": 2742
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 7121,
+            "min": 16424,
+            "p50": 16668,
+            "p95": 16757,
+            "p99": 17008,
+            "max": 17345
+          },
+          "next_shorter_than_one_sixtieth_s": 3028
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 3679,
+          "at_most": 7124
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 61467733,
+            "process_to_pre_draw": 213582,
+            "pre_to_post_draw": 2197146,
+            "post_draw_to_next_process": 59057005
+          },
+          "at_most": {
+            "matched_intervals": 118574940,
+            "process_to_pre_draw": 545989,
+            "pre_to_post_draw": 4736213,
+            "post_draw_to_next_process": 113292738
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16707.728458820333,
+            "process_to_pre_draw": 58.05436259853221,
+            "pre_to_post_draw": 597.2128295732537,
+            "post_draw_to_next_process": 16052.461266648546
+          },
+          "at_most": {
+            "matched_intervals": 16644.43290286356,
+            "process_to_pre_draw": 76.64079169006176,
+            "pre_to_post_draw": 664.8249578888265,
+            "post_draw_to_next_process": 15902.967153284671
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 63.29555595677448,
+          "process_to_pre_draw": -18.586429091529553,
+          "pre_to_post_draw": -67.61212831557282,
+          "post_draw_to_next_process": 149.49411336387493
+        }
+      }
+    },
+    {
+      "key": [
+        0,
+        60,
+        1
+      ],
+      "interval_us": {
+        "n": 10803,
+        "min": 15561,
+        "p50": 16666,
+        "p95": 16755,
+        "p99": 16980,
+        "max": 17780
+      },
+      "wall_us": 180042798,
+      "average_fps": 60.00240009600384,
+      "strictly_over_us_counts": {
+        "16670": 3434,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 10803,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 10803,
+          "min": 32,
+          "p50": 63,
+          "p95": 179,
+          "p99": 307,
+          "max": 1111
+        },
+        "pre_to_post_draw": {
+          "n": 10803,
+          "min": 309,
+          "p50": 496,
+          "p95": 695,
+          "p99": 827,
+          "max": 1341
+        },
+        "post_draw_to_next_process": {
+          "n": 10803,
+          "min": 14850,
+          "p50": 16099,
+          "p95": 16255,
+          "p99": 16450,
+          "max": 17298
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 7369,
+          "min": 36,
+          "p50": 66,
+          "p95": 200,
+          "p99": 327,
+          "max": 980
+        },
+        "pre_to_post_draw": {
+          "n": 7369,
+          "min": 342,
+          "p50": 507,
+          "p95": 710,
+          "p99": 845,
+          "max": 1341
+        },
+        "post_draw_to_next_process": {
+          "n": 7369,
+          "min": 14850,
+          "p50": 16071,
+          "p95": 16199,
+          "p99": 16236,
+          "max": 16288
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 3434,
+          "min": 32,
+          "p50": 57,
+          "p95": 88,
+          "p99": 218,
+          "max": 1111
+        },
+        "pre_to_post_draw": {
+          "n": 3434,
+          "min": 309,
+          "p50": 476,
+          "p95": 647,
+          "p99": 764,
+          "max": 1130
+        },
+        "post_draw_to_next_process": {
+          "n": 3434,
+          "min": 15033,
+          "p50": 16168,
+          "p95": 16368,
+          "p99": 16655,
+          "max": 17298
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 180,
+          "min": 0.140000000596046,
+          "p50": 0.188999995589256,
+          "p95": 0.261000007390976,
+          "p99": 0.372999995946884,
+          "max": 0.395000010728836
+        },
+        "stage_render_gpu_ms": {
+          "n": 180,
+          "min": 1.06099998950958,
+          "p50": 1.08599996566772,
+          "p95": 1.10800004005432,
+          "p99": 1.26199996471405,
+          "max": 1.2940000295639
+        },
+        "process_previous_ms": {
+          "n": 180,
+          "min": 0.701,
+          "p50": 0.993,
+          "p95": 1.351,
+          "p99": 1.602,
+          "max": 1.654
+        },
+        "nodes": {
+          "n": 180,
+          "min": 155,
+          "p50": 155,
+          "p95": 155,
+          "p99": 155,
+          "max": 155
+        },
+        "draw_calls": {
+          "n": 180,
+          "min": 86.0,
+          "p50": 86.0,
+          "p95": 86.0,
+          "p99": 86.0,
+          "max": 86.0
+        },
+        "visible_shots": {
+          "n": 180,
+          "min": 0,
+          "p50": 0,
+          "p95": 0,
+          "p99": 0,
+          "max": 0
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 3434,
+            "min": 15561,
+            "p50": 16656,
+            "p95": 16732,
+            "p99": 16932,
+            "max": 17430
+          },
+          "next_shorter_than_one_sixtieth_s": 2605
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 7366,
+            "min": 16406,
+            "p50": 16668,
+            "p95": 16760,
+            "p99": 17016,
+            "max": 17780
+          },
+          "next_shorter_than_one_sixtieth_s": 3121
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 3434,
+          "at_most": 7369
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 57407405,
+            "process_to_pre_draw": 216839,
+            "pre_to_post_draw": 1679022,
+            "post_draw_to_next_process": 55511544
+          },
+          "at_most": {
+            "matched_intervals": 122635393,
+            "process_to_pre_draw": 610394,
+            "pre_to_post_draw": 3868756,
+            "post_draw_to_next_process": 118156243
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16717.357309260336,
+            "process_to_pre_draw": 63.14472917880023,
+            "pre_to_post_draw": 488.94059405940595,
+            "post_draw_to_next_process": 16165.271986022131
+          },
+          "at_most": {
+            "matched_intervals": 16642.067173293526,
+            "process_to_pre_draw": 82.83267743248744,
+            "pre_to_post_draw": 525.0042068123219,
+            "post_draw_to_next_process": 16034.230289048717
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 75.29013596681034,
+          "process_to_pre_draw": -19.68794825368721,
+          "pre_to_post_draw": -36.0636127529159,
+          "post_draw_to_next_process": 131.04169697341422
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        0,
+        0
+      ],
+      "interval_us": {
+        "n": 147042,
+        "min": 508,
+        "p50": 1198,
+        "p95": 1572,
+        "p99": 1945,
+        "max": 4132
+      },
+      "wall_us": 180001750,
+      "average_fps": 816.8920579938806,
+      "strictly_over_us_counts": {
+        "16670": 0,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": true,
+      "matched_hook_pairs": 147042,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 147042,
+          "min": 85,
+          "p50": 111,
+          "p95": 241,
+          "p99": 490,
+          "max": 1768
+        },
+        "pre_to_post_draw": {
+          "n": 147042,
+          "min": 386,
+          "p50": 1060,
+          "p95": 1408,
+          "p99": 1746,
+          "max": 3419
+        },
+        "post_draw_to_next_process": {
+          "n": 147042,
+          "min": 9,
+          "p50": 20,
+          "p95": 102,
+          "p99": 152,
+          "max": 1624
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 147042,
+          "min": 85,
+          "p50": 111,
+          "p95": 241,
+          "p99": 490,
+          "max": 1768
+        },
+        "pre_to_post_draw": {
+          "n": 147042,
+          "min": 386,
+          "p50": 1060,
+          "p95": 1408,
+          "p99": 1746,
+          "max": 3419
+        },
+        "post_draw_to_next_process": {
+          "n": 147042,
+          "min": 9,
+          "p50": 20,
+          "p95": 102,
+          "p99": 152,
+          "max": 1624
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 0
+        },
+        "pre_to_post_draw": {
+          "n": 0
+        },
+        "post_draw_to_next_process": {
+          "n": 0
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 180,
+          "min": 0.149000003933907,
+          "p50": 0.177000001072884,
+          "p95": 0.218999996781349,
+          "p99": 0.324000000953674,
+          "max": 0.428999990224838
+        },
+        "stage_render_gpu_ms": {
+          "n": 180,
+          "min": 1.08899998664856,
+          "p50": 1.10500001907349,
+          "p95": 1.38699996471405,
+          "p99": 1.57799994945526,
+          "max": 1.61600005626678
+        },
+        "process_previous_ms": {
+          "n": 180,
+          "min": 1.621,
+          "p50": 2.126,
+          "p95": 3.022,
+          "p99": 3.745,
+          "max": 3.809
+        },
+        "nodes": {
+          "n": 180,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 180,
+          "min": 195.0,
+          "p50": 204.0,
+          "p95": 204.0,
+          "p99": 204.0,
+          "max": 205.0
+        },
+        "visible_shots": {
+          "n": 180,
+          "min": 26,
+          "p50": 36,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        60,
+        0
+      ],
+      "interval_us": {
+        "n": 10803,
+        "min": 11690,
+        "p50": 16666,
+        "p95": 16688,
+        "p99": 16774,
+        "max": 21656
+      },
+      "wall_us": 180042821,
+      "average_fps": 60.002392430853995,
+      "strictly_over_us_counts": {
+        "16670": 3298,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 10803,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 10803,
+          "min": 113,
+          "p50": 201,
+          "p95": 331,
+          "p99": 481,
+          "max": 1985
+        },
+        "pre_to_post_draw": {
+          "n": 10803,
+          "min": 473,
+          "p50": 746,
+          "p95": 1050,
+          "p99": 1265,
+          "max": 1902
+        },
+        "post_draw_to_next_process": {
+          "n": 10803,
+          "min": 9909,
+          "p50": 15708,
+          "p95": 15923,
+          "p99": 15991,
+          "max": 20675
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 7505,
+          "min": 123,
+          "p50": 207,
+          "p95": 346,
+          "p99": 497,
+          "max": 1985
+        },
+        "pre_to_post_draw": {
+          "n": 7505,
+          "min": 501,
+          "p50": 758,
+          "p95": 1052,
+          "p99": 1268,
+          "max": 1902
+        },
+        "post_draw_to_next_process": {
+          "n": 7505,
+          "min": 9909,
+          "p50": 15687,
+          "p95": 15887,
+          "p99": 15947,
+          "max": 16045
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 3298,
+          "min": 113,
+          "p50": 188,
+          "p95": 293,
+          "p99": 427,
+          "max": 709
+        },
+        "pre_to_post_draw": {
+          "n": 3298,
+          "min": 473,
+          "p50": 717,
+          "p95": 1046,
+          "p99": 1265,
+          "max": 1808
+        },
+        "post_draw_to_next_process": {
+          "n": 3298,
+          "min": 14469,
+          "p50": 15770,
+          "p95": 15965,
+          "p99": 16027,
+          "max": 20675
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 180,
+          "min": 0.187000006437302,
+          "p50": 0.270999997854233,
+          "p95": 0.418000012636185,
+          "p99": 0.513999998569489,
+          "max": 0.592000007629395
+        },
+        "stage_render_gpu_ms": {
+          "n": 180,
+          "min": 1.15600001811981,
+          "p50": 1.16799998283386,
+          "p95": 1.20099997520447,
+          "p99": 1.36199998855591,
+          "max": 1.52900004386902
+        },
+        "process_previous_ms": {
+          "n": 180,
+          "min": 1.225,
+          "p50": 1.582,
+          "p95": 2.016,
+          "p99": 2.244,
+          "max": 3.555
+        },
+        "nodes": {
+          "n": 180,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 180,
+          "min": 195.0,
+          "p50": 195.0,
+          "p95": 204.0,
+          "p99": 204.0,
+          "max": 204.0
+        },
+        "visible_shots": {
+          "n": 180,
+          "min": 26,
+          "p50": 26,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 3295,
+            "min": 11690,
+            "p50": 16660,
+            "p95": 16685,
+            "p99": 16779,
+            "max": 18008
+          },
+          "next_shorter_than_one_sixtieth_s": 2403
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 7505,
+            "min": 16322,
+            "p50": 16668,
+            "p95": 16689,
+            "p99": 16771,
+            "max": 21656
+          },
+          "next_shorter_than_one_sixtieth_s": 3324
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 3298,
+          "at_most": 7505
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 55038564,
+            "process_to_pre_draw": 659059,
+            "pre_to_post_draw": 2465477,
+            "post_draw_to_next_process": 51914028
+          },
+          "at_most": {
+            "matched_intervals": 125004257,
+            "process_to_pre_draw": 1668570,
+            "pre_to_post_draw": 5857866,
+            "post_draw_to_next_process": 117477821
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16688.466949666465,
+            "process_to_pre_draw": 199.83596118859916,
+            "pre_to_post_draw": 747.5673135233475,
+            "post_draw_to_next_process": 15741.063674954517
+          },
+          "at_most": {
+            "matched_intervals": 16656.13017988008,
+            "process_to_pre_draw": 222.327781479014,
+            "pre_to_post_draw": 780.5284477015323,
+            "post_draw_to_next_process": 15653.273950699533
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 32.33676978638323,
+          "process_to_pre_draw": -22.491820290414836,
+          "pre_to_post_draw": -32.96113417818481,
+          "post_draw_to_next_process": 87.78972425498432
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        60,
+        1
+      ],
+      "interval_us": {
+        "n": 10803,
+        "min": 16007,
+        "p50": 16666,
+        "p95": 16686,
+        "p99": 16768,
+        "max": 17321
+      },
+      "wall_us": 180042764,
+      "average_fps": 60.00241142709851,
+      "strictly_over_us_counts": {
+        "16670": 3139,
+        "25000": 0,
+        "33330": 0
+      },
+      "p95_le_16670_and_p99_le_25000": false,
+      "matched_hook_pairs": 10803,
+      "unmatched_hook_intervals": 0,
+      "phase_us": {
+        "process_to_pre_draw": {
+          "n": 10803,
+          "min": 125,
+          "p50": 193,
+          "p95": 310,
+          "p99": 450,
+          "max": 1229
+        },
+        "pre_to_post_draw": {
+          "n": 10803,
+          "min": 450,
+          "p50": 618,
+          "p95": 813,
+          "p99": 957,
+          "max": 2253
+        },
+        "post_draw_to_next_process": {
+          "n": 10803,
+          "min": 14230,
+          "p50": 15847,
+          "p95": 16004,
+          "p99": 16058,
+          "max": 16513
+        }
+      },
+      "phase_us_at_most_16670": {
+        "process_to_pre_draw": {
+          "n": 7664,
+          "min": 135,
+          "p50": 198,
+          "p95": 320,
+          "p99": 458,
+          "max": 1229
+        },
+        "pre_to_post_draw": {
+          "n": 7664,
+          "min": 453,
+          "p50": 626,
+          "p95": 820,
+          "p99": 959,
+          "max": 2253
+        },
+        "post_draw_to_next_process": {
+          "n": 7664,
+          "min": 14230,
+          "p50": 15828,
+          "p95": 15979,
+          "p99": 16020,
+          "max": 16074
+        }
+      },
+      "phase_us_over_16670": {
+        "process_to_pre_draw": {
+          "n": 3139,
+          "min": 125,
+          "p50": 182,
+          "p95": 270,
+          "p99": 414,
+          "max": 949
+        },
+        "pre_to_post_draw": {
+          "n": 3139,
+          "min": 450,
+          "p50": 597,
+          "p95": 791,
+          "p99": 936,
+          "max": 1369
+        },
+        "post_draw_to_next_process": {
+          "n": 3139,
+          "min": 14919,
+          "p50": 15899,
+          "p95": 16042,
+          "p99": 16145,
+          "max": 16513
+        }
+      },
+      "monitor_samples": {
+        "stage_render_cpu_ms": {
+          "n": 180,
+          "min": 0.194999992847443,
+          "p50": 0.252000004053116,
+          "p95": 0.368000000715256,
+          "p99": 0.439000010490417,
+          "max": 0.493000000715256
+        },
+        "stage_render_gpu_ms": {
+          "n": 180,
+          "min": 1.15799999237061,
+          "p50": 1.17799997329712,
+          "p95": 1.18700003623962,
+          "p99": 1.62000000476837,
+          "max": 1.88800001144409
+        },
+        "process_previous_ms": {
+          "n": 180,
+          "min": 1.002,
+          "p50": 1.259,
+          "p95": 1.6,
+          "p99": 2.024,
+          "max": 2.449
+        },
+        "nodes": {
+          "n": 180,
+          "min": 610,
+          "p50": 610,
+          "p95": 610,
+          "p99": 610,
+          "max": 610
+        },
+        "draw_calls": {
+          "n": 180,
+          "min": 195.0,
+          "p50": 195.0,
+          "p95": 204.0,
+          "p99": 204.0,
+          "max": 204.0
+        },
+        "visible_shots": {
+          "n": 180,
+          "min": 26,
+          "p50": 26,
+          "p95": 36,
+          "p99": 36,
+          "max": 36
+        }
+      },
+      "next_after_threshold": {
+        "after_over_16670": {
+          "next_interval_us": {
+            "n": 3139,
+            "min": 16007,
+            "p50": 16660,
+            "p95": 16679,
+            "p99": 16741,
+            "max": 17321
+          },
+          "next_shorter_than_one_sixtieth_s": 2373
+        },
+        "after_at_most_16670": {
+          "next_interval_us": {
+            "n": 7661,
+            "min": 16592,
+            "p50": 16668,
+            "p95": 16689,
+            "p99": 16773,
+            "max": 17248
+          },
+          "next_shorter_than_one_sixtieth_s": 3392
+        }
+      },
+      "conditional_means": {
+        "counts": {
+          "over": 3139,
+          "at_most": 7664
+        },
+        "sum_us": {
+          "over": {
+            "matched_intervals": 52375872,
+            "process_to_pre_draw": 606926,
+            "pre_to_post_draw": 1929657,
+            "post_draw_to_next_process": 49839289
+          },
+          "at_most": {
+            "matched_intervals": 127666892,
+            "process_to_pre_draw": 1623432,
+            "pre_to_post_draw": 4910494,
+            "post_draw_to_next_process": 121132966
+          }
+        },
+        "mean_us": {
+          "over": {
+            "matched_intervals": 16685.527875119464,
+            "process_to_pre_draw": 193.35011150047785,
+            "pre_to_post_draw": 614.7362217266646,
+            "post_draw_to_next_process": 15877.441541892322
+          },
+          "at_most": {
+            "matched_intervals": 16657.99739039666,
+            "process_to_pre_draw": 211.82567849686848,
+            "pre_to_post_draw": 640.7220772442589,
+            "post_draw_to_next_process": 15805.449634655532
+          }
+        },
+        "delta_us_over_minus_at_most": {
+          "matched_intervals": 27.53048472280352,
+          "process_to_pre_draw": -18.475566996390626,
+          "pre_to_post_draw": -25.98585551759436,
+          "post_draw_to_next_process": 71.99190723679021
+        }
+      }
+    }
+  ]
+}

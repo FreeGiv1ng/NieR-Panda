@@ -1,0 +1,20 @@
+{
+	"adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+	"client": [
+		1920,
+		1080
+	],
+	"driver": "vulkan",
+	"engine": "4.7.2-stable (official)",
+	"initial_load_to_draw_ms": 546.061,
+	"msaa_enum": 2,
+	"renderer": "forward_plus",
+	"repeats": 3,
+	"seconds_per_trial": 60.0,
+	"stage": [
+		1920,
+		1080
+	],
+	"vsync_enum": 1,
+	"warmup_seconds": 5.0
+}

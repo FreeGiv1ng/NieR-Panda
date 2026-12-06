@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-06T11:06:56.9051296+08:00",
+  "method": "Win32_PerfFormattedData_GPUPerformanceCounters_GPUEngine, nonzero 3D (one formatted observation)",
+  "rendering_game_3d_percent": 34,
+  "concurrent_game_3d_percent": 64,
+  "other_gpu_contexts": "Windows desktop compositor, browser, overlay and wallpaper clients also resident; their individual contributions not measured",
+  "process_state": "Third-party game remains under user control",
+  "scope": "This observation is not a per-frame attribution or a machine-exclusive run."
+}

@@ -1,0 +1,65 @@
+{
+  "fixed_commit": "b6dd82c5567a3b735a500474c667ea1585a0b0dc",
+  "fixed_files": 206,
+  "first_look_sha256": "7dbc7f525cc9e09b0237644800d2086cb939ae396bf1b6b57b0e6cbefce8a0ae",
+  "fixture_sha256": {
+    "scenes/visual_tests/p2_f/audio/f5-tone.wav": "455b175a65c7ef9f052be797060fff7ea201cf9db557e74c19c608052d0a2290",
+    "scenes/visual_tests/p2_f/audio/f5-tone.wav.import": "a54f5f68c75c50c6ca0b899ff504b170f309d8fcedf118334cbcfc3581b9869b",
+    "scenes/visual_tests/p2_f/audio/preview.gd": "1fafd328ff471ade949da6832bf829d1a8f863b49bf0f132ac67f04d1291df6b",
+    "scenes/visual_tests/p2_f/audio/preview.gd.uid": "686a4863a1a161b86fba8121df4eba215b03781b738da3fb602e9be3fa0399e9",
+    "scenes/visual_tests/p2_f/audio/preview.tscn": "eeab1d958db20f97d54122af91f717a7c9567413c44493b8e52b161512a28df1",
+    "scenes/visual_tests/p2_f/audio/track.gd": "909aca862c0baef765a6b73d3eb564c682e1e1659a556d8ebede1c191002891f",
+    "scenes/visual_tests/p2_f/audio/track.gd.uid": "a1778756143f65ab0dc0407b03aaef618949ab56ecff164b2a136c5c2b0e0e0c",
+    "scenes/visual_tests/p2_f/concurrency.gd": "4a52b011e21c371da4fa72e00615d06248c6eabc64bc288096368670aaaf2f82",
+    "scenes/visual_tests/p2_f/concurrency.gd.uid": "b2cc6b4e69d6b223a48b3a3daac35bd4b1f27384a4e37624190ba1fdfe875387",
+    "scenes/visual_tests/p2_f/concurrency.tscn": "b8d885634c436892f48821f755add022311581fdf9f4cfb1c3f054c5cb79769b",
+    "scenes/visual_tests/p2_f/inspection.tscn": "f38f12c3d06cab4942db0b9b7c69232d145b7caa7fba20618d4d31e06ec1f359",
+    "scenes/visual_tests/p2_f/pressure.gd": "98fc7020fe738c5a34530a441e21af91162f4d0fa6405879124077ba967b24e7",
+    "scenes/visual_tests/p2_f/pressure.gd.uid": "fe1c10039c696acbff7a599e414b61dc4366eb5983cc21d25b9041d828ad949f",
+    "scenes/visual_tests/p2_f/visual_capture.gd": "8dfbe26886899663387b77768f9a949420ba9a38f78c62e4bc075ad210d98579",
+    "scenes/visual_tests/p2_f/visual_capture.gd.uid": "2f9906ef6ed8a9bd973644cfb96ef8807edada75791ac9252a7a1517de226e59",
+    "scenes/visual_tests/p2_f/visual_supplement.gd": "ab68798c5e55ddebc0dd0097c99467ed7db0bc14d7c368e9624198c766926c6a",
+    "scenes/visual_tests/p2_f/visual_supplement.gd.uid": "d71f667cf0f6d785a5f513bed91f50c63a2d73ab19dcd81f841ac9c14f69946c"
+  },
+  "probe_sha256": "40f66928f0e922a77d48e4bcc19f2506c4518a2c18061bd0e2191415daced982",
+  "godot_sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) i7-14650HX",
+    "ram_bytes": 33943121920,
+    "os": "Microsoft Windows 11 专业版",
+    "displays": [
+      {
+        "Name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "CurrentHorizontalResolution": 2560,
+        "CurrentVerticalResolution": 1440,
+        "CurrentRefreshRate": 143
+      },
+      {
+        "Name": "Intel(R) UHD Graphics",
+        "CurrentHorizontalResolution": null,
+        "CurrentVerticalResolution": null,
+        "CurrentRefreshRate": null
+      }
+    ],
+    "power_scheme": "GUID: 6fecc5ae-f350-48a5-b669-b472cb895ccf  (Turbo)",
+    "ac_line_status": 1,
+    "gpu": "name, driver_version, memory.total [MiB]\nNVIDIA GeForce RTX 5060 Laptop GPU, 591.91, 8151 MiB"
+  },
+  "presentmon_sha256": "25fcc45da599b13c434d022c57214972b9fd64608e4820c399f41d01fb1961ba",
+  "started_utc": "2026-12-06T06:52:24.676657+00:00",
+  "schedule": [
+    [
+      "smoke",
+      3,
+      60,
+      1,
+      2,
+      1
+    ]
+  ],
+  "completed": [
+    "smoke"
+  ],
+  "ended_utc": "2026-12-06T06:52:34.485021+00:00",
+  "altered_files": []
+}

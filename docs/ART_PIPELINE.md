@@ -165,3 +165,9 @@ python tools/p2_e/review_phase.py --godot godot --output build/e6-local-regressi
 ```
 
 E.6 阶段综合归档基线为 [1e2497c73dec7cf669f8b125503c1c05658010b1](https://github.com/FreeGiv1ng/NieR-Panda/commit/1e2497c73dec7cf669f8b125503c1c05658010b1)。ChatGPT 已独立核对 E.5、E.6 固定文件树与回归记录，工程实测、用户艺术验收和固定版本复审的范围见[阶段矩阵](evidence/p2-e/PHASE_REVIEW.md)。
+
+## P2-F 综合试件的复现与证据
+
+Windows 在工程根双击 [P2-F-Review.cmd](../P2-F-Review.cmd)。菜单 1 打开 XL 弹幕及 PANDA CORE，2 打开并发特效，3 打开物理鼠标与窗口诊断，4 打开单轨试听。按键、原速观看时刻和最终人工结论见[用户验收单](evidence/p2-f/USER_REVIEW.md)。视觉比较使用同一机位、事件时刻与冻结资产；g0 保留全部特效，g1/g2 仅用于观察削减装饰后的差异。
+
+帧时间以原始整数微秒按最近秩取百分位数，再与门槛比较。首轮与 R1 分别保留逐试次配置、原始间隔、异常排除依据及背景观测。F.6 的归档核对与前两轮采样分别见[F.6 正式归档](evidence/p2-f/ARCHIVE.md)、[首轮性能](evidence/p2-f/PERFORMANCE.md)、[R1 报告](evidence/p2-f/r1/REPORT.md)。本批音源为项目原创的 P2F-SINE-01，三首正式音乐的许可与试听按曲登记。[音频技术记录](evidence/p2-f/audio/FIRST_LOOK.md)
