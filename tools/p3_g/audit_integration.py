@@ -11,6 +11,10 @@ from pathlib import Path
 def audit(raw):
     counters = Counter()
     last_sequences = {}
+    balances = {}
+    openings = {}
+    commits = []
+    resets = []
     transactions = []
     last_time = {}
     supply = {"nominal":0.0, "actual":0.0, "overflow":0.0}
@@ -29,12 +33,17 @@ def audit(raw):
         data = entry["data"]
         if entry["kind"] == "room_ready":
             rooms.append(data["card"])
+            gen = data["generation"]
+            assert gen not in openings
+            openings[gen] = balances[gen] = data["energy"]
             continue
         if entry["kind"] == "transaction":
             transactions.append(data)
             continue
         if entry["kind"] == "recovery":
             phases.append([data["event"],data["detail"]["id"]])
+            if data["event"] == "checkpoint_committed":
+                commits.append(data)
             continue
         if entry["kind"] not in {"physics","cleanup"}:
             continue
@@ -77,6 +86,9 @@ def audit(raw):
             gen = ev["generation"]
             assert seq == last_sequences.get(gen,0)+1
             last_sequences[gen] = seq
+            assert math.isclose(ev["before"],balances[gen],abs_tol=1e-9,rel_tol=0), (
+                f"unexplained balance change at generation {gen}, sequence {seq}: "
+                f"{balances[gen]} -> {ev['before']}")
             kind = ev["kind"]
             counters["ledger/"+kind] += 1
             if kind in ("shot","pulse","dash"):
@@ -84,18 +96,51 @@ def audit(raw):
                 actual = -ev["nominal"] if ev["accepted"] else 0
                 if ev["accepted"]:
                     counters["paid/"+kind]+=1
+            elif kind == "checkpoint_reset":
+                assert ev["accepted"] and ev["target"] == ev["balance"] == 100
+                assert ev["overflow"] == 0 and not ev["reason"]
+                actual = ev["target"] - ev["before"]
+                assert ev["nominal"] == actual
+                resets.append(ev)
             else:
+                assert ev["accepted"] and kind in {"natural","supply","graze"}
                 actual = min(ev["nominal"],100-ev["before"])
                 assert math.isclose(ev["overflow"],ev["nominal"]-actual,abs_tol=1e-9)
-                if kind=="supply":
+                if kind == "natural":
+                    duration = ev["time"] - ev["from"]
+                    slow = ev["combat_seconds"]
+                    assert 0 <= slow <= duration
+                    assert math.isclose(ev["nominal"],slow*8+(duration-slow)*22,abs_tol=1e-9)
+                elif kind == "graze":
+                    assert ev["nominal"] == 5
+                else:
                     assert math.isclose((ev["time"]-ev["from"])*65,ev["nominal"],abs_tol=1e-9)
                     for k in supply:
                         supply[k]+=ev[k]
             assert math.isclose(actual,ev["actual"],abs_tol=1e-9)
             assert math.isclose(ev["before"]+actual,ev["balance"],abs_tol=1e-9)
+            balances[gen] = ev["balance"]
+        if entry["kind"] == "physics":
+            assert math.isclose(balances[data["generation"]],data["energy"],abs_tol=1e-9,rel_tol=0)
     assert phases==[["checkpoint_committed","CP-01"],["checkpoint_committed","CP-02"],
                     ["checkpoint_skipped","CP-03"],["checkpoint_restored","CP-02"]]
     first, saved, before, restored = transactions
+    assert len(resets) == len(commits) == 2
+    for reset,commit,record in zip(resets,commits,(first,saved)):
+        detail = commit["detail"]
+        assert reset["generation"] == commit["generation"] == record["generation"]
+        assert reset["time"] == commit["time"] and reset["sequence"] == detail["resource_sequence"]
+        assert reset["checkpoint"] == detail["id"] == record["snapshot"]["checkpoint"]
+        assert reset["fingerprint"] == detail["fingerprint"] == record["fingerprint"]
+        assert reset["target"] == detail["energy"] == record["snapshot"]["energy"]
+    for gen,opening in openings.items():
+        if gen == 1:
+            expected = 100
+        elif gen == restored["generation"]:
+            expected = saved["snapshot"]["energy"]
+        else:
+            expected = balances[gen-1]
+        assert math.isclose(opening,expected,abs_tol=1e-9,rel_tol=0)
     assert first["fingerprint"]!=saved["fingerprint"]
     assert saved["fingerprint"]==before["fingerprint"]==restored["fingerprint"]
     assert before["world"]==restored["world"] and before["snapshot"]==restored["snapshot"]
@@ -105,6 +150,7 @@ def audit(raw):
     return {"checks":"passed","steps":sum(last_time.values()),"path_segments":paths,"room_sequence":rooms,
             "first_awarded_graze":first_graze,"paid":sum(v for k,v in counters.items() if k.startswith("paid/")),
             "resource_rows":sum(last_sequences.values()),"supply":supply,"event_counts":dict(counters),
+            "account_openings":openings,"checkpoint_resets":resets,
             "checkpoint_events":phases,"all_shots_retired":len(exit_ids),"sha256":hashlib.sha256(raw).hexdigest()}
 
 

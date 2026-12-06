@@ -87,6 +87,17 @@ func credit_graze(at: float, shot_id: int) -> void:
 		_credit("graze", at, T.GRAZE_REWARD, {"id":shot_id})
 
 
+# The caller has published the checkpoint and paused the session clock.
+# Set the configured balance once, including a zero-delta receipt at full energy.
+func checkpoint_reset(checkpoint: String, fingerprint: String, at: float, target: float) -> int:
+	if not active:
+		return 0
+	var before := energy
+	energy = target
+	return _row("checkpoint_reset", at, before, true, "", target - before, 0.0,
+		{"checkpoint":checkpoint, "fingerprint":fingerprint, "target":target})
+
+
 func close(at: float) -> void:
 	advance_to(at)
 	active = false
@@ -101,9 +112,11 @@ func _credit(kind: String, at: float, amount: float, extra: Dictionary) -> void:
 
 
 func _row(kind: String, at: float, before: float, accepted: bool, reason: String,
-		nominal: float, overflow: float, extra: Dictionary) -> void:
+		nominal: float, overflow: float, extra: Dictionary) -> int:
 	_sequence += 1
-	extra.merge({"session_id":session_id, "generation":generation, "sequence":_sequence,
+	var sequence := _sequence
+	extra.merge({"session_id":session_id, "generation":generation, "sequence":sequence,
 		"kind":kind, "time":at, "accepted":accepted, "reason":reason, "before":before,
 		"nominal":nominal, "actual":energy - before, "overflow":overflow, "balance":energy})
 	recorded.emit(extra)
+	return sequence

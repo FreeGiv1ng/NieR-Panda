@@ -1,0 +1,21 @@
+{
+  "runs": [
+    {
+      "fps": 30,
+      "exit": 1,
+      "issues": [],
+      "sha256": "d2f84b1955a008c82a9f55225347a372eb19d4194ba9bc97006835b705527981",
+      "checks": 92,
+      "failures": [
+        [
+          "F before later save and whole Boss reset",
+          "CP-03 committed",
+          "open_candidate"
+        ]
+      ],
+      "steps": 4678,
+      "frames": 2339
+    }
+  ],
+  "passed": false
+}

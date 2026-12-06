@@ -14,9 +14,11 @@ func run() -> void:
 	flow = Flow.new(session,str(args[1]).path_join("dash-slot"))
 	flow.acknowledge_story()
 	case_name = "CP03 high speed prompt"
-	await store_cp("CP-01")
+	if not await store_cp("CP-01"):
+		return
 	await through_data()
-	await store_cp("CP-02")
+	if not await store_cp("CP-02"):
+		return
 	await through_process()
 	for i in 1802:
 		await tick()

@@ -113,13 +113,16 @@ func settle_empty_roster() -> void:
 	await tick()
 
 
-func open_cp(id: String) -> void:
+func open_cp(id: String) -> bool:
 	var center := Vector2(0,-2) if id=="CP-02" else Vector2.ZERO
 	await walk(center.x,center.y)
-	ck(id+" legal proximity",flow.can_checkpoint()==id)
+	if not prerequisite(id+" legal proximity",flow.can_checkpoint()==id):
+		return false
 	var preview := flow.preview()
-	ck(id+" preview",preview.get("id")==id and session.suspended)
+	if not prerequisite(id+" preview",preview.get("id")==id and session.suspended):
+		return false
 	record("preview",preview)
+	return true
 
 
 func snapshot_event(name: String) -> Dictionary:
@@ -171,10 +174,24 @@ func through_process() -> void:
 	await next("R5")
 
 
-func store_cp(id: String) -> void:
-	await open_cp(id)
-	ck(id+" committed",flow.confirm())
+func prerequisite(label: String, ok: bool) -> bool:
+	ck(label,ok)
+	if not ok:
+		var stopped := {"at":label,"error":flow.last_error,
+			"storage":flow.store.last_write_failure.duplicate(true)}
+		snapshot_event("stopped at "+label)
+		record("branch_stopped",stopped)
+		finish_chain(stopped)
+	return ok
+
+
+func store_cp(id: String) -> bool:
+	if not await open_cp(id):
+		return false
+	if not prerequisite(id+" committed",flow.confirm()):
+		return false
 	snapshot_event(id+" saved")
+	return true
 
 
 func run() -> void:
@@ -200,7 +217,8 @@ func run() -> void:
 	ck("clean profile",media.read_slot().state=="empty")
 	ck("mandatory gate closed",not flow.transition("R1"))
 	ck("story access",flow.acknowledge_story())
-	await open_cp("CP-01")
+	if not await open_cp("CP-01"):
+		return
 	var before_clock := session.logic_seconds
 	for i in 5: await tick(Vector2.RIGHT,true,true,true)
 	ck("all paused",session.logic_seconds==before_clock and session.combat.shots.is_empty())
@@ -209,7 +227,8 @@ func run() -> void:
 	session.combat.set_life(2,5)
 	session.resources.energy = 24
 	for i in 2:
-		await open_cp("CP-01")
+		if not await open_cp("CP-01"):
+			return
 		var before := snapshot_event("before failure")
 		media.armed = true
 		ck("real media failure",not flow.confirm())
@@ -218,15 +237,18 @@ func run() -> void:
 		for field in ["fingerprint","world","hp","max_hp","energy"]:
 			ck("failure preserves "+field,before[field]==after[field])
 		flow.cancel()
-	await store_cp("CP-01")
+	if not await store_cp("CP-01"):
+		return
 	ck("full baseline",session.combat.hp==5 and session.resources.energy==100 and session.grid.access_ready("P-01"))
 	case_name = "save before F and guardian failure"
 	await through_data()
-	await open_cp("CP-02")
+	if not await open_cp("CP-02"):
+		return
 	ck("previous actual point",flow.store.read_slot().snapshot.checkpoint=="CP-01")
 	flow.cancel()
 	session.combat.set_life(1,5)
-	await store_cp("CP-02")
+	if not await store_cp("CP-02"):
+		return
 	ck("low life record",session.combat.hp==3 and session.combat.max_hp==5)
 	await take_crystal()
 	await through_process()
@@ -237,7 +259,8 @@ func run() -> void:
 	ck("guardian failed while player lives",flow.failure_reason()=="node_destroyed" and session.combat.hp==4)
 	var stale = session.resources
 	var previous := session.generation
-	ck("guardian retry",flow.retry())
+	if not prerequisite("guardian retry",flow.retry()):
+		return
 	ck("all F fields rolled back",session.card==&"REST" and session.combat.hp==3 and session.combat.max_hp==5 and session.grid.infected("REST.F") and session.grid.function_state("Capacity")=="locked")
 	ck("closed account cannot mutate generation",session.generation>previous and not stale.request("pulse",1.0) and session.resources.energy==100)
 	await through_process()
@@ -245,26 +268,31 @@ func run() -> void:
 	for i in 1802: await tick()
 	ck("R5 succeeds on full deadline",session.mission.status=="success" and absf(session.mission.terminal_at-30)<0.000001)
 	await next("LINK-05")
-	await open_cp("CP-03")
+	if not await open_cp("CP-03"):
+		return
 	var old: String = media.read_slot().fingerprint
-	ck("CP03 explicit skip",flow.skip() and session.grid.access_ready("R6") and media.read_slot().fingerprint==old)
+	if not prerequisite("CP03 explicit skip",flow.skip() and session.grid.access_ready("R6") and media.read_slot().fingerprint==old):
+		return
 	await next("R6")
 	var who := session.room.get_node("Cleaner")
 	session.combat.spawn_shot("n",who.position,Vector3.RIGHT,session.logic_seconds,0,6)
 	await tick()
 	ck("player death distinguished",flow.failure_reason()=="player_dead")
-	ck("skip restores actual CP02",flow.retry() and session.card==&"REST" and session.combat.hp==3)
+	if not prerequisite("skip restores actual CP02",flow.retry() and session.card==&"REST" and session.combat.hp==3):
+		return
 	case_name = "F before later save and whole Boss reset"
 	await take_crystal()
 	await through_process()
 	for i in 1802: await tick()
 	await next("LINK-05")
-	await store_cp("CP-03")
+	if not await store_cp("CP-03"):
+		return
 	ck("expanded save",media.read_slot().snapshot.max_hp==6 and media.read_slot().snapshot.world.spent.has("Capacity"))
 	await next("R6")
 	await settle_empty_roster()
 	await next("ACCESS")
-	await store_cp("CP-BOSS")
+	if not await store_cp("CP-BOSS"):
+		return
 	ck("access full six",session.combat.hp==6)
 	for phase in [1,2,3]:
 		await next("B")
@@ -273,12 +301,14 @@ func run() -> void:
 		session.combat.spawn_shot("n",Vector3(8,0,0),Vector3.RIGHT,0,0)
 		var old_actor: WeakRef = weakref(session.combat)
 		flow.pause()
-		ck("active retry phase "+str(phase),flow.retry())
+		if not prerequisite("active retry phase "+str(phase),flow.retry()):
+			return
 		ck("whole encounter cleared",old_actor.get_ref()==null and session.card==&"ACCESS" and session.room.get_node("Cleaner").position==Vector3(0,0,1.5) and session.combat.targets.is_empty() and session.combat.shots.is_empty())
 	for i in 12:
 		var old_room: WeakRef = weakref(session.room)
 		flow.pause()
-		ck("repeat restore "+str(i),flow.retry() and old_room.get_ref()==null)
+		if not prerequisite("repeat restore "+str(i),flow.retry() and old_room.get_ref()==null):
+			return
 		session.set_physics_process(false)
 		await process_frame
 		var counts := [int(Performance.get_monitor(Performance.OBJECT_NODE_COUNT)),
@@ -292,23 +322,34 @@ func run() -> void:
 	ck("victory retained after write failure",flow.victory_locked and not flow.completion_saved and media.read_slot().snapshot.checkpoint=="CP-BOSS" and session.grid.is_clean("B","ROOT"))
 	var revision := session.grid.revision
 	media.armed = false
-	ck("completion write retry",flow.retry_completion() and flow.completion_saved and media.read_slot().state=="completed" and session.grid.revision==revision)
+	if not prerequisite("completion write retry",flow.retry_completion() and flow.completion_saved and media.read_slot().state=="completed" and session.grid.revision==revision):
+		return
 	ck("complete blocks checkpoint continue",not flow.retry())
 	snapshot_event("complete fixture")
 	case_name = "new game and teaching"
 	ck("new run requires consent",not flow.new_game(false))
-	ck("new run resets F",flow.new_game(true) and session.card==&"T1" and session.combat.max_hp==5 and session.grid.infected("REST.F") and media.read_slot().state=="empty")
+	if not prerequisite("new run resets F",flow.new_game(true) and session.card==&"T1" and session.combat.max_hp==5 and session.grid.infected("REST.F") and media.read_slot().state=="empty"):
+		return
 	await settle_empty_roster()
 	await next("T2")
 	session.combat.spawn_shot("n",session.room.get_node("Cleaner").position,Vector3.RIGHT,0,0,5)
 	await tick()
-	ck("teaching current room retry",flow.retry() and session.card==&"T2" and session.combat.hp==5 and session.resources.energy==100)
+	if not prerequisite("teaching current room retry",flow.retry() and session.card==&"T2" and session.combat.hp==5 and session.resources.energy==100):
+		return
 	await settle_empty_roster()
 	ck("separate teaching completion",flow.mark_tutorial_completed() and flow.tutorial_completed())
-	ck("new game keeps teaching",flow.new_game(true,true) and session.card==&"STORY" and flow.tutorial_completed())
+	if not prerequisite("new game keeps teaching",flow.new_game(true,true) and session.card==&"STORY" and flow.tutorial_completed()):
+		return
+	finish_chain()
+
+
+func finish_chain(stopped := {}) -> void:
 	trace.close()
+	var results := {"checks":checks,"failures":failures,"steps":steps,"display_frames":frames,"release":cycles}
+	if not stopped.is_empty():
+		results["stopped"] = stopped
 	var file := FileAccess.open(out.path_join("results.json"),FileAccess.WRITE)
-	file.store_string(JSON.stringify({"checks":checks,"failures":failures,"steps":steps,"display_frames":frames,"release":cycles},"\t",true,true))
+	file.store_string(JSON.stringify(results,"\t",true,true))
 	file.close()
 	session.free()
 	print("P3F_CHAIN checks=",checks.size()," failures=",failures.size()," steps=",steps)

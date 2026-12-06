@@ -1,0 +1,85 @@
+{
+  "base": "c7cb3cda34f13ef5b00180cd0f81d6f413374521",
+  "traces": [
+    {
+      "name": "f-chain",
+      "rate": 30,
+      "original": "docs/evidence/p3-g/regression/delivery/f-chain/30/trace.jsonl.gz",
+      "identical_gameplay_rows": 4731,
+      "new_checkpoint_receipts": 4,
+      "linked_recovery_events": 0,
+      "original_sha256": "f423beb86fb24cd40c454e62a7f567574ae73d7761385bd9ef79f8f2e707ae54",
+      "final_sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197"
+    },
+    {
+      "name": "f-chain",
+      "rate": 144,
+      "original": "docs/evidence/p3-g/regression/delivery/f-chain/144/trace.jsonl.gz",
+      "identical_gameplay_rows": 4731,
+      "new_checkpoint_receipts": 4,
+      "linked_recovery_events": 0,
+      "original_sha256": "f423beb86fb24cd40c454e62a7f567574ae73d7761385bd9ef79f8f2e707ae54",
+      "final_sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197"
+    },
+    {
+      "name": "f-edges",
+      "rate": 30,
+      "original": "docs/evidence/p3-g/regression/delivery/f-edges/30/trace.jsonl.gz",
+      "identical_gameplay_rows": 6373,
+      "new_checkpoint_receipts": 3,
+      "linked_recovery_events": 3,
+      "original_sha256": "d93fcb5d2214052253c9daff02f929f37c0bc02ff1d719770b6e37a26938878c",
+      "final_sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e"
+    },
+    {
+      "name": "f-edges",
+      "rate": 144,
+      "original": "docs/evidence/p3-g/regression/delivery/f-edges/144/trace.jsonl.gz",
+      "identical_gameplay_rows": 6373,
+      "new_checkpoint_receipts": 3,
+      "linked_recovery_events": 3,
+      "original_sha256": "d93fcb5d2214052253c9daff02f929f37c0bc02ff1d719770b6e37a26938878c",
+      "final_sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e"
+    },
+    {
+      "name": "f-dash",
+      "rate": 30,
+      "original": "docs/evidence/p3-g/regression/delivery/f-dash/30/trace.jsonl.gz",
+      "identical_gameplay_rows": 2629,
+      "new_checkpoint_receipts": 2,
+      "linked_recovery_events": 0,
+      "original_sha256": "97f045b3a6e0ee63e79d22999eeb66e68fb62df7077ba642d0986c82e17dd812",
+      "final_sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e"
+    },
+    {
+      "name": "f-dash",
+      "rate": 144,
+      "original": "docs/evidence/p3-g/regression/delivery/f-dash/144/trace.jsonl.gz",
+      "identical_gameplay_rows": 2629,
+      "new_checkpoint_receipts": 2,
+      "linked_recovery_events": 0,
+      "original_sha256": "97f045b3a6e0ee63e79d22999eeb66e68fb62df7077ba642d0986c82e17dd812",
+      "final_sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e"
+    },
+    {
+      "name": "g-chain",
+      "rate": 30,
+      "original": "docs/evidence/p3-g/chain/final/30/trace.jsonl.gz",
+      "identical_gameplay_rows": 3233,
+      "new_checkpoint_receipts": 2,
+      "linked_recovery_events": 2,
+      "original_sha256": "ccfae7b3e9cb65d334d0164abd8077c2a04156d7f9f4089787cf54bae5e8bc7e",
+      "final_sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8"
+    },
+    {
+      "name": "g-chain",
+      "rate": 144,
+      "original": "docs/evidence/p3-g/chain/final/144/trace.jsonl.gz",
+      "identical_gameplay_rows": 3233,
+      "new_checkpoint_receipts": 2,
+      "linked_recovery_events": 2,
+      "original_sha256": "ccfae7b3e9cb65d334d0164abd8077c2a04156d7f9f4089787cf54bae5e8bc7e",
+      "final_sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8"
+    }
+  ]
+}

@@ -43,31 +43,39 @@ func run() -> void:
 		record("recovery",{"event":kind,"generation":gen,"time":at,"detail":detail}))
 	flow.acknowledge_story()
 	case_name = "two skips"
-	await store_cp("CP-01")
+	if not await store_cp("CP-01"):
+		return
 	var first := snapshot_event("first")
 	await through_data()
-	await open_cp("CP-02")
-	ck("CP02 skipped with no repair",flow.skip() and session.combat.hp == 4)
+	if not await open_cp("CP-02"):
+		return
+	if not prerequisite("CP02 skipped with no repair",flow.skip() and session.combat.hp == 4):
+		return
 	await full_guard()
-	await open_cp("CP-03")
-	ck("CP03 skipped with no repair",flow.skip() and session.combat.hp == 4)
+	if not await open_cp("CP-03"):
+		return
+	if not prerequisite("CP03 skipped with no repair",flow.skip() and session.combat.hp == 4):
+		return
 	await next("R6")
 	ck("two skips retain fingerprint",flow.slot_info().fingerprint == first.fingerprint)
 	flow.pause()
-	ck("two skips retry CP01",flow.retry() and session.card == &"STORY" and session.combat.hp == 5)
+	if not prerequisite("two skips retry CP01",flow.retry() and session.card == &"STORY" and session.combat.hp == 5):
+		return
 	case_name = "cleansed unclaimed F"
 	await through_data()
 	await cleanse(-2,0)
 	var domains := session.grid.snapshot()
 	ck("F unlocked, not claimed",session.grid.function_state("Capacity") == "ready" and session.combat.max_hp == 5)
-	await store_cp("CP-02")
+	if not await store_cp("CP-02"):
+		return
 	var middle := snapshot_event("midpoint")
 	var clock_left: float = middle.snapshot.missions.R3.spread_left
 	ck("snapshot holds terminal spread offset",clock_left >= 0 and middle.snapshot.missions.R3.status == "success")
 	await walk(3,0)
 	ck("later F claimed",session.combat.max_hp == 6)
 	flow.pause()
-	ck("F eligibility and life restored",flow.retry() and session.combat.max_hp == 5 and session.grid.function_state("Capacity") == "ready" and session.combat.hp == middle.hp)
+	if not prerequisite("F eligibility and life restored",flow.retry() and session.combat.max_hp == 5 and session.grid.function_state("Capacity") == "ready" and session.combat.hp == middle.hp):
+		return
 	ck("partial cells retained",session.grid.snapshot().zones == domains.zones and session.grid.remaining("R3.E") == partial_r3)
 	ck("successful R3 cannot restart spread",not session.grid.source_active("R3"))
 	await next("R3")
@@ -77,7 +85,8 @@ func run() -> void:
 	await full_guard()
 	session.combat.set_life(1,5)
 	session.resources.energy = 12
-	await store_cp("CP-03")
+	if not await store_cp("CP-03"):
+		return
 	var first_energy := session.resources.energy
 	ck("CP03 1/5 becomes 3/5",session.combat.hp == 3 and session.combat.max_hp == 5 and first_energy == 100)
 	await tick(Vector2.ZERO,true)
@@ -88,7 +97,8 @@ func run() -> void:
 	ck("ordinary entry did not refill",is_equal_approx(spent,session.resources.energy))
 	var old_generation := session.generation
 	flow.pause()
-	ck("retry from 3 HP, CP energy restored exactly",flow.retry() and session.combat.hp == 3 and session.resources.energy == first_energy)
+	if not prerequisite("retry from 3 HP, CP energy restored exactly",flow.retry() and session.combat.hp == 3 and session.resources.energy == first_energy):
+		return
 	ck("old generation cannot commit outcome",not flow.accept_victory(old_generation,func(): return true) and not flow.victory_locked)
 	case_name = "damaged restore"
 	var slot_state := flow.slot_info()

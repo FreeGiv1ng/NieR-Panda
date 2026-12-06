@@ -14,6 +14,8 @@ BASE = "8f546ecd8a034a93d7516a993cc42b97fce2218a"
 sys.dont_write_bytecode = True
 sys.path.insert(0,str(ROOT/"tools/p3_f"))
 from regression import ENV_KEYS, execute, git, public_index, save
+sys.path.insert(0,str(ROOT/"tools/p3_final"))
+from compare_traces import compare_checkpoint_journal
 
 
 def compare_history(project, new, baseline):
@@ -27,6 +29,8 @@ def compare_history(project, new, baseline):
         "F edges":("f-edges/30/trace.jsonl.gz","edges/semantic-regression/30/trace.jsonl.gz"),
         "F dash CP03":("f-dash/30/trace.jsonl.gz","lab/dash/30/trace.jsonl.gz")
     }
+    energy_script = "scripts/combat/shared_energy.gd"
+    same_account = git(project,"rev-parse",":"+energy_script) == git(project,"rev-parse",baseline+":"+energy_script)
     summary = []
     for label,(current, archived) in labels.items():
         before = git(project,"show",baseline+":docs/evidence/p3-f/"+archived)
@@ -34,11 +38,19 @@ def compare_history(project, new, baseline):
         if current.endswith(".gz"):
             before,now = gzip.decompress(before),gzip.decompress(now)
         before,now = before.replace(b"\r\n",b"\n"),now.replace(b"\r\n",b"\n")
-        summary.append({"name":label,"archived":archived,"current":current,"lines":len(now.splitlines()),
-                        "base_sha256":hashlib.sha256(before).hexdigest(),"current_sha256":hashlib.sha256(now).hexdigest(),
-                        "equal":before==now})
+        row = {"name":label,"archived":archived,"current":current,"lines":len(now.splitlines()),
+               "base_sha256":hashlib.sha256(before).hexdigest(),"current_sha256":hashlib.sha256(now).hexdigest(),
+               "equal":before==now,"passed":before==now}
+        if label.startswith("F ") and not same_account:
+            try:
+                row["checkpoint_comparison"] = compare_checkpoint_journal(before, now, label)
+                row["passed"] = True
+            except (KeyError, TypeError, ValueError) as error:
+                row["passed"] = False
+                row["error"] = str(error)
+        summary.append(row)
     save(new/"history.json",{"base":baseline,"text":"decompressed; LF normalized","traces":summary})
-    if not all(row["equal"] for row in summary):
+    if not all(row["passed"] for row in summary):
         raise ValueError("Unexpected history change; inspect history.json")
 
 

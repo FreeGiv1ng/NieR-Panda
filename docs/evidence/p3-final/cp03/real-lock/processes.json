@@ -1,0 +1,56 @@
+[
+  {
+    "case": "confirm",
+    "exit": 0,
+    "checks": 49,
+    "steps": 2767,
+    "real_denied_renames": 2,
+    "actual_file_sha256": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+    "record": "commit-0000000000000003"
+  },
+  {
+    "case": "restart-confirm",
+    "exit": 0,
+    "checks": 2,
+    "steps": 0,
+    "real_denied_renames": 0,
+    "actual_file_sha256": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+    "record": "commit-0000000000000003"
+  },
+  {
+    "case": "cancel",
+    "exit": 0,
+    "checks": 42,
+    "steps": 2767,
+    "real_denied_renames": 1,
+    "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+    "record": "commit-0000000000000002"
+  },
+  {
+    "case": "restart-cancel",
+    "exit": 0,
+    "checks": 2,
+    "steps": 0,
+    "real_denied_renames": 0,
+    "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+    "record": "commit-0000000000000002"
+  },
+  {
+    "case": "skip",
+    "exit": 0,
+    "checks": 43,
+    "steps": 2767,
+    "real_denied_renames": 1,
+    "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+    "record": "commit-0000000000000002"
+  },
+  {
+    "case": "restart-skip",
+    "exit": 0,
+    "checks": 2,
+    "steps": 0,
+    "real_denied_renames": 0,
+    "actual_file_sha256": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+    "record": "commit-0000000000000002"
+  }
+]

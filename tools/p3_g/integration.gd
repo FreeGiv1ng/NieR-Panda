@@ -170,24 +170,29 @@ func run() -> void:
 		record("recovery",{"event":kind,"generation":gen,"time":at,"detail":detail}))
 	flow.acknowledge_story()
 	case_name = "continuous zero-graze start"
-	await store_cp("CP-01")
+	if not await store_cp("CP-01"):
+		return
 	await combat_room_one()
 	case_name = "hazards and D04"
 	await infected_room_two()
 	await infected_room_three()
 	case_name = "resource checkpoint and recovery"
-	await store_cp("CP-02")
+	if not await store_cp("CP-02"):
+		return
 	var checkpoint := snapshot_event("pre-crystal")
 	await take_crystal()
 	await guard_room()
-	await open_cp("CP-03")
-	ck("skip CP03 keeps CP02 by fingerprint",flow.skip() and flow.slot_info().fingerprint==checkpoint.fingerprint)
+	if not await open_cp("CP-03"):
+		return
+	if not prerequisite("skip CP03 keeps CP02 by fingerprint",flow.skip() and flow.slot_info().fingerprint==checkpoint.fingerprint):
+		return
 	await next("R6")
 	var before := session.generation
 	var stale = session.resources
 	await tick(Vector2.RIGHT,false,true,true)
 	flow.pause()
-	ck("active retry restores previous cutoff",flow.retry() and session.card==&"REST" and session.generation>before)
+	if not prerequisite("active retry restores previous cutoff",flow.retry() and session.card==&"REST" and session.generation>before):
+		return
 	ck("F capacity, pickup and file roll back together",session.combat.max_hp==5 and session.grid.infected("REST.F") and session.grid.function_state("Capacity")=="locked")
 	ck("new generation has correct H, balance and no old dash/shot",session.grid.function_state("H-01")=="spent" and session.resources.energy==100 and session.combat.shots.is_empty() and session.room.get_node("Cleaner").dash_until<0)
 	ck("old account closed",not stale.request("shot",stale.clock))

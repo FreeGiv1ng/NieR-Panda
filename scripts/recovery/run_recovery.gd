@@ -192,18 +192,20 @@ func confirm() -> bool:
 	var candidate := _snapshot(id,hp,T.ENERGY_MAX,world,false)
 	_writing = true
 	var result := store.write_slot(candidate,_owned_fingerprint)
-	_writing = false
 	if not result.ok:
+		_writing = false
 		return _reject(result.error)
 	_owned_fingerprint = result.fingerprint
 	_owned_checkpoint = id
 	session.grid.mark_checkpoint(id,"active")
 	session.combat.set_life(hp,session.combat.max_hp)
-	session.resources.energy = T.ENERGY_MAX
+	var resource_sequence := session.resources.checkpoint_reset(id,result.fingerprint,session.logic_seconds,candidate.energy)
+	_writing = false
 	last_error = ""
 	cancel()
 	resolved.emit(&"checkpoint_committed",session.generation,session.logic_seconds,
-		{"id":id,"hp":hp,"max_hp":session.combat.max_hp,"energy":session.resources.energy})
+		{"id":id,"hp":hp,"max_hp":session.combat.max_hp,"energy":session.resources.energy,
+		"fingerprint":result.fingerprint,"resource_sequence":resource_sequence})
 	return true
 
 

@@ -1,0 +1,101 @@
+{
+  "base": "8f546ecd8a034a93d7516a993cc42b97fce2218a",
+  "text": "decompressed; LF normalized",
+  "traces": [
+    {
+      "name": "B motion",
+      "archived": "regression/locked/abc/motion/30/trace.csv",
+      "current": "abc/motion/30/trace.csv",
+      "lines": 2748,
+      "base_sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+      "current_sha256": "208638be4e24d88abc68eac4463c5cc4a4e2e0d385c3c633e3082a393a91e69d",
+      "equal": true,
+      "passed": true
+    },
+    {
+      "name": "C combat",
+      "archived": "regression/locked/abc/combat-30/trace.jsonl",
+      "current": "abc/combat-30/trace.jsonl",
+      "lines": 1093,
+      "base_sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+      "current_sha256": "023bc1c3985145bb6db9395d89d95f3dd3890731c2b4b13034df95811c154e60",
+      "equal": true,
+      "passed": true
+    },
+    {
+      "name": "D dash",
+      "archived": "regression/locked/d/dash-30/curves.jsonl",
+      "current": "d/dash-30/curves.jsonl",
+      "lines": 607,
+      "base_sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+      "current_sha256": "5596a3cc5ef139943d64e65e341cdabe4eb393d00eddc676fe4a8eb14a8751c0",
+      "equal": true,
+      "passed": true
+    },
+    {
+      "name": "D combat",
+      "archived": "regression/locked/d/30/trace.jsonl",
+      "current": "d/30/trace.jsonl",
+      "lines": 502,
+      "base_sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+      "current_sha256": "30dad7bd4790bc8b3f932f42d389b293105e9309bb2c4d338c4124bc6a0c41ea",
+      "equal": true,
+      "passed": true
+    },
+    {
+      "name": "E missions",
+      "archived": "regression/locked/e/30/trace.jsonl.gz",
+      "current": "e/30/trace.jsonl.gz",
+      "lines": 13830,
+      "base_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+      "current_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+      "equal": true,
+      "passed": true
+    },
+    {
+      "name": "F chain",
+      "archived": "chain/recheck/30/trace.jsonl.gz",
+      "current": "f-chain/30/trace.jsonl.gz",
+      "lines": 4731,
+      "base_sha256": "f423beb86fb24cd40c454e62a7f567574ae73d7761385bd9ef79f8f2e707ae54",
+      "current_sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+      "equal": false,
+      "passed": true,
+      "checkpoint_comparison": {
+        "identical_gameplay_rows": 4731,
+        "new_checkpoint_receipts": 4,
+        "linked_recovery_events": 0
+      }
+    },
+    {
+      "name": "F edges",
+      "archived": "edges/semantic-regression/30/trace.jsonl.gz",
+      "current": "f-edges/30/trace.jsonl.gz",
+      "lines": 6373,
+      "base_sha256": "d93fcb5d2214052253c9daff02f929f37c0bc02ff1d719770b6e37a26938878c",
+      "current_sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+      "equal": false,
+      "passed": true,
+      "checkpoint_comparison": {
+        "identical_gameplay_rows": 6373,
+        "new_checkpoint_receipts": 3,
+        "linked_recovery_events": 3
+      }
+    },
+    {
+      "name": "F dash CP03",
+      "archived": "lab/dash/30/trace.jsonl.gz",
+      "current": "f-dash/30/trace.jsonl.gz",
+      "lines": 2629,
+      "base_sha256": "97f045b3a6e0ee63e79d22999eeb66e68fb62df7077ba642d0986c82e17dd812",
+      "current_sha256": "69f9b7d70f63d0fdcccb9aa6bb42b93933762bd3d108bb748da8e15b7c1cbd3e",
+      "equal": false,
+      "passed": true,
+      "checkpoint_comparison": {
+        "identical_gameplay_rows": 2629,
+        "new_checkpoint_receipts": 2,
+        "linked_recovery_events": 0
+      }
+    }
+  ]
+}

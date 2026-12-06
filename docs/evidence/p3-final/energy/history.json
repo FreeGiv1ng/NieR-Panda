@@ -1,0 +1,17 @@
+{
+  "before": "docs/evidence/p3-g/chain/final/30/trace.jsonl.gz",
+  "before_sha256": "ccfae7b3e9cb65d334d0164abd8077c2a04156d7f9f4089787cf54bae5e8bc7e",
+  "historical_check": "unexplained balance change at generation 7, sequence 53: 78.60000000000032 -> 100.0",
+  "after": "docs/evidence/p3-final/energy/g-chain/30/trace.jsonl.gz",
+  "after_sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+  "records_compared": 3233,
+  "excluded_new_rows_by_generation": {
+    "1": 1,
+    "7": 1
+  },
+  "excluded_new_commit_fields": [
+    "resource_sequence",
+    "fingerprint"
+  ],
+  "identical_after_adjusting_later_sequences_and_excluding_above": true
+}

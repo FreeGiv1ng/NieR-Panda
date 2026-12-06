@@ -1,0 +1,630 @@
+{
+  "assertions": [
+    {
+      "assertion": "public enemy emitter rejects player",
+      "case": "paid shots and flight",
+      "passed": true
+    },
+    {
+      "assertion": "unpaid denied",
+      "case": "paid shots and flight",
+      "passed": true
+    },
+    {
+      "assertion": "reject nonfinite speed and life",
+      "case": "paid shots and flight",
+      "passed": true
+    },
+    {
+      "assertion": "configured lifetimes",
+      "case": "paid shots and flight",
+      "passed": true
+    },
+    {
+      "assertion": "separate cancel attribute",
+      "case": "paid shots and flight",
+      "passed": true
+    },
+    {
+      "assertion": "factions",
+      "case": "paid shots and flight",
+      "passed": true
+    },
+    {
+      "assertion": "16 u/s",
+      "case": "paid shots and flight",
+      "passed": true
+    },
+    {
+      "assertion": "5 u/s",
+      "case": "paid shots and flight",
+      "passed": true
+    },
+    {
+      "assertion": "coincident same-faction orbs survive",
+      "case": "paid shots and flight",
+      "passed": true
+    },
+    {
+      "assertion": "all visual entities released",
+      "case": "paid shots and flight",
+      "passed": true
+    },
+    {
+      "assertion": "no friendly interception",
+      "case": "paid shots and flight",
+      "passed": true
+    },
+    {
+      "assertion": "N overlaps and exits other side",
+      "case": "N crosses the full player trajectory",
+      "passed": true
+    },
+    {
+      "assertion": "offset .54 within .11+.4425 while outside old radius",
+      "case": "DEC-109 expanded interception",
+      "passed": true
+    },
+    {
+      "assertion": "offset .56 exceeds new width",
+      "case": "outside interception envelope",
+      "passed": true
+    },
+    {
+      "assertion": "two one-to-one pairs",
+      "case": "two versus three order false",
+      "passed": true
+    },
+    {
+      "assertion": "stable white identities",
+      "case": "two versus three order false",
+      "passed": true
+    },
+    {
+      "assertion": "stable Y identities",
+      "case": "two versus three order false",
+      "passed": true
+    },
+    {
+      "assertion": "unmatched trajectory continues",
+      "case": "two versus three order false",
+      "passed": true
+    },
+    {
+      "assertion": "two one-to-one pairs",
+      "case": "two versus three order true",
+      "passed": true
+    },
+    {
+      "assertion": "stable white identities",
+      "case": "two versus three order true",
+      "passed": true
+    },
+    {
+      "assertion": "stable Y identities",
+      "case": "two versus three order true",
+      "passed": true
+    },
+    {
+      "assertion": "unmatched trajectory continues",
+      "case": "two versus three order true",
+      "passed": true
+    },
+    {
+      "assertion": "earlier hurt survives later attempted cancel",
+      "case": "interception versus hurt -0.002",
+      "passed": true
+    },
+    {
+      "assertion": "analytic contact time",
+      "case": "interception versus hurt -0.002",
+      "passed": true
+    },
+    {
+      "assertion": "equal or earlier cancel prevents corresponding hurt",
+      "case": "interception versus hurt 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "equal or earlier cancel prevents corresponding hurt",
+      "case": "interception versus hurt 0.002",
+      "passed": true
+    },
+    {
+      "assertion": "highest damage applied once",
+      "case": "same-time unequal integer damage order false",
+      "passed": true
+    },
+    {
+      "assertion": "only effective simultaneous hitters consumed",
+      "case": "same-time unequal integer damage order false",
+      "passed": true
+    },
+    {
+      "assertion": "highest damage applied once",
+      "case": "same-time unequal integer damage order true",
+      "passed": true
+    },
+    {
+      "assertion": "only effective simultaneous hitters consumed",
+      "case": "same-time unequal integer damage order true",
+      "passed": true
+    },
+    {
+      "assertion": "earliest valid damage, later protected orb survives",
+      "case": "distinct times in a single step",
+      "passed": true
+    },
+    {
+      "assertion": "immune touch recorded",
+      "case": "distinct times in a single step",
+      "passed": true
+    },
+    {
+      "assertion": "failure cancels outstanding entities",
+      "case": "death",
+      "passed": true
+    },
+    {
+      "assertion": "defeat already locked during damage callback",
+      "case": "death",
+      "passed": true
+    },
+    {
+      "assertion": "dead cannot act",
+      "case": "death",
+      "passed": true
+    },
+    {
+      "assertion": "death at actual contact",
+      "case": "death",
+      "passed": true
+    },
+    {
+      "assertion": "persistent overlap hits after independent union",
+      "case": "standing hazard + independently ending protection",
+      "passed": true
+    },
+    {
+      "assertion": "exact expiry, no refresh and no stacked extension",
+      "case": "standing hazard + independently ending protection",
+      "passed": true
+    },
+    {
+      "assertion": "initial immune projectile survives to hurt at expiry",
+      "case": "immune projectile",
+      "passed": true
+    },
+    {
+      "assertion": "inside-step vulnerability transition",
+      "case": "immune projectile",
+      "passed": true
+    },
+    {
+      "assertion": "merged source retains later overlapping segment",
+      "case": "contact exactly at piecewise seam and guard ends in next segment",
+      "passed": true
+    },
+    {
+      "assertion": "folded path crosses orb while endpoint chord misses",
+      "case": "player changes direction inside tick",
+      "passed": true
+    },
+    {
+      "assertion": "piecewise analytic TOI",
+      "case": "player changes direction inside tick",
+      "passed": true
+    },
+    {
+      "assertion": "inclusive endpoint retained even with no following player segment",
+      "case": "initial tangency and endpoint",
+      "passed": true
+    },
+    {
+      "assertion": "tangent on expanded orb and hurt disc",
+      "case": "swept tangent",
+      "passed": true
+    },
+    {
+      "assertion": "positive separation misses",
+      "case": "beyond tangent",
+      "passed": true
+    },
+    {
+      "assertion": "same-clock birth participates in settlement",
+      "case": "right end cancel split false",
+      "passed": true
+    },
+    {
+      "assertion": "same-clock birth participates in settlement",
+      "case": "right end cancel split true",
+      "passed": true
+    },
+    {
+      "assertion": "two steps and one interval agree on complete disposition",
+      "case": "right end cancel split true",
+      "passed": true
+    },
+    {
+      "assertion": "same-clock birth participates in settlement",
+      "case": "right end damage split false",
+      "passed": true
+    },
+    {
+      "assertion": "same-clock birth participates in settlement",
+      "case": "right end damage split true",
+      "passed": true
+    },
+    {
+      "assertion": "two steps and one interval agree on complete disposition",
+      "case": "right end damage split true",
+      "passed": true
+    },
+    {
+      "assertion": "earlier hit cannot be undone at next tick",
+      "case": "before seam separate time",
+      "passed": true
+    },
+    {
+      "assertion": "target pose and point stop at fatal time",
+      "case": "moving target stops at defeat",
+      "passed": true
+    },
+    {
+      "assertion": "unrelated expiry cannot suppress or shift vulnerability",
+      "case": "protection ends near unrelated expiry false",
+      "passed": true
+    },
+    {
+      "assertion": "unrelated expiry cannot suppress or shift vulnerability",
+      "case": "protection ends near unrelated expiry true",
+      "passed": true
+    },
+    {
+      "assertion": "bound whole group by earliest actual TOI",
+      "case": "anchored tolerance spans seam 0.3",
+      "passed": true
+    },
+    {
+      "assertion": "bound whole group by earliest actual TOI",
+      "case": "anchored tolerance spans seam 0.8",
+      "passed": true
+    },
+    {
+      "assertion": "all contacts effective at protection end enter max-damage comparison",
+      "case": "protected overlap and new weaker threat at exact expiry",
+      "passed": true
+    },
+    {
+      "assertion": "final endpoint flushed on teardown",
+      "case": "close clock on deferred lifetime",
+      "passed": true
+    },
+    {
+      "assertion": "terminal hazard committed when no more inputs can arrive",
+      "case": "close clock on endpoint death",
+      "passed": true
+    },
+    {
+      "assertion": "rotating target reports a witness",
+      "case": "rotating rigid part witness",
+      "passed": true
+    },
+    {
+      "assertion": "independent omega cross arm and translation at surface point",
+      "case": "rotating rigid part witness",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard ordinary order false offset -0.002",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard ordinary order false offset -0.002",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard ordinary order false offset 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard ordinary order false offset 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard ordinary order false offset 0.002",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard ordinary order false offset 0.002",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard ordinary order true offset -0.002",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard ordinary order true offset -0.002",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard ordinary order true offset 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard ordinary order true offset 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard ordinary order true offset 0.002",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard ordinary order true offset 0.002",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard boss order false offset -0.002",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard boss order false offset -0.002",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard boss order false offset 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard boss order false offset 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard boss order false offset 0.002",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard boss order false offset 0.002",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard boss order true offset -0.002",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard boss order true offset -0.002",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard boss order true offset 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard boss order true offset 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "DEC-055 / DEC-064 recipient health",
+      "case": "guard boss order true offset 0.002",
+      "passed": true
+    },
+    {
+      "assertion": "two independent nonpiercing projectiles",
+      "case": "guard boss order true offset 0.002",
+      "passed": true
+    },
+    {
+      "assertion": "swept wall contact",
+      "case": "thin wall speed 16.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "analytical thin wall TOI",
+      "case": "thin wall speed 16.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "physical center on entry face",
+      "case": "thin wall speed 16.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "reported surface witness on wall face",
+      "case": "thin wall speed 16.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "swept wall contact",
+      "case": "thin wall speed 16.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "analytical thin wall TOI",
+      "case": "thin wall speed 16.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "physical center on entry face",
+      "case": "thin wall speed 16.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "reported surface witness on wall face",
+      "case": "thin wall speed 16.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "swept wall contact",
+      "case": "thin wall speed 16.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "analytical thin wall TOI",
+      "case": "thin wall speed 16.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "physical center on entry face",
+      "case": "thin wall speed 16.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "reported surface witness on wall face",
+      "case": "thin wall speed 16.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "swept wall contact",
+      "case": "thin wall speed 150.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "analytical thin wall TOI",
+      "case": "thin wall speed 150.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "physical center on entry face",
+      "case": "thin wall speed 150.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "reported surface witness on wall face",
+      "case": "thin wall speed 150.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "swept wall contact",
+      "case": "thin wall speed 150.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "analytical thin wall TOI",
+      "case": "thin wall speed 150.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "physical center on entry face",
+      "case": "thin wall speed 150.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "reported surface witness on wall face",
+      "case": "thin wall speed 150.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "swept wall contact",
+      "case": "thin wall speed 150.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "analytical thin wall TOI",
+      "case": "thin wall speed 150.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "physical center on entry face",
+      "case": "thin wall speed 150.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "reported surface witness on wall face",
+      "case": "thin wall speed 150.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "swept wall contact",
+      "case": "thin wall speed 1500.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "analytical thin wall TOI",
+      "case": "thin wall speed 1500.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "physical center on entry face",
+      "case": "thin wall speed 1500.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "reported surface witness on wall face",
+      "case": "thin wall speed 1500.0 angle 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "swept wall contact",
+      "case": "thin wall speed 1500.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "analytical thin wall TOI",
+      "case": "thin wall speed 1500.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "physical center on entry face",
+      "case": "thin wall speed 1500.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "reported surface witness on wall face",
+      "case": "thin wall speed 1500.0 angle 25.0",
+      "passed": true
+    },
+    {
+      "assertion": "swept wall contact",
+      "case": "thin wall speed 1500.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "analytical thin wall TOI",
+      "case": "thin wall speed 1500.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "physical center on entry face",
+      "case": "thin wall speed 1500.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "reported surface witness on wall face",
+      "case": "thin wall speed 1500.0 angle -40.0",
+      "passed": true
+    },
+    {
+      "assertion": "every exit in every scenario is at or after recorded birth",
+      "case": "thin wall speed 1500.0 angle -40.0",
+      "passed": true
+    }
+  ],
+  "display_frames": 264,
+  "engine": "4.7.2-stable (official)",
+  "failures": [],
+  "group_seconds": 1e-07,
+  "physics_dt": 0.016666666666666666,
+  "physics_steps": 528
+}

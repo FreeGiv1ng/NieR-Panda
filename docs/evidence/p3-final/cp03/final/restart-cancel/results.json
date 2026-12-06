@@ -1,0 +1,45 @@
+{
+  "checks": [
+    [
+      "restart-cancel",
+      "fresh process reads committed generation",
+      true
+    ],
+    [
+      "restart-cancel",
+      "fresh process restores life, gate, F and account",
+      true
+    ]
+  ],
+  "combat_events": [],
+  "events": [],
+  "failures": [],
+  "observations": [
+    {
+      "after_restart": {
+        "at": 0.0,
+        "capacity": "locked",
+        "card": "REST",
+        "choice_valid": false,
+        "cp03": "ready",
+        "disk": {
+          "checkpoint": "CP-02",
+          "energy": 100.0,
+          "fingerprint": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+          "generation": 2,
+          "hp": 3,
+          "max_hp": 5
+        },
+        "energy": 100.0,
+        "file_infected": true,
+        "gen": 1,
+        "hp": 3,
+        "max_hp": 5,
+        "modal": "",
+        "r6_open": false
+      }
+    }
+  ],
+  "physics_steps": 0,
+  "resource_events": []
+}

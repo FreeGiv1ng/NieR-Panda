@@ -1,0 +1,323 @@
+{
+  "checks": [
+    [
+      "confirm",
+      "legitimate story",
+      true
+    ],
+    [
+      "confirm",
+      "CP-01 legal proximity",
+      true
+    ],
+    [
+      "confirm",
+      "CP-01 preview",
+      true
+    ],
+    [
+      "confirm",
+      "CP-01 committed",
+      true
+    ],
+    [
+      "confirm",
+      "transition R1",
+      true
+    ],
+    [
+      "confirm",
+      "inherited life/energy R1",
+      true
+    ],
+    [
+      "confirm",
+      "cross-wall H conditional",
+      true
+    ],
+    [
+      "confirm",
+      "R1 terminal opens H",
+      true
+    ],
+    [
+      "confirm",
+      "transition LINK-02",
+      true
+    ],
+    [
+      "confirm",
+      "inherited life/energy LINK-02",
+      true
+    ],
+    [
+      "confirm",
+      "real damage and H claim",
+      true
+    ],
+    [
+      "confirm",
+      "transition R2",
+      true
+    ],
+    [
+      "confirm",
+      "inherited life/energy R2",
+      true
+    ],
+    [
+      "confirm",
+      "transition LINK-03",
+      true
+    ],
+    [
+      "confirm",
+      "inherited life/energy LINK-03",
+      true
+    ],
+    [
+      "confirm",
+      "transition R3",
+      true
+    ],
+    [
+      "confirm",
+      "inherited life/energy R3",
+      true
+    ],
+    [
+      "confirm",
+      "R3 met required percentage",
+      true
+    ],
+    [
+      "confirm",
+      "transition REST",
+      true
+    ],
+    [
+      "confirm",
+      "inherited life/energy REST",
+      true
+    ],
+    [
+      "confirm",
+      "CP-02 legal proximity",
+      true
+    ],
+    [
+      "confirm",
+      "CP-02 preview",
+      true
+    ],
+    [
+      "confirm",
+      "CP-02 committed",
+      true
+    ],
+    [
+      "confirm",
+      "F only cleans file",
+      true
+    ],
+    [
+      "confirm",
+      "independent crystal taken",
+      true
+    ],
+    [
+      "confirm",
+      "transition R4",
+      true
+    ],
+    [
+      "confirm",
+      "inherited life/energy R4",
+      true
+    ],
+    [
+      "confirm",
+      "transition LINK-04",
+      true
+    ],
+    [
+      "confirm",
+      "inherited life/energy LINK-04",
+      true
+    ],
+    [
+      "confirm",
+      "transition R5",
+      true
+    ],
+    [
+      "confirm",
+      "inherited life/energy R5",
+      true
+    ],
+    [
+      "confirm",
+      "transition LINK-05",
+      true
+    ],
+    [
+      "confirm",
+      "inherited life/energy LINK-05",
+      true
+    ],
+    [
+      "confirm",
+      "CP-03 legal proximity",
+      true
+    ],
+    [
+      "confirm",
+      "CP-03 preview",
+      true
+    ],
+    [
+      "confirm",
+      "live CP-03 with earned crystal and old 3/5 CP-02",
+      true
+    ],
+    [
+      "confirm",
+      "host locked candidate and actual publication failed",
+      false
+    ],
+    [
+      "confirm",
+      "failure stage, Godot Error, source and target captured",
+      false
+    ],
+    [
+      "confirm",
+      "slot identity before/after and cleanup results captured",
+      false
+    ],
+    [
+      "confirm",
+      "all live and disk fields including modal unchanged",
+      false
+    ],
+    [
+      "confirm",
+      "failure emitted no repair, resource or recovery event",
+      false
+    ]
+  ],
+  "combat_events": [],
+  "events": [
+    {
+      "detail": {
+        "energy": 100.0,
+        "fingerprint": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+        "hp": 6,
+        "id": "CP-03",
+        "max_hp": 6,
+        "resource_sequence": 19
+      },
+      "generation": 11,
+      "kind": "checkpoint_committed",
+      "time": 0.2833333333333333
+    }
+  ],
+  "failures": [
+    [
+      "confirm",
+      "host locked candidate and actual publication failed",
+      ""
+    ],
+    [
+      "confirm",
+      "failure stage, Godot Error, source and target captured",
+      ""
+    ],
+    [
+      "confirm",
+      "slot identity before/after and cleanup results captured",
+      ""
+    ],
+    [
+      "confirm",
+      "all live and disk fields including modal unchanged",
+      ""
+    ],
+    [
+      "confirm",
+      "failure emitted no repair, resource or recovery event",
+      ""
+    ]
+  ],
+  "observations": [
+    {
+      "before": {
+        "at": 0.2833333333333333,
+        "capacity": "spent",
+        "card": "LINK-05",
+        "choice_valid": true,
+        "cp03": "ready",
+        "disk": {
+          "checkpoint": "CP-02",
+          "energy": 100.0,
+          "fingerprint": "ac0eb5b70366e1d25e1328537c78f7281c100347635886dea19f8bd4002cbe70",
+          "generation": 2,
+          "hp": 3,
+          "max_hp": 5
+        },
+        "energy": 72.26666666666678,
+        "file_infected": false,
+        "gen": 11,
+        "hp": 4,
+        "max_hp": 6,
+        "modal": "checkpoint",
+        "r6_open": false
+      }
+    },
+    {
+      "after": {
+        "at": 0.2833333333333333,
+        "capacity": "spent",
+        "card": "LINK-05",
+        "choice_valid": false,
+        "cp03": "active",
+        "disk": {
+          "checkpoint": "CP-03",
+          "energy": 100.0,
+          "fingerprint": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+          "generation": 3,
+          "hp": 6,
+          "max_hp": 6
+        },
+        "energy": 100.0,
+        "file_infected": false,
+        "gen": 11,
+        "hp": 6,
+        "max_hp": 6,
+        "modal": "",
+        "r6_open": true
+      },
+      "diagnostic": {},
+      "failed_attempt": 1
+    }
+  ],
+  "physics_steps": 2767,
+  "resource_events": [
+    {
+      "accepted": true,
+      "actual": 27.73333333333322,
+      "balance": 100.0,
+      "before": 72.26666666666678,
+      "checkpoint": "CP-03",
+      "fingerprint": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+      "generation": 11,
+      "kind": "checkpoint_reset",
+      "nominal": 27.73333333333322,
+      "overflow": 0.0,
+      "reason": "",
+      "sequence": 19,
+      "target": 100.0,
+      "time": 0.2833333333333333
+    }
+  ]
+}

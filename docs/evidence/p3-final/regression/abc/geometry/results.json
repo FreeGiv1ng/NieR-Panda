@@ -1,0 +1,5132 @@
+{
+  "assertions": [
+    {
+      "check": "black mesh watertight after welding coincident verts",
+      "passed": true
+    },
+    {
+      "check": "black section has four corners",
+      "passed": true
+    },
+    {
+      "check": "white mesh watertight after welding coincident verts",
+      "passed": true
+    },
+    {
+      "check": "white section has four corners",
+      "passed": true
+    },
+    {
+      "check": "player mesh body dimensions",
+      "passed": true
+    },
+    {
+      "check": "y mesh body dimensions",
+      "passed": true
+    },
+    {
+      "check": "n mesh body dimensions",
+      "passed": true
+    },
+    {
+      "check": "thin wall 16.0 at 0.0",
+      "passed": true
+    },
+    {
+      "check": "continuous thin wall hit 16.0 at 0.0",
+      "passed": true
+    },
+    {
+      "check": "thin wall 16.0 at 25.0",
+      "passed": true
+    },
+    {
+      "check": "continuous thin wall hit 16.0 at 25.0",
+      "passed": true
+    },
+    {
+      "check": "thin wall 16.0 at -40.0",
+      "passed": true
+    },
+    {
+      "check": "continuous thin wall hit 16.0 at -40.0",
+      "passed": true
+    },
+    {
+      "check": "thin wall 120.0 at 0.0",
+      "passed": true
+    },
+    {
+      "check": "continuous thin wall hit 120.0 at 0.0",
+      "passed": true
+    },
+    {
+      "check": "thin wall 120.0 at 25.0",
+      "passed": true
+    },
+    {
+      "check": "continuous thin wall hit 120.0 at 25.0",
+      "passed": true
+    },
+    {
+      "check": "thin wall 120.0 at -40.0",
+      "passed": true
+    },
+    {
+      "check": "continuous thin wall hit 120.0 at -40.0",
+      "passed": true
+    },
+    {
+      "check": "thin wall 1500.0 at 0.0",
+      "passed": true
+    },
+    {
+      "check": "continuous thin wall hit 1500.0 at 0.0",
+      "passed": true
+    },
+    {
+      "check": "thin wall 1500.0 at 25.0",
+      "passed": true
+    },
+    {
+      "check": "continuous thin wall hit 1500.0 at 25.0",
+      "passed": true
+    },
+    {
+      "check": "thin wall 1500.0 at -40.0",
+      "passed": true
+    },
+    {
+      "check": "continuous thin wall hit 1500.0 at -40.0",
+      "passed": true
+    },
+    {
+      "check": "Y initial overlap",
+      "passed": true
+    },
+    {
+      "check": "Y initial outside",
+      "passed": true
+    },
+    {
+      "check": "Y moving round corner tangent",
+      "passed": true
+    },
+    {
+      "check": "player hazard grazing",
+      "passed": true
+    },
+    {
+      "check": "circle endpoint contact",
+      "passed": true
+    },
+    {
+      "check": "high-speed tangent",
+      "passed": true
+    },
+    {
+      "check": "front_white_then_black earliest white",
+      "passed": true
+    },
+    {
+      "check": "front_white_then_black white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_white_then_black black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_white_then_black reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_white_then_black  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "side_black earliest black",
+      "passed": true
+    },
+    {
+      "check": "side_black white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "side_black black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "side_black reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "side_black  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "rear_black earliest black",
+      "passed": true
+    },
+    {
+      "check": "rear_black white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "rear_black black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "rear_black reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "rear_black  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "side_joint_true_tie earliest both",
+      "passed": true
+    },
+    {
+      "check": "side_joint_true_tie white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "side_joint_true_tie black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "side_joint_true_tie reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "side_joint_true_tie  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_tangent earliest both",
+      "passed": true
+    },
+    {
+      "check": "front_edge_tangent white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_tangent black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_tangent reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_tangent  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_outside earliest miss",
+      "passed": true
+    },
+    {
+      "check": "front_edge_outside white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_outside black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_outside reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_outside  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_inside earliest white",
+      "passed": true
+    },
+    {
+      "check": "front_edge_inside white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_inside black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_inside reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_edge_inside  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_in_black earliest black",
+      "passed": true
+    },
+    {
+      "check": "birth_in_black white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_in_black black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_in_black reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_in_black  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_in_white earliest both",
+      "passed": true
+    },
+    {
+      "check": "birth_in_white white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_in_white black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_in_white reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_in_white  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_on_joint earliest both",
+      "passed": true
+    },
+    {
+      "check": "birth_on_joint white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_on_joint black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_on_joint reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "birth_on_joint  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_diagnostic_1500 earliest white",
+      "passed": true
+    },
+    {
+      "check": "front_diagnostic_1500 white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_diagnostic_1500 black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_diagnostic_1500 reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "front_diagnostic_1500  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "turn_and_translate earliest black",
+      "passed": true
+    },
+    {
+      "check": "turning contact independently bracketed at 40 kHz",
+      "passed": true
+    },
+    {
+      "check": "turn_and_translate white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "turn_and_translate black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "turn_and_translate reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "turn_and_translate  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "transformed_front earliest white",
+      "passed": true
+    },
+    {
+      "check": "transformed_front white actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "transformed_front black actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "transformed_front reject_birth actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "transformed_front  actual HP, exit and time",
+      "passed": true
+    },
+    {
+      "check": "WallBarrier/West derived from actual physics shape",
+      "passed": true
+    },
+    {
+      "check": "WallBarrier/ExitLeft derived from actual physics shape",
+      "passed": true
+    },
+    {
+      "check": "WallBarrier/ExitRight derived from actual physics shape",
+      "passed": true
+    },
+    {
+      "check": "WallBarrier/East derived from actual physics shape",
+      "passed": true
+    },
+    {
+      "check": "WallBarrier/Entry derived from actual physics shape",
+      "passed": true
+    },
+    {
+      "check": "GateBarrier/Exit derived from actual physics shape",
+      "passed": true
+    },
+    {
+      "check": "R1 closed exit included; south entry is solid",
+      "passed": true
+    },
+    {
+      "check": "R1 continuous non-overlapping route reaches rear output window",
+      "passed": true
+    }
+  ],
+  "body_sizes": {
+    "n": [
+      0.8849999904632568,
+      0.8849999904632568,
+      0.8849999904632568
+    ],
+    "player": [
+      0.2200000137090683,
+      0.2200000137090683,
+      0.5199999809265137
+    ],
+    "y": [
+      0.8849999904632568,
+      0.8849999904632568,
+      0.8849999904632568
+    ]
+  },
+  "cases": [
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            0.0,
+            -0.36500000953674316
+          ],
+          "fraction": 0.13124946900646176,
+          "tick": 6,
+          "time_s": 0.1021874911501077
+        },
+        "white": {
+          "center": [
+            0.0,
+            -0.6412500739097595
+          ],
+          "fraction": 0.09531204235429096,
+          "tick": 5,
+          "time_s": 0.08492186737257151
+        }
+      },
+      "case": "front_white_then_black",
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "first": "white",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.64125)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08492186754194127,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.0, 0.47, -0.381252)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.0, -0.381252)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.64125)",
+              "reason": "white",
+              "time": 0.08492186754194127,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.64125)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08492186754194127,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.0, 0.47, -0.381252)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.0, -0.381252)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.64125)",
+              "reason": "white",
+              "time": 0.08492186754194127,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.64125)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08492186754194127,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.0, 0.47, -0.381252)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.0, -0.381252)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.64125)",
+              "reason": "white",
+              "time": 0.08492186754194127,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.64125)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08492186754194127,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.0, 0.47, -0.381252)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.0, -0.381252)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.64125)",
+              "reason": "white",
+              "time": 0.08492186754194127,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            -0.6699999570846558,
+            0.30000001192092896
+          ],
+          "fraction": 0.9874997532926628,
+          "tick": 4,
+          "time_s": 0.08312499588821104
+        }
+      },
+      "case": "side_black",
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "first": "black",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, 0.3)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(-0.67, 0.58, 0.3)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08312499772757279,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.41, 0.64, 0.3)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.41, 0.3)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.67, 0.58, 0.3)",
+              "reason": "black",
+              "time": 0.08312499772757279,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, 0.3)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(-0.67, 0.58, 0.3)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08312499772757279,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.41, 0.64, 0.3)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.41, 0.3)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.67, 0.58, 0.3)",
+              "reason": "black",
+              "time": 0.08312499772757279,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, 0.3)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(-0.67, 0.58, 0.3)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08312499772757279,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.41, 0.64, 0.3)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.41, 0.3)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.67, 0.58, 0.3)",
+              "reason": "black",
+              "time": 0.08312499772757279,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, 0.3)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(-0.67, 0.58, 0.3)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08312499772757279,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.41, 0.64, 0.3)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.41, 0.3)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.67, 0.58, 0.3)",
+              "reason": "black",
+              "time": 0.08312499772757279,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        -2.0,
+        0.30000001192092896
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            0.0,
+            0.8849999904632568
+          ],
+          "fraction": 0.1812497819308305,
+          "tick": 4,
+          "time_s": 0.06968749636551384
+        },
+        "white": {
+          "center": [
+            0.0,
+            0.1550000011920929
+          ],
+          "fraction": 0.9187494033482236,
+          "tick": 6,
+          "time_s": 0.11531249005580373
+        }
+      },
+      "case": "rear_black",
+      "direction": [
+        0.0,
+        -1.0
+      ],
+      "first": "black",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, -1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, 2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(0.0, 0.58, 0.885)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(0.0, 0.0, -16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, -16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.06968749670311788,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(0.0, 0.64, 0.625)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.0, 0.625)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.885)",
+              "reason": "black",
+              "time": 0.06968749670311788,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, -1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, 2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(0.0, 0.58, 0.885)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(0.0, 0.0, -16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, -16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.06968749670311788,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(0.0, 0.64, 0.625)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.0, 0.625)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.885)",
+              "reason": "black",
+              "time": 0.06968749670311788,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, -1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, 2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(0.0, 0.58, 0.885)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(0.0, 0.0, -16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, -16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.06968749670311788,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(0.0, 0.64, 0.625)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.0, 0.625)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.885)",
+              "reason": "black",
+              "time": 0.06968749670311788,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, -1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, 2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(0.0, 0.58, 0.885)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(0.0, 0.0, -16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, -16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.06968749670311788,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(0.0, 0.64, 0.625)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.0, 0.625)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.885)",
+              "reason": "black",
+              "time": 0.06968749670311788,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            -0.6699999570846558,
+            -0.10499999672174454
+          ],
+          "fraction": 0.9874997532926628,
+          "tick": 4,
+          "time_s": 0.08312499588821104
+        },
+        "white": {
+          "center": [
+            -0.6699999570846558,
+            -0.10499999672174454
+          ],
+          "fraction": 0.9874997532926628,
+          "tick": 4,
+          "time_s": 0.08312499588821104
+        }
+      },
+      "case": "side_joint_true_tie",
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "first": "both",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, -0.105)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(-0.67, 0.58, -0.105)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08312499772757279,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.41, 0.554999, -0.105)",
+                "white": "(-0.41, 0.554999, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.41, -0.105)",
+                "white": "(-0.41, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.67, 0.58, -0.105)",
+              "reason": "black",
+              "time": 0.08312499772757279,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, -0.105)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(-0.67, 0.58, -0.105)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08312499772757279,
+              "type": "part_pending",
+              "witness_xyz_by_part": {
+                "black": "(-0.41, 0.554999, -0.105)",
+                "white": "(-0.41, 0.554999, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.41, -0.105)",
+                "white": "(-0.41, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.67, 0.58, -0.105)",
+              "reason": "part_pending",
+              "time": 0.08312499772757279,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, -0.105)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(-0.67, 0.58, -0.105)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08312499772757279,
+              "type": "part_pending",
+              "witness_xyz_by_part": {
+                "black": "(-0.41, 0.554999, -0.105)",
+                "white": "(-0.41, 0.554999, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.41, -0.105)",
+                "white": "(-0.41, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.67, 0.58, -0.105)",
+              "reason": "part_pending",
+              "time": 0.08312499772757279,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, -0.105)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(-0.67, 0.58, -0.105)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.08312499772757279,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.41, 0.554999, -0.105)",
+                "white": "(-0.41, 0.554999, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.41, -0.105)",
+                "white": "(-0.41, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.67, 0.58, -0.105)",
+              "reason": "white",
+              "time": 0.08312499772757279,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        -2.0,
+        -0.10499999672174454
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            0.5199999809265137,
+            -0.36500000953674316
+          ],
+          "fraction": 0.13124946900646176,
+          "tick": 6,
+          "time_s": 0.1021874911501077
+        },
+        "white": {
+          "center": [
+            0.5199999809265137,
+            -0.36500003933906555
+          ],
+          "fraction": 0.13124934013446835,
+          "tick": 6,
+          "time_s": 0.10218748900224114
+        }
+      },
+      "case": "front_edge_tangent",
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "first": "both",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.52, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.52, 0.58, -0.365)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(0.0, 0.0, 16.0)",
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.10218749521640183,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(0.41, 0.58, -0.105)",
+                "white": "(0.41, 0.58, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.41, -0.105)",
+                "white": "(0.41, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.52, 0.58, -0.365)",
+              "reason": "black",
+              "time": 0.10218749521640183,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.52, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.52, 0.58, -0.365)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(0.0, 0.0, 16.0)",
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.10218749521640183,
+              "type": "part_pending",
+              "witness_xyz_by_part": {
+                "black": "(0.41, 0.58, -0.105)",
+                "white": "(0.41, 0.58, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.41, -0.105)",
+                "white": "(0.41, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.52, 0.58, -0.365)",
+              "reason": "part_pending",
+              "time": 0.10218749521640183,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.52, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.52, 0.58, -0.365)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(0.0, 0.0, 16.0)",
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.10218749521640183,
+              "type": "part_pending",
+              "witness_xyz_by_part": {
+                "black": "(0.41, 0.58, -0.105)",
+                "white": "(0.41, 0.58, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.41, -0.105)",
+                "white": "(0.41, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.52, 0.58, -0.365)",
+              "reason": "part_pending",
+              "time": 0.10218749521640183,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.52, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.52, 0.58, -0.365)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(0.0, 0.0, 16.0)",
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.10218749521640183,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(0.41, 0.58, -0.105)",
+                "white": "(0.41, 0.58, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.41, -0.105)",
+                "white": "(0.41, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.52, 0.58, -0.365)",
+              "reason": "white",
+              "time": 0.10218749521640183,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        0.5199999809265137,
+        -2.0
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {},
+      "case": "front_edge_outside",
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "first": "miss",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.5202, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.5202, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.5202, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.5202, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        0.5202000141143799,
+        -2.0
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            0.5189999938011169,
+            -0.36500000953674316
+          ],
+          "fraction": 0.13124946900646176,
+          "tick": 6,
+          "time_s": 0.1021874911501077
+        },
+        "white": {
+          "center": [
+            0.5189999938011169,
+            -0.3662682771682739
+          ],
+          "fraction": 0.12649347058947896,
+          "tick": 6,
+          "time_s": 0.10210822450982465
+        }
+      },
+      "case": "front_edge_inside",
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "first": "white",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.519, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.519, 0.58, -0.366268)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.10210823071683163,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.409, 0.58, -0.10627)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.409, -0.10627)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.519, 0.58, -0.366268)",
+              "reason": "white",
+              "time": 0.10210823071683163,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.519, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.519, 0.58, -0.366268)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.10210823071683163,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.409, 0.58, -0.10627)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.409, -0.10627)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.519, 0.58, -0.366268)",
+              "reason": "white",
+              "time": 0.10210823071683163,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.519, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.519, 0.58, -0.366268)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.10210823071683163,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.409, 0.58, -0.10627)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.409, -0.10627)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.519, 0.58, -0.366268)",
+              "reason": "white",
+              "time": 0.10210823071683163,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.519, 0.58, -2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.519, 0.58, -0.366268)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 16.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 16.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.10210823071683163,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.409, 0.58, -0.10627)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.409, -0.10627)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.519, 0.58, -0.366268)",
+              "reason": "white",
+              "time": 0.10210823071683163,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        0.5189999938011169,
+        -2.0
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            0.0,
+            0.3499999940395355
+          ],
+          "fraction": 0.0,
+          "tick": 0,
+          "time_s": 0.0
+        }
+      },
+      "case": "birth_in_black",
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "first": "black",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.35)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": true,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(0.0, 0.58, 0.35)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.101096, 0.64, 0.35)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.101096, 0.35)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.35)",
+              "reason": "black",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.35)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": true,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "birth_rejected",
+              "parts": [
+                "black"
+              ],
+              "position": "(0.0, 0.58, 0.35)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.101096, 0.64, 0.35)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.101096, 0.35)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.35)",
+              "reason": "birth_rejected",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.35)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": true,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "",
+              "parts": [
+                "black"
+              ],
+              "position": "(0.0, 0.58, 0.35)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "part_pending",
+              "witness_xyz_by_part": {
+                "black": "(-0.101096, 0.64, 0.35)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.101096, 0.35)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.35)",
+              "reason": "part_pending",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.35)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": true,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(0.0, 0.58, 0.35)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.101096, 0.64, 0.35)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.101096, 0.35)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, 0.35)",
+              "reason": "black",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        0.0,
+        0.3499999940395355
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            0.0,
+            -0.1599999964237213
+          ],
+          "fraction": 0.0,
+          "tick": 0,
+          "time_s": 0.0
+        },
+        "white": {
+          "center": [
+            0.0,
+            -0.1599999964237213
+          ],
+          "fraction": 0.0,
+          "tick": 0,
+          "time_s": 0.0
+        }
+      },
+      "case": "birth_in_white",
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "first": "both",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.16)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": true,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "black",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.16)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(0.0, 0.58, -0.05)",
+                "white": "(0.0, 0.47, -0.16)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.0, -0.05)",
+                "white": "(0.0, -0.16)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.16)",
+              "reason": "black",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.16)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": true,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "birth_rejected",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.16)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(0.0, 0.58, -0.05)",
+                "white": "(0.0, 0.47, -0.16)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.0, -0.05)",
+                "white": "(0.0, -0.16)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.16)",
+              "reason": "birth_rejected",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.16)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": true,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.16)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "part_pending",
+              "witness_xyz_by_part": {
+                "black": "(0.0, 0.58, -0.05)",
+                "white": "(0.0, 0.47, -0.16)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.0, -0.05)",
+                "white": "(0.0, -0.16)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.16)",
+              "reason": "part_pending",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.16)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": true,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "white",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.16)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(0.0, 0.58, -0.05)",
+                "white": "(0.0, 0.47, -0.16)"
+              },
+              "witness_xz_by_part": {
+                "black": "(0.0, -0.05)",
+                "white": "(0.0, -0.16)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.16)",
+              "reason": "white",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        0.0,
+        -0.1599999964237213
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            0.0,
+            -0.10499999672174454
+          ],
+          "fraction": 0.0,
+          "tick": 0,
+          "time_s": 0.0
+        },
+        "white": {
+          "center": [
+            0.0,
+            -0.10499999672174454
+          ],
+          "fraction": 0.0,
+          "tick": 0,
+          "time_s": 0.0
+        }
+      },
+      "case": "birth_on_joint",
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "first": "both",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.105)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": true,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "black",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.105)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.226093, 0.496463, -0.105)",
+                "white": "(-0.226093, 0.496463, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.226093, -0.105)",
+                "white": "(-0.226093, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.105)",
+              "reason": "black",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.105)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": true,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "birth_rejected",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.105)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.226093, 0.496463, -0.105)",
+                "white": "(-0.226093, 0.496463, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.226093, -0.105)",
+                "white": "(-0.226093, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.105)",
+              "reason": "birth_rejected",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.105)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": true,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.105)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "part_pending",
+              "witness_xyz_by_part": {
+                "black": "(-0.226093, 0.496463, -0.105)",
+                "white": "(-0.226093, 0.496463, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.226093, -0.105)",
+                "white": "(-0.226093, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.105)",
+              "reason": "part_pending",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.105)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": true,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": true,
+              "part": "white",
+              "parts": [
+                "black",
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.105)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(16.0, 0.0, 0.0)",
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.0,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.226093, 0.496463, -0.105)",
+                "white": "(-0.226093, 0.496463, -0.105)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.226093, -0.105)",
+                "white": "(-0.226093, -0.105)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.105)",
+              "reason": "white",
+              "time": 0.0,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        0.0,
+        -0.10499999672174454
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            0.0,
+            -0.36500000953674316
+          ],
+          "fraction": 0.06539999514150656,
+          "tick": 0,
+          "time_s": 0.0010899999190251094
+        },
+        "white": {
+          "center": [
+            0.0,
+            -0.6412500143051147
+          ],
+          "fraction": 0.0543499942964469,
+          "tick": 0,
+          "time_s": 0.0009058332382741149
+        }
+      },
+      "case": "front_diagnostic_1500",
+      "direction": [
+        0.0,
+        1.0
+      ],
+      "first": "white",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -2.0)",
+              "speed": 1500.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.64125)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 1500.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 1500.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.000905833304206121,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.0, 0.47, -0.381252)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.0, -0.381252)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.64125)",
+              "reason": "white",
+              "time": 0.000905833304206121,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -2.0)",
+              "speed": 1500.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.64125)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 1500.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 1500.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.000905833304206121,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.0, 0.47, -0.381252)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.0, -0.381252)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.64125)",
+              "reason": "white",
+              "time": 0.000905833304206121,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -2.0)",
+              "speed": 1500.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.64125)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 1500.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 1500.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.000905833304206121,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.0, 0.47, -0.381252)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.0, -0.381252)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.64125)",
+              "reason": "white",
+              "time": 0.000905833304206121,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(0.0, 0.0, 1.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(0.0, 0.58, -2.0)",
+              "speed": 1500.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.0, 0.58, -0.64125)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(0.0, 0.0, 1500.0)"
+              },
+              "root_relative_velocity": "(0.0, 0.0, 1500.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+              "time": 0.000905833304206121,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.0, 0.47, -0.381252)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.0, -0.381252)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.0, 0.58, -0.64125)",
+              "reason": "white",
+              "time": 0.000905833304206121,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        }
+      },
+      "speed": 1500.0,
+      "start": [
+        0.0,
+        -2.0
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            -0.5967826247215271,
+            0.3199999928474426
+          ],
+          "fraction": 0.26206493377685547,
+          "tick": 5,
+          "time_s": 0.08770108222961426
+        }
+      },
+      "case": "turn_and_translate",
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "first": "black",
+      "poses": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.15000000596046448,
+          0.10000000149011612,
+          0.7200000286102295
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, 0.32)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(-0.596783, 0.58, 0.32)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(15.06616, 0.0, -1.246854)"
+              },
+              "root_relative_velocity": "(15.5, 0.0, -0.333333)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 2.399998, 0.0)",
+              "target_pose": "[X: (0.97793, 0.0, -0.208932), Y: (0.0, 1.0, 0.0), Z: (0.208932, 0.0, 0.97793), O: (0.043851, 0.0, 0.029234)]",
+              "time": 0.08770108222961426,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.336783, 0.58, 0.21)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.336783, 0.21)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.596783, 0.58, 0.32)",
+              "reason": "black",
+              "time": 0.08770108222961426,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, 0.32)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(-0.596783, 0.58, 0.32)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(15.06616, 0.0, -1.246854)"
+              },
+              "root_relative_velocity": "(15.5, 0.0, -0.333333)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 2.399998, 0.0)",
+              "target_pose": "[X: (0.97793, 0.0, -0.208932), Y: (0.0, 1.0, 0.0), Z: (0.208932, 0.0, 0.97793), O: (0.043851, 0.0, 0.029234)]",
+              "time": 0.08770108222961426,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.336783, 0.58, 0.21)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.336783, 0.21)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.596783, 0.58, 0.32)",
+              "reason": "black",
+              "time": 0.08770108222961426,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, 0.32)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(-0.596783, 0.58, 0.32)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(15.06616, 0.0, -1.246854)"
+              },
+              "root_relative_velocity": "(15.5, 0.0, -0.333333)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 2.399998, 0.0)",
+              "target_pose": "[X: (0.97793, 0.0, -0.208932), Y: (0.0, 1.0, 0.0), Z: (0.208932, 0.0, 0.97793), O: (0.043851, 0.0, 0.029234)]",
+              "time": 0.08770108222961426,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.336783, 0.58, 0.21)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.336783, 0.21)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.596783, 0.58, 0.32)",
+              "reason": "black",
+              "time": 0.08770108222961426,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-2.0, 0.58, 0.32)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 1,
+              "born_inside": false,
+              "hp": 4,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "black",
+              "parts": [
+                "black"
+              ],
+              "position": "(-0.596783, 0.58, 0.32)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "black": "(15.06616, 0.0, -1.246854)"
+              },
+              "root_relative_velocity": "(15.5, 0.0, -0.333333)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 2.399998, 0.0)",
+              "target_pose": "[X: (0.97793, 0.0, -0.208932), Y: (0.0, 1.0, 0.0), Z: (0.208932, 0.0, 0.97793), O: (0.043851, 0.0, 0.029234)]",
+              "time": 0.08770108222961426,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "black": "(-0.336783, 0.58, 0.21)"
+              },
+              "witness_xz_by_part": {
+                "black": "(-0.336783, 0.21)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(-0.596783, 0.58, 0.32)",
+              "reason": "black",
+              "time": 0.08770108222961426,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 4
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        -2.0,
+        0.3199999928474426
+      ]
+    },
+    {
+      "all_candidate_hits_including_after_exit": {
+        "black": {
+          "center": [
+            0.6349999904632568,
+            2.0
+          ],
+          "fraction": 0.13124946900646176,
+          "tick": 6,
+          "time_s": 0.1021874911501077
+        },
+        "white": {
+          "center": [
+            0.3587499260902405,
+            2.0
+          ],
+          "fraction": 0.09531204235429096,
+          "tick": 5,
+          "time_s": 0.08492186737257151
+        }
+      },
+      "case": "transformed_front",
+      "direction": [
+        1.0,
+        0.0
+      ],
+      "first": "white",
+      "poses": [
+        [
+          1.0,
+          2.0,
+          1.5707963705062866
+        ],
+        [
+          1.0,
+          2.0,
+          1.5707963705062866
+        ]
+      ],
+      "settlements": {
+        "black": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-1.0, 0.58, 2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.35875, 0.58, 2.0)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (0.0, 0.0, -1.0), Y: (0.0, 1.0, 0.0), Z: (1.0, 0.0, 0.0), O: (1.0, 0.0, 2.0)]",
+              "time": 0.08492186754194127,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.618748, 0.47, 2.0)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.618748, 2.0)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.35875, 0.58, 2.0)",
+              "reason": "white",
+              "time": 0.08492186754194127,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "reject_birth": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-1.0, 0.58, 2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.35875, 0.58, 2.0)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (0.0, 0.0, -1.0), Y: (0.0, 1.0, 0.0), Z: (1.0, 0.0, 0.0), O: (1.0, 0.0, 2.0)]",
+              "time": 0.08492186754194127,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.618748, 0.47, 2.0)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.618748, 2.0)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.35875, 0.58, 2.0)",
+              "reason": "white",
+              "time": 0.08492186754194127,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "unselected": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-1.0, 0.58, 2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.35875, 0.58, 2.0)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (0.0, 0.0, -1.0), Y: (0.0, 1.0, 0.0), Z: (1.0, 0.0, 0.0), O: (1.0, 0.0, 2.0)]",
+              "time": 0.08492186754194127,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.618748, 0.47, 2.0)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.618748, 2.0)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.35875, 0.58, 2.0)",
+              "reason": "white",
+              "time": 0.08492186754194127,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        },
+        "white": {
+          "events": [
+            {
+              "damage": 1,
+              "direction": "(1.0, 0.0, 0.0)",
+              "expires": 1.6,
+              "faction": "player",
+              "id": 1,
+              "interceptable": false,
+              "kind": "player",
+              "position": "(-1.0, 0.58, 2.0)",
+              "speed": 16.0,
+              "time": 0.0,
+              "type": "shot"
+            },
+            {
+              "amount": 0,
+              "born_inside": false,
+              "hp": 5,
+              "id": 1,
+              "initial_overlap_or_touch": false,
+              "part": "white",
+              "parts": [
+                "white"
+              ],
+              "position": "(0.35875, 0.58, 2.0)",
+              "protected": false,
+              "relative_velocity_by_part": {
+                "white": "(16.0, 0.0, 0.0)"
+              },
+              "root_relative_velocity": "(16.0, 0.0, 0.0)",
+              "target": "fixture",
+              "target_angular_velocity": "(0.0, 0.0, 0.0)",
+              "target_pose": "[X: (0.0, 0.0, -1.0), Y: (0.0, 1.0, 0.0), Z: (1.0, 0.0, 0.0), O: (1.0, 0.0, 2.0)]",
+              "time": 0.08492186754194127,
+              "type": "target_hit",
+              "witness_xyz_by_part": {
+                "white": "(0.618748, 0.47, 2.0)"
+              },
+              "witness_xz_by_part": {
+                "white": "(0.618748, 2.0)"
+              }
+            },
+            {
+              "id": 1,
+              "kind": "player",
+              "position": "(0.35875, 0.58, 2.0)",
+              "reason": "white",
+              "time": 0.08492186754194127,
+              "type": "exit"
+            }
+          ],
+          "id": 1,
+          "target_hp": 5
+        }
+      },
+      "speed": 16.0,
+      "start": [
+        -1.0,
+        2.0
+      ]
+    }
+  ],
+  "parts": {
+    "black": {
+      "closed": true,
+      "edges": 18,
+      "material_override": "",
+      "relative_mesh_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+      "section": [
+        [
+          -0.4099999964237213,
+          -0.10499999672174454
+        ],
+        [
+          0.4099999964237213,
+          -0.10499999672174454
+        ],
+        [
+          0.4099999964237213,
+          0.625
+        ],
+        [
+          -0.4099999964237213,
+          0.625
+        ]
+      ],
+      "triangles": 12
+    },
+    "white": {
+      "closed": true,
+      "edges": 9,
+      "material_override": "ShieldPorcelain",
+      "relative_mesh_transform": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+      "section": [
+        [
+          -0.4099999964237213,
+          -0.10499999672174454
+        ],
+        [
+          -0.3331250250339508,
+          -0.20249997079372406
+        ],
+        [
+          0.3331250250339508,
+          -0.20249998569488525
+        ],
+        [
+          0.4099999964237213,
+          -0.10499999672174454
+        ]
+      ],
+      "triangles": 6
+    }
+  },
+  "rear_window_ticks": 35,
+  "room": [
+    {
+      "fraction": 0.46545454588803375,
+      "id": "WallBarrier/West",
+      "impact_center": [
+        -10.239999771118164,
+        0.0
+      ],
+      "position": [
+        -11.5,
+        -9.5
+      ],
+      "size": [
+        1.0,
+        19.0
+      ]
+    },
+    {
+      "fraction": 0.45681388510598075,
+      "id": "WallBarrier/ExitLeft",
+      "impact_center": [
+        -5.481766700744629,
+        -8.222649574279785
+      ],
+      "position": [
+        -10.5,
+        -9.5
+      ],
+      "size": [
+        9.0,
+        1.0
+      ]
+    },
+    {
+      "fraction": 0.45681388510598075,
+      "id": "WallBarrier/ExitRight",
+      "impact_center": [
+        5.481766700744629,
+        -8.222649574279785
+      ],
+      "position": [
+        1.5,
+        -9.5
+      ],
+      "size": [
+        9.0,
+        1.0
+      ]
+    },
+    {
+      "fraction": 0.46545454588803375,
+      "id": "WallBarrier/East",
+      "impact_center": [
+        10.239999771118164,
+        0.0
+      ],
+      "position": [
+        10.5,
+        -9.5
+      ],
+      "size": [
+        1.0,
+        19.0
+      ]
+    },
+    {
+      "fraction": 0.45777777830759686,
+      "id": "WallBarrier/Entry",
+      "impact_center": [
+        0.0,
+        8.239999771118164
+      ],
+      "position": [
+        -10.5,
+        8.5
+      ],
+      "size": [
+        21.0,
+        1.0
+      ]
+    },
+    {
+      "fraction": 0.45777777830759686,
+      "id": "GateBarrier/Exit",
+      "impact_center": [
+        0.0,
+        -8.239999771118164
+      ],
+      "position": [
+        -1.5,
+        -9.5
+      ],
+      "size": [
+        3.0,
+        1.0
+      ]
+    }
+  ],
+  "route": [
+    {
+      "distance_to_first": 0.8250000083446503,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.4950000047683716,
+        6.0
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.0
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 0
+    },
+    {
+      "distance_to_first": 0.8243019004050594,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.49501121044158936,
+        6.009966850280762
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.013333320617676
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 1
+    },
+    {
+      "distance_to_first": 0.8231179155688285,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.4951009750366211,
+        6.02990198135376
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.039999961853027
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 2
+    },
+    {
+      "distance_to_first": 0.8218714568460792,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.495403528213501,
+        6.059815883636475
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.079999923706055
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 3
+    },
+    {
+      "distance_to_first": 0.821196214983335,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.4961184859275818,
+        6.099740982055664
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.133333206176758
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 4
+    },
+    {
+      "distance_to_first": 0.8219301850169867,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.49750620126724243,
+        6.149750709533691
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.199999809265137
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 5
+    },
+    {
+      "distance_to_first": 0.8251064187042628,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.499877393245697,
+        6.209982395172119
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.279999732971191
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 6
+    },
+    {
+      "distance_to_first": 0.8319308147034731,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5035747289657593,
+        6.280666828155518
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.373332977294922
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 7
+    },
+    {
+      "distance_to_first": 0.8437508178426478,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5089443922042847,
+        6.362146377563477
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.479999542236328
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 8
+    },
+    {
+      "distance_to_first": 0.8620085829640096,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5162976980209351,
+        6.454888820648193
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.59999942779541
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 9
+    },
+    {
+      "distance_to_first": 0.8863694374398863,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5252312421798706,
+        6.552896022796631
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.72499942779541
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 10
+    },
+    {
+      "distance_to_first": 0.915889255375149,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5352328419685364,
+        6.652473449707031
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.84999942779541
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 11
+    },
+    {
+      "distance_to_first": 0.9502499758316845,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5460673570632935,
+        6.753707408905029
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        6.97499942779541
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 12
+    },
+    {
+      "distance_to_first": 0.9891209707556505,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5575109124183655,
+        6.856630325317383
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        7.09999942779541
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 13
+    },
+    {
+      "distance_to_first": 1.0321710106876498,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5693589448928833,
+        6.961231708526611
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        7.22499942779541
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 14
+    },
+    {
+      "distance_to_first": 1.0790734932833024,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5814313888549805,
+        7.067465782165527
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        7.34999942779541
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 15
+    },
+    {
+      "distance_to_first": 1.1295138619283436,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5935745239257813,
+        7.175260543823242
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        7.47499942779541
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 16
+    },
+    {
+      "distance_to_first": 1.1831933855370307,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.6056612133979797,
+        7.2845282554626465
+      ],
+      "move": [
+        0.0,
+        1.0
+      ],
+      "player": [
+        -1.0,
+        7.59999942779541
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 17
+    },
+    {
+      "distance_to_first": 1.2267808962730216,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.6080381870269775,
+        7.385885238647461
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.990571916103363,
+        7.715571403503418
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 18
+    },
+    {
+      "distance_to_first": 1.2596176856058308,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.6007966995239258,
+        7.4790143966674805
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.9717157483100891,
+        7.821715354919434
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 19
+    },
+    {
+      "distance_to_first": 1.2811116155685003,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.584038496017456,
+        7.563661575317383
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.9434314966201782,
+        7.918431282043457
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 20
+    },
+    {
+      "distance_to_first": 1.2907016412615784,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5578732490539551,
+        7.639620304107666
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.9057191610336304,
+        8.005719184875488
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 21
+    },
+    {
+      "distance_to_first": 1.280217679756328,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.5211049318313599,
+        7.693318843841553
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.8585786819458008,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 22
+    },
+    {
+      "distance_to_first": 1.2354673051834106,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.46684229373931885,
+        7.687830924987793
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.7981048822402954,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 23
+    },
+    {
+      "distance_to_first": 1.1857080364227295,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.40099018812179565,
+        7.681060791015625
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.7242977619171143,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 24
+    },
+    {
+      "distance_to_first": 1.1288467744681143,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.32379665970802307,
+        7.672982215881348
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.6371573209762573,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 25
+    },
+    {
+      "distance_to_first": 1.0660267926584632,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.2355763018131256,
+        7.66358757019043
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.5366834998130798,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 26
+    },
+    {
+      "distance_to_first": 0.9987427496910095,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.13671940565109253,
+        7.652900218963623
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.42287635803222656,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 27
+    },
+    {
+      "distance_to_first": 0.9300602288188715,
+      "first_part": "black",
+      "logical_muzzle": [
+        -0.02952083945274353,
+        7.641202926635742
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.29787635803222656,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 28
+    },
+    {
+      "distance_to_first": 0.8674119384372769,
+      "first_part": "black",
+      "logical_muzzle": [
+        0.07616613805294037,
+        7.629679203033447
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.17287635803222656,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 29
+    },
+    {
+      "distance_to_first": 0.811410790681839,
+      "first_part": "black",
+      "logical_muzzle": [
+        0.18029356002807617,
+        7.618485450744629
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        -0.04787635803222656,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 30
+    },
+    {
+      "distance_to_first": 0.7670719434004023,
+      "first_part": "black",
+      "logical_muzzle": [
+        0.28284144401550293,
+        7.607800483703613
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        0.07712364196777344,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 31
+    },
+    {
+      "distance_to_first": 0.7402316115653178,
+      "first_part": "black",
+      "logical_muzzle": [
+        0.38382595777511597,
+        7.5978217124938965
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        0.20212364196777344,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 32
+    },
+    {
+      "distance_to_first": 0.7176709980381379,
+      "first_part": "black",
+      "logical_muzzle": [
+        0.48330676555633545,
+        7.588758945465088
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        0.32712364196777344,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 33
+    },
+    {
+      "distance_to_first": 0.6996412278099046,
+      "first_part": "black",
+      "logical_muzzle": [
+        0.5813933610916138,
+        7.5808258056640625
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        0.45212364196777344,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 34
+    },
+    {
+      "distance_to_first": 0.6863698776766926,
+      "first_part": "black",
+      "logical_muzzle": [
+        0.6782483458518982,
+        7.574228763580322
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        0.5771236419677734,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 35
+    },
+    {
+      "distance_to_first": 0.6780519391731433,
+      "first_part": "black",
+      "logical_muzzle": [
+        0.7740870118141174,
+        7.569153785705566
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        0.7021236419677734,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 36
+    },
+    {
+      "distance_to_first": 0.6748410293873137,
+      "first_part": "black",
+      "logical_muzzle": [
+        0.8691725730895996,
+        7.565753936767578
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        0.8271236419677734,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 37
+    },
+    {
+      "distance_to_first": 0.6768415707775522,
+      "first_part": "black",
+      "logical_muzzle": [
+        0.9638060927391052,
+        7.564135551452637
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        0.9521236419677734,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 38
+    },
+    {
+      "distance_to_first": 0.675902679609897,
+      "first_part": "black",
+      "logical_muzzle": [
+        1.0583122968673706,
+        7.564350605010986
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        1.0771236419677734,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 39
+    },
+    {
+      "distance_to_first": 0.6751283347884955,
+      "first_part": "black",
+      "logical_muzzle": [
+        1.15302312374115,
+        7.56639289855957
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        1.2021236419677734,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 40
+    },
+    {
+      "distance_to_first": 0.6795454112997406,
+      "first_part": "black",
+      "logical_muzzle": [
+        1.2482590675354004,
+        7.570196151733398
+      ],
+      "move": [
+        1.0,
+        0.0
+      ],
+      "player": [
+        1.3271236419677734,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 41
+    },
+    {
+      "distance_to_first": 0.6875850860436378,
+      "first_part": "black",
+      "logical_muzzle": [
+        1.3323066234588623,
+        7.574880123138428
+      ],
+      "move": [
+        0.0,
+        0.0
+      ],
+      "player": [
+        1.4365681409835815,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 42
+    },
+    {
+      "distance_to_first": 0.6975014277607433,
+      "first_part": "black",
+      "logical_muzzle": [
+        1.4050397872924805,
+        7.579821586608887
+      ],
+      "move": [
+        0.0,
+        0.0
+      ],
+      "player": [
+        1.5304570198059082,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 43
+    },
+    {
+      "distance_to_first": 0.7078461919066805,
+      "first_part": "black",
+      "logical_muzzle": [
+        1.4662401676177979,
+        7.584537029266357
+      ],
+      "move": [
+        0.0,
+        0.0
+      ],
+      "player": [
+        1.608790397644043,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 44
+    },
+    {
+      "distance_to_first": 0.7174586021475562,
+      "first_part": "black",
+      "logical_muzzle": [
+        1.5156595706939697,
+        7.588669776916504
+      ],
+      "move": [
+        0.0,
+        0.0
+      ],
+      "player": [
+        1.6715681552886963,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 45
+    },
+    {
+      "distance_to_first": 0.7254439972755099,
+      "first_part": "black",
+      "logical_muzzle": [
+        1.5530647039413452,
+        7.591967582702637
+      ],
+      "move": [
+        0.0,
+        0.0
+      ],
+      "player": [
+        1.7187904119491577,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 46
+    },
+    {
+      "distance_to_first": 0.7311551037128263,
+      "first_part": "black",
+      "logical_muzzle": [
+        1.5782631635665894,
+        7.594264030456543
+      ],
+      "move": [
+        0.0,
+        0.0
+      ],
+      "player": [
+        1.7504570484161377,
+        8.069000244140625
+      ],
+      "target": [
+        1.0,
+        6.0
+      ],
+      "tick": 47
+    }
+  ],
+  "thin_walls": [
+    {
+      "angle": 0.0,
+      "center": [
+        0.0,
+        -0.2849999666213989
+      ],
+      "delta": [
+        0.0,
+        0.2666666805744171
+      ],
+      "expected_z": -0.28500000000000003,
+      "fraction": 0.5562501320149681,
+      "speed": 16.0,
+      "start": [
+        0.0,
+        -1.5
+      ],
+      "tick": 4,
+      "time_s": 0.07593750220024947
+    },
+    {
+      "angle": 25.0,
+      "center": [
+        -0.14321616291999817,
+        -0.30712804198265076
+      ],
+      "delta": [
+        0.11269821226596832,
+        0.24168209731578827
+      ],
+      "expected_z": -0.30712804198265076,
+      "fraction": 0.3542064849083585,
+      "speed": 16.0,
+      "start": [
+        -0.6339274048805237,
+        -1.359461784362793
+      ],
+      "tick": 4,
+      "time_s": 0.07257010808180597
+    },
+    {
+      "angle": -40.0,
+      "center": [
+        0.24743221700191498,
+        -0.29487818479537964
+      ],
+      "delta": [
+        -0.17141003906726837,
+        0.20427852869033813
+      ],
+      "expected_z": -0.2948781937360764,
+      "fraction": 0.18148938828060604,
+      "speed": 16.0,
+      "start": [
+        0.9641814231872559,
+        -1.149066686630249
+      ],
+      "tick": 4,
+      "time_s": 0.06969148980467677
+    },
+    {
+      "angle": 0.0,
+      "center": [
+        0.0,
+        -0.2849999666213989
+      ],
+      "delta": [
+        0.0,
+        2.0
+      ],
+      "expected_z": -0.28500000000000003,
+      "fraction": 0.6075000045821071,
+      "speed": 120.0,
+      "start": [
+        0.0,
+        -1.5
+      ],
+      "tick": 0,
+      "time_s": 0.010125000076368452
+    },
+    {
+      "angle": 25.0,
+      "center": [
+        -0.14321616291999817,
+        -0.30712807178497314
+      ],
+      "delta": [
+        0.8452365398406982,
+        1.8126156330108643
+      ],
+      "expected_z": -0.30712804198265076,
+      "fraction": 0.5805608586832295,
+      "speed": 120.0,
+      "start": [
+        -0.6339274048805237,
+        -1.359461784362793
+      ],
+      "tick": 0,
+      "time_s": 0.009676014311387158
+    },
+    {
+      "angle": -40.0,
+      "center": [
+        0.24743211269378662,
+        -0.29487818479537964
+      ],
+      "delta": [
+        -1.285575270652771,
+        1.5320888757705688
+      ],
+      "expected_z": -0.2948781937360764,
+      "fraction": 0.5575319363838248,
+      "speed": 120.0,
+      "start": [
+        0.9641814231872559,
+        -1.149066686630249
+      ],
+      "tick": 0,
+      "time_s": 0.009292198939730413
+    },
+    {
+      "angle": 0.0,
+      "center": [
+        0.0,
+        -0.2849999666213989
+      ],
+      "delta": [
+        0.0,
+        25.000001907348633
+      ],
+      "expected_z": -0.28500000000000003,
+      "fraction": 0.04859999665868308,
+      "speed": 1500.0,
+      "start": [
+        0.0,
+        -1.5
+      ],
+      "tick": 0,
+      "time_s": 0.0008099999443113847
+    },
+    {
+      "angle": 25.0,
+      "center": [
+        -0.14321613311767578,
+        -0.30712807178497314
+      ],
+      "delta": [
+        10.565457344055176,
+        22.657695770263672
+      ],
+      "expected_z": -0.30712804198265076,
+      "fraction": 0.046444867961575015,
+      "speed": 1500.0,
+      "start": [
+        -0.6339274048805237,
+        -1.359461784362793
+      ],
+      "tick": 0,
+      "time_s": 0.0007740811326929169
+    },
+    {
+      "angle": -40.0,
+      "center": [
+        0.24743211269378662,
+        -0.29487818479537964
+      ],
+      "delta": [
+        -16.069692611694336,
+        19.151111602783203
+      ],
+      "expected_z": -0.2948781937360764,
+      "fraction": 0.044602553383707735,
+      "speed": 1500.0,
+      "start": [
+        0.9641814231872559,
+        -1.149066686630249
+      ],
+      "tick": 0,
+      "time_s": 0.0007433758897284622
+    }
+  ],
+  "turn_oracle_s": 0.087725
+}
