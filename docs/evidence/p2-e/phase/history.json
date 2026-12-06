@@ -1,0 +1,84 @@
+{
+  "reference": "861605169e832e5f0d4b4a63a4f570442d0046d7",
+  "method": "git rev-list --parents and git ls-tree -r; original evidence excludes ARCHIVE.md status indexes and .gdignore; runtime includes assets, scenes, main.tscn and project.godot.",
+  "batches": [
+    {
+      "batch": "E.1",
+      "commit": "dde97ca900a9733c5ef41a96f514feb0445c4b1f",
+      "unique_parent": "88aedfc13d9c575946beecfa29f545acfca1da6e",
+      "changed_paths": 87,
+      "batch_evidence_directories": [
+        "docs/evidence/p2-e"
+      ],
+      "original_evidence_blobs": 46,
+      "original_evidence_mismatches_at_e5": [],
+      "archive_index_changes": [
+        "docs/evidence/p2-e/ARCHIVE.md"
+      ],
+      "runtime_files_at_commit": 108,
+      "changed_or_missing_runtime_files_at_e5": []
+    },
+    {
+      "batch": "E.2",
+      "commit": "b87d9a6905d10149e7090b3e7ad5e27513a5fe8b",
+      "unique_parent": "dde97ca900a9733c5ef41a96f514feb0445c4b1f",
+      "changed_paths": 79,
+      "batch_evidence_directories": [
+        "docs/evidence/p2-e/boss"
+      ],
+      "original_evidence_blobs": 42,
+      "original_evidence_mismatches_at_e5": [],
+      "archive_index_changes": [
+        "docs/evidence/p2-e/boss/ARCHIVE.md"
+      ],
+      "runtime_files_at_commit": 132,
+      "changed_or_missing_runtime_files_at_e5": []
+    },
+    {
+      "batch": "E.3",
+      "commit": "095f7fc93b6ed8279debe5ba6e27017bca079527",
+      "unique_parent": "b87d9a6905d10149e7090b3e7ad5e27513a5fe8b",
+      "changed_paths": 56,
+      "batch_evidence_directories": [
+        "docs/evidence/p2-e/infection"
+      ],
+      "original_evidence_blobs": 26,
+      "original_evidence_mismatches_at_e5": [],
+      "archive_index_changes": [
+        "docs/evidence/p2-e/infection/ARCHIVE.md"
+      ],
+      "runtime_files_at_commit": 152,
+      "changed_or_missing_runtime_files_at_e5": []
+    },
+    {
+      "batch": "E.4",
+      "commit": "ac1256f393e3428952bc35eff481106732f31fa4",
+      "unique_parent": "095f7fc93b6ed8279debe5ba6e27017bca079527",
+      "changed_paths": 69,
+      "batch_evidence_directories": [
+        "docs/evidence/p2-e/functions"
+      ],
+      "original_evidence_blobs": 37,
+      "original_evidence_mismatches_at_e5": [],
+      "archive_index_changes": [
+        "docs/evidence/p2-e/functions/ARCHIVE.md"
+      ],
+      "runtime_files_at_commit": 175,
+      "changed_or_missing_runtime_files_at_e5": []
+    },
+    {
+      "batch": "E.5",
+      "commit": "861605169e832e5f0d4b4a63a4f570442d0046d7",
+      "unique_parent": "ac1256f393e3428952bc35eff481106732f31fa4",
+      "changed_paths": 85,
+      "batch_evidence_directories": [
+        "docs/evidence/p2-e/composition"
+      ],
+      "original_evidence_blobs": 43,
+      "original_evidence_mismatches_at_e5": [],
+      "archive_index_changes": [],
+      "runtime_files_at_commit": 206,
+      "changed_or_missing_runtime_files_at_e5": []
+    }
+  ]
+}

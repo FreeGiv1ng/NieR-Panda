@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-06",
+  "fixed_input": "861605169e832e5f0d4b4a63a4f570442d0046d7",
+  "comparison_parent": "ac1256f393e3428952bc35eff481106732f31fa4",
+  "method": "Read private source and export files; compare exported GLB bytes to published historical digest and, for active files, the fixed Git blob and the worktree. No Blender re-export in E.6. Resource graph follows quoted literal res:// runtime references from the E.5 viewer.",
+  "blender_lineage": [
+    {
+      "version": "P2-A",
+      "generator": "specimens.py",
+      "generator_sha256": "dd6c8f25be8f3158429e03885cf545b839c93b0fad2b83810d1e49b7579b544a",
+      "models": [
+        {
+          "model": "cube",
+          "source_sha256": "c6e24bade9cd9c179b6e14eb9e20f398b03e366e408da665168d8b5e61db620f",
+          "export_sha256": "d63e8f4b0b9dd430b50dc03c05aef15cfd266b14a68cc29f0790e4a83c8c5f54",
+          "external_buffer_or_image_uris": 0,
+          "repository_glb": "assets/models/visual_tests/p2_a/cube.glb",
+          "repository_blob_matches": true
+        },
+        {
+          "model": "assembly",
+          "source_sha256": "d76263a7936903087e8cda09378a43ad6cab7ce302f36a659a52d6451ff932f1",
+          "export_sha256": "8659ebf109543f651d5747a64df65073639e636de2fa1ea9df6531e5d6e7247e",
+          "external_buffer_or_image_uris": 0,
+          "repository_glb": "assets/models/visual_tests/p2_a/assembly.glb",
+          "repository_blob_matches": true
+        },
+        {
+          "model": "cylinder",
+          "source_sha256": "246559fae4d70a7e3080b3640140cd1ee6c951200b0bc73172663951f422f6ca",
+          "export_sha256": "94ca65add86f87d6b97b1d6dd3b3dac15a7f1d5a9a40d440bc16fdf18c5c19ff",
+          "external_buffer_or_image_uris": 0,
+          "repository_glb": "assets/models/visual_tests/p2_a/cylinder.glb",
+          "repository_blob_matches": true
+        }
+      ]
+    },
+    {
+      "version": "P2-C",
+      "generator": "p2_c_models_v1.py",
+      "generator_sha256": "3b46c86fa32b9f490e390e50b97107836b33a9611b33e196dca5edb82bcf6667",
+      "models": [
+        {
+          "model": "cleaner",
+          "source_sha256": "c9db107cabfa4f23ace3a8cff76273eade043e4c691bb7be802760e0ee50d82e",
+          "export_sha256": "42ae87bf3986e2d8d22ad58490fefdbacadc519b5f60c1a3fe574f7fec74e99f",
+          "external_buffer_or_image_uris": 0,
+          "repository_glb": "assets/models/p2_c/cleaner.glb",
+          "repository_blob_matches": true
+        },
+        {
+          "model": "block",
+          "source_sha256": "17b27fc7fc252d3b89e46ed0f80a8c9287ca43748fe6ded68e38719b74994a49",
+          "export_sha256": "7358636b3775c30b6aafb6060bf49542ea57df33cfd36102c32b057efba6cfb4",
+          "external_buffer_or_image_uris": 0,
+          "repository_glb": "assets/models/p2_c/block.glb",
+          "repository_blob_matches": true
+        },
+        {
+          "model": "cylinder",
+          "source_sha256": "a52e3d4f5248413b824aca469d258a4b588d9204cc49f277ce76b65da41ce821",
+          "export_sha256": "0d833cfb5367a59f682e7f10726fea9342465af5a71f11d1df5c6fed2237c36c",
+          "external_buffer_or_image_uris": 0,
+          "repository_glb": "assets/models/p2_c/cylinder.glb",
+          "repository_blob_matches": true
+        },
+        {
+          "model": "sphere",
+          "source_sha256": "288c48e58da1e3d79bfab87275ce64aac74d26eb28b634c9b55a3b1923a6a685",
+          "export_sha256": "ccf5a85d9a5a08b732cb9935d4fb480a8864b7e2fcebaef1f6a40e31646b100c",
+          "external_buffer_or_image_uris": 0,
+          "repository_glb": "assets/models/p2_c/sphere.glb",
+          "repository_blob_matches": true
+        }
+      ]
+    },
+    {
+      "version": "E.2-first",
+      "generator": "panda_core_v1.py",
+      "generator_sha256": "4b4ce8ad5c9108d57d0b993bb8eba542738e8d8d1ac64fb83bd89f97da44829d",
+      "models": [
+        {
+          "model": "panda_core",
+          "source_sha256": "56302ec51116e33d998831d4c58ced92b41ff634c76fcc9cea6a19488b22c31c",
+          "export_sha256": "0216ed58c45fe4c0a689913747780731eedb06aba838eb7be63701aa37e69986",
+          "external_buffer_or_image_uris": 0
+        }
+      ]
+    },
+    {
+      "version": "E.2-R1",
+      "generator": "panda_core_r1.py",
+      "generator_sha256": "8cf1adeea18bb9401760ee19a1dfd6cbcbadf3798a7e4a5ba0d4d2c39836f7a8",
+      "models": [
+        {
+          "model": "panda_core",
+          "source_sha256": "bea75449138feec890c3f23a0a98846c69f2762fd028f81f23ce4d8fdb75abf5",
+          "export_sha256": "d1a8ddf6bbf57acfa0d8ad285ab6dbcbdc2de6ebce0acfc01210eb11a3b9838f",
+          "external_buffer_or_image_uris": 0,
+          "repository_glb": "assets/boss/panda_core.glb",
+          "repository_blob_matches": true
+        }
+      ]
+    }
+  ],
+  "viewer_reference_graph": {
+    "entry": "scenes/visual_tests/p2_e/composition/inspection.tscn",
+    "distinct_files_including_entry": 61,
+    "composition_files": 11,
+    "inherited_files_unchanged_from_parent": 50,
+    "direct_shared_dependencies": [
+      "assets/boss/panda_core.tscn",
+      "assets/boss/protection_grid.gdshader",
+      "assets/effects/p2_d/fragments.gd",
+      "assets/functions/entity.gd",
+      "assets/infection/region.gd",
+      "assets/models/p2_c/block_black.tscn",
+      "assets/models/p2_c/block_shield.tscn",
+      "assets/models/p2_c/cleaner.tscn",
+      "assets/models/p2_c/cylinder.tscn",
+      "assets/models/p2_c/sphere.tscn",
+      "assets/projectiles/p2_c/n.tscn",
+      "assets/projectiles/p2_c/player.tscn",
+      "assets/projectiles/p2_c/shot_sphere.tres",
+      "assets/projectiles/p2_c/y.tscn",
+      "scenes/visual_tests/p2_b/inspection.gd",
+      "scenes/visual_tests/p2_b/inspection.tscn",
+      "scenes/visual_tests/p2_d/event_demo.gd",
+      "scenes/visual_tests/p2_e/boss/scan.gd",
+      "scenes/visual_tests/p2_e/exhibits.gd",
+      "scenes/visual_tests/p2_e/functions/events.gd",
+      "scenes/visual_tests/p2_e/functions/layout.gd",
+      "scenes/visual_tests/p2_e/functions/supply.gd",
+      "scenes/visual_tests/p2_e/infection/event_marks.gd",
+      "scenes/visual_tests/p2_e/infection/presets.gd",
+      "scenes/visual_tests/p2_e/room_profiles.gd"
+    ]
+  }
+}

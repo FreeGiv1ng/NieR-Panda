@@ -155,3 +155,11 @@ R5 的 AS-S07 矩形采用贴地薄层、低透明淡青绿填充与内收直边
 九张战斗房卡复用 E.1 房型和相机、P2-C 实体、DEC-109 弹丸、P2-D 效果、E.2 Boss、E.3 感染区域及 E.4 功能结构。连接走廊与安全空间共五处，采用各自的诊断取景。布局脚本按配置挂接资源，外部事件时钟驱动教学、感染、保护、守护与 Boss 片段。实际传输起点、受护对象及恢复可攻击材质分别按房卡核对。正式部署、参考站位和人工相交在同一机位逐对象显隐，帧差计数包含抗锯齿与阴影。[房卡](../scenes/visual_tests/p2_e/composition/cards.gd) · [空间构建](../scenes/visual_tests/p2_e/composition/space.gd) · [试件与采集](evidence/p2-e/composition/FIRST_LOOK.md)
 
 按 F6 启动组合查看器。1～9 选战斗房，Tab 选连接空间，空格切换暂停，R 重播，Esc 重置。公开工程副本实测保留冻结配置。四份 `check_*.gd` 分别检查房卡及空间、组合事件、Boss 与遮挡、查看器操作。以 1920×1080、Forward+、4× MSAA 取原图和 60 Hz 采样帧，分别整理原像素画面、配对遮挡差异及 60 fps 影片，完整解码并核对源帧。公开证据保留 43 件送验原件，未打包的原始采集序列及本机快捷启动脚本按既有规范留在本地。[查看器](../scenes/visual_tests/p2_e/composition/inspection.tscn) · [证据整理](../tools/p2_e/review_composition.py) · [配对](../tools/p2_e/composition_probes.py) · [影片](../tools/p2_e/composition_media.py) · [正式归档](evidence/p2-e/composition/ARCHIVE.md)
+
+## P2-E.6 · 按固定版本重验
+
+从正式 Git 仓库运行下例。需要本机可执行的 Godot 4.7.2、Python、Git 和 Vulkan 图形设备。回归工具从 E.5 固定提交导出运行树及公开工程配置，在新的工作目录建立 Godot 缓存和用户目录，再运行查看器与专项。每项原始控制台输出及引擎日志都保存在本机 `build/` 下；命令中的输出路径单独保存本次结果。现行发布的模型、材质、Shader、场景和用户验收原件均按阶段索引追溯。[回归工具](../tools/p2_e/review_phase.py) · [资产及仓外源核对](evidence/p2-e/phase/ASSETS.md) · [阶段复审入口](evidence/p2-e/PHASE_REVIEW.md)
+
+```powershell
+python tools/p2_e/review_phase.py --godot godot --output build/e6-local-regression.json
+```
