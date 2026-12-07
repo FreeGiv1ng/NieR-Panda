@@ -1,0 +1,171 @@
+{
+  "boundary": {
+    "collider": "WallBarrier",
+    "local": [
+      0.0,
+      0.5,
+      -14.5
+    ],
+    "sector": [
+      0.0,
+      0.5,
+      -60.5
+    ]
+  },
+  "east": {
+    "collider": "WallBarrier",
+    "local": [
+      12.5,
+      0.5,
+      -1.0
+    ],
+    "sector": [
+      12.5,
+      0.5,
+      -47.0
+    ]
+  },
+  "entry_door": {
+    "collider": "GateBarrier",
+    "local": [
+      0.0,
+      0.5,
+      10.5
+    ],
+    "sector": [
+      0.0,
+      0.5,
+      -35.5
+    ]
+  },
+  "exit_door": {
+    "collider": "GateBarrier",
+    "local": [
+      0.0,
+      0.5,
+      -10.5
+    ],
+    "sector": [
+      0.0,
+      0.5,
+      -56.5
+    ]
+  },
+  "exit_left": {
+    "collider": "WallBarrier",
+    "local": [
+      -1.5,
+      0.5,
+      -12.0
+    ],
+    "sector": [
+      -1.5,
+      0.5,
+      -58.0
+    ]
+  },
+  "exit_right": {
+    "collider": "WallBarrier",
+    "local": [
+      1.5,
+      0.5,
+      -12.0
+    ],
+    "sector": [
+      1.5,
+      0.5,
+      -58.0
+    ]
+  },
+  "north": {
+    "collider": "WallBarrier",
+    "local": [
+      4.0,
+      0.5,
+      -10.5
+    ],
+    "sector": [
+      4.0,
+      0.5,
+      -56.5
+    ]
+  },
+  "outer_east": {
+    "collider": "WallBarrier",
+    "local": [
+      13.5,
+      0.5,
+      -1.0
+    ],
+    "sector": [
+      13.5,
+      0.5,
+      -47.0
+    ]
+  },
+  "outer_north": {
+    "collider": "WallBarrier",
+    "local": [
+      4.0,
+      0.5,
+      -11.5
+    ],
+    "sector": [
+      4.0,
+      0.5,
+      -57.5
+    ]
+  },
+  "outer_south": {
+    "collider": "WallBarrier",
+    "local": [
+      4.0,
+      0.5,
+      11.5
+    ],
+    "sector": [
+      4.0,
+      0.5,
+      -34.5
+    ]
+  },
+  "outer_west": {
+    "collider": "WallBarrier",
+    "local": [
+      -13.5,
+      0.5,
+      -1.0
+    ],
+    "sector": [
+      -13.5,
+      0.5,
+      -47.0
+    ]
+  },
+  "south": {
+    "collider": "WallBarrier",
+    "local": [
+      4.0,
+      0.5,
+      10.5
+    ],
+    "sector": [
+      4.0,
+      0.5,
+      -35.5
+    ]
+  },
+  "west": {
+    "collider": "WallBarrier",
+    "local": [
+      -12.5,
+      0.5,
+      -1.0
+    ],
+    "sector": [
+      -12.5,
+      0.5,
+      -47.0
+    ]
+  }
+}

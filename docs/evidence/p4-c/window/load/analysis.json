@@ -1,0 +1,209 @@
+{
+  "route": "load",
+  "checks": 56,
+  "failures": [],
+  "images": [
+    {
+      "name": "R3-battle-0.png",
+      "bytes": 274267,
+      "sha256": "f68cc21a85390ef1443507ed05a0cf6025baa072618f8c9da662be896c0e2fef"
+    },
+    {
+      "name": "R3-battle-60.png",
+      "bytes": 301708,
+      "sha256": "5ffd60694664d1cc8c36e2455f364e5f23eeaa424a9c86e75e22b08531e8d820"
+    },
+    {
+      "name": "R3-crossfire.png",
+      "bytes": 312468,
+      "sha256": "406ecea45ef24878b6cf5cc2be76e1de725dbd320213180f7b3e17a093e93f83"
+    },
+    {
+      "name": "R3-failure.png",
+      "bytes": 167202,
+      "sha256": "ed934b2e89e165e5fbcec7c6d16eb56a11bed0d44039234c52502240b8ed426f"
+    },
+    {
+      "name": "R3-prepare-0.png",
+      "bytes": 257109,
+      "sha256": "cf3be064836c17c80e866fdbd476ad841cdb70fbb9ce70710980afbe828cd606"
+    },
+    {
+      "name": "R3-reinfection.png",
+      "bytes": 332383,
+      "sha256": "c2da5d8fc5cb19c7f6c5b0595c048e5231fc0c02232f992dba4f3547d1e9d123"
+    },
+    {
+      "name": "R3-warning.png",
+      "bytes": 306930,
+      "sha256": "d8fd5014adf77824bc5e4a1485381d0d849a9f14641f4a8262b03c2e827b701b"
+    },
+    {
+      "name": "STORY-CP01-restored.png",
+      "bytes": 212416,
+      "sha256": "0583882b0420f59167b9a5c169083d7d1677f34cbf5e1eb38b8d8c8874a8b444"
+    }
+  ],
+  "releases": [
+    {
+      "account_closed": true,
+      "card": "STORY",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 1,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "R3",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 2,
+      "orphans": 0,
+      "room_released": true
+    }
+  ],
+  "all_after_120": {
+    "p50_ms": 16.667,
+    "p95_ms": 17.0,
+    "p99_ms": 17.947,
+    "p100_ms": 159.37,
+    "n": 3172,
+    "above_16_67_ms": 1573,
+    "above_25_ms": 4,
+    "max_row": {
+      "route_tick": "855",
+      "card": "R1",
+      "phase": "reconstruct",
+      "interval_us": "159370"
+    }
+  },
+  "r3": {
+    "p50_ms": 16.664,
+    "p95_ms": 17.111,
+    "p99_ms": 17.676,
+    "p100_ms": 20.514,
+    "n": 618,
+    "above_16_67_ms": 303,
+    "above_25_ms": 0,
+    "max_row": {
+      "route_tick": "2575",
+      "card": "R3",
+      "phase": "prepare",
+      "interval_us": "20514"
+    }
+  },
+  "r3_battle": {
+    "p50_ms": 16.665,
+    "p95_ms": 17.109,
+    "p99_ms": 17.63,
+    "p100_ms": 20.1,
+    "n": 575,
+    "above_16_67_ms": 283,
+    "above_25_ms": 0,
+    "max_row": {
+      "route_tick": "3295",
+      "card": "R3",
+      "phase": "battle",
+      "interval_us": "20100"
+    },
+    "combat_step_us": {
+      "p50_ms": 0.62,
+      "p95_ms": 0.994,
+      "p99_ms": 1.393,
+      "p100_ms": 1.56,
+      "n": 575,
+      "above_16_67_ms": 0,
+      "above_25_ms": 0
+    },
+    "view_sync_us": {
+      "p50_ms": 0.043,
+      "p95_ms": 0.057,
+      "p99_ms": 0.11,
+      "p100_ms": 0.215,
+      "n": 575,
+      "above_16_67_ms": 0,
+      "above_25_ms": 0
+    }
+  },
+  "long_frames": [
+    {
+      "route_tick": "297",
+      "card": "T2",
+      "phase": "battle",
+      "interval_us": "39247"
+    },
+    {
+      "route_tick": "855",
+      "card": "R1",
+      "phase": "reconstruct",
+      "interval_us": "159370"
+    },
+    {
+      "route_tick": "1356",
+      "card": "R1",
+      "phase": "battle",
+      "interval_us": "45393"
+    },
+    {
+      "route_tick": "3296",
+      "card": "STORY",
+      "phase": "passage",
+      "interval_us": "25583"
+    }
+  ],
+  "r3_peaks": {
+    "player_shots": 1,
+    "enemy_shots": 66,
+    "rotating_residuals": 42,
+    "combined": 66,
+    "live_enemies": 4
+  },
+  "r3_fired_by_kind": {
+    "y": 142,
+    "n": 40,
+    "player": 1
+  },
+  "rotating_firing": {
+    "observed_volleys": 24,
+    "first_due": 31.14999999999954,
+    "rest_peak_sample": {
+      "route_tick": "2931",
+      "phase": "battle",
+      "player_shots": "0",
+      "enemy_shots": "62",
+      "rotating_residuals": "39",
+      "combat_step_us": "810",
+      "view_sync_us": "40",
+      "grid_revision": "14",
+      "percent": "20.0",
+      "west_cells": "21",
+      "first_battle_tick": 2721
+    }
+  },
+  "rebuilds": [
+    {
+      "combat_step_us": 1121,
+      "event": {
+        "candidate": "A",
+        "change": {
+          "changed": [
+            "R3.A",
+            "R3.C"
+          ],
+          "restored": {
+            "R3.A": 21,
+            "R3.C": 13
+          }
+        },
+        "time": 38.64999999999954,
+        "type": "reinfection"
+      },
+      "tick": 3202,
+      "view_sync_us": 215
+    }
+  ],
+  "timing_input_sha256": "075158b4eff7450505669dbe96a8f6b5802f59d1060808076f1c44d452abeae9",
+  "screens_input_sha256": "075158b4eff7450505669dbe96a8f6b5802f59d1060808076f1c44d452abeae9"
+}

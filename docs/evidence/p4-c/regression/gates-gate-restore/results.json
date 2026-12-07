@@ -1,0 +1,150 @@
+{
+  "checks": [
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -30.5
+        ],
+        5,
+        ""
+      ],
+      "case": "gate-restore",
+      "check": "new process restores CP-01, story and teaching",
+      "passed": true
+    },
+    {
+      "actual": {
+        "restored": {
+          "STORY_ENTRY": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          },
+          "T1": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          },
+          "T2": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          },
+          "T2_ENTRY": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          }
+        },
+        "saved": {
+          "STORY_ENTRY": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          },
+          "T1": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          },
+          "T2": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          },
+          "T2_ENTRY": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          }
+        }
+      },
+      "case": "gate-restore",
+      "check": "saved and restored logical, movement and visual gates match",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "clear",
+        "success",
+        [
+          0.0,
+          -10.930999755859375
+        ],
+        5,
+        ""
+      ],
+      "case": "gate-restore",
+      "check": "can return from STORY to finished T2 but its southern door still blocks T1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "clear",
+        "success",
+        [
+          0.0,
+          -10.930999755859375
+        ],
+        5,
+        ""
+      ],
+      "case": "gate-restore",
+      "check": "process completed",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "observations": [
+    {
+      "gates": {
+        "STORY_ENTRY": {
+          "blocks": false,
+          "closed": false,
+          "visible": false
+        },
+        "T1": {
+          "blocks": false,
+          "closed": false,
+          "visible": false
+        },
+        "T2": {
+          "blocks": false,
+          "closed": false,
+          "visible": false
+        },
+        "T2_ENTRY": {
+          "blocks": true,
+          "closed": true,
+          "visible": true
+        }
+      },
+      "snapshot": "afa75c5f1eb45d9e92f10d4fa20ca541b1d03090f63ac68e32a587745af19d26",
+      "terminals": {
+        "T1": "success",
+        "T2": "success"
+      }
+    }
+  ],
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      0,
+      "STORY/passage"
+    ],
+    [
+      29,
+      "T2/clear"
+    ]
+  ],
+  "steps": 230
+}

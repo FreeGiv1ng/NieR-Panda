@@ -1,0 +1,163 @@
+{
+  "route": "source",
+  "checks": 55,
+  "failures": [],
+  "images": [
+    {
+      "name": "R3-battle-0.png",
+      "bytes": 275140,
+      "sha256": "0998cb95d6870ad96ec51fd0077b598ec73d4f8ed65f3ba7fd71d3c525cac7a7"
+    },
+    {
+      "name": "R3-battle-60.png",
+      "bytes": 260670,
+      "sha256": "69311552780132b3a47242d3cb85c823f7d6160fc7f0ce1c2529e471e98cde66"
+    },
+    {
+      "name": "R3-boundary-80.png",
+      "bytes": 146581,
+      "sha256": "160e9baa1a9eddf9320aa49f2ef52e5058a3f68c94cc265557d2b0d8cac4c184"
+    },
+    {
+      "name": "R3-clear-80.png",
+      "bytes": 219950,
+      "sha256": "b6a3256cb1e548174a38e79b3dc440c46546e567dbf7790d69fb53004782632f"
+    },
+    {
+      "name": "R3-crossfire.png",
+      "bytes": 307028,
+      "sha256": "7ece666cddeb11d6e3b13426c6fb71e1d113b68ce28b811c5ed60460e83f0580"
+    },
+    {
+      "name": "R3-prepare-0.png",
+      "bytes": 257324,
+      "sha256": "9e9836755825094c37e0be032a29bf6dc7db159f0020858eddeafbaa8197a7df"
+    }
+  ],
+  "releases": [
+    {
+      "account_closed": true,
+      "card": "STORY",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 1,
+      "orphans": 0,
+      "room_released": true
+    }
+  ],
+  "all_after_120": {
+    "p50_ms": 16.663,
+    "p95_ms": 17.012,
+    "p99_ms": 17.65,
+    "p100_ms": 142.531,
+    "n": 4019,
+    "above_16_67_ms": 1940,
+    "above_25_ms": 3,
+    "max_row": {
+      "route_tick": "855",
+      "card": "R1",
+      "phase": "reconstruct",
+      "interval_us": "142531"
+    }
+  },
+  "r3": {
+    "p50_ms": 16.665,
+    "p95_ms": 17.009,
+    "p99_ms": 17.229,
+    "p100_ms": 20.485,
+    "n": 1652,
+    "above_16_67_ms": 802,
+    "above_25_ms": 0,
+    "max_row": {
+      "route_tick": "2391",
+      "card": "R3",
+      "phase": "prepare",
+      "interval_us": "20485"
+    }
+  },
+  "r3_battle": {
+    "p50_ms": 16.667,
+    "p95_ms": 17.026,
+    "p99_ms": 17.219,
+    "p100_ms": 17.835,
+    "n": 952,
+    "above_16_67_ms": 467,
+    "above_25_ms": 0,
+    "max_row": {
+      "route_tick": "3243",
+      "card": "R3",
+      "phase": "battle",
+      "interval_us": "17835"
+    },
+    "combat_step_us": {
+      "p50_ms": 0.082,
+      "p95_ms": 0.775,
+      "p99_ms": 0.942,
+      "p100_ms": 1.35,
+      "n": 952,
+      "above_16_67_ms": 0,
+      "above_25_ms": 0
+    },
+    "view_sync_us": {
+      "p50_ms": 0.037,
+      "p95_ms": 0.056,
+      "p99_ms": 0.09,
+      "p100_ms": 0.257,
+      "n": 952,
+      "above_16_67_ms": 0,
+      "above_25_ms": 0
+    }
+  },
+  "long_frames": [
+    {
+      "route_tick": "297",
+      "card": "T2",
+      "phase": "battle",
+      "interval_us": "41250"
+    },
+    {
+      "route_tick": "855",
+      "card": "R1",
+      "phase": "reconstruct",
+      "interval_us": "142531"
+    },
+    {
+      "route_tick": "1172",
+      "card": "R1",
+      "phase": "battle",
+      "interval_us": "46859"
+    }
+  ],
+  "r3_peaks": {
+    "player_shots": 6,
+    "enemy_shots": 29,
+    "rotating_residuals": 13,
+    "combined": 34,
+    "live_enemies": 4
+  },
+  "r3_fired_by_kind": {
+    "y": 26,
+    "n": 8,
+    "player": 24
+  },
+  "rotating_firing": {
+    "observed_volleys": 4,
+    "first_due": 28.083333333333048,
+    "rest_peak_sample": {
+      "route_tick": "2747",
+      "phase": "battle",
+      "player_shots": "4",
+      "enemy_shots": "15",
+      "rotating_residuals": "7",
+      "combat_step_us": "422",
+      "view_sync_us": "113",
+      "grid_revision": "11",
+      "percent": "0.0",
+      "west_cells": "21",
+      "first_battle_tick": 2537
+    }
+  },
+  "rebuilds": [],
+  "timing_input_sha256": "075158b4eff7450505669dbe96a8f6b5802f59d1060808076f1c44d452abeae9",
+  "screens_input_sha256": "075158b4eff7450505669dbe96a8f6b5802f59d1060808076f1c44d452abeae9"
+}

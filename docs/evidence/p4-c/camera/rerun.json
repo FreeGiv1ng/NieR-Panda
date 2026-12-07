@@ -1,0 +1,27 @@
+{
+  "both_projects_inputs_equal": 303,
+  "engine": "Windows x64 4.7.2.stable.official.ed1daf0bf",
+  "exit_code": 0,
+  "byte_equal_outputs": [
+    {
+      "path": "camera.jsonl",
+      "bytes": 5237453,
+      "sha256": "76bb290b82b3c730ac7e1dad14dc1577695c62d23535a350588e607bbac22d9c"
+    },
+    {
+      "path": "visibility.jsonl",
+      "bytes": 2700450,
+      "sha256": "b9a106d16ed33cf26c44011ac0e788d213521ebf9d6cceb8d0953c4c4fafb02a"
+    },
+    {
+      "path": "geometry.json",
+      "bytes": 2144,
+      "sha256": "fb08cf6246d80c606c238eff3dbf6f631bfa7e91c275aa3a09a5c818101a0be1"
+    },
+    {
+      "path": "errors.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ]
+}

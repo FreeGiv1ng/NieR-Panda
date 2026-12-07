@@ -1,0 +1,280 @@
+{
+  "pair_key": [
+    "tick",
+    "kind",
+    "ordinal"
+  ],
+  "last_historical_tick": 2370,
+  "old": {
+    "sha256": "e1bd8f8b0a0cc3a6e5edea6be552246add8e4b8585843c4c17b2d141e98c3d2e",
+    "bytes": 7697722,
+    "lines": 7515
+  },
+  "new": {
+    "sha256": "790854dc4230ad8f219a4d90b31f1e3c8f32afa20bc7b08a140f058bbd8ae825",
+    "bytes": 16818108,
+    "lines": 14718
+  },
+  "fields": {
+    "step/gates/R3": {
+      "count": 1516,
+      "first_tick": 855,
+      "last_tick": 2370,
+      "first_values": [
+        "(absent)",
+        true
+      ]
+    },
+    "input/1/1": {
+      "count": 307,
+      "first_tick": 2063,
+      "last_tick": 2369,
+      "first_values": [
+        483.8529968261719,
+        483.8528137207031
+      ]
+    },
+    "step/camera/0/1": {
+      "count": 308,
+      "first_tick": 2063,
+      "last_tick": 2370,
+      "first_values": [
+        33.37862014770508,
+        33.378883361816406
+      ]
+    },
+    "step/camera/0/2": {
+      "count": 308,
+      "first_tick": 2063,
+      "last_tick": 2370,
+      "first_values": [
+        14.755959510803223,
+        14.756080627441406
+      ]
+    },
+    "step/motion/2/0": {
+      "count": 232,
+      "first_tick": 2063,
+      "last_tick": 2370,
+      "first_values": [
+        -0.9032713174819946,
+        -0.9032710790634155
+      ]
+    },
+    "step/motion/2/2": {
+      "count": 306,
+      "first_tick": 2063,
+      "last_tick": 2370,
+      "first_values": [
+        0.429069846868515,
+        0.4290704131126404
+      ]
+    },
+    "-recovery": {
+      "count": 1,
+      "first_tick": 2355,
+      "last_tick": 2355,
+      "first_values": [
+        null,
+        null
+      ]
+    },
+    "-phase": {
+      "count": 1,
+      "first_tick": 2356,
+      "last_tick": 2356,
+      "first_values": [
+        null,
+        null
+      ]
+    },
+    "step/phase": {
+      "count": 15,
+      "first_tick": 2356,
+      "last_tick": 2370,
+      "first_values": [
+        "boundary",
+        "passage"
+      ]
+    },
+    "step/motion/0/2": {
+      "count": 7,
+      "first_tick": 2364,
+      "last_tick": 2370,
+      "first_values": [
+        -0.6782626509666443,
+        -1.3806151151657104
+      ]
+    },
+    "step/motion/1": {
+      "count": 1,
+      "first_tick": 2364,
+      "last_tick": 2364,
+      "first_values": [
+        [
+          {
+            "from": [
+              -0.10193433612585068,
+              0.0,
+              -2.0576956272125244
+            ],
+            "t0": 0.0,
+            "t1": 0.4912765988233142,
+            "to": [
+              -0.0834774523973465,
+              0.0,
+              -2.069000005722046
+            ]
+          },
+          {
+            "from": [
+              -0.0834774523973465,
+              0.0,
+              -2.069000005722046
+            ],
+            "t0": 0.4912765988233142,
+            "t1": 1.0,
+            "to": [
+              -0.06436510384082794,
+              0.0,
+              -2.069000005722046
+            ]
+          }
+        ],
+        [
+          {
+            "from": [
+              -0.10193433612585068,
+              0.0,
+              -2.0576956272125244
+            ],
+            "t0": 0.0,
+            "t1": 1.0,
+            "to": [
+              -0.06436510384082794,
+              0.0,
+              -2.0807058811187744
+            ]
+          }
+        ]
+      ]
+    },
+    "step/position/2": {
+      "count": 7,
+      "first_tick": 2364,
+      "last_tick": 2370,
+      "first_values": [
+        -2.069000005722046,
+        -2.0807058811187744
+      ]
+    },
+    "step/sector_pos/1": {
+      "count": 7,
+      "first_tick": 2364,
+      "last_tick": 2370,
+      "first_values": [
+        -35.069000244140625,
+        -35.08070755004883
+      ]
+    },
+    "step/motion/0/0": {
+      "count": 6,
+      "first_tick": 2365,
+      "last_tick": 2370,
+      "first_values": [
+        2.0238864421844482,
+        2.0573325157165527
+      ]
+    },
+    "step/motion/1/0/from/2": {
+      "count": 6,
+      "first_tick": 2365,
+      "last_tick": 2370,
+      "first_values": [
+        -2.069000005722046,
+        -2.0807058811187744
+      ]
+    },
+    "step/motion/1/0/to/0": {
+      "count": 6,
+      "first_tick": 2365,
+      "last_tick": 2370,
+      "first_values": [
+        -0.03063366189599037,
+        -0.030076228082180023
+      ]
+    },
+    "step/motion/1/0/to/2": {
+      "count": 6,
+      "first_tick": 2365,
+      "last_tick": 2370,
+      "first_values": [
+        -2.0562310218811035,
+        -2.090792655944824
+      ]
+    },
+    "step/position/0": {
+      "count": 6,
+      "first_tick": 2365,
+      "last_tick": 2370,
+      "first_values": [
+        -0.03063366189599037,
+        -0.030076228082180023
+      ]
+    },
+    "step/sector_pos/0": {
+      "count": 6,
+      "first_tick": 2365,
+      "last_tick": 2370,
+      "first_values": [
+        -0.03063366189599037,
+        -0.030076228082180023
+      ]
+    },
+    "step/motion/1/0/from/0": {
+      "count": 5,
+      "first_tick": 2366,
+      "last_tick": 2370,
+      "first_values": [
+        -0.03063366189599037,
+        -0.030076228082180023
+      ]
+    },
+    "-finish": {
+      "count": 1,
+      "first_tick": 2370,
+      "last_tick": 2370,
+      "first_values": [
+        null,
+        null
+      ]
+    },
+    "+input": {
+      "count": 1,
+      "first_tick": 2370,
+      "last_tick": 2370,
+      "first_values": [
+        null,
+        null
+      ]
+    },
+    "-lifecycle": {
+      "count": 1,
+      "first_tick": 2370,
+      "last_tick": 2370,
+      "first_values": [
+        null,
+        null
+      ]
+    },
+    "+receipt": {
+      "count": 1,
+      "first_tick": 2370,
+      "last_tick": 2370,
+      "first_values": [
+        null,
+        null
+      ]
+    }
+  }
+}

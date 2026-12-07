@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL real handoff without R3 or end game at ["LINK-03", "passage", "active", (0.073321, -34.7981), 4, ""] actual=["LINK-03", "passage", "active", (0.073321, -34.7981), 4, ""]
+FAIL selected route finished at ["LINK-03", "passage", "active", (0.073321, -34.7981), 4, ""] actual=["LINK-03", "passage", "active", (0.073321, -34.7981), 4, ""]
+P4B branches steps=5266 failures=["real handoff without R3 or end game", "selected route finished"]

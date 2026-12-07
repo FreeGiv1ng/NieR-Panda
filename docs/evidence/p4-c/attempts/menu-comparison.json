@@ -1,0 +1,115 @@
+{
+  "runs": [
+    {
+      "mode": "source",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 16818108,
+      "lines": 14718,
+      "sha256": "790854dc4230ad8f219a4d90b31f1e3c8f32afa20bc7b08a140f058bbd8ae825",
+      "checks": 55,
+      "failures": [],
+      "steps": 4145,
+      "display_frames": 2073,
+      "passed": true
+    },
+    {
+      "mode": "readback",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 7833,
+      "lines": 14,
+      "sha256": "65a125a365c5da72e0e1d0a53f23f82cd2b102deac2cbb784deefee72401517d",
+      "checks": 4,
+      "failures": [],
+      "steps": 0,
+      "display_frames": 1,
+      "passed": true
+    },
+    {
+      "mode": "source",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 16818108,
+      "lines": 14718,
+      "sha256": "790854dc4230ad8f219a4d90b31f1e3c8f32afa20bc7b08a140f058bbd8ae825",
+      "checks": 55,
+      "failures": [],
+      "steps": 4145,
+      "display_frames": 9949,
+      "passed": true
+    },
+    {
+      "mode": "readback",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 7833,
+      "lines": 14,
+      "sha256": "65a125a365c5da72e0e1d0a53f23f82cd2b102deac2cbb784deefee72401517d",
+      "checks": 4,
+      "failures": [],
+      "steps": 0,
+      "display_frames": 1,
+      "passed": true
+    },
+    {
+      "mode": "local",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 25399434,
+      "lines": 16360,
+      "sha256": "9e75699ae2e10a924353076a1593aa3a65b3bde736194f858712ea1635d3e738",
+      "checks": 56,
+      "failures": [],
+      "steps": 4427,
+      "display_frames": 2214,
+      "passed": true
+    },
+    {
+      "mode": "local",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 25399434,
+      "lines": 16360,
+      "sha256": "9e75699ae2e10a924353076a1593aa3a65b3bde736194f858712ea1635d3e738",
+      "checks": 56,
+      "failures": [],
+      "steps": 4427,
+      "display_frames": 10626,
+      "passed": true
+    },
+    {
+      "mode": "load",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 20993403,
+      "lines": 11609,
+      "sha256": "ee3dd2d4598e096d4252562f560b5059b49d50acd832a1bd242ab1f350918984",
+      "checks": 55,
+      "failures": [],
+      "steps": 3296,
+      "display_frames": 1649,
+      "passed": true
+    },
+    {
+      "mode": "load",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 20989798,
+      "lines": 11606,
+      "sha256": "c37606509b0c75124e64ae39a16e252d420f51d8f9b07aa1231022c6d2465fe5",
+      "checks": 55,
+      "failures": [],
+      "steps": 3295,
+      "display_frames": 7909,
+      "passed": true
+    }
+  ],
+  "exact_bytes_equal": {
+    "source": true,
+    "readback": true,
+    "local": true,
+    "load": false
+  },
+  "passed": false
+}

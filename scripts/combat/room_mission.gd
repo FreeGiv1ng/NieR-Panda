@@ -165,8 +165,13 @@ func restore_state(data: Dictionary, at: float, actual_targets: Dictionary) -> b
 		return false
 	if data.deadline_left < -1.0 or data.spread_left < -1.0:
 		return false
-	if data.status == "active" and ((room == "R5") != (data.deadline_left >= 0.0) or (room == "R3") != (data.spread_left >= 0.0)):
-		return false
+	if data.status == "active":
+		if (room == "R5") != (data.deadline_left >= 0.0):
+			return false
+		# Only an unsealed R3 preparation frame can have a dormant source clock.
+		var dormant: bool = room == "R3" and not data.sealed and data.spread_left == -1.0
+		if not dormant and (room == "R3") != (data.spread_left >= 0.0):
+			return false
 	if data.status == "active" and (data.terminal_at != -1.0 or not data.reason.is_empty()):
 		return false
 	var ids := {}

@@ -1,0 +1,686 @@
+[
+  {
+    "script": "res://tools/p4_a/actor_checks.gd",
+    "rate": 60,
+    "mode": null,
+    "exit": 0,
+    "suite": "actors",
+    "files": [
+      {
+        "raw": "checks.json",
+        "baseline": "docs/evidence/p4-b/regression/checks/actors/checks.json.gz",
+        "baseline_sha256": "57d549a5388f731a82fad2fdb3e9696ef473dbe7ab49d1dd24ab56ee9a7bf0b7",
+        "run_sha256": "57d549a5388f731a82fad2fdb3e9696ef473dbe7ab49d1dd24ab56ee9a7bf0b7",
+        "baseline_bytes": 46200,
+        "run_bytes": 46200,
+        "byte_equal": true,
+        "archive": "actors/checks.json"
+      },
+      {
+        "raw": "engine.log",
+        "archive": "actors/engine.log"
+      },
+      {
+        "raw": "events.jsonl",
+        "baseline": "docs/evidence/p4-b/regression/checks/actors/events.jsonl.gz",
+        "baseline_sha256": "45dff0d5c375d42043b99e4b7b26a4a81e8b1228e48cccc6439cb8d0e2a1189e",
+        "run_sha256": "45dff0d5c375d42043b99e4b7b26a4a81e8b1228e48cccc6439cb8d0e2a1189e",
+        "baseline_bytes": 304452,
+        "run_bytes": 304452,
+        "byte_equal": true,
+        "archive": "actors/events.jsonl.gz"
+      }
+    ],
+    "checks": 279,
+    "passed": 279,
+    "failures": [],
+    "steps": null
+  },
+  {
+    "script": "res://tools/p4_a/boundaries.gd",
+    "rate": 60,
+    "mode": null,
+    "exit": 0,
+    "suite": "boundaries",
+    "files": [
+      {
+        "raw": "checks.json",
+        "baseline": "docs/evidence/p4-b/regression/checks/boundaries/checks.json.gz",
+        "baseline_sha256": "94f738f2f01d09757acd38ecbf7243791ed13aafa05488d4113e6f6d044405c3",
+        "run_sha256": "94f738f2f01d09757acd38ecbf7243791ed13aafa05488d4113e6f6d044405c3",
+        "baseline_bytes": 52392,
+        "run_bytes": 52392,
+        "byte_equal": true,
+        "archive": "boundaries/checks.json"
+      },
+      {
+        "raw": "engine.log",
+        "archive": "boundaries/engine.log"
+      }
+    ],
+    "checks": 101,
+    "passed": 101,
+    "failures": [],
+    "steps": null
+  },
+  {
+    "script": "res://tools/p4_a/deployment_checks.gd",
+    "rate": 60,
+    "mode": null,
+    "exit": 0,
+    "suite": "deployment",
+    "files": [
+      {
+        "raw": "deployment-events.jsonl",
+        "baseline": "docs/evidence/p4-b/regression/checks/deployment/deployment-events.jsonl.gz",
+        "baseline_sha256": "42aa9b062cd90736e34a2d193ac2d9cf7b3c08caf00164fd1d46adfe02191867",
+        "run_sha256": "42aa9b062cd90736e34a2d193ac2d9cf7b3c08caf00164fd1d46adfe02191867",
+        "baseline_bytes": 60620,
+        "run_bytes": 60620,
+        "byte_equal": true,
+        "archive": "deployment/deployment-events.jsonl.gz"
+      },
+      {
+        "raw": "deployment-results.json",
+        "baseline": "docs/evidence/p4-b/regression/checks/deployment/deployment-results.json.gz",
+        "baseline_sha256": "1c4e83f668f065dfc6aac4ab0d7d199cabd13e1d9474ecc59aa36cd560da63d4",
+        "run_sha256": "1c4e83f668f065dfc6aac4ab0d7d199cabd13e1d9474ecc59aa36cd560da63d4",
+        "baseline_bytes": 16086,
+        "run_bytes": 16086,
+        "byte_equal": true,
+        "archive": "deployment/deployment-results.json"
+      },
+      {
+        "raw": "engine.log",
+        "archive": "deployment/engine.log"
+      }
+    ],
+    "checks": 106,
+    "passed": 106,
+    "failures": [],
+    "steps": null
+  },
+  {
+    "script": "res://tools/p4_b/profile_checks.gd",
+    "rate": 60,
+    "mode": "gate-record",
+    "exit": 0,
+    "suite": "gates-gate-record",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "gates-gate-record/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "baseline": "docs/evidence/p4-b/gate-restore/after/gate-record/results.json",
+        "baseline_sha256": "3f94debef792e79d00918f245f018283208064c819eb9cca935f2215ad433a20",
+        "run_sha256": "3f94debef792e79d00918f245f018283208064c819eb9cca935f2215ad433a20",
+        "baseline_bytes": 4643,
+        "run_bytes": 4643,
+        "byte_equal": true,
+        "archive": "gates-gate-record/results.json"
+      }
+    ],
+    "checks": 13,
+    "passed": 13,
+    "failures": [],
+    "steps": 1031
+  },
+  {
+    "script": "res://tools/p4_b/profile_checks.gd",
+    "rate": 60,
+    "mode": "gate-restore",
+    "exit": 0,
+    "suite": "gates-gate-restore",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "gates-gate-restore/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "baseline": "docs/evidence/p4-b/gate-restore/after/gate-restore/results.json",
+        "baseline_sha256": "b96cbb2e00582a230944febfcf156e118f0e226bb4ca0bf5ea558938b1363a9d",
+        "run_sha256": "b96cbb2e00582a230944febfcf156e118f0e226bb4ca0bf5ea558938b1363a9d",
+        "baseline_bytes": 2936,
+        "run_bytes": 2936,
+        "byte_equal": true,
+        "archive": "gates-gate-restore/results.json"
+      }
+    ],
+    "checks": 4,
+    "passed": 4,
+    "failures": [],
+    "steps": 230
+  },
+  {
+    "script": "res://tools/p4_b/profile_checks.gd",
+    "rate": 60,
+    "mode": "gate-skip-record",
+    "exit": 0,
+    "suite": "gates-gate-skip-record",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "gates-gate-skip-record/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "baseline": "docs/evidence/p4-b/gate-restore/after/gate-skip-record/results.json",
+        "baseline_sha256": "1457d99b2152e6d9ccac5a9a6ffa680c3f2556af44a850761c140d3ead895f91",
+        "run_sha256": "1457d99b2152e6d9ccac5a9a6ffa680c3f2556af44a850761c140d3ead895f91",
+        "baseline_bytes": 2839,
+        "run_bytes": 2839,
+        "byte_equal": true,
+        "archive": "gates-gate-skip-record/results.json"
+      }
+    ],
+    "checks": 7,
+    "passed": 7,
+    "failures": [],
+    "steps": 327
+  },
+  {
+    "script": "res://tools/p4_b/profile_checks.gd",
+    "rate": 60,
+    "mode": "gate-skip-restore",
+    "exit": 0,
+    "suite": "gates-gate-skip-restore",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "gates-gate-skip-restore/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "baseline": "docs/evidence/p4-b/gate-restore/after/gate-skip-restore/results.json",
+        "baseline_sha256": "8052a36303c5ff74c9b8a0991e97af3e76adc0268ae90373468e9bdf78f0c723",
+        "run_sha256": "8052a36303c5ff74c9b8a0991e97af3e76adc0268ae90373468e9bdf78f0c723",
+        "baseline_bytes": 2834,
+        "run_bytes": 2834,
+        "byte_equal": true,
+        "archive": "gates-gate-skip-restore/results.json"
+      }
+    ],
+    "checks": 4,
+    "passed": 4,
+    "failures": [],
+    "steps": 230
+  },
+  {
+    "script": "res://tools/p4_b/profile_checks.gd",
+    "rate": 60,
+    "mode": "gate-t2-retry",
+    "exit": 0,
+    "suite": "gates-gate-t2-retry",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "gates-gate-t2-retry/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "baseline": "docs/evidence/p4-b/gate-restore/after/gate-t2-retry/results.json",
+        "baseline_sha256": "8e2cd10d1a08f496ffe931d59f7abf46e32c8263810def58e799b37e5f2bc099",
+        "run_sha256": "8e2cd10d1a08f496ffe931d59f7abf46e32c8263810def58e799b37e5f2bc099",
+        "baseline_bytes": 2685,
+        "run_bytes": 2685,
+        "byte_equal": true,
+        "archive": "gates-gate-t2-retry/results.json"
+      }
+    ],
+    "checks": 5,
+    "passed": 5,
+    "failures": [],
+    "steps": 766
+  },
+  {
+    "script": "res://tools/p4_b/route.gd",
+    "rate": 60,
+    "mode": "branches",
+    "exit": 1,
+    "suite": "old-branches",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "old-branches/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "baseline": "docs/evidence/p4-b-r01/routes/replay/branches-60/results.json",
+        "baseline_sha256": "1f67d59151ff2dc3c859c74b7ab2e6234091e2739c276130a96c7b905a956dbc",
+        "run_sha256": "9eccef46921454bbf316722ff006f9c01aaf1bebb7494050eb5e28f4d6f5aa30",
+        "baseline_bytes": 58417,
+        "run_bytes": 37034,
+        "byte_equal": false,
+        "changed_json_values": 36,
+        "paths": [
+          "/checks",
+          "/combat/LINK-03/function_claimed/",
+          "/combat/LINK-03/infection_pulse/",
+          "/combat/LINK-03/pulse/",
+          "/combat/R1/cancel/",
+          "/combat/R1/contact/",
+          "/combat/R1/exit/player",
+          "/combat/R1/exit/y",
+          "/combat/R1/infection_pulse/",
+          "/combat/R1/mission_terminal/",
+          "/combat/R1/pulse/",
+          "/combat/R1/shot/player",
+          "/combat/R1/shot/y",
+          "/combat/R1/target_death/",
+          "/combat/R1/target_hit/",
+          "/combat/R2/contact/",
+          "/combat/R2/damage/",
+          "/combat/R2/exit/player",
+          "/combat/R2/immune/",
+          "/combat/R2/infection_pulse/",
+          "/combat/R2/mission_terminal/",
+          "/combat/R2/pulse/",
+          "/combat/R2/shot/player",
+          "/combat/R2/target_death/",
+          "/combat/R2/target_hit/",
+          "/display_frames",
+          "/failures",
+          "/hits/R1.Left/1",
+          "/hits/R1.N02/1",
+          "/hits/R1.Right/1",
+          "/hits/R2.Flank/1",
+          "/hits/R2.N04-S/0",
+          "/hits/R2.N04-S/1",
+          "/hits/R2.N04/1",
+          "/phases",
+          "/steps"
+        ],
+        "archive": "old-branches/results.json"
+      },
+      {
+        "raw": "trace.jsonl",
+        "baseline": "docs/evidence/p4-b-r01/routes/replay/branches-60/trace.jsonl.gz",
+        "baseline_sha256": "b7be08a47632f660a9789a68962e98afcca17a43a723aaf7ee8216f2f34778e1",
+        "run_sha256": "9ecdc42235923d619b255691e5df20849aedd297d152ef58db0b17c93a02e88f",
+        "baseline_bytes": 25537461,
+        "run_bytes": 21012679,
+        "byte_equal": false,
+        "archive": "old-branches/trace.jsonl.gz"
+      }
+    ],
+    "checks": 51,
+    "passed": 49,
+    "failures": [
+      "real handoff without R3 or end game",
+      "selected route finished"
+    ],
+    "steps": 5266
+  },
+  {
+    "script": "res://tools/p4_b/route.gd",
+    "rate": 30,
+    "mode": "main",
+    "exit": 1,
+    "suite": "old-main",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "old-main/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "baseline": "docs/evidence/p4-b-r01/routes/replay/main-30/results.json",
+        "baseline_sha256": "d3c9d14887c4b5656ae1f445d06bef0af59f705d5a8b5874882d9cb19bae52dd",
+        "run_sha256": "cbc3f4adc4d4ea7a6fe12abbecabb943ed717d4784b3dcb6bc7e0ac36cc14076",
+        "baseline_bytes": 24277,
+        "run_bytes": 16048,
+        "byte_equal": false,
+        "changed_json_values": 5,
+        "paths": [
+          "/checks",
+          "/display_frames",
+          "/failures",
+          "/phases",
+          "/steps"
+        ],
+        "archive": "old-main/results.json"
+      },
+      {
+        "raw": "trace.jsonl",
+        "baseline": "docs/evidence/p4-b-r01/routes/replay/main-30/trace.jsonl.gz",
+        "baseline_sha256": "e1bd8f8b0a0cc3a6e5edea6be552246add8e4b8585843c4c17b2d141e98c3d2e",
+        "run_sha256": "3c08346600de5271aece75509049e5e1107fa188ac71454a80d4e61623bc154e",
+        "baseline_bytes": 7697722,
+        "run_bytes": 7713330,
+        "byte_equal": false,
+        "archive": "old-main/trace.jsonl.gz"
+      }
+    ],
+    "checks": 31,
+    "passed": 29,
+    "failures": [
+      "real handoff without R3 or end game",
+      "selected route finished"
+    ],
+    "steps": 2373
+  },
+  {
+    "script": "res://tools/p3_e/mission_trials.gd",
+    "rate": 144,
+    "mode": null,
+    "exit": 0,
+    "suite": "p3-e-144",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "p3-e-144/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "archive": "p3-e-144/results.json"
+      },
+      {
+        "raw": "trace.jsonl",
+        "baseline": "docs/evidence/p4-b/regression/traces/e/144/trace.jsonl.gz",
+        "baseline_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+        "run_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+        "baseline_bytes": 13744703,
+        "run_bytes": 13744703,
+        "byte_equal": true,
+        "archive": "p3-e-144/trace.jsonl.gz"
+      }
+    ],
+    "checks": 278,
+    "passed": 278,
+    "failures": [],
+    "steps": 13823
+  },
+  {
+    "script": "res://tools/p3_e/mission_trials.gd",
+    "rate": 30,
+    "mode": null,
+    "exit": 0,
+    "suite": "p3-e-30",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "p3-e-30/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "archive": "p3-e-30/results.json"
+      },
+      {
+        "raw": "trace.jsonl",
+        "baseline": "docs/evidence/p4-b/regression/traces/e/30/trace.jsonl.gz",
+        "baseline_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+        "run_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+        "baseline_bytes": 13744703,
+        "run_bytes": 13744703,
+        "byte_equal": true,
+        "archive": "p3-e-30/trace.jsonl.gz"
+      }
+    ],
+    "checks": 278,
+    "passed": 278,
+    "failures": [],
+    "steps": 13823
+  },
+  {
+    "script": "res://tools/p3_f/chain_checks.gd",
+    "rate": 144,
+    "mode": null,
+    "exit": 0,
+    "suite": "p3-f-144",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "p3-f-144/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "archive": "p3-f-144/results.json"
+      },
+      {
+        "raw": "trace.jsonl",
+        "baseline": "docs/evidence/p4-b/regression/traces/f-chain/144/trace.jsonl.gz",
+        "baseline_sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+        "run_sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+        "baseline_bytes": 4417587,
+        "run_bytes": 4417587,
+        "byte_equal": true,
+        "archive": "p3-f-144/trace.jsonl.gz"
+      }
+    ],
+    "checks": 139,
+    "passed": 139,
+    "failures": [],
+    "steps": 4713
+  },
+  {
+    "script": "res://tools/p3_f/chain_checks.gd",
+    "rate": 30,
+    "mode": null,
+    "exit": 0,
+    "suite": "p3-f-30",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "p3-f-30/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "archive": "p3-f-30/results.json"
+      },
+      {
+        "raw": "trace.jsonl",
+        "baseline": "docs/evidence/p4-b/regression/traces/f-chain/30/trace.jsonl.gz",
+        "baseline_sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+        "run_sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+        "baseline_bytes": 4417587,
+        "run_bytes": 4417587,
+        "byte_equal": true,
+        "archive": "p3-f-30/trace.jsonl.gz"
+      }
+    ],
+    "checks": 139,
+    "passed": 139,
+    "failures": [],
+    "steps": 4713
+  },
+  {
+    "script": "res://tools/p4_b/profile_checks.gd",
+    "rate": 60,
+    "mode": "restart",
+    "exit": 0,
+    "suite": "profile-restart",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "profile-restart/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "baseline": "docs/evidence/p4-b/profile/restart/results.json",
+        "baseline_sha256": "f5b20da7434f19b5ec2b061147e47dc86f75b701a4c7e1af40269bd5a69595ab",
+        "run_sha256": "f5b20da7434f19b5ec2b061147e47dc86f75b701a4c7e1af40269bd5a69595ab",
+        "baseline_bytes": 1455,
+        "run_bytes": 1455,
+        "byte_equal": true,
+        "archive": "profile-restart/results.json"
+      }
+    ],
+    "checks": 4,
+    "passed": 4,
+    "failures": [],
+    "steps": 371
+  },
+  {
+    "script": "res://tools/p4_b/profile_checks.gd",
+    "rate": 60,
+    "mode": "restore-bays",
+    "exit": 0,
+    "suite": "profile-restore-bays",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "profile-restore-bays/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "baseline": "docs/evidence/p4-b/profile/restore-bays/results.json",
+        "baseline_sha256": "fd171b7506fea1836a3930ee9a5bcccc975554efa286a83c88ba5d1bed76b77d",
+        "run_sha256": "fd171b7506fea1836a3930ee9a5bcccc975554efa286a83c88ba5d1bed76b77d",
+        "baseline_bytes": 6091,
+        "run_bytes": 6091,
+        "byte_equal": true,
+        "archive": "profile-restore-bays/results.json"
+      }
+    ],
+    "checks": 24,
+    "passed": 24,
+    "failures": [],
+    "steps": 1558
+  },
+  {
+    "script": "res://tools/p4_b/profile_checks.gd",
+    "rate": 60,
+    "mode": "skip-cp",
+    "exit": 0,
+    "suite": "profile-skip-cp",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "profile-skip-cp/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "baseline": "docs/evidence/p4-b/profile/skip-cp/results.json",
+        "baseline_sha256": "075d44feebcfb495368cd8333015dd56285984c0a113ec27e4095ed4da02d340",
+        "run_sha256": "075d44feebcfb495368cd8333015dd56285984c0a113ec27e4095ed4da02d340",
+        "baseline_bytes": 88177,
+        "run_bytes": 88177,
+        "byte_equal": true,
+        "archive": "profile-skip-cp/results.json.gz"
+      }
+    ],
+    "checks": 5,
+    "passed": 5,
+    "failures": [],
+    "steps": 31
+  },
+  {
+    "script": "res://tools/p4_b/profile_checks.gd",
+    "rate": 60,
+    "mode": "unfinished",
+    "exit": 0,
+    "suite": "profile-unfinished",
+    "files": [
+      {
+        "raw": "engine.log",
+        "archive": "profile-unfinished/engine.log"
+      },
+      {
+        "raw": "results.json",
+        "baseline": "docs/evidence/p4-b/profile/unfinished/results.json",
+        "baseline_sha256": "3d50542ca1f6a7f1c492135a31b6ae9e3bbaa528a84b6d5a1542d2316d00892b",
+        "run_sha256": "3d50542ca1f6a7f1c492135a31b6ae9e3bbaa528a84b6d5a1542d2316d00892b",
+        "baseline_bytes": 1389,
+        "run_bytes": 1389,
+        "byte_equal": true,
+        "archive": "profile-unfinished/results.json"
+      }
+    ],
+    "checks": 4,
+    "passed": 4,
+    "failures": [],
+    "steps": 203
+  },
+  {
+    "script": "res://tools/p4_a/r01_boundaries.gd",
+    "rate": 60,
+    "mode": null,
+    "exit": 0,
+    "suite": "r01",
+    "files": [
+      {
+        "raw": "checks.json",
+        "baseline": "docs/evidence/p4-b/regression/checks/r01/checks.json.gz",
+        "baseline_sha256": "9e7429ced2489f03ff1b58bdbfa128666fc632889439a7c0fbbda991732d73df",
+        "run_sha256": "9e7429ced2489f03ff1b58bdbfa128666fc632889439a7c0fbbda991732d73df",
+        "baseline_bytes": 159568,
+        "run_bytes": 159568,
+        "byte_equal": true,
+        "archive": "r01/checks.json.gz"
+      },
+      {
+        "raw": "engine.log",
+        "archive": "r01/engine.log"
+      }
+    ],
+    "checks": 196,
+    "passed": 196,
+    "failures": [],
+    "steps": null
+  },
+  {
+    "script": "res://tools/p4_a/r02_boundaries.gd",
+    "rate": 60,
+    "mode": null,
+    "exit": 0,
+    "suite": "r02",
+    "files": [
+      {
+        "raw": "checks.json",
+        "baseline": "docs/evidence/p4-b/regression/checks/r02/checks.json.gz",
+        "baseline_sha256": "b0c663d13b6b08750fcf03464e733cd8718072150130ccd8a36909b544e4cfc1",
+        "run_sha256": "b0c663d13b6b08750fcf03464e733cd8718072150130ccd8a36909b544e4cfc1",
+        "baseline_bytes": 1046532,
+        "run_bytes": 1046532,
+        "byte_equal": true,
+        "archive": "r02/checks.json.gz"
+      },
+      {
+        "raw": "engine.log",
+        "archive": "r02/engine.log"
+      }
+    ],
+    "checks": 314,
+    "passed": 314,
+    "failures": [],
+    "steps": null
+  },
+  {
+    "script": "res://tools/p4_b/space_check.gd",
+    "rate": 60,
+    "mode": null,
+    "exit": 1,
+    "suite": "space",
+    "files": [
+      {
+        "raw": "checks.json",
+        "baseline": "docs/evidence/p4-b/space/results.json",
+        "baseline_sha256": "9399dd9e981e05a7ab31b385b926dba08e07e754fd6aa68c41f46b5acebbc726",
+        "run_sha256": "469830c5b3329ada6e314b4a72f94bd6fb482cbfc7fbfab66566db79a077c512",
+        "baseline_bytes": 54351,
+        "run_bytes": 54410,
+        "byte_equal": false,
+        "changed_json_values": 3,
+        "paths": [
+          "/checks/31/ok",
+          "/checks/31/sample",
+          "/failures"
+        ],
+        "archive": "space/checks.json"
+      },
+      {
+        "raw": "engine.log",
+        "archive": "space/engine.log"
+      }
+    ],
+    "checks": 72,
+    "passed": 71,
+    "failures": [
+      "走廊 LINK-03: P4-B 末端位于区域 Z=-35.5"
+    ],
+    "steps": null
+  }
+]

@@ -364,6 +364,9 @@ func r2(clean: String) -> bool:
 	if not await walk(Vector2(0,-29.5)) or not await walk(Vector2(0,-33)): return false
 	if not await pulse_at(Vector2(0,-33)) or not await station(2): return false
 	if not await walk(Vector2(0,-34.7)): return false
+	return link03_arrival()
+
+func link03_arrival() -> bool:
 	return check("real handoff without R3 or end game",s.card==&"LINK-03" and flow.phase=="boundary" and not flow.victory_locked and s.grid.room_terminal("R3")=="active",where())
 
 func continue_game() -> bool:
@@ -394,6 +397,9 @@ func play() -> bool:
 		return true
 	return await r1(false) and await r2("zero")
 
+func window_sampler_script() -> Script:
+	return preload("res://tools/p4_b/window_sampler.gd")
+
 func run() -> void:
 	var args := OS.get_cmdline_user_args()
 	if args.size()<2:
@@ -412,7 +418,7 @@ func run() -> void:
 	flow = campaign.flow
 	ui = campaign.ui
 	if native:
-		sampler = load("res://tools/p4_b/window_sampler.gd").new()
+		sampler = window_sampler_script().new()
 		root.add_child(sampler)
 		sampler.start(campaign,folder,mode=="screens")
 	s.lifecycle.connect(func(kind,owner,gen,seq,step,at):

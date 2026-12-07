@@ -54,3 +54,7 @@ docs/evidence/p4-b/**/*.jsonl -text whitespace=cr-at-eol
 docs/evidence/p4-b-r01/**/*.json -text whitespace=cr-at-eol
 docs/evidence/p4-b-r01/**/*.csv -text whitespace=cr-at-eol
 docs/evidence/p4-b-r01/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+# Preserve R3 Windows traces, native frame samples and raw assertions.
+docs/evidence/p4-c/**/*.json -text whitespace=cr-at-eol
+docs/evidence/p4-c/**/*.csv -text whitespace=cr-at-eol
+docs/evidence/p4-c/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

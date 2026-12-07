@@ -1,6 +1,8 @@
 # 正式场景、会话与玩家控制
 
-Godot 4.7.2 的 F5 进入正式 P4-B 流程。首次游戏从 T1 (0,0,4) 出发，WASD 移动，鼠标即时瞄准，−Z 为推进方向。根 `main.tscn` 保留 P3 的 R1 单房入口，历史专项继续使用当时的配置。[正式入口](../scenes/game/campaign.tscn) · [P3-A 架构验收](evidence/p3-a/README.md) · [P3-B 实现与复现](evidence/p3-b/README.md)
+Godot 4.7.2 的 F5 进入正式流程。首次游戏从 T1 (0,0,4) 出发，WASD 移动，鼠标即时瞄准，−Z 为推进方向。P4-C 从 R2 经 H-02 连接 R3，止于休整区入口前。根 `main.tscn` 保留 P3 的 R1 单房入口，历史专项继续使用当时的配置。[正式入口](../scenes/game/campaign.tscn) · [P3-A 架构验收](evidence/p3-a/README.md) · [P3-B 实现与复现](evidence/p3-b/README.md)
+
+正式 R3 在准备期携带世界格集合，允许折返，传播截止为无穷。跨过激活线后部署四个稳定身份，锁门并从开战时刻安排首次传播。HUD 读取现有 InfectionWorld 的五区比例；RoomMission 统一判断存活、必要名单与当前比例。F5 在失败物理步开放已有重试界面，使同一次死亡在不同绘制率下均可于同一物理步确认。M→L 机位独立平移与改变镜距，按区域坐标跨帧保留滤波队列。[正式时序与回归](evidence/p4-c/README.md)
 
 ## P4-B 区域与会话
 

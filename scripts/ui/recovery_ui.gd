@@ -52,15 +52,22 @@ func _process(_delta: float) -> void:
 		_completion_page()
 		return
 	if page.is_empty():
-		var failure: String = flow.failure_reason()
-		if not failure.is_empty() and flow.session.generation != _failure_generation:
-			_failure_generation = flow.session.generation
-			_show_failure(failure)
+		if present_failure():
 			return
 		var id: String = flow.can_checkpoint()
 		_hint.text = "" if id.is_empty() else "E   " + id + "   检查点"
 	else:
 		_hint.text = ""
+
+func present_failure() -> bool:
+	if not page.is_empty() or flow.session.generation == _failure_generation:
+		return false
+	var reason: String = flow.failure_reason()
+	if reason.is_empty():
+		return false
+	_failure_generation = flow.session.generation
+	_show_failure(reason)
+	return true
 
 func _input(event: InputEvent) -> void:
 	if flow == null or not event is InputEventKey or not event.pressed or event.echo:

@@ -94,7 +94,7 @@ func advance(delta: float) -> void:
 			_tutorial_recorded = mark_tutorial_completed()
 			_next_marker_attempt = session.logic_seconds + 1.0
 	if phase == "prepare":
-		var edge := 4.5 if card in ["T1","T2"] else 6.5
+		var edge: float = session.room.clear_rows * 0.5 - 2.0
 		if position.z < edge:
 			if not session.deploy_enemies(Cards.roster(card), {}, {}, 0):
 				phase = "error"
@@ -103,7 +103,9 @@ func advance(delta: float) -> void:
 				push_error(last_error)
 				return
 			phase = "battle"
-			if card in ["T2", "R2"]:
+			if card == "R3":
+				session.mission.next_spread = session.logic_seconds + session.mission.spread_period
+			if card in ["T2", "R2", "R3"]:
 				_sealed_entries[card + "_ENTRY"] = true
 			_event("battle_started", {"room":card})
 	_refresh_gates()
@@ -140,9 +142,16 @@ func _walk(card: String, p: Vector3) -> void:
 		"LINK-03":
 			if p.z > 2.5:
 				_cross("R2")
-			elif p.z <= -1.5 and phase != "boundary":
+			elif p.z < -2.5:
+				_cross("R3")
+		"R3":
+			if phase == "prepare" and p.z > 10.5:
+				_cross("LINK-03")
+			elif phase == "clear" and p.z <= -13.5:
 				phase = "boundary"
 				_event("delivery_boundary", {"room":card})
+			elif phase == "boundary" and p.z > -10.5:
+				phase = "clear"
 
 
 func _cross(destination: String) -> void:
@@ -164,6 +173,9 @@ func _cross(destination: String) -> void:
 		phase = "prepare"
 		if destination == "T2":
 			_teaching_entry = session.grid.snapshot()
+		elif destination == "R3":
+			# Walking back across the preparation area must not consume a cycle.
+			session.mission.next_spread = INF
 	_refresh_gates()
 	_event("frame_entered", {"from":previous, "to":destination, "offset":offset})
 
@@ -172,6 +184,8 @@ func _refresh_gates() -> void:
 	var gates := _sealed_entries.duplicate()
 	for id in ["T1", "T2", "R1", "R2"]:
 		gates[id] = session.grid.room_terminal(id) != "success"
+	if session.room.sector == "DATA":
+		gates.R3 = session.grid.room_terminal("R3") != "success"
 	gates.STORY = not session.grid.access_ready("P-01")
 	if gates != closed_gates:
 		closed_gates = gates
@@ -244,7 +258,7 @@ func hint() -> String:
 			return "中央支持异常 · 通信失败\nCLEANER 将转入紧急独立执行。按 E 接管控制。"
 		"extract": return "P-01  ·  正在抽离"
 		"reconstruct": return "DATA SECTOR  ·  正在重组"
-		"boundary": return "LINK-03  ·  P4-B 交付边界"
+		"boundary": return "R3 出口  ·  前方为中段休整区接续边界"
 		"error": return last_error
 		"clear": return "%s 完成  ·  出口已开放" % session.card
 	match session.card:
@@ -258,5 +272,6 @@ func hint() -> String:
 			return "正式查杀已启动  ·  前往北侧 P-01 传输台"
 		&"R1": return "歼灭敌群并净化文件 A、B、C"
 		&"R2": return "歼灭追击者  ·  避开白锥，攻击黑色部位。地面净化可选。"
+		&"R3": return "歼灭敌群并同时净化五区中的四区  ·  净化活动源 S 可阻止再感染"
 		&"LINK-02", &"LINK-03": return "侧舱净化后，受伤时靠近可修复 1 HP"
 	return ""

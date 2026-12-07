@@ -1,0 +1,2868 @@
+{
+  "checks": [
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R3.N03-R",
+        "R3.N03",
+        "R3.N01",
+        "R3.N04"
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.N03-R 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(-2.0, 0.0, -1.0)"
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.N03 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(7.0, 0.0, 0.0)"
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.N01 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(4.0, 0.0, -4.0)"
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.N04 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-9.0, 0.0, -2.0)"
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.A 房卡位置、模板、地面与源身份",
+      "ok": true,
+      "sample": [
+        [
+          -8,
+          -7
+        ],
+        [
+          -7,
+          -7
+        ],
+        [
+          -6,
+          -7
+        ],
+        [
+          -9,
+          -6
+        ],
+        [
+          -8,
+          -6
+        ],
+        [
+          -7,
+          -6
+        ],
+        [
+          -6,
+          -6
+        ],
+        [
+          -5,
+          -6
+        ],
+        [
+          -9,
+          -5
+        ],
+        [
+          -8,
+          -5
+        ],
+        [
+          -7,
+          -5
+        ],
+        [
+          -6,
+          -5
+        ],
+        [
+          -5,
+          -5
+        ],
+        [
+          -9,
+          -4
+        ],
+        [
+          -8,
+          -4
+        ],
+        [
+          -7,
+          -4
+        ],
+        [
+          -6,
+          -4
+        ],
+        [
+          -5,
+          -4
+        ],
+        [
+          -8,
+          -3
+        ],
+        [
+          -7,
+          -3
+        ],
+        [
+          -6,
+          -3
+        ]
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.B 房卡位置、模板、地面与源身份",
+      "ok": true,
+      "sample": [
+        [
+          6,
+          -7
+        ],
+        [
+          7,
+          -7
+        ],
+        [
+          8,
+          -7
+        ],
+        [
+          5,
+          -6
+        ],
+        [
+          6,
+          -6
+        ],
+        [
+          7,
+          -6
+        ],
+        [
+          8,
+          -6
+        ],
+        [
+          9,
+          -6
+        ],
+        [
+          5,
+          -5
+        ],
+        [
+          6,
+          -5
+        ],
+        [
+          7,
+          -5
+        ],
+        [
+          8,
+          -5
+        ],
+        [
+          9,
+          -5
+        ],
+        [
+          5,
+          -4
+        ],
+        [
+          6,
+          -4
+        ],
+        [
+          7,
+          -4
+        ],
+        [
+          8,
+          -4
+        ],
+        [
+          9,
+          -4
+        ],
+        [
+          6,
+          -3
+        ],
+        [
+          7,
+          -3
+        ],
+        [
+          8,
+          -3
+        ]
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.C 房卡位置、模板、地面与源身份",
+      "ok": true,
+      "sample": [
+        [
+          -7,
+          -2
+        ],
+        [
+          -8,
+          -1
+        ],
+        [
+          -7,
+          -1
+        ],
+        [
+          -6,
+          -1
+        ],
+        [
+          -9,
+          0
+        ],
+        [
+          -8,
+          0
+        ],
+        [
+          -7,
+          0
+        ],
+        [
+          -6,
+          0
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          -8,
+          1
+        ],
+        [
+          -7,
+          1
+        ],
+        [
+          -6,
+          1
+        ],
+        [
+          -7,
+          2
+        ]
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.D 房卡位置、模板、地面与源身份",
+      "ok": true,
+      "sample": [
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ]
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.E 房卡位置、模板、地面与源身份",
+      "ok": true,
+      "sample": [
+        [
+          -6,
+          2
+        ],
+        [
+          -7,
+          3
+        ],
+        [
+          -6,
+          3
+        ],
+        [
+          -5,
+          3
+        ],
+        [
+          -6,
+          4
+        ]
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.S 房卡位置、模板、地面与源身份",
+      "ok": true,
+      "sample": []
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "只清外围格保持 0%",
+      "ok": true,
+      "sample": {
+        "changed": [
+          "R3.A"
+        ],
+        "direct": [],
+        "removed": {
+          "R3.A": [
+            "(-1, -2)",
+            "(0, -2)",
+            "(-2, -1)",
+            "(-1, -1)",
+            "(-2, 0)"
+          ]
+        },
+        "visited": []
+      }
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "实际五区与 HUD 20%",
+      "ok": true,
+      "sample": {
+        "changed": [
+          "R3.D"
+        ],
+        "direct": [
+          "R3.D"
+        ],
+        "removed": {
+          "R3.D": [
+            "(-1, -2)",
+            "(0, -2)",
+            "(1, -2)",
+            "(-2, -1)",
+            "(-1, -1)",
+            "(0, -1)",
+            "(1, -1)",
+            "(2, -1)",
+            "(-2, 0)",
+            "(-1, 0)",
+            "(0, 0)",
+            "(1, 0)",
+            "(2, 0)",
+            "(-2, 1)",
+            "(-1, 1)",
+            "(0, 1)",
+            "(1, 1)",
+            "(2, 1)",
+            "(-1, 2)",
+            "(0, 2)",
+            "(1, 2)"
+          ]
+        },
+        "visited": [
+          "R3.D"
+        ]
+      }
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "实际五区与 HUD 40%",
+      "ok": true,
+      "sample": {
+        "changed": [
+          "R3.C",
+          "R3.E"
+        ],
+        "direct": [
+          "R3.E"
+        ],
+        "removed": {
+          "R3.C": [
+            "(0, 2)"
+          ],
+          "R3.E": [
+            "(0, -1)",
+            "(-1, 0)",
+            "(0, 0)",
+            "(1, 0)",
+            "(0, 1)"
+          ]
+        },
+        "visited": [
+          "R3.E"
+        ]
+      }
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "实际五区与 HUD 60%",
+      "ok": true,
+      "sample": {
+        "changed": [
+          "R3.A",
+          "R3.C"
+        ],
+        "direct": [
+          "R3.C",
+          "R3.E"
+        ],
+        "removed": {
+          "R3.A": [
+            "(-2, 1)",
+            "(-1, 1)",
+            "(0, 1)",
+            "(-1, 2)",
+            "(0, 2)",
+            "(1, 2)"
+          ],
+          "R3.C": [
+            "(0, -2)",
+            "(-1, -1)",
+            "(0, -1)",
+            "(1, -1)",
+            "(-2, 0)",
+            "(-1, 0)",
+            "(0, 0)",
+            "(1, 0)",
+            "(2, 0)",
+            "(-1, 1)",
+            "(0, 1)",
+            "(1, 1)"
+          ]
+        },
+        "visited": [
+          "R3.C",
+          "R3.E"
+        ]
+      }
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "实际五区与 HUD 80%",
+      "ok": true,
+      "sample": {
+        "changed": [
+          "R3.B"
+        ],
+        "direct": [
+          "R3.B"
+        ],
+        "removed": {
+          "R3.B": [
+            "(-1, -2)",
+            "(0, -2)",
+            "(1, -2)",
+            "(-2, -1)",
+            "(-1, -1)",
+            "(0, -1)",
+            "(1, -1)",
+            "(2, -1)",
+            "(-2, 0)",
+            "(-1, 0)",
+            "(0, 0)",
+            "(1, 0)",
+            "(2, 0)",
+            "(-2, 1)",
+            "(-1, 1)",
+            "(0, 1)",
+            "(1, 1)",
+            "(2, 1)",
+            "(-1, 2)",
+            "(0, 2)",
+            "(1, 2)"
+          ]
+        },
+        "visited": [
+          "R3.B"
+        ]
+      }
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "实际五区与 HUD 100%",
+      "ok": true,
+      "sample": {
+        "changed": [
+          "R3.A"
+        ],
+        "direct": [
+          "R3.A"
+        ],
+        "removed": {
+          "R3.A": [
+            "(1, -2)",
+            "(0, -1)",
+            "(1, -1)",
+            "(2, -1)",
+            "(-1, 0)",
+            "(0, 0)",
+            "(1, 0)",
+            "(2, 0)",
+            "(1, 1)",
+            "(2, 1)"
+          ]
+        },
+        "visited": [
+          "R3.A",
+          "R3.C"
+        ]
+      }
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "真实传播后 100% 降至 40%",
+      "ok": true,
+      "sample": [
+        {
+          "card": "R3",
+          "case": "正式净区、部分格、真实 HUD 与再感染",
+          "event": {
+            "candidate": "A",
+            "change": {
+              "changed": [
+                "R3.A",
+                "R3.B",
+                "R3.C"
+              ],
+              "restored": {
+                "R3.A": 21,
+                "R3.B": 21,
+                "R3.C": 13
+              }
+            },
+            "time": 0.016666666666666666,
+            "type": "reinfection"
+          }
+        }
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.A 锚点、完整模板与显示",
+      "ok": true,
+      "sample": [
+        "(-1, -2)",
+        "(0, -2)",
+        "(1, -2)",
+        "(-2, -1)",
+        "(-1, -1)",
+        "(0, -1)",
+        "(1, -1)",
+        "(2, -1)",
+        "(-2, 0)",
+        "(-1, 0)",
+        "(0, 0)",
+        "(1, 0)",
+        "(2, 0)",
+        "(-2, 1)",
+        "(-1, 1)",
+        "(0, 1)",
+        "(1, 1)",
+        "(2, 1)",
+        "(-1, 2)",
+        "(0, 2)",
+        "(1, 2)"
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.B 锚点、完整模板与显示",
+      "ok": true,
+      "sample": [
+        "(-1, -2)",
+        "(0, -2)",
+        "(1, -2)",
+        "(-2, -1)",
+        "(-1, -1)",
+        "(0, -1)",
+        "(1, -1)",
+        "(2, -1)",
+        "(-2, 0)",
+        "(-1, 0)",
+        "(0, 0)",
+        "(1, 0)",
+        "(2, 0)",
+        "(-2, 1)",
+        "(-1, 1)",
+        "(0, 1)",
+        "(1, 1)",
+        "(2, 1)",
+        "(-1, 2)",
+        "(0, 2)",
+        "(1, 2)"
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.C 锚点、完整模板与显示",
+      "ok": true,
+      "sample": [
+        "(0, -2)",
+        "(-1, -1)",
+        "(0, -1)",
+        "(1, -1)",
+        "(-2, 0)",
+        "(-1, 0)",
+        "(0, 0)",
+        "(1, 0)",
+        "(2, 0)",
+        "(-1, 1)",
+        "(0, 1)",
+        "(1, 1)",
+        "(0, 2)"
+      ]
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.D 锚点、完整模板与显示",
+      "ok": true,
+      "sample": []
+    },
+    {
+      "case": "正式净区、部分格、真实 HUD 与再感染",
+      "check": "R3.E 锚点、完整模板与显示",
+      "ok": true,
+      "sample": []
+    },
+    {
+      "case": "准备区待机、跨房净化与回返",
+      "check": "经真实移动进入 R3 准备区",
+      "ok": true,
+      "sample": "(0.0, 0.0, 10.46667)"
+    },
+    {
+      "case": "准备区待机、跨房净化与回返",
+      "check": "准备区向后跨房付费净化 H-02",
+      "ok": true,
+      "sample": "(0.0, 0.0, 10.42889)"
+    },
+    {
+      "case": "准备区待机、跨房净化与回返",
+      "check": "门内准备超过 8 秒，无传播或预警",
+      "ok": true,
+      "sample": 8.500000000000002
+    },
+    {
+      "case": "准备区待机、跨房净化与回返",
+      "check": "准备区任务快照保留未启动时钟",
+      "ok": true,
+      "sample": {
+        "d04": "A",
+        "deadline_left": -1.0,
+        "integrity": 6,
+        "node_first": false,
+        "period": 8.0,
+        "reason": "",
+        "required": [],
+        "room": "R3",
+        "sealed": false,
+        "spread_left": -1.0,
+        "status": "active",
+        "terminal_at": -1.0
+      }
+    },
+    {
+      "case": "准备区待机、跨房净化与回返",
+      "check": "准备区内提前部分净化 D，任务进度仍为零",
+      "ok": true,
+      "sample": [
+        "(5.717401, 0.0, 8.657956)",
+        [
+          "(-1, -2)",
+          "(0, -2)",
+          "(1, -2)",
+          "(-2, -1)",
+          "(-1, -1)",
+          "(0, -1)",
+          "(1, -1)",
+          "(2, -1)",
+          "(-2, 0)",
+          "(-1, 0)",
+          "(0, 0)",
+          "(1, 0)",
+          "(2, 0)",
+          "(-2, 1)",
+          "(-1, 1)",
+          "(0, 1)",
+          "(1, 1)",
+          "(2, 1)"
+        ],
+        {
+          "changed": [
+            "R3.D"
+          ],
+          "direct": [],
+          "removed": {
+            "R3.D": [
+              "(-1, 2)",
+              "(0, 2)",
+              "(1, 2)"
+            ]
+          },
+          "visited": []
+        }
+      ]
+    },
+    {
+      "case": "准备区待机、跨房净化与回返",
+      "check": "返回走廊后继承已净化修复舱",
+      "ok": true,
+      "sample": "(-0.479089, 0.0, -2.484088)"
+    },
+    {
+      "case": "准备区待机、跨房净化与回返",
+      "check": "走廊南北门槛实际脉冲没有清到 R3 地面",
+      "ok": true,
+      "sample": {
+        "changed": [],
+        "direct": [
+          "LINK-03.H-02"
+        ],
+        "removed": {},
+        "visited": [
+          "LINK-03.H-02"
+        ]
+      }
+    },
+    {
+      "case": "准备区待机、跨房净化与回返",
+      "check": "重新进入并越过准备区才封门、部署并起算 8 秒",
+      "ok": true,
+      "sample": [
+        12.466666666666866,
+        20.466666666666868
+      ]
+    },
+    {
+      "case": "准备区待机、跨房净化与回返",
+      "check": "返回 R3 开战时保留 D 的部分格和实际网格",
+      "ok": true,
+      "sample": [
+        "(-1, -2)",
+        "(0, -2)",
+        "(1, -2)",
+        "(-2, -1)",
+        "(-1, -1)",
+        "(0, -1)",
+        "(1, -1)",
+        "(2, -1)",
+        "(-2, 0)",
+        "(-1, 0)",
+        "(0, 0)",
+        "(1, 0)",
+        "(2, 0)",
+        "(-2, 1)",
+        "(-1, 1)",
+        "(0, 1)",
+        "(1, 1)",
+        "(2, 1)"
+      ]
+    },
+    {
+      "case": "准备区待机、跨房净化与回返",
+      "check": "真实预警打开与首轮传播截止",
+      "ok": true,
+      "sample": [
+        12.466666666666866,
+        19.48333333333351,
+        [
+          {
+            "card": "R3",
+            "case": "准备区待机、跨房净化与回返",
+            "event": {
+              "candidate": "A",
+              "change": {
+                "changed": [],
+                "restored": {}
+              },
+              "time": 20.466666666666868,
+              "type": "reinfection"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "准备区待机、跨房净化与回返",
+      "check": "先歼灭仍须治理",
+      "ok": true,
+      "sample": {
+        "d04": "A",
+        "deadline_left": -1.0,
+        "integrity": 6,
+        "node_first": false,
+        "period": 8.0,
+        "reason": "",
+        "required": [
+          "R3.N01",
+          "R3.N03",
+          "R3.N03-R",
+          "R3.N04"
+        ],
+        "room": "R3",
+        "sealed": true,
+        "spread_left": 7.883333333333422,
+        "status": "active",
+        "terminal_at": -1.0
+      }
+    },
+    {
+      "case": "相同站位压力/两圆柱",
+      "check": "正式房卡配置部署",
+      "ok": true,
+      "sample": [
+        {
+          "key": "R3.N03-R",
+          "kind": "N03-R",
+          "overrides": {
+            "hp": 3
+          },
+          "point": "(-2.0, 0.0, -1.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N03",
+          "kind": "N03",
+          "overrides": {
+            "hp": 3,
+            "pattern": "YNYN"
+          },
+          "point": "(7.0, 0.0, 0.0)",
+          "required": true
+        }
+      ]
+    },
+    {
+      "case": "相同站位压力/两圆柱",
+      "check": "同一驻足输入比较四向旋转停发残弹与混合环",
+      "ok": true,
+      "sample": {
+        "case": "相同站位压力/两圆柱",
+        "elapsed": 4.8333333333333215,
+        "emitters_observed": [
+          "R3.N03-R",
+          "R3.N03"
+        ],
+        "hp": 4,
+        "peak": 70,
+        "roster": [
+          {
+            "key": "R3.N03-R",
+            "kind": "N03-R",
+            "overrides": {
+              "hp": 3
+            },
+            "point": "(-2.0, 0.0, -1.0)",
+            "required": true
+          },
+          {
+            "key": "R3.N03",
+            "kind": "N03",
+            "overrides": {
+              "hp": 3,
+              "pattern": "YNYN"
+            },
+            "point": "(7.0, 0.0, 0.0)",
+            "required": true
+          }
+        ],
+        "spinning_residual_during_rest_peak": 40
+      }
+    },
+    {
+      "case": "相同站位压力/四敌",
+      "check": "正式房卡配置部署",
+      "ok": true,
+      "sample": [
+        {
+          "key": "R3.N03-R",
+          "kind": "N03-R",
+          "overrides": {
+            "hp": 3
+          },
+          "point": "(-2.0, 0.0, -1.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N03",
+          "kind": "N03",
+          "overrides": {
+            "hp": 3,
+            "pattern": "YNYN"
+          },
+          "point": "(7.0, 0.0, 0.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N01",
+          "kind": "N01",
+          "overrides": {
+            "first": 1.1,
+            "hp": 1
+          },
+          "point": "(4.0, 0.0, -4.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N04",
+          "kind": "N04",
+          "overrides": {
+            "hp": 1
+          },
+          "point": "(-9.0, 0.0, -2.0)",
+          "required": true
+        }
+      ]
+    },
+    {
+      "case": "相同站位压力/四敌",
+      "check": "同一驻足输入比较四向旋转停发残弹与混合环",
+      "ok": true,
+      "sample": {
+        "case": "相同站位压力/四敌",
+        "elapsed": 4.8333333333333215,
+        "emitters_observed": [
+          "R3.N03-R",
+          "R3.N01",
+          "R3.N03"
+        ],
+        "hp": 3,
+        "peak": 72,
+        "roster": [
+          {
+            "key": "R3.N03-R",
+            "kind": "N03-R",
+            "overrides": {
+              "hp": 3
+            },
+            "point": "(-2.0, 0.0, -1.0)",
+            "required": true
+          },
+          {
+            "key": "R3.N03",
+            "kind": "N03",
+            "overrides": {
+              "hp": 3,
+              "pattern": "YNYN"
+            },
+            "point": "(7.0, 0.0, 0.0)",
+            "required": true
+          },
+          {
+            "key": "R3.N01",
+            "kind": "N01",
+            "overrides": {
+              "first": 1.1,
+              "hp": 1
+            },
+            "point": "(4.0, 0.0, -4.0)",
+            "required": true
+          },
+          {
+            "key": "R3.N04",
+            "kind": "N04",
+            "overrides": {
+              "hp": 1
+            },
+            "point": "(-9.0, 0.0, -2.0)",
+            "required": true
+          }
+        ],
+        "spinning_residual_during_rest_peak": 40
+      }
+    },
+    {
+      "case": "配对治理/两圆柱/源头",
+      "check": "同一房卡启动阵容对照",
+      "ok": true,
+      "sample": [
+        {
+          "key": "R3.N03-R",
+          "kind": "N03-R",
+          "overrides": {
+            "hp": 3
+          },
+          "point": "(-2.0, 0.0, -1.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N03",
+          "kind": "N03",
+          "overrides": {
+            "hp": 3,
+            "pattern": "YNYN"
+          },
+          "point": "(7.0, 0.0, 0.0)",
+          "required": true
+        }
+      ]
+    },
+    {
+      "case": "配对治理/两圆柱/源头",
+      "check": "两条治理路线按相同策略达标",
+      "ok": true,
+      "sample": {
+        "after_pulses": [
+          80.0,
+          4,
+          70.26666666666665,
+          4.166666666666657
+        ],
+        "case": "配对治理/两圆柱/源头",
+        "elapsed": 6.6999999999999815,
+        "energy": 31.53333333333302,
+        "hp": 4,
+        "paid_pulses": 2,
+        "progress": 80.0,
+        "source_infected": false,
+        "status": "success"
+      }
+    },
+    {
+      "case": "配对治理/两圆柱/局部",
+      "check": "同一房卡启动阵容对照",
+      "ok": true,
+      "sample": [
+        {
+          "key": "R3.N03-R",
+          "kind": "N03-R",
+          "overrides": {
+            "hp": 3
+          },
+          "point": "(-2.0, 0.0, -1.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N03",
+          "kind": "N03",
+          "overrides": {
+            "hp": 3,
+            "pattern": "YNYN"
+          },
+          "point": "(7.0, 0.0, 0.0)",
+          "required": true
+        }
+      ]
+    },
+    {
+      "case": "配对治理/两圆柱/局部",
+      "check": "两条治理路线按相同策略达标",
+      "ok": true,
+      "sample": {
+        "after_pulses": [
+          80.0,
+          4,
+          0.3666666666668732,
+          6.449999999999982
+        ],
+        "case": "配对治理/两圆柱/局部",
+        "elapsed": 6.449999999999982,
+        "energy": 0.3666666666668732,
+        "hp": 4,
+        "paid_pulses": 3,
+        "progress": 80.0,
+        "source_infected": true,
+        "status": "success"
+      }
+    },
+    {
+      "case": "配对治理/四敌/源头",
+      "check": "同一房卡启动阵容对照",
+      "ok": true,
+      "sample": [
+        {
+          "key": "R3.N03-R",
+          "kind": "N03-R",
+          "overrides": {
+            "hp": 3
+          },
+          "point": "(-2.0, 0.0, -1.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N03",
+          "kind": "N03",
+          "overrides": {
+            "hp": 3,
+            "pattern": "YNYN"
+          },
+          "point": "(7.0, 0.0, 0.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N01",
+          "kind": "N01",
+          "overrides": {
+            "first": 1.1,
+            "hp": 1
+          },
+          "point": "(4.0, 0.0, -4.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N04",
+          "kind": "N04",
+          "overrides": {
+            "hp": 1
+          },
+          "point": "(-9.0, 0.0, -2.0)",
+          "required": true
+        }
+      ]
+    },
+    {
+      "case": "配对治理/四敌/源头",
+      "check": "两条治理路线按相同策略达标",
+      "ok": true,
+      "sample": {
+        "after_pulses": [
+          80.0,
+          4,
+          70.26666666666665,
+          4.166666666666657
+        ],
+        "case": "配对治理/四敌/源头",
+        "elapsed": 7.699999999999978,
+        "energy": 15.53333333333299,
+        "hp": 4,
+        "paid_pulses": 2,
+        "progress": 80.0,
+        "source_infected": false,
+        "status": "success"
+      }
+    },
+    {
+      "case": "配对治理/四敌/局部",
+      "check": "同一房卡启动阵容对照",
+      "ok": true,
+      "sample": [
+        {
+          "key": "R3.N03-R",
+          "kind": "N03-R",
+          "overrides": {
+            "hp": 3
+          },
+          "point": "(-2.0, 0.0, -1.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N03",
+          "kind": "N03",
+          "overrides": {
+            "hp": 3,
+            "pattern": "YNYN"
+          },
+          "point": "(7.0, 0.0, 0.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N01",
+          "kind": "N01",
+          "overrides": {
+            "first": 1.1,
+            "hp": 1
+          },
+          "point": "(4.0, 0.0, -4.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N04",
+          "kind": "N04",
+          "overrides": {
+            "hp": 1
+          },
+          "point": "(-9.0, 0.0, -2.0)",
+          "required": true
+        }
+      ]
+    },
+    {
+      "case": "配对治理/四敌/局部",
+      "check": "两条治理路线按相同策略达标",
+      "ok": true,
+      "sample": {
+        "after_pulses": [
+          80.0,
+          5,
+          0.5666666666668618,
+          6.983333333333314
+        ],
+        "case": "配对治理/四敌/局部",
+        "elapsed": 11.600000000000156,
+        "energy": 0.5666666666694624,
+        "hp": 5,
+        "paid_pulses": 4,
+        "progress": 80.0,
+        "source_infected": true,
+        "status": "success"
+      }
+    },
+    {
+      "case": "DEC-117/spread_offset=-0.001/last=false/lethal=false",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R3.N03-R",
+        "R3.N03",
+        "R3.N01",
+        "R3.N04"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=-0.001/last=false/lethal=false",
+      "check": "R3.N03-R 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(-2.0, 0.0, -1.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=-0.001/last=false/lethal=false",
+      "check": "R3.N03 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(7.0, 0.0, 0.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=-0.001/last=false/lethal=false",
+      "check": "R3.N01 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(4.0, 0.0, -4.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=-0.001/last=false/lethal=false",
+      "check": "R3.N04 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-9.0, 0.0, -2.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=-0.001/last=false/lethal=false",
+      "check": "先后关系、A→C 与实际终态",
+      "ok": true,
+      "sample": [
+        "active",
+        80.0,
+        5
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=-0.001/last=false/lethal=false",
+      "check": "付款净化与再感染按各自绝对时刻结算",
+      "ok": true,
+      "sample": [
+        [
+          {
+            "card": "R3",
+            "case": "DEC-117/spread_offset=-0.001/last=false/lethal=false",
+            "event": {
+              "candidate": "A",
+              "change": {
+                "changed": [
+                  "R3.C"
+                ],
+                "restored": {
+                  "R3.C": 1
+                }
+              },
+              "time": 0.015666666666666666,
+              "type": "reinfection"
+            }
+          }
+        ],
+        [
+          {
+            "card": "R3",
+            "case": "DEC-117/spread_offset=-0.001/last=false/lethal=false",
+            "event": {
+              "change": {
+                "changed": [
+                  "R3.C",
+                  "R3.A"
+                ],
+                "direct": [
+                  "R3.A"
+                ],
+                "removed": {
+                  "R3.A": [
+                    "(-1, -2)",
+                    "(0, -2)",
+                    "(1, -2)",
+                    "(-2, -1)",
+                    "(-1, -1)",
+                    "(0, -1)",
+                    "(1, -1)",
+                    "(2, -1)",
+                    "(-2, 0)",
+                    "(-1, 0)",
+                    "(0, 0)",
+                    "(1, 0)",
+                    "(2, 0)",
+                    "(-2, 1)",
+                    "(-1, 1)",
+                    "(0, 1)",
+                    "(1, 1)",
+                    "(2, 1)",
+                    "(-1, 2)",
+                    "(0, 2)",
+                    "(1, 2)"
+                  ],
+                  "R3.C": [
+                    "(0, -2)",
+                    "(-1, -1)",
+                    "(0, -1)",
+                    "(1, -1)",
+                    "(-2, 0)",
+                    "(-1, 0)",
+                    "(0, 0)",
+                    "(1, 0)",
+                    "(2, 0)",
+                    "(-1, 1)",
+                    "(0, 1)",
+                    "(1, 1)",
+                    "(0, 2)"
+                  ]
+                },
+                "visited": [
+                  "R3.A",
+                  "R3.C"
+                ]
+              },
+              "id": -1,
+              "time": 0.016666666666666666,
+              "type": "infection_pulse"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=false/lethal=false",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R3.N03-R",
+        "R3.N03",
+        "R3.N01",
+        "R3.N04"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=false/lethal=false",
+      "check": "R3.N03-R 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(-2.0, 0.0, -1.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=false/lethal=false",
+      "check": "R3.N03 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(7.0, 0.0, 0.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=false/lethal=false",
+      "check": "R3.N01 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(4.0, 0.0, -4.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=false/lethal=false",
+      "check": "R3.N04 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-9.0, 0.0, -2.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=false/lethal=false",
+      "check": "先后关系、A→C 与实际终态",
+      "ok": true,
+      "sample": [
+        "active",
+        80.0,
+        5
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=false/lethal=false",
+      "check": "付款净化与再感染按各自绝对时刻结算",
+      "ok": true,
+      "sample": [
+        [
+          {
+            "card": "R3",
+            "case": "DEC-117/spread_offset=0.0/last=false/lethal=false",
+            "event": {
+              "candidate": "A",
+              "change": {
+                "changed": [
+                  "R3.C"
+                ],
+                "restored": {
+                  "R3.C": 1
+                }
+              },
+              "time": 0.016666666666666666,
+              "type": "reinfection"
+            }
+          }
+        ],
+        [
+          {
+            "card": "R3",
+            "case": "DEC-117/spread_offset=0.0/last=false/lethal=false",
+            "event": {
+              "change": {
+                "changed": [
+                  "R3.C",
+                  "R3.A"
+                ],
+                "direct": [
+                  "R3.A"
+                ],
+                "removed": {
+                  "R3.A": [
+                    "(-1, -2)",
+                    "(0, -2)",
+                    "(1, -2)",
+                    "(-2, -1)",
+                    "(-1, -1)",
+                    "(0, -1)",
+                    "(1, -1)",
+                    "(2, -1)",
+                    "(-2, 0)",
+                    "(-1, 0)",
+                    "(0, 0)",
+                    "(1, 0)",
+                    "(2, 0)",
+                    "(-2, 1)",
+                    "(-1, 1)",
+                    "(0, 1)",
+                    "(1, 1)",
+                    "(2, 1)",
+                    "(-1, 2)",
+                    "(0, 2)",
+                    "(1, 2)"
+                  ],
+                  "R3.C": [
+                    "(0, -2)",
+                    "(-1, -1)",
+                    "(0, -1)",
+                    "(1, -1)",
+                    "(-2, 0)",
+                    "(-1, 0)",
+                    "(0, 0)",
+                    "(1, 0)",
+                    "(2, 0)",
+                    "(-1, 1)",
+                    "(0, 1)",
+                    "(1, 1)",
+                    "(0, 2)"
+                  ]
+                },
+                "visited": [
+                  "R3.A",
+                  "R3.C"
+                ]
+              },
+              "id": -1,
+              "time": 0.016666666666666666,
+              "type": "infection_pulse"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.001/last=false/lethal=false",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R3.N03-R",
+        "R3.N03",
+        "R3.N01",
+        "R3.N04"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.001/last=false/lethal=false",
+      "check": "R3.N03-R 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(-2.0, 0.0, -1.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.001/last=false/lethal=false",
+      "check": "R3.N03 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(7.0, 0.0, 0.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.001/last=false/lethal=false",
+      "check": "R3.N01 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(4.0, 0.0, -4.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.001/last=false/lethal=false",
+      "check": "R3.N04 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-9.0, 0.0, -2.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.001/last=false/lethal=false",
+      "check": "先后关系、A→C 与实际终态",
+      "ok": true,
+      "sample": [
+        "active",
+        40.0,
+        5
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.001/last=false/lethal=false",
+      "check": "付款净化与再感染按各自绝对时刻结算",
+      "ok": true,
+      "sample": [
+        [
+          {
+            "card": "R3",
+            "case": "DEC-117/spread_offset=0.001/last=false/lethal=false",
+            "event": {
+              "candidate": "A",
+              "change": {
+                "changed": [
+                  "R3.A",
+                  "R3.C"
+                ],
+                "restored": {
+                  "R3.A": 21,
+                  "R3.C": 13
+                }
+              },
+              "time": 0.017666666666666667,
+              "type": "reinfection"
+            }
+          }
+        ],
+        [
+          {
+            "card": "R3",
+            "case": "DEC-117/spread_offset=0.001/last=false/lethal=false",
+            "event": {
+              "change": {
+                "changed": [
+                  "R3.C",
+                  "R3.A"
+                ],
+                "direct": [
+                  "R3.A"
+                ],
+                "removed": {
+                  "R3.A": [
+                    "(-1, -2)",
+                    "(0, -2)",
+                    "(1, -2)",
+                    "(-2, -1)",
+                    "(-1, -1)",
+                    "(0, -1)",
+                    "(1, -1)",
+                    "(2, -1)",
+                    "(-2, 0)",
+                    "(-1, 0)",
+                    "(0, 0)",
+                    "(1, 0)",
+                    "(2, 0)",
+                    "(-2, 1)",
+                    "(-1, 1)",
+                    "(0, 1)",
+                    "(1, 1)",
+                    "(2, 1)",
+                    "(-1, 2)",
+                    "(0, 2)",
+                    "(1, 2)"
+                  ],
+                  "R3.C": [
+                    "(0, -2)",
+                    "(-1, -1)",
+                    "(0, -1)",
+                    "(1, -1)",
+                    "(-2, 0)",
+                    "(-1, 0)",
+                    "(0, 0)",
+                    "(1, 0)",
+                    "(2, 0)",
+                    "(-1, 1)",
+                    "(0, 1)",
+                    "(1, 1)"
+                  ]
+                },
+                "visited": [
+                  "R3.A",
+                  "R3.C"
+                ]
+              },
+              "id": -1,
+              "time": 0.016666666666666666,
+              "type": "infection_pulse"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=false",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R3.N03-R",
+        "R3.N03",
+        "R3.N01",
+        "R3.N04"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=false",
+      "check": "R3.N03-R 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(-2.0, 0.0, -1.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=false",
+      "check": "R3.N03 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(7.0, 0.0, 0.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=false",
+      "check": "R3.N01 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(4.0, 0.0, -4.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=false",
+      "check": "R3.N04 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-9.0, 0.0, -2.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=false",
+      "check": "先后关系、A→C 与实际终态",
+      "ok": true,
+      "sample": [
+        "success",
+        80.0,
+        5
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=false",
+      "check": "付款净化与再感染按各自绝对时刻结算",
+      "ok": true,
+      "sample": [
+        [
+          {
+            "card": "R3",
+            "case": "DEC-117/spread_offset=0.0/last=true/lethal=false",
+            "event": {
+              "candidate": "A",
+              "change": {
+                "changed": [
+                  "R3.C"
+                ],
+                "restored": {
+                  "R3.C": 1
+                }
+              },
+              "time": 0.016666666666666666,
+              "type": "reinfection"
+            }
+          }
+        ],
+        [
+          {
+            "card": "R3",
+            "case": "DEC-117/spread_offset=0.0/last=true/lethal=false",
+            "event": {
+              "change": {
+                "changed": [
+                  "R3.C",
+                  "R3.A"
+                ],
+                "direct": [
+                  "R3.A"
+                ],
+                "removed": {
+                  "R3.A": [
+                    "(-1, -2)",
+                    "(0, -2)",
+                    "(1, -2)",
+                    "(-2, -1)",
+                    "(-1, -1)",
+                    "(0, -1)",
+                    "(1, -1)",
+                    "(2, -1)",
+                    "(-2, 0)",
+                    "(-1, 0)",
+                    "(0, 0)",
+                    "(1, 0)",
+                    "(2, 0)",
+                    "(-2, 1)",
+                    "(-1, 1)",
+                    "(0, 1)",
+                    "(1, 1)",
+                    "(2, 1)",
+                    "(-1, 2)",
+                    "(0, 2)",
+                    "(1, 2)"
+                  ],
+                  "R3.C": [
+                    "(0, -2)",
+                    "(-1, -1)",
+                    "(0, -1)",
+                    "(1, -1)",
+                    "(-2, 0)",
+                    "(-1, 0)",
+                    "(0, 0)",
+                    "(1, 0)",
+                    "(2, 0)",
+                    "(-1, 1)",
+                    "(0, 1)",
+                    "(1, 1)",
+                    "(0, 2)"
+                  ]
+                },
+                "visited": [
+                  "R3.A",
+                  "R3.C"
+                ]
+              },
+              "id": -1,
+              "time": 0.016666666666666666,
+              "type": "infection_pulse"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=false",
+      "check": "最后一敌与净化真正同刻，统一锁定",
+      "ok": true,
+      "sample": [
+        {
+          "card": "R3",
+          "case": "DEC-117/spread_offset=0.0/last=true/lethal=false",
+          "event": {
+            "target": "R3.N01",
+            "time": 0.016666666666666666,
+            "type": "target_death"
+          }
+        }
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=true",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R3.N03-R",
+        "R3.N03",
+        "R3.N01",
+        "R3.N04"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=true",
+      "check": "R3.N03-R 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(-2.0, 0.0, -1.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=true",
+      "check": "R3.N03 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(7.0, 0.0, 0.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=true",
+      "check": "R3.N01 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(4.0, 0.0, -4.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=true",
+      "check": "R3.N04 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-9.0, 0.0, -2.0)"
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=true",
+      "check": "先后关系、A→C 与实际终态",
+      "ok": true,
+      "sample": [
+        "failure",
+        80.0,
+        0
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=true",
+      "check": "付款净化与再感染按各自绝对时刻结算",
+      "ok": true,
+      "sample": [
+        [
+          {
+            "card": "R3",
+            "case": "DEC-117/spread_offset=0.0/last=true/lethal=true",
+            "event": {
+              "candidate": "A",
+              "change": {
+                "changed": [
+                  "R3.C"
+                ],
+                "restored": {
+                  "R3.C": 1
+                }
+              },
+              "time": 0.016666666666666666,
+              "type": "reinfection"
+            }
+          }
+        ],
+        [
+          {
+            "card": "R3",
+            "case": "DEC-117/spread_offset=0.0/last=true/lethal=true",
+            "event": {
+              "change": {
+                "changed": [
+                  "R3.C",
+                  "R3.A"
+                ],
+                "direct": [
+                  "R3.A"
+                ],
+                "removed": {
+                  "R3.A": [
+                    "(-1, -2)",
+                    "(0, -2)",
+                    "(1, -2)",
+                    "(-2, -1)",
+                    "(-1, -1)",
+                    "(0, -1)",
+                    "(1, -1)",
+                    "(2, -1)",
+                    "(-2, 0)",
+                    "(-1, 0)",
+                    "(0, 0)",
+                    "(1, 0)",
+                    "(2, 0)",
+                    "(-2, 1)",
+                    "(-1, 1)",
+                    "(0, 1)",
+                    "(1, 1)",
+                    "(2, 1)",
+                    "(-1, 2)",
+                    "(0, 2)",
+                    "(1, 2)"
+                  ],
+                  "R3.C": [
+                    "(0, -2)",
+                    "(-1, -1)",
+                    "(0, -1)",
+                    "(1, -1)",
+                    "(-2, 0)",
+                    "(-1, 0)",
+                    "(0, 0)",
+                    "(1, 0)",
+                    "(2, 0)",
+                    "(-1, 1)",
+                    "(0, 1)",
+                    "(1, 1)",
+                    "(0, 2)"
+                  ]
+                },
+                "visited": [
+                  "R3.A",
+                  "R3.C"
+                ]
+              },
+              "id": -1,
+              "time": 0.016666666666666666,
+              "type": "infection_pulse"
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "case": "DEC-117/spread_offset=0.0/last=true/lethal=true",
+      "check": "最后一敌与净化真正同刻，统一锁定",
+      "ok": true,
+      "sample": [
+        {
+          "card": "R3",
+          "case": "DEC-117/spread_offset=0.0/last=true/lethal=true",
+          "event": {
+            "target": "R3.N01",
+            "time": 0.016666666666666666,
+            "type": "target_death"
+          }
+        }
+      ]
+    },
+    {
+      "case": "停源、成功后留场",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R3.N03-R",
+        "R3.N03",
+        "R3.N01",
+        "R3.N04"
+      ]
+    },
+    {
+      "case": "停源、成功后留场",
+      "check": "R3.N03-R 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(-2.0, 0.0, -1.0)"
+      ]
+    },
+    {
+      "case": "停源、成功后留场",
+      "check": "R3.N03 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(7.0, 0.0, 0.0)"
+      ]
+    },
+    {
+      "case": "停源、成功后留场",
+      "check": "R3.N01 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(4.0, 0.0, -4.0)"
+      ]
+    },
+    {
+      "case": "停源、成功后留场",
+      "check": "R3.N04 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-9.0, 0.0, -2.0)"
+      ]
+    },
+    {
+      "case": "停源、成功后留场",
+      "check": "S 单点递归 A、B、C",
+      "ok": true,
+      "sample": {
+        "changed": [
+          "R3.S",
+          "R3.A",
+          "R3.B",
+          "R3.C"
+        ],
+        "direct": [
+          "R3.S"
+        ],
+        "removed": {
+          "R3.A": [
+            "(-1, -2)",
+            "(0, -2)",
+            "(1, -2)",
+            "(-2, -1)",
+            "(-1, -1)",
+            "(0, -1)",
+            "(1, -1)",
+            "(2, -1)",
+            "(-2, 0)",
+            "(-1, 0)",
+            "(0, 0)",
+            "(1, 0)",
+            "(2, 0)",
+            "(-2, 1)",
+            "(-1, 1)",
+            "(0, 1)",
+            "(1, 1)",
+            "(2, 1)",
+            "(-1, 2)",
+            "(0, 2)",
+            "(1, 2)"
+          ],
+          "R3.B": [
+            "(-1, -2)",
+            "(0, -2)",
+            "(1, -2)",
+            "(-2, -1)",
+            "(-1, -1)",
+            "(0, -1)",
+            "(1, -1)",
+            "(2, -1)",
+            "(-2, 0)",
+            "(-1, 0)",
+            "(0, 0)",
+            "(1, 0)",
+            "(2, 0)",
+            "(-2, 1)",
+            "(-1, 1)",
+            "(0, 1)",
+            "(1, 1)",
+            "(2, 1)",
+            "(-1, 2)",
+            "(0, 2)",
+            "(1, 2)"
+          ],
+          "R3.C": [
+            "(0, -2)",
+            "(-1, -1)",
+            "(0, -1)",
+            "(1, -1)",
+            "(-2, 0)",
+            "(-1, 0)",
+            "(0, 0)",
+            "(1, 0)",
+            "(2, 0)",
+            "(-1, 1)",
+            "(0, 1)",
+            "(1, 1)",
+            "(0, 2)"
+          ],
+          "R3.S": []
+        },
+        "visited": [
+          "R3.S",
+          "R3.A",
+          "R3.B",
+          "R3.C"
+        ]
+      }
+    },
+    {
+      "case": "停源、成功后留场",
+      "check": "六成加全灭继续活动",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "停源、成功后留场",
+      "check": "停源跨过原八秒截止无传播",
+      "ok": true,
+      "sample": 8.199999999999987
+    },
+    {
+      "case": "停源、成功后留场",
+      "check": "成功后开门且未净化 D 失去惯性",
+      "ok": true,
+      "sample": 9.483333333333384
+    },
+    {
+      "case": "停源、成功后留场",
+      "check": "留场越过下一截止，终态稳定且拒绝新威胁",
+      "ok": true,
+      "sample": 17.850000000000268
+    },
+    {
+      "case": "停源、成功后留场",
+      "check": "终态后付费清除 D 使世界与 HUD 由 80% 到 100%，同一成功时刻及开门状态保留",
+      "ok": true,
+      "sample": {
+        "at": 19.40000000000018,
+        "change": {
+          "changed": [
+            "R3.D"
+          ],
+          "direct": [
+            "R3.D"
+          ],
+          "removed": {
+            "R3.D": [
+              "(-1, -2)",
+              "(0, -2)",
+              "(1, -2)",
+              "(-2, -1)",
+              "(-1, -1)",
+              "(0, -1)",
+              "(1, -1)",
+              "(2, -1)",
+              "(-2, 0)",
+              "(-1, 0)",
+              "(0, 0)",
+              "(1, 0)",
+              "(2, 0)",
+              "(-2, 1)",
+              "(-1, 1)",
+              "(0, 1)",
+              "(1, 1)",
+              "(2, 1)",
+              "(-1, 2)",
+              "(0, 2)",
+              "(1, 2)"
+            ]
+          },
+          "visited": [
+            "R3.D"
+          ]
+        },
+        "energy": [
+          100.0,
+          70.26666666666665
+        ],
+        "progress": 100.0,
+        "terminal_at": 9.483333333333384,
+        "world_revision": [
+          4,
+          5
+        ]
+      }
+    }
+  ],
+  "composition": [
+    {
+      "case": "相同站位压力/两圆柱",
+      "elapsed": 4.8333333333333215,
+      "emitters_observed": [
+        "R3.N03-R",
+        "R3.N03"
+      ],
+      "hp": 4,
+      "peak": 70,
+      "roster": [
+        {
+          "key": "R3.N03-R",
+          "kind": "N03-R",
+          "overrides": {
+            "hp": 3
+          },
+          "point": "(-2.0, 0.0, -1.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N03",
+          "kind": "N03",
+          "overrides": {
+            "hp": 3,
+            "pattern": "YNYN"
+          },
+          "point": "(7.0, 0.0, 0.0)",
+          "required": true
+        }
+      ],
+      "spinning_residual_during_rest_peak": 40
+    },
+    {
+      "case": "相同站位压力/四敌",
+      "elapsed": 4.8333333333333215,
+      "emitters_observed": [
+        "R3.N03-R",
+        "R3.N01",
+        "R3.N03"
+      ],
+      "hp": 3,
+      "peak": 72,
+      "roster": [
+        {
+          "key": "R3.N03-R",
+          "kind": "N03-R",
+          "overrides": {
+            "hp": 3
+          },
+          "point": "(-2.0, 0.0, -1.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N03",
+          "kind": "N03",
+          "overrides": {
+            "hp": 3,
+            "pattern": "YNYN"
+          },
+          "point": "(7.0, 0.0, 0.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N01",
+          "kind": "N01",
+          "overrides": {
+            "first": 1.1,
+            "hp": 1
+          },
+          "point": "(4.0, 0.0, -4.0)",
+          "required": true
+        },
+        {
+          "key": "R3.N04",
+          "kind": "N04",
+          "overrides": {
+            "hp": 1
+          },
+          "point": "(-9.0, 0.0, -2.0)",
+          "required": true
+        }
+      ],
+      "spinning_residual_during_rest_peak": 40
+    },
+    {
+      "after_pulses": [
+        80.0,
+        4,
+        70.26666666666665,
+        4.166666666666657
+      ],
+      "case": "配对治理/两圆柱/源头",
+      "elapsed": 6.6999999999999815,
+      "energy": 31.53333333333302,
+      "hp": 4,
+      "paid_pulses": 2,
+      "progress": 80.0,
+      "source_infected": false,
+      "status": "success"
+    },
+    {
+      "after_pulses": [
+        80.0,
+        4,
+        0.3666666666668732,
+        6.449999999999982
+      ],
+      "case": "配对治理/两圆柱/局部",
+      "elapsed": 6.449999999999982,
+      "energy": 0.3666666666668732,
+      "hp": 4,
+      "paid_pulses": 3,
+      "progress": 80.0,
+      "source_infected": true,
+      "status": "success"
+    },
+    {
+      "after_pulses": [
+        80.0,
+        4,
+        70.26666666666665,
+        4.166666666666657
+      ],
+      "case": "配对治理/四敌/源头",
+      "elapsed": 7.699999999999978,
+      "energy": 15.53333333333299,
+      "hp": 4,
+      "paid_pulses": 2,
+      "progress": 80.0,
+      "source_infected": false,
+      "status": "success"
+    },
+    {
+      "after_pulses": [
+        80.0,
+        5,
+        0.5666666666668618,
+        6.983333333333314
+      ],
+      "case": "配对治理/四敌/局部",
+      "elapsed": 11.600000000000156,
+      "energy": 0.5666666666694624,
+      "hp": 5,
+      "paid_pulses": 4,
+      "progress": 80.0,
+      "source_infected": true,
+      "status": "success"
+    }
+  ],
+  "geometry": {
+    "R3.A": {
+      "cells": [
+        [
+          -8,
+          -7
+        ],
+        [
+          -7,
+          -7
+        ],
+        [
+          -6,
+          -7
+        ],
+        [
+          -9,
+          -6
+        ],
+        [
+          -8,
+          -6
+        ],
+        [
+          -7,
+          -6
+        ],
+        [
+          -6,
+          -6
+        ],
+        [
+          -5,
+          -6
+        ],
+        [
+          -9,
+          -5
+        ],
+        [
+          -8,
+          -5
+        ],
+        [
+          -7,
+          -5
+        ],
+        [
+          -6,
+          -5
+        ],
+        [
+          -5,
+          -5
+        ],
+        [
+          -9,
+          -4
+        ],
+        [
+          -8,
+          -4
+        ],
+        [
+          -7,
+          -4
+        ],
+        [
+          -6,
+          -4
+        ],
+        [
+          -5,
+          -4
+        ],
+        [
+          -8,
+          -3
+        ],
+        [
+          -7,
+          -3
+        ],
+        [
+          -6,
+          -3
+        ]
+      ],
+      "center": [
+        -7,
+        -5
+      ],
+      "kind": 0
+    },
+    "R3.B": {
+      "cells": [
+        [
+          6,
+          -7
+        ],
+        [
+          7,
+          -7
+        ],
+        [
+          8,
+          -7
+        ],
+        [
+          5,
+          -6
+        ],
+        [
+          6,
+          -6
+        ],
+        [
+          7,
+          -6
+        ],
+        [
+          8,
+          -6
+        ],
+        [
+          9,
+          -6
+        ],
+        [
+          5,
+          -5
+        ],
+        [
+          6,
+          -5
+        ],
+        [
+          7,
+          -5
+        ],
+        [
+          8,
+          -5
+        ],
+        [
+          9,
+          -5
+        ],
+        [
+          5,
+          -4
+        ],
+        [
+          6,
+          -4
+        ],
+        [
+          7,
+          -4
+        ],
+        [
+          8,
+          -4
+        ],
+        [
+          9,
+          -4
+        ],
+        [
+          6,
+          -3
+        ],
+        [
+          7,
+          -3
+        ],
+        [
+          8,
+          -3
+        ]
+      ],
+      "center": [
+        7,
+        -5
+      ],
+      "kind": 0
+    },
+    "R3.C": {
+      "cells": [
+        [
+          -7,
+          -2
+        ],
+        [
+          -8,
+          -1
+        ],
+        [
+          -7,
+          -1
+        ],
+        [
+          -6,
+          -1
+        ],
+        [
+          -9,
+          0
+        ],
+        [
+          -8,
+          0
+        ],
+        [
+          -7,
+          0
+        ],
+        [
+          -6,
+          0
+        ],
+        [
+          -5,
+          0
+        ],
+        [
+          -8,
+          1
+        ],
+        [
+          -7,
+          1
+        ],
+        [
+          -6,
+          1
+        ],
+        [
+          -7,
+          2
+        ]
+      ],
+      "center": [
+        -7,
+        0
+      ],
+      "kind": 0
+    },
+    "R3.D": {
+      "cells": [
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "center": [
+        6,
+        3
+      ],
+      "kind": 2
+    },
+    "R3.E": {
+      "cells": [
+        [
+          -6,
+          2
+        ],
+        [
+          -7,
+          3
+        ],
+        [
+          -6,
+          3
+        ],
+        [
+          -5,
+          3
+        ],
+        [
+          -6,
+          4
+        ]
+      ],
+      "center": [
+        -6,
+        3
+      ],
+      "kind": 0
+    },
+    "R3.S": {
+      "cells": [],
+      "center": [
+        0,
+        -5
+      ],
+      "kind": 0
+    }
+  },
+  "runs": {
+    "trial01.json": {
+      "checks": 83,
+      "failed": [],
+      "bytes": 1101562,
+      "sha256": "a1a56243f827aba84d24b6c4820580c2b36b93f91843bbbd02bb0e97935bfb87"
+    },
+    "trial02.json": {
+      "checks": 85,
+      "failed": [],
+      "bytes": 1172669,
+      "sha256": "58b5ac429cfd31cce915763c8e7cf314f72e520ccb63b1d71c6c0a50d145e7e3"
+    },
+    "trial03.json": {
+      "checks": 93,
+      "failed": [
+        "配对治理/两圆柱/局部: 两条治理路线按相同策略达标",
+        "配对治理/四敌/局部: 两条治理路线按相同策略达标"
+      ],
+      "bytes": 2673573,
+      "sha256": "6fd1914dc36fca98f0f75d8af6e0851dec4828202c4beeb7ad79b9bfbb40988d"
+    },
+    "trial04.json": {
+      "checks": 93,
+      "failed": [
+        "配对治理/四敌/局部: 两条治理路线按相同策略达标"
+      ],
+      "bytes": 2448299,
+      "sha256": "5b1ff50b328af881ee4247d4f9cd02bccf50b2675cea7b63db494baedb79cf8c"
+    },
+    "trial05.json": {
+      "checks": 93,
+      "failed": [],
+      "bytes": 2576454,
+      "sha256": "6dcadcb5323d0e4ae70a26bc4fda0e7aa2b3a936563f1d829f74cc669e77e5a5"
+    },
+    "trial06.json": {
+      "checks": 93,
+      "failed": [],
+      "bytes": 2576284,
+      "sha256": "3ecdf7fe1c56a794e3f78551d639c1bd0a06ee54b9a7ef75d278e4c35f26c012"
+    },
+    "final.json": {
+      "checks": 94,
+      "failed": [],
+      "bytes": 2605670,
+      "sha256": "52bcb629fae54316b9e38c9802a17113d2d0e8aa9434bea34d0a34411bffef5d"
+    }
+  }
+}

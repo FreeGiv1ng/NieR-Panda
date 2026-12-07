@@ -1,0 +1,22 @@
+[
+  {
+    "combat_step_us": 1121,
+    "event": {
+      "candidate": "A",
+      "change": {
+        "changed": [
+          "R3.A",
+          "R3.C"
+        ],
+        "restored": {
+          "R3.A": 21,
+          "R3.C": 13
+        }
+      },
+      "time": 38.64999999999954,
+      "type": "reinfection"
+    },
+    "tick": 3202,
+    "view_sync_us": 215
+  }
+]

@@ -1,0 +1,337 @@
+{
+  "checks": [
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -30.5
+        ],
+        5,
+        ""
+      ],
+      "case": "restore-bays",
+      "check": "new process restores CP-01, story and teaching",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "restore-bays",
+      "check": "transfer keeps the committed slot identity",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        5,
+        ""
+      ],
+      "case": "restore-bays",
+      "check": "P-01 established R1 and three enemies",
+      "passed": true
+    },
+    {
+      "actual": 15,
+      "case": "R1 enemies first",
+      "check": "three intact I-05",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "enemy deaths alone insufficient",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -2.9482290744781494,
+          -7.640492916107178
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "H-01 cleaned across closed gate without award",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "independent A only",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "B recursively cleans distant C",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "clear",
+        "success",
+        [
+          5.416865825653076,
+          -2.9616312980651855
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "R1 objective complete",
+      "passed": true
+    },
+    {
+      "actual": "ready",
+      "case": "R1 enemies first",
+      "check": "H-01 actual readiness before geometric probes",
+      "passed": true
+    },
+    {
+      "actual": {
+        "hp": 4,
+        "origin": [
+          -1.8990000486373901,
+          0.0,
+          0.0
+        ],
+        "state": "ready"
+      },
+      "case": "R1 enemies first",
+      "check": "H-01 radius 1.101 initial HP 4",
+      "passed": true
+    },
+    {
+      "actual": {
+        "hp": 5,
+        "origin": [
+          -1.899999976158142,
+          0.0,
+          0.0
+        ],
+        "state": "spent"
+      },
+      "case": "R1 enemies first",
+      "check": "H-01 radius 1.1 initial HP 4",
+      "passed": true
+    },
+    {
+      "actual": {
+        "hp": 5,
+        "origin": [
+          -1.899999976158142,
+          0.0,
+          0.0
+        ],
+        "state": "ready"
+      },
+      "case": "R1 enemies first",
+      "check": "H-01 radius 1.1 initial HP 5",
+      "passed": true
+    },
+    {
+      "actual": [
+        5,
+        5,
+        "ready"
+      ],
+      "case": "R1 enemies first",
+      "check": "H-01 conditional pickup",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "H-01 repeated visit has no extra heal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R2",
+        "battle",
+        "active",
+        [
+          -2.910921573638916,
+          -29.541654586791992
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "H-02 precleans during live R2, reward still gated",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R2",
+        "clear",
+        "success",
+        [
+          -3.285890817642212,
+          -25.406126022338867
+        ],
+        4,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "R2 opened H-02 and stopped danger",
+      "passed": true
+    },
+    {
+      "actual": "ready",
+      "case": "R1 enemies first",
+      "check": "H-02 actual readiness before geometric probes",
+      "passed": true
+    },
+    {
+      "actual": {
+        "hp": 4,
+        "origin": [
+          -1.8990000486373901,
+          0.0,
+          0.0
+        ],
+        "state": "ready"
+      },
+      "case": "R1 enemies first",
+      "check": "H-02 radius 1.101 initial HP 4",
+      "passed": true
+    },
+    {
+      "actual": {
+        "hp": 5,
+        "origin": [
+          -1.899999976158142,
+          0.0,
+          0.0
+        ],
+        "state": "spent"
+      },
+      "case": "R1 enemies first",
+      "check": "H-02 radius 1.1 initial HP 4",
+      "passed": true
+    },
+    {
+      "actual": {
+        "hp": 5,
+        "origin": [
+          -1.899999976158142,
+          0.0,
+          0.0
+        ],
+        "state": "ready"
+      },
+      "case": "R1 enemies first",
+      "check": "H-02 radius 1.1 initial HP 5",
+      "passed": true
+    },
+    {
+      "actual": [
+        4,
+        5,
+        "spent"
+      ],
+      "case": "R1 enemies first",
+      "check": "H-02 conditional pickup",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "H-02 repeated visit has no extra heal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LINK-03",
+        "passage",
+        "active",
+        [
+          -0.07138681411743164,
+          -33.06834411621094
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "process completed",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "observations": [],
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      0,
+      "STORY/passage"
+    ],
+    [
+      41,
+      "STORY/extract"
+    ],
+    [
+      67,
+      "R1/reconstruct"
+    ],
+    [
+      94,
+      "R1/prepare"
+    ],
+    [
+      95,
+      "R1/battle"
+    ],
+    [
+      684,
+      "R1/clear"
+    ],
+    [
+      778,
+      "LINK-02/passage"
+    ],
+    [
+      983,
+      "R2/prepare"
+    ],
+    [
+      999,
+      "R2/battle"
+    ],
+    [
+      1318,
+      "R2/clear"
+    ],
+    [
+      1379,
+      "LINK-03/passage"
+    ]
+  ],
+  "steps": 1558
+}

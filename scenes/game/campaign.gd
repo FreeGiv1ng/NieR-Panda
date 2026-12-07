@@ -37,6 +37,10 @@ func _physics_process(delta: float) -> void:
 	if flow == null or not session.active():
 		return
 	flow.advance(delta)
+	# The retry action becomes available on the same committed physics step
+	# even when two physics ticks share a rendered frame.
+	if session.mission.status == "failure":
+		ui.present_failure()
 	if flow.phase in ["extract", "reconstruct"]:
 		if not is_instance_valid(_transfer):
 			_transfer = TransferView.new()
