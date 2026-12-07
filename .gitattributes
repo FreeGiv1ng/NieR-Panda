@@ -50,3 +50,7 @@ docs/evidence/p4-b/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-e
 docs/evidence/p4-b/**/*.csv -text whitespace=cr-at-eol
 docs/evidence/p4-b/**/*.json -text whitespace=cr-at-eol
 docs/evidence/p4-b/**/*.jsonl -text whitespace=cr-at-eol
+# Keep the camera trial's original Windows evidence bytes when checking out.
+docs/evidence/p4-b-r01/**/*.json -text whitespace=cr-at-eol
+docs/evidence/p4-b-r01/**/*.csv -text whitespace=cr-at-eol
+docs/evidence/p4-b-r01/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

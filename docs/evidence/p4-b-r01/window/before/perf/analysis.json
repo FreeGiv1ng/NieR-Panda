@@ -1,0 +1,29 @@
+{
+  "p50_ms": 16.665,
+  "p95_ms": 17.069,
+  "p99_ms": 18.221,
+  "p100_ms": 134.764,
+  "under_test": 2244,
+  "over_16_67_ms": 1096,
+  "over_25_ms": 3,
+  "long_frames": [
+    {
+      "route_tick": "297",
+      "card": "T2",
+      "phase": "battle",
+      "interval_us": "41988"
+    },
+    {
+      "route_tick": "1172",
+      "card": "R1",
+      "phase": "battle",
+      "interval_us": "46163"
+    },
+    {
+      "route_tick": "855",
+      "card": "R1",
+      "phase": "reconstruct",
+      "interval_us": "134764"
+    }
+  ]
+}

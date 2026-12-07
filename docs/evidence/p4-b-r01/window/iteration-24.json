@@ -1,0 +1,126 @@
+{
+  "pan_speed": 24,
+  "performance": {
+    "p50_ms": 16.668,
+    "p95_ms": 16.951,
+    "p99_ms": 18.123,
+    "p100_ms": 142.264,
+    "under_test": 2244,
+    "over_16_67_ms": 1106,
+    "over_25_ms": 4,
+    "long_frames": [
+      {
+        "route_tick": "1247",
+        "card": "R1",
+        "phase": "battle",
+        "interval_us": "26362"
+      },
+      {
+        "route_tick": "297",
+        "card": "T2",
+        "phase": "battle",
+        "interval_us": "41049"
+      },
+      {
+        "route_tick": "1172",
+        "card": "R1",
+        "phase": "battle",
+        "interval_us": "45990"
+      },
+      {
+        "route_tick": "855",
+        "card": "R1",
+        "phase": "reconstruct",
+        "interval_us": "142264"
+      }
+    ]
+  },
+  "focus_window": {
+    "assertions": 31,
+    "passed": 31,
+    "return_first_shot": "player #5 and Y #4 canceled",
+    "target_killed_on_subsequent_fire": true
+  },
+  "R1_exit": {
+    "focus_z_at_battle": -9,
+    "battle_tick": 132,
+    "all_enemy_centres_in_view_tick": 149,
+    "fixed_framing_tick": 170
+  },
+  "videos": {
+    "video": {
+      "sha256": "13c77313b40fb5715d6a679e609d53c17eab5fb46708b08d3980c895861a4162",
+      "size_bytes": 1148748,
+      "decoded_frames": 141,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "codec": "H.264/yuv420p",
+      "distinct_decoded_frames": 141,
+      "observed_span_s": 4.667378,
+      "decoded_pts_span_s": 4.667,
+      "max_abs_pts_error_ms": 0.5,
+      "controls_sha256": "5c9a06721ceb0dbf9f7c9a0b7e34f8751d139e9dccdd35d3413097c8e7a71b89"
+    },
+    "story": {
+      "sha256": "0b7ad99cdeeaf6908dcd1af3f9281a174e11cba8acfc6e67e310684a85b13c17",
+      "size_bytes": 715740,
+      "decoded_frames": 111,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "codec": "H.264/yuv420p",
+      "distinct_decoded_frames": 103,
+      "observed_span_s": 3.676499,
+      "decoded_pts_span_s": 3.676,
+      "max_abs_pts_error_ms": 0.5,
+      "controls_sha256": "f85596555affda1637b4023695f4fb3bf5d91b954e8d910b6008e76d0b121c11"
+    },
+    "data": {
+      "sha256": "5ef8368abcb195d2c5f44057bac4457a31ef13b721ebac17f871e10789505642",
+      "size_bytes": 1280426,
+      "decoded_frames": 107,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "codec": "H.264/yuv420p",
+      "distinct_decoded_frames": 107,
+      "observed_span_s": 3.533018,
+      "decoded_pts_span_s": 3.533,
+      "max_abs_pts_error_ms": 0.5,
+      "controls_sha256": "b38813ff954cd69d25b9375476b5ce37a89cea5a74641476e74812d86e82c379"
+    },
+    "bay": {
+      "sha256": "5ab5636dd7811e303f90d51b0acf0dfe19d998b88212ebd155d93336631a3d9f",
+      "size_bytes": 1176046,
+      "decoded_frames": 128,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "codec": "H.264/yuv420p",
+      "distinct_decoded_frames": 128,
+      "observed_span_s": 4.108656,
+      "decoded_pts_span_s": 4.109,
+      "max_abs_pts_error_ms": 0.489,
+      "controls_sha256": "fe5d268eb79a24ff890388c8817dedd2b1e683a451844bde0c2d7e2ee5585e44"
+    },
+    "exit": {
+      "sha256": "b28dbd3065895713c8fab075c8230cb747ea9fd84bfc7a2af4c90c8290564b91",
+      "size_bytes": 925363,
+      "decoded_frames": 185,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "codec": "H.264/yuv420p",
+      "distinct_decoded_frames": 185,
+      "observed_span_s": 3.302136,
+      "decoded_pts_span_s": 3.302,
+      "max_abs_pts_error_ms": 0.498
+    }
+  }
+}

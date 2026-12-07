@@ -81,6 +81,8 @@ func advance(delta: float) -> void:
 		_advance_transfer(delta)
 		return
 	if phase == "story":
+		# Dialogue holds the session clock while the incoming pan and zoom settle.
+		session.room.advance_camera(delta)
 		return
 	var card := str(session.card)
 	var position: Vector3 = session.room.get_node("Cleaner").position

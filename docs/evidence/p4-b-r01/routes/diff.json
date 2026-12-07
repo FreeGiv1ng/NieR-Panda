@@ -1,0 +1,394 @@
+{
+  "main-30": {
+    "before": {
+      "rows": 7515,
+      "bytes": 7698144,
+      "sha256": "e7afb7eec6e597b44cb5630ae112e6fc0c95e54bed6e90d5a6020872064d30fd"
+    },
+    "after": {
+      "rows": 7515,
+      "bytes": 7697722,
+      "sha256": "e1bd8f8b0a0cc3a6e5edea6be552246add8e4b8585843c4c17b2d141e98c3d2e"
+    },
+    "ordered_tick_kind_ordinal_identical": true,
+    "removed": [],
+    "added": [],
+    "changed_rows": 2028,
+    "changed_by_kind": {
+      "step": 1022,
+      "input": 1006
+    },
+    "changed_by_phase": {
+      "step": {
+        "T1/clear": 163,
+        "T2/prepare": 10,
+        "T2/clear": 80,
+        "STORY/story": 1,
+        "STORY/passage": 39,
+        "R1/clear": 121,
+        "LINK-02/passage": 293,
+        "R2/prepare": 10,
+        "R2/clear": 97,
+        "LINK-03/passage": 207,
+        "LINK-03/boundary": 1
+      },
+      "input": {
+        "T1/clear": 163,
+        "T2/prepare": 10,
+        "T2/clear": 80,
+        "STORY/passage": 27,
+        "R1/clear": 121,
+        "LINK-02/passage": 293,
+        "R2/prepare": 8,
+        "R2/clear": 97,
+        "LINK-03/passage": 207
+      }
+    },
+    "all_changed_leaf_paths": {
+      "step.data.camera[0][2]": {
+        "rows": 1019,
+        "first_tick": 58,
+        "last_tick": 2355,
+        "max_delta": 15.274515151977539,
+        "example": [
+          1842,
+          0,
+          25.917415618896484,
+          10.642900466918945
+        ]
+      },
+      "input.data[1][1]": {
+        "rows": 1006,
+        "first_tick": 58,
+        "last_tick": 2355,
+        "max_delta": 758.8594055175781,
+        "example": [
+          184,
+          0,
+          509.2161560058594,
+          1268.0755615234375
+        ]
+      },
+      "step.data.motion[2][2]": {
+        "rows": 627,
+        "first_tick": 172,
+        "last_tick": 2356,
+        "max_delta": 2.0,
+        "example": [
+          172,
+          0,
+          1.0,
+          -1.0
+        ]
+      },
+      "step.data.camera[0][1]": {
+        "rows": 72,
+        "first_tick": 662,
+        "last_tick": 733,
+        "max_delta": 4.3254241943359375,
+        "example": [
+          690,
+          0,
+          20.907773971557617,
+          25.233198165893555
+        ]
+      },
+      "step.data.motion[2][0]": {
+        "rows": 587,
+        "first_tick": 1472,
+        "last_tick": 2356,
+        "max_delta": 0.715009018778801,
+        "example": [
+          1588,
+          0,
+          0.24815548956394196,
+          0.9631645083427429
+        ]
+      }
+    },
+    "results_changed_leaf_paths": [],
+    "input_observations": {
+      "held_primary": 387,
+      "changed_while_held": 0,
+      "changed_pointer_outside_1920x1080": 129
+    }
+  },
+  "main-144": {
+    "before": {
+      "rows": 7515,
+      "bytes": 7698144,
+      "sha256": "e7afb7eec6e597b44cb5630ae112e6fc0c95e54bed6e90d5a6020872064d30fd"
+    },
+    "after": {
+      "rows": 7515,
+      "bytes": 7697722,
+      "sha256": "e1bd8f8b0a0cc3a6e5edea6be552246add8e4b8585843c4c17b2d141e98c3d2e"
+    },
+    "ordered_tick_kind_ordinal_identical": true,
+    "removed": [],
+    "added": [],
+    "changed_rows": 2028,
+    "changed_by_kind": {
+      "step": 1022,
+      "input": 1006
+    },
+    "changed_by_phase": {
+      "step": {
+        "T1/clear": 163,
+        "T2/prepare": 10,
+        "T2/clear": 80,
+        "STORY/story": 1,
+        "STORY/passage": 39,
+        "R1/clear": 121,
+        "LINK-02/passage": 293,
+        "R2/prepare": 10,
+        "R2/clear": 97,
+        "LINK-03/passage": 207,
+        "LINK-03/boundary": 1
+      },
+      "input": {
+        "T1/clear": 163,
+        "T2/prepare": 10,
+        "T2/clear": 80,
+        "STORY/passage": 27,
+        "R1/clear": 121,
+        "LINK-02/passage": 293,
+        "R2/prepare": 8,
+        "R2/clear": 97,
+        "LINK-03/passage": 207
+      }
+    },
+    "all_changed_leaf_paths": {
+      "step.data.camera[0][2]": {
+        "rows": 1019,
+        "first_tick": 58,
+        "last_tick": 2355,
+        "max_delta": 15.274515151977539,
+        "example": [
+          1842,
+          0,
+          25.917415618896484,
+          10.642900466918945
+        ]
+      },
+      "input.data[1][1]": {
+        "rows": 1006,
+        "first_tick": 58,
+        "last_tick": 2355,
+        "max_delta": 758.8594055175781,
+        "example": [
+          184,
+          0,
+          509.2161560058594,
+          1268.0755615234375
+        ]
+      },
+      "step.data.motion[2][2]": {
+        "rows": 627,
+        "first_tick": 172,
+        "last_tick": 2356,
+        "max_delta": 2.0,
+        "example": [
+          172,
+          0,
+          1.0,
+          -1.0
+        ]
+      },
+      "step.data.camera[0][1]": {
+        "rows": 72,
+        "first_tick": 662,
+        "last_tick": 733,
+        "max_delta": 4.3254241943359375,
+        "example": [
+          690,
+          0,
+          20.907773971557617,
+          25.233198165893555
+        ]
+      },
+      "step.data.motion[2][0]": {
+        "rows": 587,
+        "first_tick": 1472,
+        "last_tick": 2356,
+        "max_delta": 0.715009018778801,
+        "example": [
+          1588,
+          0,
+          0.24815548956394196,
+          0.9631645083427429
+        ]
+      }
+    },
+    "results_changed_leaf_paths": [],
+    "input_observations": {
+      "held_primary": 387,
+      "changed_while_held": 0,
+      "changed_pointer_outside_1920x1080": 129
+    }
+  },
+  "readback-30": {
+    "before": {
+      "rows": 14,
+      "bytes": 7833,
+      "sha256": "65a125a365c5da72e0e1d0a53f23f82cd2b102deac2cbb784deefee72401517d"
+    },
+    "after": {
+      "rows": 14,
+      "bytes": 7833,
+      "sha256": "65a125a365c5da72e0e1d0a53f23f82cd2b102deac2cbb784deefee72401517d"
+    },
+    "ordered_tick_kind_ordinal_identical": true,
+    "removed": [],
+    "added": [],
+    "changed_rows": 0,
+    "changed_by_kind": {},
+    "changed_by_phase": {},
+    "all_changed_leaf_paths": {},
+    "results_changed_leaf_paths": [],
+    "input_observations": {
+      "held_primary": 0,
+      "changed_while_held": 0,
+      "changed_pointer_outside_1920x1080": 0
+    }
+  },
+  "readback-144": {
+    "before": {
+      "rows": 14,
+      "bytes": 7833,
+      "sha256": "65a125a365c5da72e0e1d0a53f23f82cd2b102deac2cbb784deefee72401517d"
+    },
+    "after": {
+      "rows": 14,
+      "bytes": 7833,
+      "sha256": "65a125a365c5da72e0e1d0a53f23f82cd2b102deac2cbb784deefee72401517d"
+    },
+    "ordered_tick_kind_ordinal_identical": true,
+    "removed": [],
+    "added": [],
+    "changed_rows": 0,
+    "changed_by_kind": {},
+    "changed_by_phase": {},
+    "all_changed_leaf_paths": {},
+    "results_changed_leaf_paths": [],
+    "input_observations": {
+      "held_primary": 0,
+      "changed_while_held": 0,
+      "changed_pointer_outside_1920x1080": 0
+    }
+  },
+  "branches-60": {
+    "before": {
+      "rows": 23357,
+      "bytes": 25538556,
+      "sha256": "65ba6793b23740540557beda7989c95e7d7ac646a48a72abf6d6bdff9f1f4b2e"
+    },
+    "after": {
+      "rows": 23357,
+      "bytes": 25537461,
+      "sha256": "b7be08a47632f660a9789a68962e98afcca17a43a723aaf7ee8216f2f34778e1"
+    },
+    "ordered_tick_kind_ordinal_identical": true,
+    "removed": [],
+    "added": [],
+    "changed_rows": 4101,
+    "changed_by_kind": {
+      "step": 2061,
+      "input": 2040
+    },
+    "changed_by_phase": {
+      "step": {
+        "T1/clear": 163,
+        "T2/prepare": 10,
+        "T2/clear": 80,
+        "STORY/story": 1,
+        "STORY/passage": 39,
+        "R1/clear": 352,
+        "LINK-02/passage": 794,
+        "R2/prepare": 26,
+        "R2/clear": 187,
+        "LINK-03/passage": 407,
+        "LINK-03/boundary": 2
+      },
+      "input": {
+        "T1/clear": 163,
+        "T2/prepare": 10,
+        "T2/clear": 80,
+        "STORY/passage": 26,
+        "R1/clear": 352,
+        "LINK-02/passage": 794,
+        "R2/prepare": 21,
+        "R2/clear": 187,
+        "LINK-03/passage": 407
+      }
+    },
+    "all_changed_leaf_paths": {
+      "step.data.camera[0][2]": {
+        "rows": 2054,
+        "first_tick": 554,
+        "last_tick": 6833,
+        "max_delta": 15.274515151977539,
+        "example": [
+          4671,
+          0,
+          25.917415618896484,
+          10.642900466918945
+        ]
+      },
+      "input.data[1][1]": {
+        "rows": 2040,
+        "first_tick": 554,
+        "last_tick": 6833,
+        "max_delta": 758.8594055175781,
+        "example": [
+          680,
+          0,
+          509.2161560058594,
+          1268.0755615234375
+        ]
+      },
+      "step.data.motion[2][2]": {
+        "rows": 1443,
+        "first_tick": 668,
+        "last_tick": 6834,
+        "max_delta": 2.0,
+        "example": [
+          668,
+          0,
+          1.0,
+          -1.0
+        ]
+      },
+      "step.data.camera[0][1]": {
+        "rows": 72,
+        "first_tick": 1710,
+        "last_tick": 1781,
+        "max_delta": 4.343822479248047,
+        "example": [
+          1737,
+          0,
+          20.948434829711914,
+          25.29225730895996
+        ]
+      },
+      "step.data.motion[2][0]": {
+        "rows": 1388,
+        "first_tick": 2856,
+        "last_tick": 6834,
+        "max_delta": 0.7804276943206787,
+        "example": [
+          2989,
+          0,
+          -0.09388256072998047,
+          -0.8743102550506592
+        ]
+      }
+    },
+    "results_changed_leaf_paths": [],
+    "input_observations": {
+      "held_primary": 745,
+      "changed_while_held": 0,
+      "changed_pointer_outside_1920x1080": 138
+    }
+  }
+}

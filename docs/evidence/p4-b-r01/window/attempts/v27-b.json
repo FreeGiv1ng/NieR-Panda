@@ -1,0 +1,394 @@
+{
+  "method": "Windows client pixels, owned HWND mouse messages and ordinary physical Alt+Tab to owned helper",
+  "samples": [
+    {
+      "actual_pointer_logical": [
+        729.0,
+        426.0
+      ],
+      "aim": [
+        -0.460079848766327,
+        0.0,
+        -0.887877583503723
+      ],
+      "aim_point": [
+        -3.02485275268555,
+        0.0,
+        -1.83746242523193
+      ],
+      "app_events": [],
+      "client": [
+        1920.0,
+        1080.0
+      ],
+      "combat_events": [],
+      "content_size_px": [
+        1920.0,
+        1080.0
+      ],
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "ground_reprojected_px": [
+        787.0,
+        361.000030517578
+      ],
+      "hp": 1,
+      "id": 1,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 179.0,
+      "origin_px": [
+        0.0,
+        0.0
+      ],
+      "orphans": 0.0,
+      "paid_shots": 0,
+      "player_pointer_logical": [
+        787.0,
+        361.0
+      ],
+      "pointer_valid": true,
+      "position": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "primary_held": false,
+      "recent_pointer": [
+        [
+          [
+            787.0,
+            361.0
+          ],
+          true,
+          [
+            787.0,
+            361.000030517578
+          ]
+        ]
+      ],
+      "resources": 115.0,
+      "step": 8,
+      "target_px": [
+        960.0,
+        302.750549316406
+      ],
+      "us": 2033862,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "F5 native startup",
+      "command": {
+        "id": 1,
+        "op": "sample"
+      },
+      "host_start_ns": 15684023185200,
+      "host_end_ns": 15686075046900
+    },
+    {
+      "actual_pointer_logical": [
+        960.0,
+        -164.0
+      ],
+      "aim": [
+        -0.74566513299942,
+        0.0,
+        -0.66632091999054
+      ],
+      "aim_point": [
+        -8.85861682891846,
+        1.9073486328125e-06,
+        -3.91599559783936
+      ],
+      "app_events": [],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "combat_events": [],
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "ground_reprojected_px": [
+        233.000015258789,
+        218.999984741211
+      ],
+      "hp": 1,
+      "id": 2,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 179.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "paid_shots": 0,
+      "player_pointer_logical": [
+        960.0,
+        -164.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "primary_held": false,
+      "recent_pointer": [
+        [
+          [
+            787.0,
+            361.0
+          ],
+          true,
+          [
+            787.0,
+            361.000030517578
+          ]
+        ],
+        [
+          [
+            719.0,
+            436.0
+          ],
+          true,
+          [
+            719.0,
+            435.999938964844
+          ]
+        ],
+        [
+          [
+            716.0,
+            440.0
+          ],
+          true,
+          [
+            716.0,
+            439.999969482422
+          ]
+        ],
+        [
+          [
+            235.0,
+            218.0
+          ],
+          true,
+          [
+            234.999984741211,
+            217.999969482422
+          ]
+        ],
+        [
+          [
+            233.0,
+            219.0
+          ],
+          true,
+          [
+            233.000015258789,
+            218.999984741211
+          ]
+        ],
+        [
+          [
+            480.0,
+            8.0
+          ],
+          false,
+          [
+            233.000015258789,
+            218.999984741211
+          ]
+        ]
+      ],
+      "resources": 115.0,
+      "step": 46,
+      "target_px": [
+        480.0,
+        241.375274658203
+      ],
+      "us": 2649614,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "cursor at 480,8",
+      "command": {
+        "id": 2,
+        "op": "sample"
+      },
+      "host_start_ns": 15686686081900,
+      "host_end_ns": 15686703993200,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": true
+    },
+    {
+      "actual_pointer_logical": [
+        960.0,
+        -164.0
+      ],
+      "aim": [
+        -0.74566513299942,
+        0.0,
+        -0.66632091999054
+      ],
+      "aim_point": [
+        -8.85861682891846,
+        1.9073486328125e-06,
+        -3.91599559783936
+      ],
+      "app_events": [],
+      "client": [
+        960.0,
+        720.0
+      ],
+      "combat_events": [
+        [
+          "shot",
+          1,
+          null,
+          "y",
+          0.816666666666667,
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.579999983310699,
+            -3.0
+          ]
+        ]
+      ],
+      "content_size_px": [
+        960.0,
+        540.0
+      ],
+      "display_focus": true,
+      "focus": true,
+      "generation": 1,
+      "ground_reprojected_px": [
+        233.000015258789,
+        218.999984741211
+      ],
+      "hp": 1,
+      "id": 3,
+      "move": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nodes": 182.0,
+      "origin_px": [
+        0.0,
+        90.0
+      ],
+      "orphans": 0.0,
+      "paid_shots": 0,
+      "player_pointer_logical": [
+        960.0,
+        -164.0
+      ],
+      "pointer_valid": false,
+      "position": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "primary_held": false,
+      "recent_pointer": [
+        [
+          [
+            480.0,
+            8.0
+          ],
+          false,
+          [
+            233.000015258789,
+            218.999984741211
+          ]
+        ]
+      ],
+      "resources": 115.0,
+      "step": 55,
+      "target_px": [
+        480.0,
+        241.375274658203
+      ],
+      "us": 2799605,
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "window_events": [],
+      "window_mode": 0,
+      "label": "outside press",
+      "command": {
+        "id": 3,
+        "op": "sample"
+      },
+      "host_start_ns": 15686827497200,
+      "host_end_ns": 15686845235700,
+      "native_client": [
+        960,
+        720
+      ],
+      "win_dpi": 120,
+      "foreground": false
+    }
+  ],
+  "assertions": [
+    {
+      "label": "owned game HWND",
+      "pass": true
+    },
+    {
+      "label": "point belongs to game",
+      "pass": true
+    },
+    {
+      "label": "mouse message delivered to owned HWND",
+      "pass": true
+    },
+    {
+      "label": "letterbox invalid",
+      "pass": true
+    },
+    {
+      "label": "button message delivered to owned HWND",
+      "pass": true
+    },
+    {
+      "label": "outside press ignored",
+      "pass": true
+    }
+  ],
+  "failure": "\u6e38\u620f\u5931\u53bb\u524d\u53f0\u7126\u70b9\uff0c\u5df2\u505c\u6b62\u53d1\u9001\u8f93\u5165",
+  "exit": 1
+}

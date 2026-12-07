@@ -17,6 +17,12 @@ const DATA_GATES := {"R1":-9, "R2_ENTRY":-13, "R2":-31}
 const SCAN_VIEWS := ["STORY"]
 const DATA_VIEWS := ["R1","R2","LINK-02","LINK-03"]
 
+# At 60 physics ticks/s the last 12 limited poses cover 0.20 s. Their
+# mean rounds both ends of a pan and converges exactly after a stop.
+const CAMERA_SAMPLES := 12
+const PAN_SPEED := 27.0 # sector cells/s
+const DEPTH_SPEED := 4.5 # framing depth units/s (see _place_camera)
+
 var card := ""
 var origin_z := 0
 var sector := ""
@@ -27,6 +33,12 @@ var _views := {}
 var _portal: Entity
 var _views_root := Node3D.new()
 var _camera_base := Vector3.ZERO
+var _camera_view := Vector2.ZERO # sector focus Z, framing depth
+var _limited_view := Vector2.ZERO
+var _recent_views := PackedVector2Array()
+var _camera_cursor := 0
+var _camera_pending := 0
+var _camera_seconds := 0.0
 var _field_material: Material
 var _source_mesh: Mesh
 var _deck: StandardMaterial3D
@@ -103,7 +115,12 @@ func _ready() -> void:
 		boundary.outline_size = 4
 		_views_root.add_child(boundary)
 	_place_frame()
-	_update_camera()
+	var depth := 17.0 if sector == "DATA" else 13.0
+	_camera_view = Vector2(origin_z, 9.0 if card == "STORY" else depth)
+	_limited_view = _camera_view
+	_recent_views.resize(CAMERA_SAMPLES)
+	_recent_views.fill(_camera_view)
+	_place_camera()
 
 
 func _add_floor(area: Rect2i, walkable: Dictionary) -> void:
@@ -255,6 +272,9 @@ func _sample_doors(seconds: float) -> void:
 func reframe(spec, _delta: Vector3) -> void:
 	_set_frame(spec)
 	_place_frame()
+	# GameSession next translates the player and its aim point by this same
+	# change of origin. The filter lives in sector coordinates throughout.
+	_place_camera()
 
 
 func _place_frame() -> void:
@@ -262,27 +282,64 @@ func _place_frame() -> void:
 		group.position.z = -origin_z
 
 
-func _update_camera() -> void:
-	var z: float = get_node("Cleaner").position.z + origin_z
-	var focus := 0.0
-	var depth := 13.0
+func _crossing(distance: float, start: float, end: float, exit_id: String, entry_id := "") -> float:
+	if _closed.get(entry_id, false):
+		return 1.0
+	if _closed.get(exit_id, true):
+		return 0.0
+	return clampf(inverse_lerp(start, end, distance), 0.0, 1.0)
+
+
+func _camera_target() -> Vector2:
+	var distance: float = -(get_node("Cleaner").position.z + origin_z)
 	if sector == "SCAN":
-		var first := smoothstep(6.5,10.5,-z)
-		var second := smoothstep(23.5,27.5,-z)
-		focus = -17.0*first - 15.0*second
-		depth = lerpf(13,9,second)
-	else:
-		focus = -22.0*smoothstep(8.5,13.5,-z) - 11.0*smoothstep(30.5,34.5,-z)
-		depth = 17.0
-	var next := _camera_base*((depth+4.0)/21.0) + Vector3.BACK*(focus-origin_z)
-	if camera.position != next:
-		camera.position = next
-		camera.force_update_transform()
+		if _closed.get("STORY_ENTRY", false):
+			return Vector2(-32, 9)
+		var first := _crossing(distance, 1.75, 9.75, "T1", "T2_ENTRY")
+		var story := _crossing(distance, 17.5, 25.5, "T2")
+		var zoom := _crossing(distance, 24.5, 27.5, "T2")
+		# Even a dash can start the closer composition only after the actual
+		# pan has covered most of the distance to STORY.
+		zoom = minf(zoom, smoothstep(28.0, 32.0, -_camera_view.x))
+		return Vector2(-17.0 * first - 15.0 * story, lerpf(13.0, 9.0, zoom))
+	var r2 := _crossing(distance, 1.75, 12.75, "R1", "R2_ENTRY")
+	var last_link := _crossing(distance, 24.0, 33.0, "R2")
+	return Vector2(-22.0 * r2 - 11.0 * last_link, 17.0)
+
+
+func _place_camera() -> void:
+	camera.position = _camera_base * ((_camera_view.y + 4.0) / 21.0) + Vector3.BACK * (_camera_view.x - origin_z)
+	camera.force_update_transform()
+
+
+func advance_camera(delta: float) -> void:
+	if delta <= 0.0:
+		return
+	var target := _camera_target()
+	if target != _limited_view:
+		_limited_view.x = move_toward(_limited_view.x, target.x, PAN_SPEED * delta)
+		_limited_view.y = move_toward(_limited_view.y, target.y, DEPTH_SPEED * delta)
+		_camera_pending = CAMERA_SAMPLES
+	elif _camera_pending == 0:
+		return
+	_recent_views[_camera_cursor] = _limited_view
+	_camera_cursor = (_camera_cursor + 1) % CAMERA_SAMPLES
+	_camera_pending -= 1
+	var next := _limited_view
+	if _camera_pending > 0:
+		next = Vector2.ZERO
+		for pose in _recent_views:
+			next += pose
+		next /= CAMERA_SAMPLES
+	if next != _camera_view:
+		_camera_view = next
+		_place_camera()
 		get_node("Cleaner")._update_aim()
 
 
 func sync_space(grid, seconds: float) -> void:
-	_update_camera()
+	advance_camera(seconds - _camera_seconds)
+	_camera_seconds = seconds
 	_sample_doors(seconds)
 	for id: String in SCAN_VIEWS if sector == "SCAN" else DATA_VIEWS:
 		if not _views.has(id) and id != card:

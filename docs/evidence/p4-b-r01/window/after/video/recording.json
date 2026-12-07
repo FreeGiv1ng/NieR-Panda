@@ -1,0 +1,20 @@
+{
+  "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "controls": 280,
+  "display": "Windows",
+  "driver": "vulkan",
+  "engine": "4.7.2-stable (official)",
+  "final_card": "T2",
+  "final_phase": "battle",
+  "frames": 140,
+  "msaa": 2,
+  "registered_dash": 1,
+  "registered_shots": 7,
+  "renderer": "forward_plus",
+  "route_to_start": true,
+  "sequence": "video",
+  "size": [
+    1920,
+    1080
+  ]
+}

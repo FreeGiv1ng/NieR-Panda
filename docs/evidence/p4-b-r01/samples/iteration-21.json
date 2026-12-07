@@ -1,0 +1,629 @@
+{
+  "pan_speed": 21,
+  "tested_space_sha256": "c9eefa5f479d67d9d023636f9d24128671e9ec610dce28b0d12f0c200a86a52f",
+  "samples": 22769,
+  "scope": "Door-side real final kill then walk or chained dash. Angles, gate and activation timing were preserved.",
+  "cases": {
+    "T1/exit/walk": {
+      "samples": 145,
+      "reference_world": [
+        1.5,
+        0.5,
+        -8.0
+      ],
+      "peak_player_speed": 7.5,
+      "peak_eye_speed": 21.000080108642578,
+      "peak_eye_velocity_change": 1.7502021789550781,
+      "peak_focus_speed": 21.000080108642578,
+      "peak_focus_velocity_change": 1.7502021789549715,
+      "peak_reference_shift_px": 22.57202052095298,
+      "player_outside_steps": 0,
+      "valid_pointer_samples": 145,
+      "max_reprojection_px": 6.103515625e-05,
+      "paid_shots": 1,
+      "max_shot_direction_error": 0.0,
+      "rotation_range": [
+        -67.99999237060547,
+        -67.99999237060547
+      ],
+      "fov_range": [
+        34.5,
+        34.5
+      ],
+      "motion_span_steps": 60,
+      "crossings": [
+        [
+          49,
+          "T1",
+          "T2",
+          [
+            0.0,
+            0.0,
+            -21.000080108642578
+          ]
+        ]
+      ],
+      "stages": [
+        {
+          "stage": "battle_at_exit",
+          "from": 1,
+          "to": 8,
+          "first_motion": 8,
+          "last_motion": 8,
+          "motion_steps": 1,
+          "end_focus": -0.029166340123518708,
+          "end_depth": 13.000000285714123,
+          "end_player": [
+            0.0,
+            0.0,
+            -6.0
+          ]
+        },
+        {
+          "stage": "travel",
+          "from": 9,
+          "to": 65,
+          "first_motion": 9,
+          "last_motion": 65,
+          "motion_steps": 57,
+          "end_focus": -16.937502025853497,
+          "end_depth": 13.000000285714123,
+          "end_player": [
+            0.0,
+            0.0,
+            -12.59999942779541
+          ]
+        },
+        {
+          "stage": "arrived",
+          "from": 66,
+          "to": 145,
+          "first_motion": 66,
+          "last_motion": 67,
+          "motion_steps": 2,
+          "end_focus": -17.000000118504865,
+          "end_depth": 13.000000285714123,
+          "end_player": [
+            0.0,
+            0.0,
+            -13.039999961853027
+          ]
+        }
+      ],
+      "encounters": [
+        {
+          "card": "T1",
+          "tick": 1,
+          "time": 0.016666666666666666,
+          "focus_z": -1.1850486636433288e-07,
+          "player": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "initial_error": 1.1850486636433288e-07,
+          "initial_enemy_px": {
+            "T1.N01": [
+              960.0,
+              302.75054931640625
+            ]
+          },
+          "full_view_after_steps": 0,
+          "offscreen_enemy_steps": [],
+          "fixed_after_steps": 0
+        },
+        {
+          "card": "T2",
+          "tick": 65,
+          "time": 1.0833333333333344,
+          "focus_z": -16.937502025853497,
+          "player": [
+            0.0,
+            0.0,
+            -12.59999942779541
+          ],
+          "initial_error": 0.0624979741465026,
+          "initial_enemy_px": {
+            "T2.N01": [
+              1185.3701171875,
+              299.66558837890625
+            ],
+            "T2.N03": [
+              845.9305419921875,
+              349.59466552734375
+            ]
+          },
+          "full_view_after_steps": 0,
+          "offscreen_enemy_steps": [],
+          "fixed_after_steps": 2
+        }
+      ]
+    },
+    "T1/exit/chained_dash": {
+      "samples": 110,
+      "reference_world": [
+        1.5,
+        0.5,
+        -8.0
+      ],
+      "peak_player_speed": 20.000038146972656,
+      "peak_eye_speed": 21.000137329101562,
+      "peak_eye_velocity_change": 1.7502021789550781,
+      "peak_focus_speed": 21.000137329101562,
+      "peak_focus_velocity_change": 1.7502021789549715,
+      "peak_reference_shift_px": 22.57202052095298,
+      "player_outside_steps": 0,
+      "valid_pointer_samples": 110,
+      "max_reprojection_px": 6.103515625e-05,
+      "paid_shots": 1,
+      "max_shot_direction_error": 0.0,
+      "rotation_range": [
+        -67.99999237060547,
+        -67.99999237060547
+      ],
+      "fov_range": [
+        34.5,
+        34.5
+      ],
+      "motion_span_steps": 60,
+      "crossings": [
+        [
+          24,
+          "T1",
+          "T2",
+          [
+            0.0,
+            0.0,
+            -20.99996566772461
+          ]
+        ]
+      ],
+      "stages": [
+        {
+          "stage": "battle_at_exit",
+          "from": 1,
+          "to": 8,
+          "first_motion": 8,
+          "last_motion": 8,
+          "motion_steps": 1,
+          "end_focus": -0.029166340123518708,
+          "end_depth": 13.000000285714123,
+          "end_player": [
+            0.0,
+            0.0,
+            -6.0
+          ]
+        },
+        {
+          "stage": "travel",
+          "from": 9,
+          "to": 30,
+          "first_motion": 9,
+          "last_motion": 30,
+          "motion_steps": 22,
+          "end_focus": -6.124997257481917,
+          "end_depth": 13.000000285714123,
+          "end_player": [
+            0.0,
+            0.0,
+            -12.645865440368652
+          ]
+        },
+        {
+          "stage": "arrived",
+          "from": 31,
+          "to": 110,
+          "first_motion": 31,
+          "last_motion": 67,
+          "motion_steps": 37,
+          "end_focus": -17.000000118504865,
+          "end_depth": 13.000000285714123,
+          "end_player": [
+            0.0,
+            0.0,
+            -13.245865821838379
+          ]
+        }
+      ],
+      "encounters": [
+        {
+          "card": "T1",
+          "tick": 1,
+          "time": 0.016666666666666666,
+          "focus_z": -1.1850486636433288e-07,
+          "player": [
+            0.0,
+            0.0,
+            -6.0
+          ],
+          "initial_error": 1.1850486636433288e-07,
+          "initial_enemy_px": {
+            "T1.N01": [
+              960.0,
+              302.75054931640625
+            ]
+          },
+          "full_view_after_steps": 0,
+          "offscreen_enemy_steps": [],
+          "fixed_after_steps": 0
+        },
+        {
+          "card": "T2",
+          "tick": 30,
+          "time": 0.49999999999999994,
+          "focus_z": -6.124997257481917,
+          "player": [
+            0.0,
+            0.0,
+            -12.645865440368652
+          ],
+          "initial_error": 10.875002742518083,
+          "initial_enemy_px": {
+            "T2.N01": [
+              1159.2265625,
+              -171.77552795410156
+            ],
+            "T2.N03": [
+              859.306396484375,
+              -132.81394958496094
+            ]
+          },
+          "full_view_after_steps": 13,
+          "offscreen_enemy_steps": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "fixed_after_steps": 37
+        }
+      ]
+    },
+    "R1/exit/walk": {
+      "samples": 250,
+      "reference_world": [
+        1.5,
+        0.5,
+        -11.0
+      ],
+      "peak_player_speed": 7.5,
+      "peak_eye_speed": 21.000137329101562,
+      "peak_eye_velocity_change": 1.7502593994140625,
+      "peak_focus_speed": 21.000137329101562,
+      "peak_focus_velocity_change": 1.7502593994140625,
+      "peak_reference_shift_px": 18.35009196744644,
+      "player_outside_steps": 0,
+      "valid_pointer_samples": 250,
+      "max_reprojection_px": 0.0001220703125,
+      "paid_shots": 11,
+      "max_shot_direction_error": 6.664001874625056e-08,
+      "rotation_range": [
+        -67.99999237060547,
+        -67.99999237060547
+      ],
+      "fov_range": [
+        34.5,
+        34.5
+      ],
+      "motion_span_steps": 74,
+      "crossings": [
+        [
+          114,
+          "R1",
+          "LINK-02",
+          [
+            0.0,
+            0.0,
+            -17.500019073486328
+          ]
+        ],
+        [
+          154,
+          "LINK-02",
+          "R2",
+          [
+            0.0,
+            0.0,
+            -20.99996566772461
+          ]
+        ]
+      ],
+      "stages": [
+        {
+          "stage": "battle_at_exit",
+          "from": 1,
+          "to": 105,
+          "first_motion": 105,
+          "last_motion": 105,
+          "motion_steps": 1,
+          "end_focus": -0.029166221618652344,
+          "end_depth": 17.0,
+          "end_player": [
+            0.0,
+            0.0,
+            -8.0
+          ]
+        },
+        {
+          "stage": "travel",
+          "from": 106,
+          "to": 170,
+          "first_motion": 106,
+          "last_motion": 170,
+          "motion_steps": 65,
+          "end_focus": -20.9833402633667,
+          "end_depth": 17.0,
+          "end_player": [
+            0.0,
+            0.0,
+            -15.59999942779541
+          ]
+        },
+        {
+          "stage": "arrived",
+          "from": 171,
+          "to": 250,
+          "first_motion": 171,
+          "last_motion": 178,
+          "motion_steps": 8,
+          "end_focus": -22.0,
+          "end_depth": 17.0,
+          "end_player": [
+            0.0,
+            0.0,
+            -16.03999900817871
+          ]
+        }
+      ],
+      "encounters": [
+        {
+          "card": "R1",
+          "tick": 1,
+          "time": 0.016666666666666666,
+          "focus_z": 0.0,
+          "player": [
+            0.0,
+            0.0,
+            -8.0
+          ],
+          "initial_error": 0.0,
+          "initial_enemy_px": {
+            "R1.Left": [
+              644.4977416992188,
+              251.65037536621094
+            ],
+            "R1.N02": [
+              960.0,
+              413.9130859375
+            ],
+            "R1.Right": [
+              1275.5023193359375,
+              251.65037536621094
+            ]
+          },
+          "full_view_after_steps": 0,
+          "offscreen_enemy_steps": [],
+          "fixed_after_steps": 0
+        },
+        {
+          "card": "R2",
+          "tick": 170,
+          "time": 2.833333333333328,
+          "focus_z": -20.9833402633667,
+          "player": [
+            0.0,
+            0.0,
+            -15.59999942779541
+          ],
+          "initial_error": 1.0166597366333008,
+          "initial_enemy_px": {
+            "R2.Flank": [
+              1281.69677734375,
+              330.49981689453125
+            ],
+            "R2.N04": [
+              779.7421264648438,
+              251.00094604492188
+            ],
+            "R2.N04-S": [
+              1225.2374267578125,
+              174.53018188476562
+            ]
+          },
+          "full_view_after_steps": 0,
+          "offscreen_enemy_steps": [],
+          "fixed_after_steps": 8
+        }
+      ]
+    },
+    "R1/exit/chained_dash": {
+      "samples": 212,
+      "reference_world": [
+        1.5,
+        0.5,
+        -11.0
+      ],
+      "peak_player_speed": 20.000038146972656,
+      "peak_eye_speed": 21.000137329101562,
+      "peak_eye_velocity_change": 1.7502593994140625,
+      "peak_focus_speed": 21.000137329101562,
+      "peak_focus_velocity_change": 1.7502593994140625,
+      "peak_reference_shift_px": 18.35009196744644,
+      "player_outside_steps": 0,
+      "valid_pointer_samples": 212,
+      "max_reprojection_px": 0.0001220703125,
+      "paid_shots": 11,
+      "max_shot_direction_error": 6.664001874625056e-08,
+      "rotation_range": [
+        -67.99999237060547,
+        -67.99999237060547
+      ],
+      "fov_range": [
+        34.5,
+        34.5
+      ],
+      "motion_span_steps": 74,
+      "crossings": [
+        [
+          107,
+          "R1",
+          "LINK-02",
+          [
+            0.0,
+            0.0,
+            -5.250034332275391
+          ]
+        ],
+        [
+          124,
+          "LINK-02",
+          "R2",
+          [
+            0.0,
+            0.0,
+            -21.000022888183594
+          ]
+        ]
+      ],
+      "stages": [
+        {
+          "stage": "battle_at_exit",
+          "from": 1,
+          "to": 105,
+          "first_motion": 105,
+          "last_motion": 105,
+          "motion_steps": 1,
+          "end_focus": -0.029166221618652344,
+          "end_depth": 17.0,
+          "end_player": [
+            0.0,
+            0.0,
+            -8.0
+          ]
+        },
+        {
+          "stage": "travel",
+          "from": 106,
+          "to": 132,
+          "first_motion": 106,
+          "last_motion": 132,
+          "motion_steps": 27,
+          "end_focus": -7.874999046325684,
+          "end_depth": 17.0,
+          "end_player": [
+            0.0,
+            0.0,
+            -15.625066757202148
+          ]
+        },
+        {
+          "stage": "arrived",
+          "from": 133,
+          "to": 212,
+          "first_motion": 133,
+          "last_motion": 178,
+          "motion_steps": 46,
+          "end_focus": -22.0,
+          "end_depth": 17.0,
+          "end_player": [
+            0.0,
+            0.0,
+            -18.891733169555664
+          ]
+        }
+      ],
+      "encounters": [
+        {
+          "card": "R1",
+          "tick": 1,
+          "time": 0.016666666666666666,
+          "focus_z": 0.0,
+          "player": [
+            0.0,
+            0.0,
+            -8.0
+          ],
+          "initial_error": 0.0,
+          "initial_enemy_px": {
+            "R1.Left": [
+              644.4977416992188,
+              251.65037536621094
+            ],
+            "R1.N02": [
+              960.0,
+              413.9130859375
+            ],
+            "R1.Right": [
+              1275.5023193359375,
+              251.65037536621094
+            ]
+          },
+          "full_view_after_steps": 0,
+          "offscreen_enemy_steps": [],
+          "fixed_after_steps": 0
+        },
+        {
+          "card": "R2",
+          "tick": 132,
+          "time": 2.199999999999997,
+          "focus_z": -7.874999046325684,
+          "player": [
+            0.0,
+            0.0,
+            -15.625066757202148
+          ],
+          "initial_error": 14.125000953674316,
+          "initial_enemy_px": {
+            "R2.Flank": [
+              1244.7470703125,
+              -139.83319091796875
+            ],
+            "R2.N04": [
+              800.0897216796875,
+              -202.2577667236328
+            ],
+            "R2.N04-S": [
+              1195.80419921875,
+              -262.5685119628906
+            ]
+          },
+          "full_view_after_steps": 22,
+          "offscreen_enemy_steps": [
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153
+          ],
+          "fixed_after_steps": 46
+        }
+      ]
+    }
+  }
+}
