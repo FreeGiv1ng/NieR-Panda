@@ -10,8 +10,8 @@
 | P1 | 游戏策划与 GDD | 已完成。GDD v1.0 独立复审通过，首版制作范围正式冻结。 |
 | P2 | 三维视觉原型 | 正式结项。A～F 各批验收及固定提交独立复审通过。F.6 零阻塞项、零必要修订项，最终工程归档基线为 [179aabf07e2377d2dc8e31219a9c37fba470a415](https://github.com/FreeGiv1ng/NieR-Panda/commit/179aabf07e2377d2dc8e31219a9c37fba470a415)。F.3 限 60 时 P95 未达标，用户按 DEC-114 接受 P2 风险。P6-C 按原门槛复验正式负载。[全阶段索引](evidence/p2/ARCHIVE.md) · [F.6 归档](evidence/p2-f/ARCHIVE.md) · [用户验收单](evidence/p2-f/USER_REVIEW.md) |
 | P3 | 核心玩法实现 | 正式验收完成。FG-Final 固定提交独立复审零阻塞、零必要修订。沿用 DEC-118 限定移交。[阶段总表](evidence/p3/README.md) · [复审及验收边界](evidence/p3-final/review.md) |
-| P4 | 敌人、关卡与 Boss | A～F 最终验收完成，G 已按用户授权归档，三项裁决已落实。H 已交付完整主线工程与回归证据，P4 待用户综合试玩及固定版本独立复审。P5 待授权。[H 整线与验收清单](evidence/p4-h/README.md) · [G 归档](evidence/p4-g/ARCHIVE.md) · [F 归档](evidence/p4-f/ARCHIVE.md) · [A 归档](evidence/p4-a/ARCHIVE.md) · [B 归档](evidence/p4-b/ARCHIVE.md) · [C 归档](evidence/p4-c/ARCHIVE.md) · [D 工程](evidence/p4-d/README.md) |
-| P5 | 剧情、UI、音效与视觉特效 | 待开展 |
+| P4 | 敌人、关卡与 Boss | 阶段验收完成。用户已试玩并接受新版 B05、直接检查点操作及完整主线。用户免除 G-R01、G-Final、H 最后三个提交的额外独立复审，此前完成的独立复审继续有效。[H 整线与验收清单](evidence/p4-h/README.md) · [G 归档](evidence/p4-g/ARCHIVE.md) · [F 归档](evidence/p4-f/ARCHIVE.md) · [A 归档](evidence/p4-a/ARCHIVE.md) · [B 归档](evidence/p4-b/ARCHIVE.md) · [C 归档](evidence/p4-c/ARCHIVE.md) · [D 工程](evidence/p4-d/README.md) |
+| P5 | 剧情、UI、音效与视觉特效 | 已启动。Wave 1 实施 A、B、C，正式软件定名 PURGE。用户视觉验收及固定版本独立复审待完成。D～G 待后续授权。[Wave 1 验收](evidence/p5-wave1/README.md) |
 | P6 | 测试与打磨 | 待开展 |
 | P7 | 打包交付与结课报告 | 待开展 |
 
@@ -205,7 +205,7 @@ P4-A 归档时，P4-B 待用户明确授权。正式房卡首轮按 DEC-120 试�
 
 G1～G6 是 P4-G 内部任务。阶段交付为可从教学走到真正胜利的逻辑通关版本。临时功能性 UI 和基础反馈可用于验证，正式视听在 P5 验收。
 
-2026-12-08，P4-G 按用户授权完成归档，用户已接受主体五项体验并完成 D06、D07、阻挡半径裁决。R01 经工程验证交接新版 B05 和直接存档，用户尚未复玩两项修订及胜利体验。P4-H 连续获准执行，要求覆盖未领 F／可选存点跳过、六容量、最近有效档回滚、唯一胜利、全局根逻辑净化及同槽完成记录。P5 待后续授权。[G 正式归档](evidence/p4-g/ARCHIVE.md) · [R01 工程](evidence/p4-g-r01/README.md)
+2026-12-08，P4-G 按用户授权完成归档，用户已接受主体五项体验并完成 D06、D07、阻挡半径裁决。R01 经工程验证交接新版 B05 和直接存档。P4-H 覆盖未领 F／可选存点跳过、六容量、最近有效档回滚、唯一胜利、全局根逻辑净化及同槽完成记录。P5 启动时用户补充完成这三批的综合验收，并免除额外独立复审。[H 阶段验收补记](evidence/p4-h/README.md) · [G 正式归档](evidence/p4-g/ARCHIVE.md)
 
 ### P5 剧情、UI、音效与视觉特效 · 7 批
 

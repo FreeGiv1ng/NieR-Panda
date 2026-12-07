@@ -1,0 +1,20 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS new profile starts with no room or checkpoint
+PASS no tutorial shortcut without a valid marker
+PASS request to skip without marker starts real T1
+PASS marker enables replay and skip routes
+PASS skip reaches CORRUPTION without forged T2 or CP-01
+PASS storage fixture loaded
+PASS replacement requires confirmation
+PASS continue restores CP-01 and five live cells, preserving slot
+PASS current objective is available without advancing time
+PASS reload confirmation retains current generation
+PASS active reload creates a new generation
+PASS return requires confirmation and preserves checkpoint
+PASS return cleans session and keeps record
+PASS incompatible record is distinct and locked
+PASS corrupt record is locked
+PASS read failure is distinct and locked
+PASS reread restores legal menu states
+P5 CHECKS 17 passed, 0 failed

@@ -1,5 +1,17 @@
 # 正式场景、会话与玩家控制
 
+## P5 Wave 1 软件、会话和表现接口
+
+项目运行入口仍为 `scenes/game/campaign.tscn`。正式入口先挂载 PURGE，菜单状态直接读取单槽存储。只有开始或继续操作才建立游戏会话。返回查杀中心调用 `CampaignFlow.leave_campaign()` 释放当前战场，重新读取存档并恢复普通指针。既有独立回放入口可继续注入自己的 `slot_directory`。本批 Windows 试玩入口设置独立的查杀槽和设置路径，活动会话使用同一正式场景。
+
+| 接入 | P5 Wave 1 接口 |
+| --- | --- |
+| P5-D 三维表现 | 从 `GameSession.lifecycle` 获取会话代次及清理事件。死亡消费 `combat.resolved` 的 `death`，节点失败消费 `mission_terminal` 的独立原因。传输使用 `RunRecovery.resolved` 的 `transfer_departure`、`transfer_arrival`、`control_restored`。终局演出依次读取 `victory_locked`、`final_root_released` 和 `completion_recorded`。报告回调可在纯演出结束后触发。 |
+| P5-E 音效与环境 | `PurgeSettings` 建立 `Master`、`Music`、`SFX` 总线并持久化独立音量。各玩家、敌人和功能事件继续从 `combat.resolved`、`resources.recorded` 和 `RunRecovery.resolved` 取值。批次内保留 UI 层单条反馈机制。 |
+| P5-F 单轨音乐 | 按软件、区域及终局状态切换，播放器送 `Music` 总线。使用已校验的本地或内置资源及静默回退，许可与曲目次序按设计专册。 |
+
+软件层、数字世界窗口和 Vitals 共读同一状态。生命、容量、能量、任务、Boss 与存储结算仍归既有正式系统。UI 回执随帧切换或清理事件失效，战场重建时重新订阅新的 combat 和 resources。终局重写仅调用 `retry_completion()`，原胜利和净化事件不重发。[试玩与验证](evidence/p5-wave1/README.md) · [资源及后续许可证据](evidence/p5-wave1/RESOURCES.md)
+
 Godot 4.7.2 的 F5 进入正式流程。首次游戏从 T1 (0,0,4) 出发，WASD 移动，鼠标即时瞄准，−Z 为推进方向。P4-D 从 R3 北门连到休整区，经 P-02 实际重建 PROCESS 扇区，R4 清场后开放 H-03 及 R5 接入口。根 `main.tscn` 保留 P3 的 R1 单房入口，历史专项继续使用当时的配置。[正式入口](../scenes/game/campaign.tscn) · [P4-D 工程](evidence/p4-d/README.md) · [P3-A 架构验收](evidence/p3-a/README.md) · [P3-B 实现与复现](evidence/p3-b/README.md)
 
 正式 R3 在准备期携带世界格集合，允许折返，传播截止为无穷。跨过激活线后部署四个稳定身份，锁门并从开战时刻安排首次传播。HUD 读取现有 InfectionWorld 的五区比例；RoomMission 统一判断存活、必要名单与当前比例。F5 在失败物理步开放已有重试界面，使同一次死亡在不同绘制率下均可于同一物理步确认。M→L 机位独立平移与改变镜距，按区域坐标跨帧保留滤波队列。本卡门边满速与连闪的入场延迟已获用户接受。[正式时序与回归](evidence/p4-c/README.md) · [接受范围](DECISIONS.md#dec-122)
