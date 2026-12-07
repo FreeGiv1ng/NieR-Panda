@@ -7,6 +7,7 @@ const Entity := preload("res://assets/functions/entity.gd")
 const GridMask := preload("res://assets/effects/p2_d/grid_mask.gd")
 const Fragments := preload("res://assets/effects/p2_d/fragments.gd")
 const PORTAL_POINT := Vector3(0,0,-3)
+const P03_POINT := Vector3(0,0,-8)
 
 # Cell rectangles are sector-local, including the two threshold rows of each link.
 const SCAN_LINKS := [Rect2i(-1,-10,3,4), Rect2i(-1,-27,3,4)]
@@ -15,12 +16,14 @@ const DATA_LINKS := [Rect2i(-1,-13,3,5), Rect2i(-1,-35,3,5),
 const PROCESS_LINKS := [Rect2i(-1,-13,3,5), Rect2i(-4,-12,3,3), Rect2i(-1,-34,3,4)]
 const SCAN_GATES := {"T1":-7, "T2_ENTRY":-10, "T2":-24, "STORY_ENTRY":-27}
 const DATA_GATES := {"R1":-9, "R2_ENTRY":-13, "R2":-31, "R3_ENTRY":-35, "R3":-57}
-const PROCESS_GATES := {"R4":-9, "R5_ENTRY":-13, "R5":-31}
+const PROCESS_GATES := {"R4":-9, "R5_ENTRY":-13, "R5":-31, "R6_ENTRY":-34}
 const SECTORS := {
 	"SCAN":{"rooms":["T1","T2","STORY"],"links":SCAN_LINKS,"gates":SCAN_GATES,"views":["STORY"]},
 	"DATA":{"rooms":["R1","R2","R3","REST"],"links":DATA_LINKS,"gates":DATA_GATES,
 		"views":["R1","R2","LINK-02","LINK-03","R3","REST"]},
-	"PROCESS":{"rooms":["R4","R5"],"links":PROCESS_LINKS,"gates":PROCESS_GATES,"views":["LINK-04","R5"]}}
+	"PROCESS":{"rooms":["R4","R5","R6"],"links":PROCESS_LINKS,"gates":PROCESS_GATES,
+		"views":["LINK-04","R5","LINK-05","R6"]},
+	"CORE":{"rooms":["ACCESS"],"links":[],"gates":{},"views":[]}}
 
 # At 60 physics ticks/s the last 12 limited poses cover 0.20 s. Their
 # mean rounds both ends of a pan and converges exactly after a stop.
@@ -52,7 +55,7 @@ var _closed := {}
 
 
 static func create(spec) -> Node3D:
-	if spec == null or str(spec.card) not in ["T1","T2","STORY","R1","LINK-02","R2","LINK-03","R3","REST","R4","LINK-04","R5","LINK-05"]:
+	if spec == null or not Frames.FRAMES.has(str(spec.card)) or spec.card == &"B":
 		return null
 	var packed: PackedScene = load("res://scenes/world/p4_b_space.tscn")
 	var room = packed.instantiate()
@@ -103,24 +106,20 @@ func _ready() -> void:
 	_box($Surround, "LowerField", Vector3(0,-4.95,-16), Vector3(145,0.4,145),
 		_matte(Color("#999b92"), 0.94))
 	_build_outer_decks(rooms)
-	if sector == "SCAN":
+	if sector in ["SCAN","PROCESS"]:
 		_portal = Entity.new()
-		_portal.name = "P-01"
-		_portal.position = PORTAL_POINT + Vector3.BACK * float(Frames.FRAMES.STORY[1])
+		if sector == "SCAN":
+			_portal.name = "P-01"
+			_portal.position = PORTAL_POINT + Vector3.BACK * float(Frames.FRAMES.STORY[1])
+		else:
+			_portal.name = "P-03"
+			_portal.position = P03_POINT + Vector3.BACK * float(Frames.FRAMES.R6[1])
 		_views_root.add_child(_portal)
 		_portal.configure("portal")
-	elif sector == "PROCESS":
-		var boundary := Label3D.new()
-		boundary.name = "DeliveryBoundary"
-		boundary.text = "PROCESS SECTOR   /   CP-03 · R6 接续边界"
-		boundary.position = Vector3(0,1.3,-35)
-		boundary.billboard = BaseMaterial3D.BILLBOARD_ENABLED
-		boundary.pixel_size = 0.008
-		boundary.font_size = 38
-		boundary.outline_size = 4
-		_views_root.add_child(boundary)
 	_place_frame()
-	var depth := 21.0 if card == "R3" else (13.0 if sector == "SCAN" or card == "REST" else 17.0)
+	var depth := 21.0 if card in ["R3","R6"] else (13.0 if sector == "SCAN" or card == "REST" else 17.0)
+	if sector == "CORE":
+		depth = 11.0
 	_camera_view = Vector2(origin_z, 9.0 if card == "STORY" else depth)
 	_limited_view = _camera_view
 	_recent_views.resize(CAMERA_SAMPLES)
@@ -309,8 +308,13 @@ func _camera_target() -> Vector2:
 		return Vector2(-17.0 * first - 15.0 * story, lerpf(13.0, 9.0, zoom))
 	if sector == "PROCESS":
 		var guard := _crossing(distance, 1.75, 12.75, "R4", "R5_ENTRY")
-		var frontier := _crossing(distance, 24.0, 32.0, "R5")
-		return Vector2(-22.0 * guard - 10.0 * frontier, 17)
+		if card == "R6" and _closed.get("R6_ENTRY",false):
+			return Vector2(-45,21)
+		var r6 := _crossing(distance, 22.75, 34.0, "R5")
+		var zoom := _crossing(distance, 23.5, 33.5, "R5")
+		return Vector2(-22.0 * guard - 23.0 * r6, lerpf(17.0,21.0,zoom))
+	if sector == "CORE":
+		return Vector2(0,11)
 	var r2 := _crossing(distance, 1.75, 12.75, "R1", "R2_ENTRY")
 	var last_link := _crossing(distance, 24.0, 33.0, "R2", "R3_ENTRY")
 	var r3 := _crossing(distance, 26.0, 35.5, "R2", "R3_ENTRY")
@@ -365,6 +369,8 @@ func sync_space(grid, seconds: float) -> void:
 			continue
 		if id == "R5" and card == "R4" and grid.room_terminal("R4") != "success":
 			continue
+		if id in ["LINK-05","R6"] and card not in ["R5","LINK-05","R6"]:
+			continue
 		if not _views.has(id) and id != card:
 			var view := InfectionView.new()
 			view.name = id
@@ -380,7 +386,7 @@ func sync_space(grid, seconds: float) -> void:
 			elif view.visible:
 				view.sync(seconds)
 	if is_instance_valid(_portal):
-		var state: String = grid.function_state("P-01")
+		var state: String = grid.function_state(str(_portal.name))
 		if _portal.state != state:
 			_portal.set_state(state)
 		_portal.sample(seconds)

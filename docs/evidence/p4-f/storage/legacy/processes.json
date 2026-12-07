@@ -1,0 +1,51 @@
+{
+  "source": "4cc18bb6403000cb5bdfd8c90290d6a783d61777",
+  "verified_inputs": 608,
+  "manifest_sha256": "2def481482aa9665f5cc75bd8228d05d3c6a2e35364eae7845c507c7314c8e9d",
+  "writer": {
+    "case": "confirm",
+    "exit": 0,
+    "checks": 50,
+    "steps": 2767,
+    "real_denied_renames": 2,
+    "actual_file_sha256": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+    "record": "commit-0000000000000003"
+  },
+  "checkpoint_bytes": 5688,
+  "readers": [
+    {
+      "variant": "seven",
+      "flags": [],
+      "exit": 0,
+      "passed": true,
+      "file_sha256_after": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+      "checks": 5,
+      "r6_actors": [
+        "R6.S-V02",
+        "R6.S-V01",
+        "R6.N03-R",
+        "R6.WestGun",
+        "R6.EastGun",
+        "R6.WestChaser",
+        "R6.EastChaser"
+      ],
+      "steps": 390
+    },
+    {
+      "variant": "three",
+      "flags": [
+        "--r6-three"
+      ],
+      "exit": 0,
+      "passed": true,
+      "file_sha256_after": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643",
+      "checks": 5,
+      "r6_actors": [
+        "R6.S-V02",
+        "R6.S-V01",
+        "R6.N03-R"
+      ],
+      "steps": 390
+    }
+  ]
+}

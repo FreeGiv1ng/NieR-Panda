@@ -1,0 +1,246 @@
+{
+  "checks": [
+    {
+      "assertion": "initial roster installed",
+      "case": "protection -0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "real ordinary shield death and source independent contacts",
+      "case": "protection -0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "protection -0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "real ordinary shield death and source independent contacts",
+      "case": "protection -0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "protection 0.0 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "real ordinary shield death and source independent contacts",
+      "case": "protection 0.0 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "protection 0.0 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "real ordinary shield death and source independent contacts",
+      "case": "protection 0.0 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "protection 0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "real ordinary shield death and source independent contacts",
+      "case": "protection 0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "protection 0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "real ordinary shield death and source independent contacts",
+      "case": "protection 0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "source death versus real birth -0.001",
+      "passed": true
+    },
+    {
+      "assertion": "only an actual earlier birth keeps the gate closed",
+      "case": "source death versus real birth -0.001",
+      "passed": true
+    },
+    {
+      "assertion": "terminal cancels outstanding reservations",
+      "case": "source death versus real birth -0.001",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "source death versus real birth 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "only an actual earlier birth keeps the gate closed",
+      "case": "source death versus real birth 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "terminal cancels outstanding reservations",
+      "case": "source death versus real birth 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "source death versus real birth 0.001",
+      "passed": true
+    },
+    {
+      "assertion": "only an actual earlier birth keeps the gate closed",
+      "case": "source death versus real birth 0.001",
+      "passed": true
+    },
+    {
+      "assertion": "terminal cancels outstanding reservations",
+      "case": "source death versus real birth 0.001",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "lethal grouped with last necessary hit",
+      "passed": true
+    },
+    {
+      "assertion": "death precedes simultaneous required clear",
+      "case": "lethal grouped with last necessary hit",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "occupied G1 after warning",
+      "passed": true
+    },
+    {
+      "assertion": "G1 warned without enrollment",
+      "case": "occupied G1 after warning",
+      "passed": true
+    },
+    {
+      "assertion": "G1 occupied restarts full warning at G2",
+      "case": "occupied G1 after warning",
+      "passed": true
+    },
+    {
+      "assertion": "real alternate-point child consumes one budget and joins roster",
+      "case": "occupied G1 after warning",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "rotor angles and rest window",
+      "passed": true
+    },
+    {
+      "assertion": "twelve real rotating mixed volleys, remaining last fan before rest",
+      "case": "rotor angles and rest window",
+      "passed": true
+    },
+    {
+      "assertion": "real lateral movement while rotor holds fire",
+      "case": "rotor angles and rest window",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "3HP pilot false copies 0",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际保护关系",
+      "case": "3HP pilot false copies 0",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际子代与全部必要目标清场",
+      "case": "3HP pilot false copies 0",
+      "passed": false
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "3HP pilot false copies 1",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际保护关系",
+      "case": "3HP pilot false copies 1",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际子代与全部必要目标清场",
+      "case": "3HP pilot false copies 1",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "3HP pilot false copies 2",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际保护关系",
+      "case": "3HP pilot false copies 2",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际子代与全部必要目标清场",
+      "case": "3HP pilot false copies 2",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "3HP pilot true copies 0",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际保护关系",
+      "case": "3HP pilot true copies 0",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际子代与全部必要目标清场",
+      "case": "3HP pilot true copies 0",
+      "passed": false
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "3HP pilot true copies 1",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际保护关系",
+      "case": "3HP pilot true copies 1",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际子代与全部必要目标清场",
+      "case": "3HP pilot true copies 1",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "3HP pilot true copies 2",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际保护关系",
+      "case": "3HP pilot true copies 2",
+      "passed": true
+    },
+    {
+      "assertion": "R6 实际子代与全部必要目标清场",
+      "case": "3HP pilot true copies 2",
+      "passed": true
+    }
+  ],
+  "engine": "4.7.2-stable (official)",
+  "failed": 2
+}

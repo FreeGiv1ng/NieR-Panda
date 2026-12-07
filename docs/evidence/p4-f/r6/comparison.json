@@ -1,0 +1,34 @@
+{
+  "first-pilot": {
+    "steps_and_events": 8123,
+    "raw_bytes": 4377004,
+    "gzip_bytes": 399068,
+    "sha256": "9d5be8382276cdda1228a5dc70ad7327297ca8e6a9dacbb021ed7b0e20fe1943",
+    "assertions": 48,
+    "failed": 2
+  },
+  "partial-input": {
+    "steps_and_events": 7752,
+    "raw_bytes": 4143134,
+    "gzip_bytes": 369287,
+    "sha256": "ef189a2b961186fafee4190a7d960017c78bb1f36b26094849684fc209b90ac2",
+    "assertions": 53,
+    "failed": 1
+  },
+  "30": {
+    "steps_and_events": 7755,
+    "raw_bytes": 4143851,
+    "gzip_bytes": 369511,
+    "sha256": "536b86292bce11fa97eb64acdcc21c376a7d73fcce6c3e0bf7bb22bdc6a97327",
+    "assertions": 53,
+    "failed": 0
+  },
+  "144": {
+    "steps_and_events": 7755,
+    "raw_bytes": 4143851,
+    "gzip_bytes": 369511,
+    "sha256": "536b86292bce11fa97eb64acdcc21c376a7d73fcce6c3e0bf7bb22bdc6a97327",
+    "assertions": 53,
+    "failed": 0
+  }
+}

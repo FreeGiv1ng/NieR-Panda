@@ -19,6 +19,7 @@ func _ready() -> void:
 	flow.guard_expanded = not trial.has("--r5-five")
 	flow.guard_blocking = not trial.has("--r5-pass-through")
 	flow.guard_node_first = trial.has("--r5-node-first")
+	flow.r6_expanded = not trial.has("--r6-three")
 	recovery = flow
 	if not flow.start_campaign(initial_seed):
 		push_error("无法建立教学区：" + flow.last_error)

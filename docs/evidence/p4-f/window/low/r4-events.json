@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "event": {
+        "generation": 3,
+        "key": "R4.N01",
+        "source": "R4.S-V02",
+        "time": 1.3275148225174818,
+        "type": "unprotect"
+      },
+      "tick": 3823
+    },
+    {
+      "event": {
+        "due": 1.8166666666666667,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/1",
+        "source": "R4.S-V01",
+        "time": 1.8166666666666667,
+        "type": "reserved"
+      },
+      "tick": 3853
+    },
+    {
+      "event": {
+        "due": 2.716666666666667,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/1",
+        "point": "(-7.0, 0.0, 0.0)",
+        "source": "R4.S-V01",
+        "time": 1.8166666666666667,
+        "type": "warning"
+      },
+      "tick": 3853
+    },
+    {
+      "event": {
+        "generation": 3,
+        "key": "@copy/R4.S-V01/1",
+        "kind": "N04",
+        "point": "(-7.0, 0.0, 0.0)",
+        "required": true,
+        "time": 2.716666666666667,
+        "type": "activated"
+      },
+      "tick": 3907
+    },
+    {
+      "event": {
+        "alive": 1,
+        "created": 1,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/1",
+        "room_count": 1,
+        "source": "R4.S-V01",
+        "time": 2.716666666666667,
+        "type": "copy_committed"
+      },
+      "tick": 3907
+    },
+    {
+      "event": {
+        "due": 4.816666666666666,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/2",
+        "source": "R4.S-V01",
+        "time": 4.816666666666666,
+        "type": "reserved"
+      },
+      "tick": 4033
+    },
+    {
+      "event": {
+        "due": 5.716666666666667,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/2",
+        "point": "(-7.0, 0.0, 0.0)",
+        "source": "R4.S-V01",
+        "time": 4.816666666666666,
+        "type": "warning"
+      },
+      "tick": 4033
+    },
+    {
+      "event": {
+        "generation": 3,
+        "key": "@copy/R4.S-V01/2",
+        "reason": "source_dead",
+        "source": "R4.S-V01",
+        "time": 4.824329466706143,
+        "type": "cancelled"
+      },
+      "tick": 4033
+    },
+    {
+      "event": {
+        "alive": 0,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/1",
+        "room_count": 1,
+        "source": "R4.S-V01",
+        "time": 4.890541040389446,
+        "type": "copy_exited"
+      },
+      "tick": 4037
+    }
+  ],
+  "restores": [
+    {
+      "at": 0.0,
+      "detail": {
+        "energy": 100.0,
+        "hp": 3,
+        "id": "CP-03",
+        "max_hp": 5,
+        "room": "LINK-05"
+      },
+      "from_failed_room": "",
+      "generation": 4,
+      "tick": 7015,
+      "timing": {
+        "control_us": 8798,
+        "prepare_us": 156,
+        "read_validate_us": 717,
+        "rebuild_us": 7885
+      }
+    }
+  ]
+}

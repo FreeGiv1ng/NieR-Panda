@@ -1,0 +1,20 @@
+{
+  "route": "capacity",
+  "script": "res://tools/p4_f/route.gd",
+  "source_sha256": "3e9d03005286d98e3007af899ed0c8089a33bcf46be8c6b0f76ebe442e162ceb",
+  "instrumented_sha256": "d16aacfe3db0db0a13ab8c25792f18445b4f70bd7f74c1c5d537fdf0430296dd",
+  "exit": 0,
+  "failures": [],
+  "logic_journal_sha256": "dd63c2a23b58b830e766db7910c1a107908820ed7e37c7bf1f146a1983dfa495",
+  "matches_reference_bytes": true,
+  "rooms": {
+    "R6": {
+      "emitters": 22,
+      "projection": 0,
+      "component": 0,
+      "pool": 0,
+      "subset": 0,
+      "max_dispatch_group": 2
+    }
+  }
+}

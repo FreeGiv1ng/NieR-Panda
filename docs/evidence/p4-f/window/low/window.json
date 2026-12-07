@@ -1,0 +1,68 @@
+{
+  "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cap": 60,
+  "display": "Windows",
+  "driver": "vulkan",
+  "engine": "4.7.2-stable (official)",
+  "live_actor_peak": 8,
+  "live_shot_peak": 53,
+  "measured_intervals": 7694,
+  "msaa": 2,
+  "p100_ms": 137.0,
+  "p50_ms": 16.664,
+  "p95_ms": 17.018,
+  "p99_ms": 17.644000000000002,
+  "physics_hz": 60,
+  "physics_steps": 7824,
+  "releases": [
+    {
+      "account_closed": true,
+      "card": "STORY",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 1,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "REST",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 2,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "R6",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 3,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "R6",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 4,
+      "orphans": 0,
+      "room_released": true
+    }
+  ],
+  "renderer": "forward_plus",
+  "screenshots": {},
+  "size": [
+    1920,
+    1080
+  ],
+  "texture": [
+    1920,
+    1080
+  ],
+  "total_intervals": 7799,
+  "vsync": 1,
+  "warmup_steps": 120
+}

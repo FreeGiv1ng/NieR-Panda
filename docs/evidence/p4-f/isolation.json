@@ -1,0 +1,86 @@
+[
+  {
+    "run": "route-pilot-and-native-low",
+    "verified_non_tool_inputs": 303,
+    "missing_or_changed_non_tool_inputs": [],
+    "fixture_sha256": {
+      "tools/p4_f/camera.gd": "3176c8237695ef6e9191beddc19fdf837b75d07579d672c726ef7c57eceebd55",
+      "tools/p4_f/clock_probe.gd": "c407e911c0844619873ecf51264ee0008dd21457e4a0c54064c58cd6f93d3b26",
+      "tools/p4_f/prepare.py": "e46dff4b0b1d0d1eb842fffc26ff89f14ea9fbe6e9597076a605bc5152bbf30e",
+      "tools/p4_f/r6_checks.gd": "e79f025092acc666034e7264f077be9fd6e509e06cc09f3be7e3066c2562785d",
+      "tools/p4_f/r6_route.gd": "66b3ea633ce1c70429954f3622a2b2ad9e06c0b8ee7e0db79260506e99feb9b8",
+      "tools/p4_f/route.gd": "f254ac2a092dc20f22716520ed481e31ae15fc573d87a6f92dafa927997b945a",
+      "tools/p4_f/run_routes.py": "e5d0005b26fb46f996f0491d26118c290935c79ae540769fc2212c174a958e8f",
+      "tools/p4_f/space.gd": "ad8c0f7194af58d6c79f88fd61cbffd9742259ffbbbb5b64a4dde48e5dcf7d68",
+      "tools/p4_f/storage.gd": "02d4753b1562267d1f5ec19e23a421d194460be741f0196ef60a8d7433e94553",
+      "tools/p4_f/storage_trials.py": "8346a400a85b359c4a6fcc168fa895bf3ea0ef283fc222900ebef237ea9af4e9",
+      "tools/p4_f/window_sampler.gd": "bf4c3405f24128ee25b9caa14881d5316d333e926806135cb54942e33bebc088"
+    }
+  },
+  {
+    "run": "historical-regression",
+    "verified_non_tool_inputs": 303,
+    "missing_or_changed_non_tool_inputs": [],
+    "fixture_sha256": {
+      "tools/p4_f/camera.gd": "ec75955e587761ca6107ed4afacd8ab1a012addf1251d667920b3ec21b8c15f7",
+      "tools/p4_f/camera_report.py": "0a04d8936b4d759e36f27d6475bb78cbe2dbd388e3a884662a3a4238111ed670",
+      "tools/p4_f/clock_probe.gd": "c407e911c0844619873ecf51264ee0008dd21457e4a0c54064c58cd6f93d3b26",
+      "tools/p4_f/old_boundary.gd": "3971ddcf0a6ae0d389cd4ab44b74d17952d4d57a055214ed6690cd56a6e8fd07",
+      "tools/p4_f/prepare.py": "e46dff4b0b1d0d1eb842fffc26ff89f14ea9fbe6e9597076a605bc5152bbf30e",
+      "tools/p4_f/r6_checks.gd": "777ef0d88031065adc86fc7621040739935c372c8098b36173fec7b66bbfbeb1",
+      "tools/p4_f/r6_route.gd": "66b3ea633ce1c70429954f3622a2b2ad9e06c0b8ee7e0db79260506e99feb9b8",
+      "tools/p4_f/regress.py": "60fdaa3ebcc96b8ec435479d0e25d5325761eaf0c6de78eeef8d94ee7e4fc5d9",
+      "tools/p4_f/route.gd": "f254ac2a092dc20f22716520ed481e31ae15fc573d87a6f92dafa927997b945a",
+      "tools/p4_f/run_routes.py": "e5d0005b26fb46f996f0491d26118c290935c79ae540769fc2212c174a958e8f",
+      "tools/p4_f/space.gd": "ad8c0f7194af58d6c79f88fd61cbffd9742259ffbbbb5b64a4dde48e5dcf7d68",
+      "tools/p4_f/storage.gd": "e9f88b639a8c73e4eacb341398eaa4c3c39f1ee0c51e69650639b50d68b6b2e0",
+      "tools/p4_f/storage_trials.py": "8346a400a85b359c4a6fcc168fa895bf3ea0ef283fc222900ebef237ea9af4e9",
+      "tools/p4_f/window_sampler.gd": "bf4c3405f24128ee25b9caa14881d5316d333e926806135cb54942e33bebc088"
+    }
+  },
+  {
+    "run": "paired-campaign-and-native-capacity",
+    "verified_non_tool_inputs": 303,
+    "missing_or_changed_non_tool_inputs": [],
+    "fixture_sha256": {
+      "tools/p4_f/camera.gd": "ec75955e587761ca6107ed4afacd8ab1a012addf1251d667920b3ec21b8c15f7",
+      "tools/p4_f/camera_report.py": "0a04d8936b4d759e36f27d6475bb78cbe2dbd388e3a884662a3a4238111ed670",
+      "tools/p4_f/clock_probe.gd": "c407e911c0844619873ecf51264ee0008dd21457e4a0c54064c58cd6f93d3b26",
+      "tools/p4_f/old_boundary.gd": "3971ddcf0a6ae0d389cd4ab44b74d17952d4d57a055214ed6690cd56a6e8fd07",
+      "tools/p4_f/prepare.py": "e46dff4b0b1d0d1eb842fffc26ff89f14ea9fbe6e9597076a605bc5152bbf30e",
+      "tools/p4_f/r6_checks.gd": "777ef0d88031065adc86fc7621040739935c372c8098b36173fec7b66bbfbeb1",
+      "tools/p4_f/r6_route.gd": "66b3ea633ce1c70429954f3622a2b2ad9e06c0b8ee7e0db79260506e99feb9b8",
+      "tools/p4_f/regress.py": "60fdaa3ebcc96b8ec435479d0e25d5325761eaf0c6de78eeef8d94ee7e4fc5d9",
+      "tools/p4_f/route.gd": "f254ac2a092dc20f22716520ed481e31ae15fc573d87a6f92dafa927997b945a",
+      "tools/p4_f/run_routes.py": "e5d0005b26fb46f996f0491d26118c290935c79ae540769fc2212c174a958e8f",
+      "tools/p4_f/space.gd": "ad8c0f7194af58d6c79f88fd61cbffd9742259ffbbbb5b64a4dde48e5dcf7d68",
+      "tools/p4_f/storage.gd": "a6f6ad663eb81a1499bbc34e7ca360b507541c7af82f662472275c6b28c8db99",
+      "tools/p4_f/storage_trials.py": "8346a400a85b359c4a6fcc168fa895bf3ea0ef283fc222900ebef237ea9af4e9",
+      "tools/p4_f/window_sampler.gd": "bf4c3405f24128ee25b9caa14881d5316d333e926806135cb54942e33bebc088"
+    }
+  },
+  {
+    "run": "final-import",
+    "verified_non_tool_inputs": 303,
+    "missing_or_changed_non_tool_inputs": [],
+    "fixture_sha256": {
+      "tools/p4_f/camera.gd": "ec75955e587761ca6107ed4afacd8ab1a012addf1251d667920b3ec21b8c15f7",
+      "tools/p4_f/camera_report.py": "0a04d8936b4d759e36f27d6475bb78cbe2dbd388e3a884662a3a4238111ed670",
+      "tools/p4_f/clock_probe.gd": "c407e911c0844619873ecf51264ee0008dd21457e4a0c54064c58cd6f93d3b26",
+      "tools/p4_f/damaged_guard.gd": "411327b716fa1ca7e22a15230721a523ba796bac4f19f7423d16447ef56a568a",
+      "tools/p4_f/legacy_slot.py": "b7540c8528593715924b62ec321c551fd1dcb52ac4cc9227fdfe49c6ff224e7a",
+      "tools/p4_f/old_boundary.gd": "3971ddcf0a6ae0d389cd4ab44b74d17952d4d57a055214ed6690cd56a6e8fd07",
+      "tools/p4_f/prepare.py": "e46dff4b0b1d0d1eb842fffc26ff89f14ea9fbe6e9597076a605bc5152bbf30e",
+      "tools/p4_f/r6_checks.gd": "777ef0d88031065adc86fc7621040739935c372c8098b36173fec7b66bbfbeb1",
+      "tools/p4_f/r6_route.gd": "66b3ea633ce1c70429954f3622a2b2ad9e06c0b8ee7e0db79260506e99feb9b8",
+      "tools/p4_f/regress.py": "60fdaa3ebcc96b8ec435479d0e25d5325761eaf0c6de78eeef8d94ee7e4fc5d9",
+      "tools/p4_f/route.gd": "f254ac2a092dc20f22716520ed481e31ae15fc573d87a6f92dafa927997b945a",
+      "tools/p4_f/run_routes.py": "5e7e1ffba0b168af1fb2c77aafac2df9e349e2ec27e2fcd7f3185ca31520492c",
+      "tools/p4_f/space.gd": "ad8c0f7194af58d6c79f88fd61cbffd9742259ffbbbb5b64a4dde48e5dcf7d68",
+      "tools/p4_f/storage.gd": "f80d2faf10b73936db0f099f22edf1947adcd288b32537f909597e49aece49da",
+      "tools/p4_f/storage_trials.py": "fee788ff79630d24921bdcb02cd3875a88491f3ecf6d425c6d476fffc8380130",
+      "tools/p4_f/window_report.py": "a463646dc5b7f51678d8b9432560075ece63f9bd78ebaa2b359ce5acfab97391",
+      "tools/p4_f/window_sampler.gd": "bf4c3405f24128ee25b9caa14881d5316d333e926806135cb54942e33bebc088"
+    }
+  }
+]

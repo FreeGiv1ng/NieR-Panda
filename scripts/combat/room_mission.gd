@@ -15,6 +15,7 @@ var status := "active"
 var terminal_at := -1.0
 var reason := ""
 var integrity := 6
+var guard_started_at := 0.0
 var deadline := INF
 var next_spread := INF
 var spread_period := 8.0 # First trial, no authored cadence in the room card.
@@ -44,7 +45,7 @@ func _init(card: String, world_grid: RefCounted, start := 0.0) -> void:
 		terminal_at = start
 		return
 	if room == "R5":
-		deadline = start + GUARD_DURATION
+		start_guard_clock(start)
 	elif room == "R3":
 		next_spread = start + spread_period
 
@@ -58,6 +59,11 @@ func enroll(key: String, actual_targets: Dictionary) -> bool:
 
 func seal_roster() -> void:
 	roster_sealed = true
+
+
+func start_guard_clock(at: float) -> void:
+	guard_started_at = at
+	deadline = at + GUARD_DURATION
 
 
 func guard_running() -> bool:

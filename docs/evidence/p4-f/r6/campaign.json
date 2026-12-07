@@ -1,0 +1,119 @@
+{
+  "capacity": [
+    {
+      "start_hp": 6,
+      "maximum": 6,
+      "start": 51.93333333333167,
+      "peak_enemy": 7,
+      "peak_enemy_orbs": 20,
+      "peak_rotor_orbs": 18,
+      "peak_combined": 23,
+      "rotor_volleys": 5,
+      "peak_rest_residual": 0,
+      "copy_births": 2,
+      "settled": "success",
+      "terminal_at": 60.526267864301246,
+      "final_hp": 5
+    }
+  ],
+  "low": [
+    {
+      "start_hp": 3,
+      "maximum": 5,
+      "start": 49.39999999999848,
+      "peak_enemy": 8,
+      "peak_enemy_orbs": 47,
+      "peak_rotor_orbs": 44,
+      "peak_combined": 47,
+      "rotor_volleys": 12,
+      "peak_rest_residual": 39,
+      "copy_births": 1,
+      "settled": "failure",
+      "terminal_at": 54.532214726481435,
+      "final_hp": 0
+    },
+    {
+      "start_hp": 3,
+      "maximum": 5,
+      "start": 4.433333333333323,
+      "peak_enemy": 7,
+      "peak_enemy_orbs": 40,
+      "peak_rotor_orbs": 38,
+      "peak_combined": 42,
+      "rotor_volleys": 10,
+      "peak_rest_residual": 0,
+      "copy_births": 0,
+      "settled": "success",
+      "terminal_at": 10.267845880300568,
+      "final_hp": 2
+    }
+  ],
+  "node_retry": [
+    {
+      "start_hp": 5,
+      "maximum": 5,
+      "start": 51.93333333333167,
+      "peak_enemy": 7,
+      "peak_enemy_orbs": 23,
+      "peak_rotor_orbs": 21,
+      "peak_combined": 27,
+      "rotor_volleys": 6,
+      "peak_rest_residual": 0,
+      "copy_births": 1,
+      "settled": "success",
+      "terminal_at": 58.03790523469655,
+      "final_hp": 5
+    }
+  ],
+  "original": [
+    {
+      "start_hp": 5,
+      "maximum": 5,
+      "start": 51.93333333333167,
+      "peak_enemy": 3,
+      "peak_enemy_orbs": 38,
+      "peak_rotor_orbs": 38,
+      "peak_combined": 39,
+      "rotor_volleys": 10,
+      "peak_rest_residual": 0,
+      "copy_births": 0,
+      "settled": "success",
+      "terminal_at": 54.71279066262886,
+      "final_hp": 5
+    }
+  ],
+  "skip_both": [
+    {
+      "start_hp": 2,
+      "maximum": 5,
+      "start": 51.666666666665016,
+      "peak_enemy": 8,
+      "peak_enemy_orbs": 47,
+      "peak_rotor_orbs": 44,
+      "peak_combined": 47,
+      "rotor_volleys": 12,
+      "peak_rest_residual": 39,
+      "copy_births": 1,
+      "settled": "failure",
+      "terminal_at": 55.83483383512674,
+      "final_hp": 0
+    }
+  ],
+  "skip_third": [
+    {
+      "start_hp": 4,
+      "maximum": 5,
+      "start": 51.93333333333167,
+      "peak_enemy": 8,
+      "peak_enemy_orbs": 47,
+      "peak_rotor_orbs": 44,
+      "peak_combined": 47,
+      "rotor_volleys": 15,
+      "peak_rest_residual": 39,
+      "copy_births": 1,
+      "settled": "failure",
+      "terminal_at": 58.10150050179339,
+      "final_hp": 0
+    }
+  ]
+}

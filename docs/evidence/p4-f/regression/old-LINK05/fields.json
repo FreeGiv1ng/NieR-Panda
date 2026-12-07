@@ -1,0 +1,1994 @@
+{
+  "input/0/0": {
+    "first_tick": 3716,
+    "count": 540
+  },
+  "input/0/1": {
+    "first_tick": 3716,
+    "count": 1082
+  },
+  "step/motion/0/0": {
+    "first_tick": 3717,
+    "count": 633
+  },
+  "step/motion/0/2": {
+    "first_tick": 3717,
+    "count": 1229
+  },
+  "step/motion/1/0/to/0": {
+    "first_tick": 3717,
+    "count": 1201
+  },
+  "step/motion/1/0/to/2": {
+    "first_tick": 3717,
+    "count": 1237
+  },
+  "step/motion/2/0": {
+    "first_tick": 3717,
+    "count": 2179
+  },
+  "step/motion/2/2": {
+    "first_tick": 3717,
+    "count": 2179
+  },
+  "step/position/0": {
+    "first_tick": 3717,
+    "count": 1230
+  },
+  "step/position/2": {
+    "first_tick": 3717,
+    "count": 1266
+  },
+  "step/sector_pos/0": {
+    "first_tick": 3717,
+    "count": 1230
+  },
+  "step/sector_pos/1": {
+    "first_tick": 3717,
+    "count": 1266
+  },
+  "step/motion/1/0/from/0": {
+    "first_tick": 3718,
+    "count": 1200
+  },
+  "step/motion/1/0/from/2": {
+    "first_tick": 3718,
+    "count": 1235
+  },
+  "-combat": {
+    "first_tick": 3760,
+    "count": 237
+  },
+  "input/1/1": {
+    "first_tick": 3760,
+    "count": 1842
+  },
+  "input/5": {
+    "first_tick": 3760,
+    "count": 3
+  },
+  "receipt/actual": {
+    "first_tick": 3760,
+    "count": 1245
+  },
+  "receipt/balance": {
+    "first_tick": 3760,
+    "count": 1405
+  },
+  "receipt/combat_seconds": {
+    "first_tick": 3760,
+    "count": 1313
+  },
+  "receipt/from": {
+    "first_tick": 3760,
+    "count": 4673
+  },
+  "receipt/kind": {
+    "first_tick": 3760,
+    "count": 190
+  },
+  "receipt/nominal": {
+    "first_tick": 3760,
+    "count": 1436
+  },
+  "receipt/overflow": {
+    "first_tick": 3760,
+    "count": 1526
+  },
+  "receipt/time": {
+    "first_tick": 3760,
+    "count": 4673
+  },
+  "-receipt": {
+    "first_tick": 3760,
+    "count": 262
+  },
+  "process_state/aim/2": {
+    "first_tick": 3761,
+    "count": 795
+  },
+  "receipt/before": {
+    "first_tick": 3761,
+    "count": 1397
+  },
+  "receipt/sequence": {
+    "first_tick": 3761,
+    "count": 4749
+  },
+  "step/energy/0": {
+    "first_tick": 3761,
+    "count": 1235
+  },
+  "step/energy/3": {
+    "first_tick": 3761,
+    "count": 1616
+  },
+  "step/energy/4": {
+    "first_tick": 3761,
+    "count": 514
+  },
+  "+button": {
+    "first_tick": 3764,
+    "count": 1
+  },
+  "+key": {
+    "first_tick": 3764,
+    "count": 3
+  },
+  "receipt/checkpoint": {
+    "first_tick": 3764,
+    "count": 2
+  },
+  "receipt/fingerprint": {
+    "first_tick": 3764,
+    "count": 2
+  },
+  "receipt/target": {
+    "first_tick": 3764,
+    "count": 2
+  },
+  "+receipt": {
+    "first_tick": 3764,
+    "count": 502
+  },
+  "+recovery": {
+    "first_tick": 3764,
+    "count": 13
+  },
+  "process_state/cp02": {
+    "first_tick": 3765,
+    "count": 79
+  },
+  "process_state/p02": {
+    "first_tick": 3765,
+    "count": 79
+  },
+  "process_state/slot": {
+    "first_tick": 3765,
+    "count": 79
+  },
+  "step/hp/0": {
+    "first_tick": 3765,
+    "count": 272
+  },
+  "step/world_revision": {
+    "first_tick": 3765,
+    "count": 573
+  },
+  "+world": {
+    "first_tick": 3765,
+    "count": 6
+  },
+  "process_state/camera_sector/1": {
+    "first_tick": 3816,
+    "count": 200
+  },
+  "step/camera/0/1": {
+    "first_tick": 3816,
+    "count": 567
+  },
+  "step/camera/0/2": {
+    "first_tick": 3816,
+    "count": 930
+  },
+  "process_state/camera_sector/0": {
+    "first_tick": 3824,
+    "count": 369
+  },
+  "+lifecycle": {
+    "first_tick": 3835,
+    "count": 11
+  },
+  "process_state/aim/1": {
+    "first_tick": 3835,
+    "count": 17
+  },
+  "+phase": {
+    "first_tick": 3836,
+    "count": 15
+  },
+  "-process_state": {
+    "first_tick": 3836,
+    "count": 193
+  },
+  "+r3_state": {
+    "first_tick": 3836,
+    "count": 57
+  },
+  "step/card": {
+    "first_tick": 3836,
+    "count": 625
+  },
+  "step/mission/reason": {
+    "first_tick": 3836,
+    "count": 657
+  },
+  "step/mission/room": {
+    "first_tick": 3836,
+    "count": 625
+  },
+  "step/mission/sealed": {
+    "first_tick": 3836,
+    "count": 657
+  },
+  "step/mission/spread_left": {
+    "first_tick": 3836,
+    "count": 113
+  },
+  "step/mission/status": {
+    "first_tick": 3836,
+    "count": 657
+  },
+  "step/mission/terminal_at": {
+    "first_tick": 3836,
+    "count": 657
+  },
+  "step/phase": {
+    "first_tick": 3836,
+    "count": 1025
+  },
+  "-key": {
+    "first_tick": 3864,
+    "count": 7
+  },
+  "process_state/pointer_valid": {
+    "first_tick": 3893,
+    "count": 56
+  },
+  "-button": {
+    "first_tick": 3900,
+    "count": 1
+  },
+  "-checkpoint_decision": {
+    "first_tick": 3900,
+    "count": 1
+  },
+  "-recovery": {
+    "first_tick": 3900,
+    "count": 14
+  },
+  "-world": {
+    "first_tick": 3901,
+    "count": 6
+  },
+  "-lifecycle": {
+    "first_tick": 3972,
+    "count": 11
+  },
+  "-phase": {
+    "first_tick": 3973,
+    "count": 16
+  },
+  "+process_state": {
+    "first_tick": 3973,
+    "count": 56
+  },
+  "-r3_state": {
+    "first_tick": 3973,
+    "count": 56
+  },
+  "step/energy/2": {
+    "first_tick": 3977,
+    "count": 3113
+  },
+  "step/step": {
+    "first_tick": 3977,
+    "count": 3113
+  },
+  "step/time": {
+    "first_tick": 3977,
+    "count": 3113
+  },
+  "step/gates/R2_ENTRY": {
+    "first_tick": 4003,
+    "count": 136
+  },
+  "step/gates/R3": {
+    "first_tick": 4003,
+    "count": 136
+  },
+  "step/gates/R3_ENTRY": {
+    "first_tick": 4003,
+    "count": 136
+  },
+  "step/gates/R4": {
+    "first_tick": 4003,
+    "count": 272
+  },
+  "step/gates/R5": {
+    "first_tick": 4003,
+    "count": 272
+  },
+  "step/gates/R6_ENTRY": {
+    "first_tick": 4003,
+    "count": 3087
+  },
+  "step/generation": {
+    "first_tick": 4003,
+    "count": 136
+  },
+  "step/hp/2": {
+    "first_tick": 4003,
+    "count": 136
+  },
+  "step/motion/1": {
+    "first_tick": 4003,
+    "count": 57
+  },
+  "receipt/generation": {
+    "first_tick": 4030,
+    "count": 82
+  },
+  "+combat": {
+    "first_tick": 4031,
+    "count": 235
+  },
+  "input/1/0": {
+    "first_tick": 4031,
+    "count": 1024
+  },
+  "input/3": {
+    "first_tick": 4031,
+    "count": 862
+  },
+  "step/actors/R4.EastChaser": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/actors/R4.EastGun": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/actors/R4.N01": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/actors/R4.S-V01": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/actors/R4.S-V02": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/actors/R4.WestChaser": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/actors/R4.WestGun": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/deployment/actors": {
+    "first_tick": 4031,
+    "count": 871
+  },
+  "step/deployment/generation": {
+    "first_tick": 4031,
+    "count": 544
+  },
+  "step/deployment/pending": {
+    "first_tick": 4031,
+    "count": 544
+  },
+  "step/deployment/room_budget": {
+    "first_tick": 4031,
+    "count": 544
+  },
+  "step/deployment/room_count": {
+    "first_tick": 4031,
+    "count": 544
+  },
+  "step/deployment/sources": {
+    "first_tick": 4031,
+    "count": 544
+  },
+  "step/mission/required": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/targets/R4.EastChaser": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/targets/R4.EastGun": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/targets/R4.N01": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/targets/R4.S-V01": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/targets/R4.S-V02": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/targets/R4.WestChaser": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "step/targets/R4.WestGun": {
+    "first_tick": 4031,
+    "count": 272
+  },
+  "+target_geometry": {
+    "first_tick": 4031,
+    "count": 15
+  },
+  "process_state/aim/0": {
+    "first_tick": 4032,
+    "count": 506
+  },
+  "step/energy/1": {
+    "first_tick": 4032,
+    "count": 862
+  },
+  "step/shots": {
+    "first_tick": 4032,
+    "count": 1397
+  },
+  "step/actors/R4.EastGun/2": {
+    "first_tick": 4167,
+    "count": 131
+  },
+  "step/actors/R4.EastGun/3": {
+    "first_tick": 4167,
+    "count": 112
+  },
+  "step/actors/R4.EastGun/4": {
+    "first_tick": 4167,
+    "count": 131
+  },
+  "step/actors/R4.N01/2": {
+    "first_tick": 4167,
+    "count": 370
+  },
+  "step/actors/R4.N01/3": {
+    "first_tick": 4167,
+    "count": 328
+  },
+  "step/actors/R4.S-V01/4": {
+    "first_tick": 4167,
+    "count": 69
+  },
+  "step/actors/R4.WestChaser/4": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/actors/R4.WestGun/2": {
+    "first_tick": 4167,
+    "count": 234
+  },
+  "step/actors/R4.WestGun/3": {
+    "first_tick": 4167,
+    "count": 175
+  },
+  "step/deployment/sources/R4.S-V01/next": {
+    "first_tick": 4167,
+    "count": 69
+  },
+  "step/targets/R4.EastChaser/next_pose/0/0": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/next_pose/0/2": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/next_pose/1/0": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/next_pose/1/2": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/next_pose/3/0": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/next_pose/3/2": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/point/0": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/point/2": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/pose/0/0": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/pose/0/2": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/pose/1/0": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/pose/1/2": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/pose/3/0": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastChaser/pose/3/2": {
+    "first_tick": 4167,
+    "count": 168
+  },
+  "step/targets/R4.EastGun/death_pose": {
+    "first_tick": 4167,
+    "count": 131
+  },
+  "step/targets/R4.EastGun/hp": {
+    "first_tick": 4167,
+    "count": 131
+  },
+  "step/targets/R4.EastGun/next_pose/1/0": {
+    "first_tick": 4167,
+    "count": 131
+  },
+  "step/targets/R4.EastGun/next_pose/1/2": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.EastGun/next_pose/3/0": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.EastGun/next_pose/3/2": {
+    "first_tick": 4167,
+    "count": 131
+  },
+  "step/targets/R4.EastGun/pose/1/0": {
+    "first_tick": 4167,
+    "count": 131
+  },
+  "step/targets/R4.EastGun/pose/1/2": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.EastGun/pose/3/0": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.EastGun/pose/3/2": {
+    "first_tick": 4167,
+    "count": 131
+  },
+  "step/targets/R4.N01/next_pose/1/0": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.N01/next_pose/1/2": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.N01/next_pose/3/0": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.N01/next_pose/3/2": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.N01/pose/1/0": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.N01/pose/1/2": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.N01/pose/3/0": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.N01/pose/3/2": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.S-V01/death_pose": {
+    "first_tick": 4167,
+    "count": 69
+  },
+  "step/targets/R4.S-V01/hp": {
+    "first_tick": 4167,
+    "count": 69
+  },
+  "step/targets/R4.WestChaser/death_pose": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestChaser/hp": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestChaser/next_pose/0/0": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestChaser/next_pose/0/2": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestChaser/next_pose/1/0": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestChaser/next_pose/1/2": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.WestChaser/next_pose/3/0": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.WestChaser/next_pose/3/2": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestChaser/point/0": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestChaser/point/2": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestChaser/pose/0/0": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestChaser/pose/0/2": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestChaser/pose/1/0": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestChaser/pose/1/2": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.WestChaser/pose/3/0": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "step/targets/R4.WestChaser/pose/3/2": {
+    "first_tick": 4167,
+    "count": 81
+  },
+  "step/targets/R4.WestGun/next_pose/1/0": {
+    "first_tick": 4167,
+    "count": 137
+  },
+  "step/targets/R4.WestGun/next_pose/1/2": {
+    "first_tick": 4167,
+    "count": 137
+  },
+  "step/targets/R4.WestGun/next_pose/3/0": {
+    "first_tick": 4167,
+    "count": 137
+  },
+  "step/targets/R4.WestGun/next_pose/3/2": {
+    "first_tick": 4167,
+    "count": 137
+  },
+  "step/targets/R4.WestGun/pose/1/0": {
+    "first_tick": 4167,
+    "count": 137
+  },
+  "step/targets/R4.WestGun/pose/1/2": {
+    "first_tick": 4167,
+    "count": 137
+  },
+  "step/targets/R4.WestGun/pose/3/0": {
+    "first_tick": 4167,
+    "count": 137
+  },
+  "step/targets/R4.WestGun/pose/3/2": {
+    "first_tick": 4167,
+    "count": 137
+  },
+  "-target_geometry": {
+    "first_tick": 4167,
+    "count": 15
+  },
+  "step/actors/R4.EastChaser/4": {
+    "first_tick": 4199,
+    "count": 136
+  },
+  "step/targets/R4.EastChaser/death_pose": {
+    "first_tick": 4199,
+    "count": 136
+  },
+  "step/targets/R4.EastChaser/hp": {
+    "first_tick": 4199,
+    "count": 136
+  },
+  "combat/amount": {
+    "first_tick": 4205,
+    "count": 7
+  },
+  "combat/born_inside": {
+    "first_tick": 4205,
+    "count": 7
+  },
+  "combat/damage": {
+    "first_tick": 4205,
+    "count": 4
+  },
+  "combat/direction": {
+    "first_tick": 4205,
+    "count": 4
+  },
+  "combat/expires": {
+    "first_tick": 4205,
+    "count": 5
+  },
+  "combat/faction": {
+    "first_tick": 4205,
+    "count": 5
+  },
+  "combat/hp": {
+    "first_tick": 4205,
+    "count": 7
+  },
+  "combat/id": {
+    "first_tick": 4205,
+    "count": 20
+  },
+  "combat/initial_overlap_or_touch": {
+    "first_tick": 4205,
+    "count": 6
+  },
+  "combat/interceptable": {
+    "first_tick": 4205,
+    "count": 5
+  },
+  "combat/kind": {
+    "first_tick": 4205,
+    "count": 11
+  },
+  "combat/part": {
+    "first_tick": 4205,
+    "count": 10
+  },
+  "combat/parts": {
+    "first_tick": 4205,
+    "count": 7
+  },
+  "combat/position/0": {
+    "first_tick": 4205,
+    "count": 18
+  },
+  "combat/position/2": {
+    "first_tick": 4205,
+    "count": 18
+  },
+  "combat/protected": {
+    "first_tick": 4205,
+    "count": 7
+  },
+  "combat/relative_velocity_by_part": {
+    "first_tick": 4205,
+    "count": 7
+  },
+  "combat/root_relative_velocity": {
+    "first_tick": 4205,
+    "count": 7
+  },
+  "combat/speed": {
+    "first_tick": 4205,
+    "count": 5
+  },
+  "combat/target": {
+    "first_tick": 4205,
+    "count": 13
+  },
+  "combat/target_angular_velocity": {
+    "first_tick": 4205,
+    "count": 7
+  },
+  "combat/target_pose": {
+    "first_tick": 4205,
+    "count": 7
+  },
+  "combat/time": {
+    "first_tick": 4205,
+    "count": 20
+  },
+  "combat/type": {
+    "first_tick": 4205,
+    "count": 13
+  },
+  "combat/witness_xz_by_part": {
+    "first_tick": 4205,
+    "count": 7
+  },
+  "step/shots/0/born": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/0/dir/0": {
+    "first_tick": 4218,
+    "count": 29
+  },
+  "step/shots/0/dir/2": {
+    "first_tick": 4218,
+    "count": 29
+  },
+  "step/shots/0/expires": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/0/faction": {
+    "first_tick": 4218,
+    "count": 11
+  },
+  "step/shots/0/graze_state": {
+    "first_tick": 4218,
+    "count": 13
+  },
+  "step/shots/0/id": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/0/intended_target": {
+    "first_tick": 4218,
+    "count": 11
+  },
+  "step/shots/0/interceptable": {
+    "first_tick": 4218,
+    "count": 11
+  },
+  "step/shots/0/kind": {
+    "first_tick": 4218,
+    "count": 11
+  },
+  "step/shots/0/origin/0": {
+    "first_tick": 4218,
+    "count": 29
+  },
+  "step/shots/0/origin/2": {
+    "first_tick": 4218,
+    "count": 29
+  },
+  "step/shots/0/pos/0": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/0/pos/2": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/0/slot": {
+    "first_tick": 4218,
+    "count": 11
+  },
+  "step/shots/0/source_key": {
+    "first_tick": 4218,
+    "count": 29
+  },
+  "step/shots/0/speed": {
+    "first_tick": 4218,
+    "count": 11
+  },
+  "step/shots/0/view/1": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/0/volley": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/1/born": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/1/dir/0": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/1/dir/2": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/1/expires": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/1/id": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/1/origin/0": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/1/origin/2": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/1/pos/0": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/1/pos/2": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/1/view/1": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/2/born": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/2/dir/0": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/2/dir/2": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/2/expires": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/2/id": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/2/origin/0": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/2/origin/2": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/2/pos/0": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/2/pos/2": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/2/source_key": {
+    "first_tick": 4218,
+    "count": 13
+  },
+  "step/shots/2/view/1": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/2/volley": {
+    "first_tick": 4218,
+    "count": 13
+  },
+  "step/shots/3/born": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/3/dir/0": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/3/dir/2": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/3/expires": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/3/id": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/3/origin/0": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/3/origin/2": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/3/pos/0": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/3/pos/2": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/3/view/1": {
+    "first_tick": 4218,
+    "count": 41
+  },
+  "step/shots/4/born": {
+    "first_tick": 4249,
+    "count": 33
+  },
+  "step/shots/4/dir/0": {
+    "first_tick": 4249,
+    "count": 33
+  },
+  "step/shots/4/dir/2": {
+    "first_tick": 4249,
+    "count": 33
+  },
+  "step/shots/4/expires": {
+    "first_tick": 4249,
+    "count": 33
+  },
+  "step/shots/4/faction": {
+    "first_tick": 4249,
+    "count": 19
+  },
+  "step/shots/4/graze_state": {
+    "first_tick": 4249,
+    "count": 19
+  },
+  "step/shots/4/id": {
+    "first_tick": 4249,
+    "count": 33
+  },
+  "step/shots/4/intended_target": {
+    "first_tick": 4249,
+    "count": 19
+  },
+  "step/shots/4/interceptable": {
+    "first_tick": 4249,
+    "count": 19
+  },
+  "step/shots/4/kind": {
+    "first_tick": 4249,
+    "count": 19
+  },
+  "step/shots/4/origin/0": {
+    "first_tick": 4249,
+    "count": 33
+  },
+  "step/shots/4/origin/2": {
+    "first_tick": 4249,
+    "count": 33
+  },
+  "step/shots/4/pos/0": {
+    "first_tick": 4249,
+    "count": 33
+  },
+  "step/shots/4/pos/2": {
+    "first_tick": 4249,
+    "count": 33
+  },
+  "step/shots/4/slot": {
+    "first_tick": 4249,
+    "count": 19
+  },
+  "step/shots/4/source_key": {
+    "first_tick": 4249,
+    "count": 19
+  },
+  "step/shots/4/speed": {
+    "first_tick": 4249,
+    "count": 19
+  },
+  "step/shots/4/view/1": {
+    "first_tick": 4249,
+    "count": 33
+  },
+  "step/shots/4/volley": {
+    "first_tick": 4249,
+    "count": 19
+  },
+  "step/shots/5/born": {
+    "first_tick": 4262,
+    "count": 8
+  },
+  "step/shots/5/dir/0": {
+    "first_tick": 4262,
+    "count": 8
+  },
+  "step/shots/5/dir/2": {
+    "first_tick": 4262,
+    "count": 8
+  },
+  "step/shots/5/expires": {
+    "first_tick": 4262,
+    "count": 8
+  },
+  "step/shots/5/id": {
+    "first_tick": 4262,
+    "count": 8
+  },
+  "step/shots/5/origin/0": {
+    "first_tick": 4262,
+    "count": 8
+  },
+  "step/shots/5/origin/2": {
+    "first_tick": 4262,
+    "count": 8
+  },
+  "step/shots/5/pos/0": {
+    "first_tick": 4262,
+    "count": 8
+  },
+  "step/shots/5/pos/2": {
+    "first_tick": 4262,
+    "count": 8
+  },
+  "step/shots/5/view/1": {
+    "first_tick": 4262,
+    "count": 8
+  },
+  "step/actors/R4.WestGun/4": {
+    "first_tick": 4265,
+    "count": 136
+  },
+  "step/targets/R4.WestGun/death_pose": {
+    "first_tick": 4265,
+    "count": 136
+  },
+  "step/targets/R4.WestGun/hp": {
+    "first_tick": 4265,
+    "count": 136
+  },
+  "step/shots/0/graze_entered": {
+    "first_tick": 4266,
+    "count": 2
+  },
+  "step/shots/0/graze_immune_through": {
+    "first_tick": 4266,
+    "count": 2
+  },
+  "step/shots/0/graze_started_immune": {
+    "first_tick": 4266,
+    "count": 2
+  },
+  "step/shots/5/faction": {
+    "first_tick": 4266,
+    "count": 3
+  },
+  "step/shots/5/graze_state": {
+    "first_tick": 4266,
+    "count": 3
+  },
+  "step/shots/5/intended_target": {
+    "first_tick": 4266,
+    "count": 3
+  },
+  "step/shots/5/interceptable": {
+    "first_tick": 4266,
+    "count": 3
+  },
+  "step/shots/5/kind": {
+    "first_tick": 4266,
+    "count": 3
+  },
+  "step/shots/5/slot": {
+    "first_tick": 4266,
+    "count": 3
+  },
+  "step/shots/5/source_key": {
+    "first_tick": 4266,
+    "count": 3
+  },
+  "step/shots/5/speed": {
+    "first_tick": 4266,
+    "count": 3
+  },
+  "step/shots/5/volley": {
+    "first_tick": 4266,
+    "count": 3
+  },
+  "step/shots/1/faction": {
+    "first_tick": 4285,
+    "count": 13
+  },
+  "step/shots/1/graze_state": {
+    "first_tick": 4285,
+    "count": 13
+  },
+  "step/shots/1/intended_target": {
+    "first_tick": 4285,
+    "count": 13
+  },
+  "step/shots/1/interceptable": {
+    "first_tick": 4285,
+    "count": 13
+  },
+  "step/shots/1/kind": {
+    "first_tick": 4285,
+    "count": 13
+  },
+  "step/shots/1/slot": {
+    "first_tick": 4285,
+    "count": 13
+  },
+  "step/shots/1/source_key": {
+    "first_tick": 4285,
+    "count": 13
+  },
+  "step/shots/1/speed": {
+    "first_tick": 4285,
+    "count": 13
+  },
+  "step/shots/1/volley": {
+    "first_tick": 4285,
+    "count": 13
+  },
+  "combat/relative_velocity": {
+    "first_tick": 4319,
+    "count": 7
+  },
+  "combat/witness_xz": {
+    "first_tick": 4319,
+    "count": 7
+  },
+  "combat/reason": {
+    "first_tick": 4319,
+    "count": 9
+  },
+  "step/shots/3/faction": {
+    "first_tick": 4320,
+    "count": 7
+  },
+  "step/shots/3/graze_state": {
+    "first_tick": 4320,
+    "count": 7
+  },
+  "step/shots/3/intended_target": {
+    "first_tick": 4320,
+    "count": 7
+  },
+  "step/shots/3/interceptable": {
+    "first_tick": 4320,
+    "count": 7
+  },
+  "step/shots/3/kind": {
+    "first_tick": 4320,
+    "count": 7
+  },
+  "step/shots/3/slot": {
+    "first_tick": 4320,
+    "count": 7
+  },
+  "step/shots/3/source_key": {
+    "first_tick": 4320,
+    "count": 7
+  },
+  "step/shots/3/speed": {
+    "first_tick": 4320,
+    "count": 7
+  },
+  "step/shots/3/volley": {
+    "first_tick": 4320,
+    "count": 7
+  },
+  "step/targets/R4.S-V02/hp": {
+    "first_tick": 4320,
+    "count": 176
+  },
+  "step/shots/2/faction": {
+    "first_tick": 4332,
+    "count": 9
+  },
+  "step/shots/2/graze_state": {
+    "first_tick": 4332,
+    "count": 9
+  },
+  "step/shots/2/intended_target": {
+    "first_tick": 4332,
+    "count": 9
+  },
+  "step/shots/2/interceptable": {
+    "first_tick": 4332,
+    "count": 9
+  },
+  "step/shots/2/kind": {
+    "first_tick": 4332,
+    "count": 9
+  },
+  "step/shots/2/slot": {
+    "first_tick": 4332,
+    "count": 9
+  },
+  "step/shots/2/speed": {
+    "first_tick": 4332,
+    "count": 9
+  },
+  "combat/direction/0": {
+    "first_tick": 4341,
+    "count": 1
+  },
+  "combat/direction/2": {
+    "first_tick": 4341,
+    "count": 1
+  },
+  "combat/other": {
+    "first_tick": 4349,
+    "count": 1
+  },
+  "combat/other_position": {
+    "first_tick": 4349,
+    "count": 1
+  },
+  "+deployment_event": {
+    "first_tick": 4359,
+    "count": 17
+  },
+  "step/actors/R4.S-V02/4": {
+    "first_tick": 4360,
+    "count": 136
+  },
+  "step/targets/R4.S-V02/death_pose": {
+    "first_tick": 4360,
+    "count": 136
+  },
+  "combat/position": {
+    "first_tick": 4400,
+    "count": 2
+  },
+  "step/actors/R4.N01/4": {
+    "first_tick": 4401,
+    "count": 136
+  },
+  "step/targets/R4.N01/death_pose": {
+    "first_tick": 4401,
+    "count": 136
+  },
+  "step/targets/R4.N01/hp": {
+    "first_tick": 4401,
+    "count": 136
+  },
+  "-deployment_event": {
+    "first_tick": 4495,
+    "count": 17
+  },
+  "process_state/h03": {
+    "first_tick": 4745,
+    "count": 135
+  },
+  "+guard_start": {
+    "first_tick": 4980,
+    "count": 1
+  },
+  "step/gates/R5_ENTRY": {
+    "first_tick": 4980,
+    "count": 136
+  },
+  "step/mission/deadline_left": {
+    "first_tick": 4980,
+    "count": 2073
+  },
+  "step/actors/R5.A1": {
+    "first_tick": 5035,
+    "count": 272
+  },
+  "step/actors/R5.A2": {
+    "first_tick": 5035,
+    "count": 272
+  },
+  "step/targets/R5.A1": {
+    "first_tick": 5035,
+    "count": 272
+  },
+  "step/targets/R5.A2": {
+    "first_tick": 5035,
+    "count": 272
+  },
+  "-guard_start": {
+    "first_tick": 5116,
+    "count": 1
+  },
+  "step/deployment/pending/R5.A1": {
+    "first_tick": 5116,
+    "count": 55
+  },
+  "step/deployment/pending/R5.A2": {
+    "first_tick": 5116,
+    "count": 55
+  },
+  "receipt/rate": {
+    "first_tick": 5171,
+    "count": 54
+  },
+  "step/actors/R5.A1/2": {
+    "first_tick": 5171,
+    "count": 36
+  },
+  "step/actors/R5.A1/4": {
+    "first_tick": 5171,
+    "count": 36
+  },
+  "step/actors/R5.A2/2": {
+    "first_tick": 5171,
+    "count": 76
+  },
+  "step/actors/R5.A2/4": {
+    "first_tick": 5171,
+    "count": 76
+  },
+  "step/targets/R5.A1/death_pose": {
+    "first_tick": 5171,
+    "count": 36
+  },
+  "step/targets/R5.A1/hp": {
+    "first_tick": 5171,
+    "count": 36
+  },
+  "step/targets/R5.A2/death_pose": {
+    "first_tick": 5171,
+    "count": 76
+  },
+  "step/targets/R5.A2/hp": {
+    "first_tick": 5171,
+    "count": 76
+  },
+  "step/targets/R5.A2/next_pose/1/0": {
+    "first_tick": 5171,
+    "count": 76
+  },
+  "step/targets/R5.A2/next_pose/3/2": {
+    "first_tick": 5171,
+    "count": 76
+  },
+  "step/targets/R5.A2/pose/1/0": {
+    "first_tick": 5171,
+    "count": 76
+  },
+  "step/targets/R5.A2/pose/3/2": {
+    "first_tick": 5171,
+    "count": 76
+  },
+  "step/deployment/pending/R5.B1/due": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/deployment/pending/R5.B1/point/0": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/deployment/pending/R5.B1/point/2": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/deployment/pending/R5.B1/state": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/deployment/pending/R5.B2/due": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/deployment/pending/R5.B2/point/0": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/deployment/pending/R5.B2/point/2": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/deployment/pending/R5.B2/state": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/deployment/pending/R5.B3/due": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/deployment/pending/R5.B3/point/0": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/deployment/pending/R5.B3/point/2": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/deployment/pending/R5.B3/state": {
+    "first_tick": 5581,
+    "count": 54
+  },
+  "step/actors/R5.B1": {
+    "first_tick": 5635,
+    "count": 272
+  },
+  "step/actors/R5.B2": {
+    "first_tick": 5635,
+    "count": 272
+  },
+  "step/actors/R5.B3": {
+    "first_tick": 5635,
+    "count": 272
+  },
+  "step/deployment/pending/R5.B1": {
+    "first_tick": 5635,
+    "count": 136
+  },
+  "step/deployment/pending/R5.B2": {
+    "first_tick": 5635,
+    "count": 136
+  },
+  "step/deployment/pending/R5.B3": {
+    "first_tick": 5635,
+    "count": 136
+  },
+  "step/targets/R5.B1": {
+    "first_tick": 5635,
+    "count": 272
+  },
+  "step/targets/R5.B2": {
+    "first_tick": 5635,
+    "count": 272
+  },
+  "step/targets/R5.B3": {
+    "first_tick": 5635,
+    "count": 272
+  },
+  "step/actors/R5.B1/2": {
+    "first_tick": 5771,
+    "count": 27
+  },
+  "step/actors/R5.B1/4": {
+    "first_tick": 5771,
+    "count": 27
+  },
+  "step/actors/R5.B2/4": {
+    "first_tick": 5771,
+    "count": 54
+  },
+  "step/actors/R5.B3/4": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B1/death_pose": {
+    "first_tick": 5771,
+    "count": 27
+  },
+  "step/targets/R5.B1/hp": {
+    "first_tick": 5771,
+    "count": 27
+  },
+  "step/targets/R5.B1/next_pose/1/2": {
+    "first_tick": 5771,
+    "count": 27
+  },
+  "step/targets/R5.B1/next_pose/3/0": {
+    "first_tick": 5771,
+    "count": 27
+  },
+  "step/targets/R5.B1/pose/1/2": {
+    "first_tick": 5771,
+    "count": 27
+  },
+  "step/targets/R5.B1/pose/3/0": {
+    "first_tick": 5771,
+    "count": 27
+  },
+  "step/targets/R5.B2/death_pose": {
+    "first_tick": 5771,
+    "count": 54
+  },
+  "step/targets/R5.B2/hp": {
+    "first_tick": 5771,
+    "count": 54
+  },
+  "step/targets/R5.B2/next_pose/0/0": {
+    "first_tick": 5771,
+    "count": 54
+  },
+  "step/targets/R5.B2/next_pose/0/2": {
+    "first_tick": 5771,
+    "count": 54
+  },
+  "step/targets/R5.B2/next_pose/1/0": {
+    "first_tick": 5771,
+    "count": 45
+  },
+  "step/targets/R5.B2/next_pose/1/2": {
+    "first_tick": 5771,
+    "count": 45
+  },
+  "step/targets/R5.B2/next_pose/3/0": {
+    "first_tick": 5771,
+    "count": 45
+  },
+  "step/targets/R5.B2/next_pose/3/2": {
+    "first_tick": 5771,
+    "count": 45
+  },
+  "step/targets/R5.B2/point/0": {
+    "first_tick": 5771,
+    "count": 54
+  },
+  "step/targets/R5.B2/point/2": {
+    "first_tick": 5771,
+    "count": 54
+  },
+  "step/targets/R5.B2/pose/0/0": {
+    "first_tick": 5771,
+    "count": 54
+  },
+  "step/targets/R5.B2/pose/0/2": {
+    "first_tick": 5771,
+    "count": 54
+  },
+  "step/targets/R5.B2/pose/1/0": {
+    "first_tick": 5771,
+    "count": 45
+  },
+  "step/targets/R5.B2/pose/1/2": {
+    "first_tick": 5771,
+    "count": 45
+  },
+  "step/targets/R5.B2/pose/3/0": {
+    "first_tick": 5771,
+    "count": 45
+  },
+  "step/targets/R5.B2/pose/3/2": {
+    "first_tick": 5771,
+    "count": 45
+  },
+  "step/targets/R5.B3/death_pose": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/hp": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/next_pose/0/0": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/next_pose/0/2": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/next_pose/1/0": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/next_pose/1/2": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/next_pose/3/0": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/next_pose/3/2": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/point/0": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/point/2": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/pose/0/0": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/pose/0/2": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/pose/1/0": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/pose/1/2": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/pose/3/0": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/targets/R5.B3/pose/3/2": {
+    "first_tick": 5771,
+    "count": 84
+  },
+  "step/deployment/pending/R5.C1/due": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/deployment/pending/R5.C1/point/0": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/deployment/pending/R5.C1/point/2": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/deployment/pending/R5.C1/state": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/deployment/pending/R5.C2/due": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/deployment/pending/R5.C2/point/0": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/deployment/pending/R5.C2/point/2": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/deployment/pending/R5.C2/state": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/deployment/pending/R5.C3/due": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/deployment/pending/R5.C3/point/0": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/deployment/pending/R5.C3/point/2": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/deployment/pending/R5.C3/state": {
+    "first_tick": 6301,
+    "count": 54
+  },
+  "step/actors/R5.C1": {
+    "first_tick": 6355,
+    "count": 272
+  },
+  "step/actors/R5.C2": {
+    "first_tick": 6355,
+    "count": 272
+  },
+  "step/actors/R5.C3": {
+    "first_tick": 6355,
+    "count": 272
+  },
+  "step/deployment/pending/R5.C1": {
+    "first_tick": 6355,
+    "count": 136
+  },
+  "step/deployment/pending/R5.C2": {
+    "first_tick": 6355,
+    "count": 136
+  },
+  "step/deployment/pending/R5.C3": {
+    "first_tick": 6355,
+    "count": 136
+  },
+  "step/targets/R5.C1": {
+    "first_tick": 6355,
+    "count": 272
+  },
+  "step/targets/R5.C2": {
+    "first_tick": 6355,
+    "count": 272
+  },
+  "step/targets/R5.C3": {
+    "first_tick": 6355,
+    "count": 272
+  },
+  "step/actors/R5.C1/2": {
+    "first_tick": 6491,
+    "count": 135
+  },
+  "step/actors/R5.C1/3": {
+    "first_tick": 6491,
+    "count": 48
+  },
+  "step/actors/R5.C1/4": {
+    "first_tick": 6491,
+    "count": 135
+  },
+  "step/actors/R5.C2/4": {
+    "first_tick": 6491,
+    "count": 56
+  },
+  "step/actors/R5.C3/2": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "step/actors/R5.C3/4": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "step/targets/R5.C1/death_pose": {
+    "first_tick": 6491,
+    "count": 135
+  },
+  "step/targets/R5.C1/hp": {
+    "first_tick": 6491,
+    "count": 135
+  },
+  "step/targets/R5.C2/death_pose": {
+    "first_tick": 6491,
+    "count": 56
+  },
+  "step/targets/R5.C2/hp": {
+    "first_tick": 6491,
+    "count": 56
+  },
+  "step/targets/R5.C2/next_pose/0/0": {
+    "first_tick": 6491,
+    "count": 56
+  },
+  "step/targets/R5.C2/next_pose/0/2": {
+    "first_tick": 6491,
+    "count": 56
+  },
+  "step/targets/R5.C2/next_pose/1/0": {
+    "first_tick": 6491,
+    "count": 46
+  },
+  "step/targets/R5.C2/next_pose/1/2": {
+    "first_tick": 6491,
+    "count": 46
+  },
+  "step/targets/R5.C2/next_pose/3/0": {
+    "first_tick": 6491,
+    "count": 46
+  },
+  "step/targets/R5.C2/next_pose/3/2": {
+    "first_tick": 6491,
+    "count": 46
+  },
+  "step/targets/R5.C2/point/0": {
+    "first_tick": 6491,
+    "count": 56
+  },
+  "step/targets/R5.C2/point/2": {
+    "first_tick": 6491,
+    "count": 56
+  },
+  "step/targets/R5.C2/pose/0/0": {
+    "first_tick": 6491,
+    "count": 56
+  },
+  "step/targets/R5.C2/pose/0/2": {
+    "first_tick": 6491,
+    "count": 56
+  },
+  "step/targets/R5.C2/pose/1/0": {
+    "first_tick": 6491,
+    "count": 46
+  },
+  "step/targets/R5.C2/pose/1/2": {
+    "first_tick": 6491,
+    "count": 46
+  },
+  "step/targets/R5.C2/pose/3/0": {
+    "first_tick": 6491,
+    "count": 46
+  },
+  "step/targets/R5.C2/pose/3/2": {
+    "first_tick": 6491,
+    "count": 46
+  },
+  "step/targets/R5.C3/death_pose": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "step/targets/R5.C3/hp": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "step/targets/R5.C3/next_pose/1/0": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "step/targets/R5.C3/next_pose/1/2": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "step/targets/R5.C3/next_pose/3/0": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "step/targets/R5.C3/next_pose/3/2": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "step/targets/R5.C3/pose/1/0": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "step/targets/R5.C3/pose/1/2": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "step/targets/R5.C3/pose/3/0": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "step/targets/R5.C3/pose/3/2": {
+    "first_tick": 6491,
+    "count": 30
+  },
+  "combat/relative_velocity/0": {
+    "first_tick": 6560,
+    "count": 1
+  },
+  "combat/relative_velocity/2": {
+    "first_tick": 6560,
+    "count": 1
+  },
+  "combat/witness_xz/0": {
+    "first_tick": 6560,
+    "count": 1
+  },
+  "combat/witness_xz/1": {
+    "first_tick": 6560,
+    "count": 1
+  },
+  "+guard_end": {
+    "first_tick": 6780,
+    "count": 1
+  },
+  "-guard_end": {
+    "first_tick": 6916,
+    "count": 1
+  },
+  "-finish": {
+    "first_tick": 7089,
+    "count": 1
+  },
+  "+input": {
+    "first_tick": 7089,
+    "count": 241
+  },
+  "+step": {
+    "first_tick": 7090,
+    "count": 241
+  },
+  "+finish": {
+    "first_tick": 7330,
+    "count": 1
+  }
+}

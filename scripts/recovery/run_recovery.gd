@@ -77,7 +77,12 @@ func failure_reason() -> String:
 func _capture_terminal() -> void:
 	if session.mission.status != "success" or session.mission.reason.is_empty():
 		return
+	# Keep the original guard clock across revisits to the cleared room.
+	if session.card == &"R5" and _missions.has("R5"):
+		return
 	var state := session.mission.export_state(session.logic_seconds)
+	if session.card == &"R5":
+		state.guard_started_at = session.mission.guard_started_at
 	# Completed encounters have no remaining required actors. They restore
 	# from their terminal outcome; future rooms start from their own recipe.
 	state.required = []
@@ -210,10 +215,16 @@ func confirm() -> bool:
 
 
 func _snapshot(id: String, hp: int, energy: float, world: Dictionary, completed: bool) -> Dictionary:
+	var missions := _missions.duplicate(true)
+	if missions.has("R5") and missions.R5.has("guard_started_at"):
+		# Version 1 stores the elapsed guard time. Live events use the
+		# generation clock. A loaded v1 record is already normalized.
+		missions.R5.terminal_at -= missions.R5.guard_started_at
+		missions.R5.erase("guard_started_at")
 	return {"version":Schema.VERSION,"config":Schema.CONFIG,"kind":"completed" if completed else "checkpoint",
 		"checkpoint":id,"room":Schema.POINTS[id][0],"spawn":Schema.POINTS[id][2],
 		"hp":hp,"max_hp":session.combat.max_hp,"seed":session.initial_seed,"energy":energy,
-		"world":world,"missions":_missions.duplicate(true),"completed":completed}
+		"world":world,"missions":missions,"completed":completed}
 
 
 func skip() -> bool:

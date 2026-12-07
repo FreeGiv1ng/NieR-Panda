@@ -1,0 +1,42 @@
+{
+  "runs": [
+    {
+      "mode": "low",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "capacity",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "original",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "node_retry",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "skip_third",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "skip_both",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    }
+  ],
+  "exact_bytes_equal": {},
+  "passed": false
+}

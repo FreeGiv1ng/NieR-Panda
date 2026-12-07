@@ -1,0 +1,130 @@
+{
+  "storage": [
+    {
+      "route": "five",
+      "lines": 25937,
+      "bytes": 35310993,
+      "sha256": "734dc66676cb705f3432e279a702baedb5df1dddad0592829e578577b5dd3a2d",
+      "equal": true
+    },
+    {
+      "route": "five-new",
+      "lines": 1190,
+      "bytes": 641147,
+      "sha256": "faacf228172dd332f34d882e804a2e2e210a4dffb6c8938e0bf97e0c7efe4aae",
+      "equal": true
+    },
+    {
+      "route": "full",
+      "lines": 24984,
+      "bytes": 32816122,
+      "sha256": "b6bcdff30424c63d442950bd84fcfbfa1b3addbbf7793bc8ed8d07e7ae28de11",
+      "equal": true
+    },
+    {
+      "route": "full-new",
+      "lines": 1190,
+      "bytes": 636601,
+      "sha256": "4fecd9c82b8308658bc287fe869e5bd0ed674b6c368c773447b051ec9e588819",
+      "equal": true
+    },
+    {
+      "route": "locks",
+      "lines": 26394,
+      "bytes": 34409380,
+      "sha256": "b66c116998cb895668c13604b3b1259cb30b889cd68dde70ccd3b9bfb62f379b",
+      "equal": true
+    },
+    {
+      "route": "locks-new",
+      "lines": 1190,
+      "bytes": 636613,
+      "sha256": "afdc84186e316ac66f3b06262886b604fd89ada1f14f42c6406b1cdf7b3789f5",
+      "equal": true
+    },
+    {
+      "route": "old-1",
+      "lines": 5,
+      "bytes": 334,
+      "sha256": "03e2941268d76409cd1d402b0b30de10f8e2738bfdc9abc14dca72070e2a4f43",
+      "equal": true
+    },
+    {
+      "route": "old-2",
+      "lines": 5,
+      "bytes": 332,
+      "sha256": "08d369c380f2f38da0b79ee1acdea33018e1695bb67a3b63a425fa37e5121d7c",
+      "equal": true
+    },
+    {
+      "route": "rollback",
+      "lines": 18151,
+      "bytes": 20781251,
+      "sha256": "5cb92fca1bc55b4f3e8dd3baa6eeda8dce6346fd1a2cf71e48edd2da93b67020",
+      "equal": true
+    },
+    {
+      "route": "skipback",
+      "lines": 15379,
+      "bytes": 18787223,
+      "sha256": "a4e4e445216966934c1af77c3a581f4ebfaf9bfc6f688ade7fc0ee388179d582",
+      "equal": true
+    }
+  ],
+  "history": [
+    {
+      "suite": "p3-f-chain",
+      "rate": 30,
+      "reference": "docs/evidence/p4-c/regression/p3-f-30/trace.jsonl.gz",
+      "lines": 4731,
+      "bytes": 4417587,
+      "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+      "equal": true
+    },
+    {
+      "suite": "p3-f-chain",
+      "rate": 144,
+      "reference": "docs/evidence/p4-c/regression/p3-f-144/trace.jsonl.gz",
+      "lines": 4731,
+      "bytes": 4417587,
+      "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+      "equal": true
+    },
+    {
+      "suite": "p3-f-edges",
+      "rate": 30,
+      "reference": "runtime 4cc18bb6403000cb5bdfd8c90290d6a783d61777",
+      "lines": 6373,
+      "bytes": 5493220,
+      "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+      "equal": true
+    },
+    {
+      "suite": "p3-f-edges",
+      "rate": 144,
+      "reference": "runtime 4cc18bb6403000cb5bdfd8c90290d6a783d61777",
+      "lines": 6373,
+      "bytes": 5493220,
+      "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e",
+      "equal": true
+    },
+    {
+      "suite": "p3-g-chain",
+      "rate": 30,
+      "reference": "runtime 4cc18bb6403000cb5bdfd8c90290d6a783d61777",
+      "lines": 3233,
+      "bytes": 4177912,
+      "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+      "equal": true
+    },
+    {
+      "suite": "p3-g-chain",
+      "rate": 144,
+      "reference": "runtime 4cc18bb6403000cb5bdfd8c90290d6a783d61777",
+      "lines": 3233,
+      "bytes": 4177912,
+      "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8",
+      "equal": true
+    }
+  ]
+}

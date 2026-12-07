@@ -70,3 +70,7 @@ docs/evidence/p4-e/**/*.json -text whitespace=cr-at-eol
 docs/evidence/p4-e/**/*.jsonl -text whitespace=cr-at-eol
 docs/evidence/p4-e/**/*.csv -text whitespace=cr-at-eol
 docs/evidence/p4-e/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+# Preserve P4-F measurements and engine diagnostics as captured.
+docs/evidence/p4-f/**/*.json -text whitespace=cr-at-eol
+docs/evidence/p4-f/**/*.csv -text whitespace=cr-at-eol
+docs/evidence/p4-f/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

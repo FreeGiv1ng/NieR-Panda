@@ -1,0 +1,276 @@
+[
+  {
+    "suite": "actors",
+    "script": "p4_a/actor_checks",
+    "rate": 60,
+    "exit": 0,
+    "files": [
+      {
+        "file": "checks.json",
+        "baseline": "docs/evidence/p4-c/regression/actors/checks.json",
+        "bytes": 46200,
+        "sha256": "57d549a5388f731a82fad2fdb3e9696ef473dbe7ab49d1dd24ab56ee9a7bf0b7",
+        "exact": true
+      },
+      {
+        "file": "events.jsonl",
+        "baseline": "docs/evidence/p4-c/regression/actors/events.jsonl.gz",
+        "bytes": 304452,
+        "sha256": "45dff0d5c375d42043b99e4b7b26a4a81e8b1228e48cccc6439cb8d0e2a1189e",
+        "exact": true
+      }
+    ],
+    "checks": 279,
+    "failures": 0
+  },
+  {
+    "suite": "deployment",
+    "script": "p4_a/deployment_checks",
+    "rate": 60,
+    "exit": 0,
+    "files": [
+      {
+        "file": "deployment-events.jsonl",
+        "baseline": "docs/evidence/p4-c/regression/deployment/deployment-events.jsonl.gz",
+        "bytes": 60620,
+        "sha256": "42aa9b062cd90736e34a2d193ac2d9cf7b3c08caf00164fd1d46adfe02191867",
+        "exact": true
+      },
+      {
+        "file": "deployment-results.json",
+        "baseline": "docs/evidence/p4-c/regression/deployment/deployment-results.json",
+        "bytes": 16086,
+        "sha256": "1c4e83f668f065dfc6aac4ab0d7d199cabd13e1d9474ecc59aa36cd560da63d4",
+        "exact": true
+      }
+    ],
+    "checks": 106,
+    "failures": 0
+  },
+  {
+    "suite": "boundaries",
+    "script": "p4_a/boundaries",
+    "rate": 60,
+    "exit": 0,
+    "files": [
+      {
+        "file": "checks.json",
+        "baseline": "docs/evidence/p4-c/regression/boundaries/checks.json",
+        "bytes": 52392,
+        "sha256": "94f738f2f01d09757acd38ecbf7243791ed13aafa05488d4113e6f6d044405c3",
+        "exact": true
+      }
+    ],
+    "checks": 101,
+    "failures": []
+  },
+  {
+    "suite": "r01",
+    "script": "p4_a/r01_boundaries",
+    "rate": 60,
+    "exit": 0,
+    "files": [
+      {
+        "file": "checks.json",
+        "baseline": "docs/evidence/p4-c/regression/r01/checks.json.gz",
+        "bytes": 159568,
+        "sha256": "9e7429ced2489f03ff1b58bdbfa128666fc632889439a7c0fbbda991732d73df",
+        "exact": true
+      }
+    ],
+    "checks": 196,
+    "failures": []
+  },
+  {
+    "suite": "r02",
+    "script": "p4_a/r02_boundaries",
+    "rate": 60,
+    "exit": 0,
+    "files": [
+      {
+        "file": "checks.json",
+        "baseline": "docs/evidence/p4-c/regression/r02/checks.json.gz",
+        "bytes": 1046532,
+        "sha256": "b0c663d13b6b08750fcf03464e733cd8718072150130ccd8a36909b544e4cfc1",
+        "exact": true
+      }
+    ],
+    "checks": 314,
+    "failures": []
+  },
+  {
+    "suite": "r4-contacts",
+    "script": "p4_d_balance/combat",
+    "rate": 60,
+    "exit": 0,
+    "files": [
+      {
+        "file": "events.jsonl",
+        "baseline": "docs/evidence/p4-d-balance/combat/events.jsonl.gz",
+        "bytes": 157772,
+        "sha256": "9fd5a76a759572a99ff6afeaeb840c77d8902bfd382b519b3bd7613fce4f0db6",
+        "exact": true
+      },
+      {
+        "file": "results.json",
+        "baseline": "docs/evidence/p4-d-balance/combat/results.json",
+        "bytes": 3966,
+        "sha256": "e3625679de22fd0b0a9f78497a62bc83eb29e9e7a14fe13102ac639327be1cab",
+        "exact": true
+      }
+    ],
+    "checks": 27,
+    "failures": 0
+  },
+  {
+    "suite": "guard-30",
+    "script": "p4_e/guard_checks",
+    "rate": 30,
+    "exit": 0,
+    "files": [
+      {
+        "file": "results.json",
+        "baseline": "docs/evidence/p4-e/guard/30/results.json",
+        "bytes": 17806,
+        "sha256": "c41e1179d883753a7ba73b55dcc9a7bd22aa186afbda7d5f46569c2e753dff79",
+        "exact": true
+      },
+      {
+        "file": "trace.jsonl",
+        "baseline": "docs/evidence/p4-e/guard/30/trace.jsonl.gz",
+        "bytes": 28462641,
+        "sha256": "ce2e3696dc3e3f7467b076771367df50d1641682c624edd0684a7f25b0334c5e",
+        "exact": true
+      }
+    ],
+    "checks": 179,
+    "failures": []
+  },
+  {
+    "suite": "resource-30",
+    "script": "p3_e/mission_trials",
+    "rate": 30,
+    "exit": 0,
+    "files": [
+      {
+        "file": "results.json",
+        "baseline": "docs/evidence/p3-e/trials/public-final/dual-rate/30/results.json",
+        "bytes": 25498,
+        "sha256": "d8dcaba8ace4d7249d0c313565dd9824c7c89dfe35f4f14d52120defd89f31d1",
+        "exact": false
+      },
+      {
+        "file": "trace.jsonl",
+        "baseline": "docs/evidence/p3-e/trials/public-final/dual-rate/30/trace.jsonl.gz",
+        "bytes": 13744703,
+        "sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+        "exact": true
+      }
+    ],
+    "checks": 278,
+    "failures": []
+  },
+  {
+    "suite": "guard-144",
+    "script": "p4_e/guard_checks",
+    "rate": 144,
+    "exit": 0,
+    "files": [
+      {
+        "file": "results.json",
+        "baseline": "docs/evidence/p4-e/guard/144/results.json",
+        "bytes": 17806,
+        "sha256": "39c941216c8570a1f2cec7efdebffc92192172783d29a5fa0839c7b653fb14f6",
+        "exact": true
+      },
+      {
+        "file": "trace.jsonl",
+        "baseline": "docs/evidence/p4-e/guard/144/trace.jsonl.gz",
+        "bytes": 28462641,
+        "sha256": "ce2e3696dc3e3f7467b076771367df50d1641682c624edd0684a7f25b0334c5e",
+        "exact": true
+      }
+    ],
+    "checks": 179,
+    "failures": []
+  },
+  {
+    "suite": "resource-144",
+    "script": "p3_e/mission_trials",
+    "rate": 144,
+    "exit": 0,
+    "files": [
+      {
+        "file": "results.json",
+        "baseline": "docs/evidence/p3-e/trials/public-final/dual-rate/144/results.json",
+        "bytes": 25499,
+        "sha256": "43fcadc74775bb3f2468c01a54bbb8dad5fa983459d06535564968ea7b2b6da8",
+        "exact": false
+      },
+      {
+        "file": "trace.jsonl",
+        "baseline": "docs/evidence/p3-e/trials/public-final/dual-rate/144/trace.jsonl.gz",
+        "bytes": 13744703,
+        "sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+        "exact": true
+      }
+    ],
+    "checks": 278,
+    "failures": []
+  },
+  {
+    "suite": "old-R5",
+    "script": "p4_e/route",
+    "rate": 30,
+    "exit": 1,
+    "files": [
+      {
+        "file": "results.json",
+        "baseline": "docs/evidence/p4-e/routes/eight_kill-30/results.json",
+        "bytes": 37692,
+        "sha256": "8c050854b255b206c8e8a25ca3a94940e15be519c11610e2dc7256b5c0e09abf",
+        "exact": false
+      },
+      {
+        "file": "trace.jsonl",
+        "baseline": "docs/evidence/p4-e/routes/eight_kill-30/trace.jsonl.gz",
+        "bytes": 17691222,
+        "sha256": "7b55486b1520cf13c157f5f632d1310afb1c87862507ded52748179aad5da492",
+        "exact": false
+      }
+    ],
+    "checks": 57,
+    "failures": [
+      "预留文件及容量无实际奖励",
+      "未领 F 的实际入战生命",
+      "selected route finished"
+    ]
+  },
+  {
+    "suite": "old-LINK05",
+    "script": "p4_f/old_boundary",
+    "rate": 30,
+    "exit": 1,
+    "files": [
+      {
+        "file": "results.json",
+        "baseline": "docs/evidence/p4-e/routes/eight_kill-30/results.json",
+        "bytes": 43012,
+        "sha256": "e0cd3b1845f7898f29620b75a1e077e689f1069e95010b12aeb4342a7b1cb4f6",
+        "exact": false
+      },
+      {
+        "file": "trace.jsonl",
+        "baseline": "docs/evidence/p4-e/routes/eight_kill-30/trace.jsonl.gz",
+        "bytes": 34873548,
+        "sha256": "76f4cde8adfba2843de3cf75fdc364cc12827f853e126397048473e419ec48bb",
+        "exact": false
+      }
+    ],
+    "checks": 61,
+    "failures": [
+      "walk (0.0, -33.8)",
+      "selected route finished"
+    ]
+  }
+]

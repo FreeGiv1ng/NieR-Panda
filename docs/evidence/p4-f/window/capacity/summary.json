@@ -1,0 +1,226 @@
+{
+  "frame_intervals": {
+    "whole": {
+      "n": 7548,
+      "p50_p95_p99_max_ms": [
+        16.664,
+        17.022,
+        17.611,
+        168.055
+      ],
+      "longest": {
+        "route_tick": "855",
+        "card": "R1",
+        "phase": "reconstruct",
+        "interval_us": "168055"
+      },
+      "over_16670us": 3668,
+      "over_25ms": 13
+    },
+    "R1/reconstruct": {
+      "n": 19,
+      "p50_p95_p99_max_ms": [
+        16.648,
+        168.055,
+        168.055,
+        168.055
+      ],
+      "longest": {
+        "route_tick": "855",
+        "card": "R1",
+        "phase": "reconstruct",
+        "interval_us": "168055"
+      },
+      "over_16670us": 8,
+      "over_25ms": 1
+    },
+    "R4/reconstruct": {
+      "n": 27,
+      "p50_p95_p99_max_ms": [
+        16.688,
+        16.96,
+        27.927,
+        27.927
+      ],
+      "longest": {
+        "route_tick": "3814",
+        "card": "R4",
+        "phase": "reconstruct",
+        "interval_us": "27927"
+      },
+      "over_16670us": 14,
+      "over_25ms": 1
+    },
+    "R5/battle": {
+      "n": 1801,
+      "p50_p95_p99_max_ms": [
+        16.665,
+        16.935,
+        17.201,
+        45.813
+      ],
+      "longest": {
+        "route_tick": "4792",
+        "card": "R5",
+        "phase": "battle",
+        "interval_us": "45813"
+      },
+      "over_16670us": 882,
+      "over_25ms": 2
+    },
+    "R6/prepare": {
+      "n": 47,
+      "p50_p95_p99_max_ms": [
+        16.643,
+        16.946,
+        19.216,
+        19.216
+      ],
+      "longest": {
+        "route_tick": "6853",
+        "card": "R6",
+        "phase": "prepare",
+        "interval_us": "19216"
+      },
+      "over_16670us": 20,
+      "over_25ms": 0
+    },
+    "R6/battle": {
+      "n": 516,
+      "p50_p95_p99_max_ms": [
+        16.659,
+        17.032,
+        17.328,
+        24.674
+      ],
+      "longest": {
+        "route_tick": "7318",
+        "card": "R6",
+        "phase": "battle",
+        "interval_us": "24674"
+      },
+      "over_16670us": 249,
+      "over_25ms": 0
+    },
+    "R6/extract": {
+      "n": 26,
+      "p50_p95_p99_max_ms": [
+        16.656,
+        16.909,
+        16.968,
+        16.968
+      ],
+      "longest": {
+        "route_tick": "7612",
+        "card": "R6",
+        "phase": "extract",
+        "interval_us": "16968"
+      },
+      "over_16670us": 13,
+      "over_25ms": 0
+    },
+    "ACCESS/reconstruct": {
+      "n": 27,
+      "p50_p95_p99_max_ms": [
+        16.634,
+        16.992,
+        22.19,
+        22.19
+      ],
+      "longest": {
+        "route_tick": "7625",
+        "card": "ACCESS",
+        "phase": "reconstruct",
+        "interval_us": "22190"
+      },
+      "over_16670us": 12,
+      "over_25ms": 0
+    },
+    "R6/entry-neighborhood": {
+      "n": 3,
+      "p50_p95_p99_max_ms": [
+        16.263,
+        17.966,
+        17.966,
+        17.966
+      ],
+      "longest": {
+        "route_tick": "6957",
+        "card": "R6",
+        "phase": "battle",
+        "interval_us": "17966"
+      },
+      "over_16670us": 1,
+      "over_25ms": 0
+    },
+    "P03/arrival-neighborhood": {
+      "n": 3,
+      "p50_p95_p99_max_ms": [
+        16.656,
+        22.19,
+        22.19,
+        22.19
+      ],
+      "longest": {
+        "route_tick": "7625",
+        "card": "ACCESS",
+        "phase": "reconstruct",
+        "interval_us": "22190"
+      },
+      "over_16670us": 1,
+      "over_25ms": 0
+    }
+  },
+  "r6_battle_steps": 516,
+  "r6_p50_p95_p99_max": {
+    "enemy_shots": [
+      0,
+      20,
+      20,
+      20
+    ],
+    "n_shots": [
+      0,
+      10,
+      10,
+      10
+    ],
+    "white_shots": [
+      2,
+      4,
+      5,
+      5
+    ],
+    "collision_checks": [
+      6,
+      21,
+      28,
+      30
+    ],
+    "combat_us": [
+      205,
+      582,
+      762,
+      7420
+    ],
+    "view_us": [
+      46,
+      73,
+      123,
+      173
+    ],
+    "copies": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "required": [
+      8,
+      9,
+      9,
+      9
+    ]
+  },
+  "restores": []
+}

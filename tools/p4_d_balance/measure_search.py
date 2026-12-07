@@ -15,6 +15,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for key in ("project", "out", "reference", "godot", "script", "route"):
         parser.add_argument("--" + key, required=True)
+    parser.add_argument("--rooms", nargs="+", choices=("R4", "R5", "R6"), default=["R4", "R5"])
     args = parser.parse_args()
     dest = Path(args.out).resolve()
     dest.mkdir(parents=True, exist_ok=False)
@@ -37,7 +38,7 @@ def main():
             assert len(matches) == 1, needle
             match = matches[0]
             indent = match[1]
-            probe = f'{indent}if mission.room in ["R4", "R5"]:\n{indent}\tprint("SEARCH ", mission.room, " {event} ", {size})\n'
+            probe = f'{indent}if mission.room in {json.dumps(args.rooms)}:\n{indent}\tprint("SEARCH ", mission.room, " {event} ", {size})\n'
             source = source[:match.start()] + probe + source[match.start():]
         combat.write_text(source, encoding="utf8", newline="\n")
         profile = work / "profile"

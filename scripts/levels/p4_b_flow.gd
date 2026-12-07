@@ -10,6 +10,7 @@ var closed_gates := {}
 var guard_expanded := true
 var guard_blocking := true
 var guard_node_first := false
+var r6_expanded := true
 var _sealed_entries := {}
 var _transfer_age := 0.0
 var _tutorial_recorded := false
@@ -18,7 +19,6 @@ var _next_marker_attempt := 0.0
 
 func start_campaign(seed_value: int) -> bool:
 	session.room_factory = Area.create
-	session.capacity_content_enabled = false
 	if not session.start(_spec("T1"), seed_value):
 		return false
 	_reset_phase()
@@ -35,7 +35,7 @@ func new_game(confirmed: bool, skip_tutorial := false) -> bool:
 func retry() -> bool:
 	if session.card not in [&"T1", &"T2"] or failure_reason().is_empty():
 		var record := slot_info()
-		if record.state != "checkpoint" or record.snapshot.checkpoint not in ["CP-01", "CP-02"]:
+		if record.state != "checkpoint" or record.snapshot.checkpoint not in ["CP-01", "CP-02", "CP-03"]:
 			return _reject("当前阶段没有可恢复的检查点")
 	if not super.retry():
 		return false
@@ -63,6 +63,10 @@ func _reset_phase() -> void:
 	elif session.card == &"REST":
 		_sealed_entries.R2_ENTRY = true
 		_sealed_entries.R3_ENTRY = true
+		phase = "passage"
+	elif session.card == &"LINK-05":
+		_sealed_entries.R5_ENTRY = true
+		session.room.guard_integrity = _missions.R5.integrity
 		phase = "passage"
 	else:
 		phase = "prepare"
@@ -114,7 +118,7 @@ func advance(delta: float) -> void:
 			phase = "battle"
 			if card == "R3":
 				session.mission.next_spread = session.logic_seconds + session.mission.spread_period
-			if card in ["T2", "R2", "R3", "R5"]:
+			if card in ["T2", "R2", "R3", "R5", "R6"]:
 				_sealed_entries[card + "_ENTRY"] = true
 			_event("battle_started", {"room":card})
 	_refresh_gates()
@@ -125,7 +129,7 @@ func advance(delta: float) -> void:
 func _start_encounter(card: String) -> bool:
 	if card == "R5":
 		return Guard.start(session, guard_expanded, guard_node_first)
-	return session.deploy_enemies(Cards.roster(card), Cards.protections(card), Cards.sources(card), Cards.budget(card))
+	return session.deploy_enemies(Cards.roster(card, r6_expanded), Cards.protections(card), Cards.sources(card), Cards.budget(card))
 
 
 func _walk(card: String, p: Vector3) -> void:
@@ -183,11 +187,11 @@ func _walk(card: String, p: Vector3) -> void:
 		"LINK-05":
 			if p.z > 1.5:
 				_cross("R5")
-			elif phase == "passage" and p.z <= -1.5:
-				phase = "boundary"
-				_event("delivery_boundary", {"room":card})
-			elif phase == "boundary" and p.z > -1.5:
-				phase = "passage"
+			elif p.z < -2.5 and session.grid.access_ready("R6"):
+				_cross("R6")
+		"R6":
+			if phase == "prepare" and p.z > 10.5:
+				_cross("LINK-05")
 
 
 func _cross(destination: String) -> void:
@@ -199,9 +203,6 @@ func _cross(destination: String) -> void:
 		session.room.guard_integrity = session.mission.integrity
 	if from[0] != to[0] or not session.enter_frame(_spec(destination), offset):
 		return
-	# CP-03 is beyond this campaign delivery. The P3 recovery lab keeps its
-	# full checkpoint model and transaction independently of the F5 route.
-	session.infection_view.visible = destination != "LINK-05"
 	if session.mission.status == "success":
 		if _missions.has(destination):
 			session.mission.restore_state(_missions[destination], session.logic_seconds, {})
@@ -236,6 +237,7 @@ func _refresh_gates() -> void:
 	elif session.room.sector == "PROCESS":
 		gates.R4 = session.grid.room_terminal("R4") != "success"
 		gates.R5 = session.grid.room_terminal("R5") != "success"
+		gates.R6_ENTRY = gates.has("R6_ENTRY") or not session.grid.access_ready("R6")
 	gates.STORY = not session.grid.access_ready("P-01")
 	if gates != closed_gates:
 		closed_gates = gates
@@ -244,13 +246,13 @@ func _refresh_gates() -> void:
 
 
 func can_checkpoint() -> String:
-	if session.card == &"LINK-05":
+	if session.card == &"ACCESS":
 		return ""
 	return super.can_checkpoint()
 
 
 func interact() -> bool:
-	if not modal.is_empty() or session.card not in [&"STORY", &"REST"]:
+	if not modal.is_empty() or session.card not in [&"STORY", &"REST", &"R6"]:
 		return false
 	if phase == "story":
 		if not acknowledge_story():
@@ -259,13 +261,15 @@ func interact() -> bool:
 		session.suspend_controls(false)
 		_event("independent_execution", {"room":"STORY"})
 		return true
-	var portal := "P-02" if session.card == &"REST" else "P-01"
-	if phase == "passage" and session.grid.access_ready(portal):
+	var portal := _outgoing_portal()
+	if phase in ["passage", "clear"] and session.grid.access_ready(portal):
 		var p: Vector3 = session.room.get_node("Cleaner").position
 		var center := Area.PORTAL_POINT
 		if portal == "P-02":
 			var point: Vector2 = World.Config.FUNCTIONS[portal][2]
 			center = Vector3(point.x, 0, point.y)
+		elif portal == "P-03":
+			center = Area.P03_POINT
 		if p.distance_to(center) <= 1.1:
 			phase = "extract"
 			_transfer_age = 0.0
@@ -273,6 +277,13 @@ func interact() -> bool:
 			_event("transfer_departure", {"portal":portal})
 			return true
 	return false
+
+
+func _outgoing_portal() -> String:
+	match session.card:
+		&"R6": return "P-03"
+		&"REST": return "P-02"
+	return "P-01"
 
 
 func transfer_progress() -> float:
@@ -284,13 +295,17 @@ func _advance_transfer(delta: float) -> void:
 	if _transfer_age + 1e-12 < TRANSFER_SECONDS:
 		return
 	if phase == "extract":
-		var portal := "P-02" if session.card == &"REST" else "P-01"
-		var destination := "R4" if portal == "P-02" else "R1"
+		var portal := _outgoing_portal()
+		var destination: String = {"P-01":"R1", "P-02":"R4", "P-03":"ACCESS"}[portal]
+		var shot_delay := maxf(0.0, session._next_shot - session.logic_seconds)
 		if not super.transition(destination):
-			phase = "passage"
+			phase = "clear" if portal == "P-03" else "passage"
 			session.suspend_controls(false)
 			_event("transfer_failed", {"portal":portal, "reason":last_error})
 			return
+		if portal == "P-03":
+			session._next_shot = shot_delay
+			session.infection_view.hide() # The CP-BOSS interaction belongs to the next batch.
 		phase = "reconstruct"
 		_transfer_age = 0.0
 		_sealed_entries.clear()
@@ -300,9 +315,11 @@ func _advance_transfer(delta: float) -> void:
 		session.suspend_controls(true)
 		_event("transfer_arrival", {"portal":portal, "room":destination})
 	else:
-		phase = "prepare"
+		phase = "boundary" if session.card == &"ACCESS" else "prepare"
 		session.suspend_controls(false)
 		_event("control_restored", {"room":str(session.card)})
+		if phase == "boundary":
+			_event("delivery_boundary", {"room":str(session.card)})
 
 
 func pause() -> bool:
@@ -319,11 +336,14 @@ func hint() -> String:
 	match phase:
 		"story":
 			return "中央支持异常 · 通信失败\nCLEANER 将转入紧急独立执行。按 E 接管控制。"
-		"extract": return ("P-02" if session.card == &"REST" else "P-01") + "  ·  正在抽离"
+		"extract": return _outgoing_portal() + "  ·  正在抽离"
 		"reconstruct": return session.room.sector + " SECTOR  ·  正在重组"
-		"boundary": return "PROCESS SECTOR  ·  已到达 CP-03 / R6 接续边界"
+		"boundary": return "CORE ACCESS  ·  已抵达安全区"
 		"error": return last_error
-		"clear": return "%s 完成  ·  出口已开放" % session.card
+		"clear":
+			if session.card == &"R6":
+				return "防线已突破  ·  前往北侧 P-03，按 E 传输至 CORE ACCESS"
+			return "%s 完成  ·  出口已开放" % session.card
 	match session.card:
 		&"T1": return "歼灭射手  ·  WASD 移动  /  鼠标瞄准  /  左键射击"
 		&"T2": return "歼灭敌群  ·  暖橙 Y 可抵消，深紫 N 须避开。空格闪避，右键净化，安全擦过敌弹可回能。"
@@ -338,10 +358,12 @@ func hint() -> String:
 		&"R3": return "歼灭敌群并同时净化五区中的四区  ·  净化活动源 S 可阻止再感染"
 		&"REST":
 			if not session.grid.access_ready("P-02"):
-				return "中段休整区  ·  在 CP-02 按 E 选择修复并记录或跳过"
+				return "中段休整区  ·  可净化文件 F 后靠近容量节点。前往 CP-02 按 E 记录或跳过。"
 			return "北侧 P-02  ·  按 E 单向传输至 PROCESS SECTOR"
 		&"R4": return "歼灭复制源、保护核心、射手及已生成的追击者"
 		&"R5": return "守护数据节点 30 秒  ·  可击杀射手或拦截来弹，节点周围可额外回能"
-		&"LINK-05": return "守护完成  ·  沿走廊前往接续边界"
+		&"LINK-05":
+			return "北侧 R6 已开放" if session.grid.access_ready("R6") else "CP-03  ·  按 E 选择修复并记录或跳过"
+		&"R6": return "突破核心防线  ·  解除保护并歼灭敌群，惯性区可净化"
 		&"LINK-02", &"LINK-03", &"LINK-04": return "侧舱净化后，受伤时靠近可修复 1 HP"
 	return ""

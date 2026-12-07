@@ -1,0 +1,192 @@
+[
+  {
+    "name": "old-1",
+    "rate": 30,
+    "exit": 0,
+    "passed": true,
+    "checks": 2,
+    "failures": [],
+    "steps": 0,
+    "disk": {
+      "cap": 5,
+      "cp": "CP-01",
+      "fingerprint": "afa75c5f1eb45d9e92f10d4fa20ca541b1d03090f63ac68e32a587745af19d26",
+      "generation": 1,
+      "hp": 5
+    },
+    "bytes": 334,
+    "lines": 5,
+    "sha256": "03e2941268d76409cd1d402b0b30de10f8e2738bfdc9abc14dca72070e2a4f43"
+  },
+  {
+    "name": "old-2",
+    "rate": 30,
+    "exit": 0,
+    "passed": true,
+    "checks": 2,
+    "failures": [],
+    "steps": 0,
+    "disk": {
+      "cap": 6,
+      "cp": "CP-02",
+      "fingerprint": "c0095faa45fd7f5acd4fcc30910350eb37c3825e70e1111bf80a11eda351a7a2",
+      "generation": 2,
+      "hp": 4
+    },
+    "bytes": 332,
+    "lines": 5,
+    "sha256": "08d369c380f2f38da0b79ee1acdea33018e1695bb67a3b63a425fa37e5121d7c"
+  },
+  {
+    "name": "locks",
+    "rate": 30,
+    "exit": 0,
+    "passed": true,
+    "checks": 69,
+    "failures": [],
+    "steps": 7032,
+    "disk": {
+      "cap": 6,
+      "cp": "CP-03",
+      "fingerprint": "17c5e5e8a02e24a951aba2c361ceb82e839252f2e3cfcd8741249d3795caff06",
+      "generation": 3,
+      "hp": 6
+    },
+    "bytes": 34409380,
+    "lines": 26394,
+    "sha256": "b66c116998cb895668c13604b3b1259cb30b889cd68dde70ccd3b9bfb62f379b"
+  },
+  {
+    "name": "locks-new",
+    "rate": 30,
+    "exit": 0,
+    "passed": true,
+    "checks": 5,
+    "failures": [],
+    "steps": 390,
+    "disk": {
+      "cap": 6,
+      "cp": "CP-03",
+      "fingerprint": "17c5e5e8a02e24a951aba2c361ceb82e839252f2e3cfcd8741249d3795caff06",
+      "generation": 3,
+      "hp": 6
+    },
+    "bytes": 636613,
+    "lines": 1190,
+    "sha256": "afdc84186e316ac66f3b06262886b604fd89ada1f14f42c6406b1cdf7b3789f5"
+  },
+  {
+    "name": "five",
+    "rate": 30,
+    "exit": 0,
+    "passed": true,
+    "checks": 66,
+    "failures": [],
+    "steps": 6902,
+    "disk": {
+      "cap": 5,
+      "cp": "CP-03",
+      "fingerprint": "90ecb123bed2b3b8c37570c22f9cd4b227e3ae9595eea6ecac009c5467e233a7",
+      "generation": 3,
+      "hp": 4
+    },
+    "bytes": 35310993,
+    "lines": 25937,
+    "sha256": "734dc66676cb705f3432e279a702baedb5df1dddad0592829e578577b5dd3a2d"
+  },
+  {
+    "name": "five-new",
+    "rate": 30,
+    "exit": 0,
+    "passed": true,
+    "checks": 5,
+    "failures": [],
+    "steps": 390,
+    "disk": {
+      "cap": 5,
+      "cp": "CP-03",
+      "fingerprint": "90ecb123bed2b3b8c37570c22f9cd4b227e3ae9595eea6ecac009c5467e233a7",
+      "generation": 3,
+      "hp": 4
+    },
+    "bytes": 641147,
+    "lines": 1190,
+    "sha256": "faacf228172dd332f34d882e804a2e2e210a4dffb6c8938e0bf97e0c7efe4aae"
+  },
+  {
+    "name": "full",
+    "rate": 30,
+    "exit": 0,
+    "passed": true,
+    "checks": 67,
+    "failures": [],
+    "steps": 6688,
+    "disk": {
+      "cap": 6,
+      "cp": "CP-03",
+      "fingerprint": "99fc9c87f96cd22661715baf93149dfcf05d6d6f3bd57388b24d65b0a698c4cd",
+      "generation": 3,
+      "hp": 6
+    },
+    "bytes": 32816122,
+    "lines": 24984,
+    "sha256": "b6bcdff30424c63d442950bd84fcfbfa1b3addbbf7793bc8ed8d07e7ae28de11"
+  },
+  {
+    "name": "full-new",
+    "rate": 30,
+    "exit": 0,
+    "passed": true,
+    "checks": 5,
+    "failures": [],
+    "steps": 390,
+    "disk": {
+      "cap": 6,
+      "cp": "CP-03",
+      "fingerprint": "99fc9c87f96cd22661715baf93149dfcf05d6d6f3bd57388b24d65b0a698c4cd",
+      "generation": 3,
+      "hp": 6
+    },
+    "bytes": 636601,
+    "lines": 1190,
+    "sha256": "4fecd9c82b8308658bc287fe869e5bd0ed674b6c368c773447b051ec9e588819"
+  },
+  {
+    "name": "rollback",
+    "rate": 30,
+    "exit": 0,
+    "passed": true,
+    "checks": 60,
+    "failures": [],
+    "steps": 4790,
+    "disk": {
+      "cap": 0,
+      "cp": "",
+      "fingerprint": "1126d56f2b4c906216c0973d719cb95998078904f4b09140c9d1d4fc8983cd20",
+      "generation": 3,
+      "hp": 0
+    },
+    "bytes": 20781251,
+    "lines": 18151,
+    "sha256": "5cb92fca1bc55b4f3e8dd3baa6eeda8dce6346fd1a2cf71e48edd2da93b67020"
+  },
+  {
+    "name": "skipback",
+    "rate": 30,
+    "exit": 0,
+    "passed": true,
+    "checks": 55,
+    "failures": [],
+    "steps": 4243,
+    "disk": {
+      "cap": 5,
+      "cp": "CP-01",
+      "fingerprint": "afa75c5f1eb45d9e92f10d4fa20ca541b1d03090f63ac68e32a587745af19d26",
+      "generation": 1,
+      "hp": 5
+    },
+    "bytes": 18787223,
+    "lines": 15379,
+    "sha256": "a4e4e445216966934c1af77c3a581f4ebfaf9bfc6f688ade7fc0ee388179d582"
+  }
+]

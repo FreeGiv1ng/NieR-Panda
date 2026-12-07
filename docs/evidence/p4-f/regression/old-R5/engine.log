@@ -1,0 +1,6 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL 预留文件及容量无实际奖励 at ["REST", "passage", "active", (2.936264, -66.9996), 2, ""] actual=["REST", "passage", "active", (2.936264, -66.9996), 2, ""]
+FAIL 未领 F 的实际入战生命 at ["R4", "battle", "active", (-1.0, 6.0), 4, ""] actual=["R4", "battle", "active", (-1.0, 6.0), 4, ""]
+FAIL selected route finished at ["R4", "battle", "active", (-1.0, 6.0), 4, ""] actual=["R4", "battle", "active", (-1.0, 6.0), 4, ""]
+P4B eight_kill steps=4167 failures=["预留文件及容量无实际奖励", "未领 F 的实际入战生命", "selected route finished"]

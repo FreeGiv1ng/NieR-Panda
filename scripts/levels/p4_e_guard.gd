@@ -43,6 +43,6 @@ static func start(session, expanded := true, node_first := false) -> bool:
 		var actor := {"key":row[0],"kind":row[1],"required":false,"overrides":settings}
 		if not deployment.request_wave(actor,[row[2]],at+float(row[3]),WARNING,WAIT):
 			return false
-	session.mission.deadline = at + session.mission.GUARD_DURATION
+	session.mission.start_guard_clock(at)
 	session.mission.node_first = node_first
 	return true

@@ -1,0 +1,166 @@
+{
+  "combat/change/changed": {
+    "first_tick": 3760,
+    "count": 1
+  },
+  "combat/change/direct": {
+    "first_tick": 3760,
+    "count": 1
+  },
+  "combat/change/removed/REST.F": {
+    "first_tick": 3760,
+    "count": 1
+  },
+  "combat/change/visited": {
+    "first_tick": 3760,
+    "count": 1
+  },
+  "step/world_revision": {
+    "first_tick": 3761,
+    "count": 407
+  },
+  "+world": {
+    "first_tick": 3761,
+    "count": 2
+  },
+  "+combat": {
+    "first_tick": 3802,
+    "count": 1
+  },
+  "step/hp/0": {
+    "first_tick": 3803,
+    "count": 365
+  },
+  "step/hp/1": {
+    "first_tick": 3803,
+    "count": 365
+  },
+  "checkpoint_decision/fingerprint": {
+    "first_tick": 3900,
+    "count": 1
+  },
+  "checkpoint_decision/snapshot/hp": {
+    "first_tick": 3900,
+    "count": 1
+  },
+  "checkpoint_decision/snapshot/max_hp": {
+    "first_tick": 3900,
+    "count": 1
+  },
+  "checkpoint_decision/snapshot/world/spent/Capacity": {
+    "first_tick": 3900,
+    "count": 1
+  },
+  "checkpoint_decision/snapshot/world/zones/REST.F/infected": {
+    "first_tick": 3900,
+    "count": 1
+  },
+  "receipt/fingerprint": {
+    "first_tick": 3900,
+    "count": 1
+  },
+  "recovery/3/fingerprint": {
+    "first_tick": 3900,
+    "count": 1
+  },
+  "recovery/3/hp": {
+    "first_tick": 3900,
+    "count": 1
+  },
+  "recovery/3/max_hp": {
+    "first_tick": 3900,
+    "count": 1
+  },
+  "process_state/slot": {
+    "first_tick": 3901,
+    "count": 211
+  },
+  "world/revision": {
+    "first_tick": 3901,
+    "count": 2
+  },
+  "world/snapshot/spent/Capacity": {
+    "first_tick": 3901,
+    "count": 2
+  },
+  "world/snapshot/zones/REST.F/infected": {
+    "first_tick": 3901,
+    "count": 2
+  },
+  "phase/4": {
+    "first_tick": 3973,
+    "count": 7
+  },
+  "step/gates/R6_ENTRY": {
+    "first_tick": 4139,
+    "count": 29
+  },
+  "-combat": {
+    "first_tick": 4167,
+    "count": 255
+  },
+  "+finish": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "-input": {
+    "first_tick": 4167,
+    "count": 2922
+  },
+  "+lifecycle": {
+    "first_tick": 4167,
+    "count": 1
+  },
+  "-receipt": {
+    "first_tick": 4167,
+    "count": 4793
+  },
+  "-process_state": {
+    "first_tick": 4168,
+    "count": 851
+  },
+  "-step": {
+    "first_tick": 4168,
+    "count": 2922
+  },
+  "-deployment_event": {
+    "first_tick": 4495,
+    "count": 17
+  },
+  "-phase": {
+    "first_tick": 4537,
+    "count": 9
+  },
+  "-world": {
+    "first_tick": 4537,
+    "count": 4
+  },
+  "-lifecycle": {
+    "first_tick": 4860,
+    "count": 6
+  },
+  "-recovery": {
+    "first_tick": 4860,
+    "count": 7
+  },
+  "-guard_start": {
+    "first_tick": 5116,
+    "count": 1
+  },
+  "-target_geometry": {
+    "first_tick": 5171,
+    "count": 8
+  },
+  "-guard_end": {
+    "first_tick": 6916,
+    "count": 1
+  },
+  "-key": {
+    "first_tick": 7088,
+    "count": 1
+  },
+  "-finish": {
+    "first_tick": 7089,
+    "count": 1
+  }
+}

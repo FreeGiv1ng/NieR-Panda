@@ -419,3 +419,7 @@ ChatGPT 完成固定工程独立复审，用户接受四项集中试玩，明确
 ## 2026-12-07 · P4-E-Final
 
 用户整体接受七敌 R4 和 R5，ChatGPT 合并增量独立复审通过。DEC-124 固定七敌 R4、八敌 R5、D05 B 及独立的同弹玩家优先。P4-F 已获授权，止于 CORE ACCESS。[最终归档](evidence/p4-e/ARCHIVE.md)
+
+## 2026-12-07 · P4-F 容量、主动检查点与 R6 防线
+
+接通可选 F 与容量节点、CP-03 和 R6，新增七敌房卡和三敌对照。保留真实 R5 守护终态，修复写入 v1 的时钟换算。P-03 重组后交付 CORE ACCESS 安全空间。P4-F 工程、回放和风险已归档，用户试玩和固定提交复审待完成。[工程](evidence/p4-f/README.md) · [试玩](evidence/p4-f/PLAYTEST.md)

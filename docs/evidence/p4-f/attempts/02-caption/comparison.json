@@ -1,0 +1,102 @@
+{
+  "runs": [
+    {
+      "mode": "low",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 16768084,
+      "lines": 13034,
+      "sha256": "b2b73202e3878de90de680d6bf1d3d7202ae718191633bbbaab417ededa4c916",
+      "checks": 38,
+      "failures": [
+        "主动窗口含旧档与预计生命 CP-02",
+        "selected route finished"
+      ],
+      "steps": 3668,
+      "display_frames": 1835,
+      "passed": false
+    },
+    {
+      "mode": "capacity",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 16985375,
+      "lines": 13535,
+      "sha256": "306c4aeecf378029c90c67b26c1593061c6c5928e5c14ff99aa5562a0a62b5c9",
+      "checks": 39,
+      "failures": [
+        "主动窗口含旧档与预计生命 CP-02",
+        "selected route finished"
+      ],
+      "steps": 3767,
+      "display_frames": 1884,
+      "passed": false
+    },
+    {
+      "mode": "original",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 16768084,
+      "lines": 13034,
+      "sha256": "b2b73202e3878de90de680d6bf1d3d7202ae718191633bbbaab417ededa4c916",
+      "checks": 38,
+      "failures": [
+        "主动窗口含旧档与预计生命 CP-02",
+        "selected route finished"
+      ],
+      "steps": 3668,
+      "display_frames": 1835,
+      "passed": false
+    },
+    {
+      "mode": "node_retry",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 16768084,
+      "lines": 13034,
+      "sha256": "b2b73202e3878de90de680d6bf1d3d7202ae718191633bbbaab417ededa4c916",
+      "checks": 38,
+      "failures": [
+        "主动窗口含旧档与预计生命 CP-02",
+        "selected route finished"
+      ],
+      "steps": 3668,
+      "display_frames": 1835,
+      "passed": false
+    },
+    {
+      "mode": "skip_third",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 16768084,
+      "lines": 13034,
+      "sha256": "b2b73202e3878de90de680d6bf1d3d7202ae718191633bbbaab417ededa4c916",
+      "checks": 38,
+      "failures": [
+        "主动窗口含旧档与预计生命 CP-02",
+        "selected route finished"
+      ],
+      "steps": 3668,
+      "display_frames": 1835,
+      "passed": false
+    },
+    {
+      "mode": "skip_both",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 16768084,
+      "lines": 13034,
+      "sha256": "b2b73202e3878de90de680d6bf1d3d7202ae718191633bbbaab417ededa4c916",
+      "checks": 38,
+      "failures": [
+        "主动窗口含旧档与预计生命 CP-02",
+        "selected route finished"
+      ],
+      "steps": 3668,
+      "display_frames": 1835,
+      "passed": false
+    }
+  ],
+  "exact_bytes_equal": {},
+  "passed": false
+}

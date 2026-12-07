@@ -1,0 +1,246 @@
+{
+  "frame_intervals": {
+    "whole": {
+      "n": 7694,
+      "p50_p95_p99_max_ms": [
+        16.664,
+        17.018,
+        17.644,
+        137.0
+      ],
+      "longest": {
+        "route_tick": "855",
+        "card": "R1",
+        "phase": "reconstruct",
+        "interval_us": "137000"
+      },
+      "over_16670us": 3737,
+      "over_25ms": 12
+    },
+    "R1/reconstruct": {
+      "n": 21,
+      "p50_p95_p99_max_ms": [
+        16.61,
+        17.039,
+        137.0,
+        137.0
+      ],
+      "longest": {
+        "route_tick": "855",
+        "card": "R1",
+        "phase": "reconstruct",
+        "interval_us": "137000"
+      },
+      "over_16670us": 7,
+      "over_25ms": 1
+    },
+    "R4/reconstruct": {
+      "n": 27,
+      "p50_p95_p99_max_ms": [
+        16.664,
+        16.989,
+        30.063,
+        30.063
+      ],
+      "longest": {
+        "route_tick": "3716",
+        "card": "R4",
+        "phase": "reconstruct",
+        "interval_us": "30063"
+      },
+      "over_16670us": 13,
+      "over_25ms": 1
+    },
+    "R5/battle": {
+      "n": 1801,
+      "p50_p95_p99_max_ms": [
+        16.665,
+        16.907,
+        17.099,
+        25.227
+      ],
+      "longest": {
+        "route_tick": "4528",
+        "card": "R5",
+        "phase": "battle",
+        "interval_us": "25227"
+      },
+      "over_16670us": 875,
+      "over_25ms": 2
+    },
+    "R6/prepare": {
+      "n": 94,
+      "p50_p95_p99_max_ms": [
+        16.676,
+        17.299,
+        18.91,
+        18.91
+      ],
+      "longest": {
+        "route_tick": "6603",
+        "card": "R6",
+        "phase": "prepare",
+        "interval_us": "18910"
+      },
+      "over_16670us": 49,
+      "over_25ms": 0
+    },
+    "R6/battle": {
+      "n": 660,
+      "p50_p95_p99_max_ms": [
+        16.662,
+        17.126,
+        17.538,
+        24.524
+      ],
+      "longest": {
+        "route_tick": "7402",
+        "card": "R6",
+        "phase": "battle",
+        "interval_us": "24524"
+      },
+      "over_16670us": 321,
+      "over_25ms": 0
+    },
+    "R6/extract": {
+      "n": 26,
+      "p50_p95_p99_max_ms": [
+        16.647,
+        17.002,
+        17.26,
+        17.26
+      ],
+      "longest": {
+        "route_tick": "7745",
+        "card": "R6",
+        "phase": "extract",
+        "interval_us": "17260"
+      },
+      "over_16670us": 11,
+      "over_25ms": 0
+    },
+    "ACCESS/reconstruct": {
+      "n": 27,
+      "p50_p95_p99_max_ms": [
+        16.685,
+        17.059,
+        22.385,
+        22.385
+      ],
+      "longest": {
+        "route_tick": "7771",
+        "card": "ACCESS",
+        "phase": "reconstruct",
+        "interval_us": "22385"
+      },
+      "over_16670us": 14,
+      "over_25ms": 0
+    },
+    "R6/entry-neighborhood": {
+      "n": 6,
+      "p50_p95_p99_max_ms": [
+        16.406,
+        17.995,
+        17.995,
+        17.995
+      ],
+      "longest": {
+        "route_tick": "6707",
+        "card": "R6",
+        "phase": "battle",
+        "interval_us": "17995"
+      },
+      "over_16670us": 2,
+      "over_25ms": 0
+    },
+    "P03/arrival-neighborhood": {
+      "n": 3,
+      "p50_p95_p99_max_ms": [
+        16.473,
+        22.385,
+        22.385,
+        22.385
+      ],
+      "longest": {
+        "route_tick": "7771",
+        "card": "ACCESS",
+        "phase": "reconstruct",
+        "interval_us": "22385"
+      },
+      "over_16670us": 1,
+      "over_25ms": 0
+    }
+  },
+  "r6_battle_steps": 660,
+  "r6_p50_p95_p99_max": {
+    "enemy_shots": [
+      21,
+      41,
+      46,
+      47
+    ],
+    "n_shots": [
+      8,
+      20,
+      22,
+      23
+    ],
+    "white_shots": [
+      1,
+      4,
+      5,
+      5
+    ],
+    "collision_checks": [
+      2,
+      28,
+      35,
+      42
+    ],
+    "combat_us": [
+      464,
+      802,
+      983,
+      7528
+    ],
+    "view_us": [
+      40,
+      63,
+      106,
+      213
+    ],
+    "copies": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "required": [
+      7,
+      8,
+      8,
+      8
+    ]
+  },
+  "restores": [
+    {
+      "at": 0.0,
+      "detail": {
+        "energy": 100.0,
+        "hp": 3,
+        "id": "CP-03",
+        "max_hp": 5,
+        "room": "LINK-05"
+      },
+      "from_failed_room": "",
+      "generation": 4,
+      "tick": 7015,
+      "timing": {
+        "control_us": 8798,
+        "prepare_us": 156,
+        "read_validate_us": 717,
+        "rebuild_us": 7885
+      }
+    }
+  ]
+}

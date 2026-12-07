@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL walk (0.0, -33.8) at ["LINK-05", "passage", "active", (0.047012, -33.069), 4, ""] actual=["LINK-05", "passage", "active", (0.047012, -33.069), 4, ""]
+FAIL selected route finished at ["LINK-05", "passage", "active", (0.047012, -33.069), 4, ""] actual=["LINK-05", "passage", "active", (0.047012, -33.069), 4, ""]
+P4B eight_kill steps=7330 failures=["walk (0.0, -33.8)", "selected route finished"]
