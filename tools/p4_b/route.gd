@@ -400,6 +400,12 @@ func play() -> bool:
 func window_sampler_script() -> Script:
 	return preload("res://tools/p4_b/window_sampler.gd")
 
+func create_campaign() -> Node:
+	var game: Node = load("res://scenes/game/campaign.tscn").instantiate()
+	game.slot_directory = slot
+	return game
+
+
 func run() -> void:
 	var args := OS.get_cmdline_user_args()
 	if args.size()<2:
@@ -411,8 +417,7 @@ func run() -> void:
 	var native := mode in ["window","screens"]
 	if not native: journal = FileAccess.open(folder.path_join("trace.jsonl"),FileAccess.WRITE)
 	await physics_frame
-	campaign = load("res://scenes/game/campaign.tscn").instantiate()
-	campaign.slot_directory = slot
+	campaign = create_campaign()
 	root.add_child(campaign)
 	s = campaign.session
 	flow = campaign.flow

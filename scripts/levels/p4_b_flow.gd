@@ -20,10 +20,35 @@ var _boss_repeat := false
 
 
 func start_campaign(seed_value: int) -> bool:
+	configure_campaign()
+	if not session.start(_spec("T1"), seed_value):
+		return false
+	_reset_phase()
+	return true
+
+
+func configure_campaign() -> void:
 	session.room_factory = Area.create
 	session.side_capacity = true
 	session.implicit_checkpoint_skips = true
-	if not session.start(_spec("T1"), seed_value):
+
+
+func leave_campaign() -> void:
+	session.stop()
+	modal = ""
+	phase = ""
+	victory_locked = false
+	completion_saved = false
+	_completion_payload.clear()
+	last_error = ""
+
+
+func reload_tutorial() -> bool:
+	if modal != "pause" or session.card not in [&"T1", &"T2"]:
+		return false
+	if session.card == &"T1":
+		_teaching_entry.clear()
+	if not _retry_tutorial():
 		return false
 	_reset_phase()
 	return true

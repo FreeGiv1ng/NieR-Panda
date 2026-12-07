@@ -1,5 +1,21 @@
 extends "res://scripts/ui/recovery_ui.gd"
 
+signal software_requested
+signal report_requested
+
+const Style := preload("res://scripts/ui/purge_style.gd")
+const Settings := preload("res://scripts/ui/purge_settings.gd")
+const SettingsPanel := preload("res://scripts/ui/purge_settings_panel.gd")
+const Desktop := preload("res://scripts/ui/purge_desktop.gd")
+const OPENING := [
+	"PURGE 常规查杀未能清除异常感染。",
+	"深度查杀执行单元 CLEANER 已载入。",
+	"正在接入外围扫描区域。",
+]
+const CORRUPTION := "杀毒模块受到异常感染。\n中央控制连接中断。\nCLEANER 转入紧急独立执行模式。\n已定位局部执行状态恢复节点 CP-01。\n\n到中央节点按 E 直接修复并记录。执行失败将恢复至最近成功建立的检查点，未保存的进度会回滚。"
+
+var formal := false
+var settings: Settings
 var _objective := Label.new()
 var _last_hint := ""
 var _hint_age := 0.0
@@ -7,6 +23,15 @@ var _generation := -1
 var _checkpoint_notice := ""
 var _notice_until := 0
 var _notice_generation := -1
+var _notice_failure := false
+var _notice_priority := 0
+var _launch_age := 0.0
+var _launch_lines := 0
+var _report_generation := -1
+var _context_card := &""
+var _settings_panel: SettingsPanel
+var _pause_failure := false
+var _leave_from := ""
 
 
 func setup(controller: RefCounted) -> void:
@@ -27,16 +52,43 @@ func setup(controller: RefCounted) -> void:
 	_hint.offset_top = -126.0
 	_hint.offset_bottom = -70.0
 	_hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	if formal:
+		_shade.theme = Style.theme_for(false)
+		_shade.color = Color(0.06, 0.08, 0.07, 0.72)
+		_panel.add_theme_stylebox_override("panel", Style.panel(Color("#242b28"), Color("#9aab9e"), 2))
+		_panel.custom_minimum_size.x = 720
+		_body.custom_minimum_size.x = 670
+		_body.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		_feedback.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		_title.add_theme_font_size_override("font_size", 39)
+		_objective.add_theme_font_override("font", Style.body())
+		_hint.add_theme_font_override("font", Style.body())
+		_hint.add_theme_font_size_override("font_size", 23)
+		_hint.offset_top = -132.0
+		_hint.offset_bottom = -77.0
+		_hint.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		_objective.add_theme_font_size_override("font_size", 22)
+		flow.resolved.connect(_on_recovery_event)
+		flow.session.lifecycle.connect(_on_lifecycle)
 
 
 func _activate_checkpoint(id: String) -> void:
 	var saved: bool = flow.save_checkpoint()
+	if formal:
+		if not saved:
+			_notice(id + "  记录失败 · 可再次按 E 重试", 3.2, true, 3)
+		return
 	_checkpoint_notice = id + " 已记录" if saved else id + " 记录失败 · 再按 E 重试"
 	_notice_until = Time.get_ticks_msec() + 3000
 	_notice_generation = flow.session.generation
 
 
 func _process(delta: float) -> void:
+	if formal:
+		if not flow.session.active():
+			return
+		_process_formal(delta)
+		return
 	super._process(delta)
 	if not flow.session.active():
 		return
@@ -60,9 +112,301 @@ func _process(delta: float) -> void:
 		_objective.hide()
 
 
+func begin_initialization(skipped: bool) -> void:
+	flow.session.suspend_controls(true)
+	_launch_age = 0
+	_launch_lines = 1
+	_page("initialization", "INITIALIZATION", OPENING[0])
+	if skipped:
+		_launch_lines = 2
+		_body.text = OPENING[0] + "\n" + OPENING[1]
+		_feedback.text = "已读取外围教学完成标记 · 直接接入异常现场"
+		_feedback.show()
+	var reveal := create_tween()
+	reveal.tween_property(_panel, "modulate:a", 1.0, 0.28).from(0.35)
+
+
+func _process_formal(delta: float) -> void:
+	_objective.hide()
+	if page == "initialization":
+		_launch_age += delta
+		if _launch_lines == 1 and _launch_age >= 0.8:
+			_launch_lines = 2
+			_body.text += "\n" + OPENING[1]
+		if _launch_lines == 2 and _launch_age >= 1.65 and flow.session.card == &"T1":
+			_launch_lines = 3
+			_body.text += "\n" + OPENING[2]
+		if _launch_age >= 2.65:
+			_dismiss()
+			if flow.phase != "story":
+				flow.session.suspend_controls(false)
+				_notice("PURIFICATION  /  外围执行环境已建立", 4.5)
+		return
+	if present_victory() or not page.is_empty() or present_failure():
+		return
+	if flow.phase == "story":
+		_page("story", "CORRUPTION", CORRUPTION)
+		_button("E   接管控制", _acknowledge)
+		var glow := create_tween()
+		glow.tween_property(_panel, "modulate", Color.WHITE, 0.55).from(Color("#dca18d"))
+		return
+	if flow.phase == "error":
+		_page("run_error", "EXECUTION INTERRUPTED", flow.last_error)
+		_button("返回软件", _confirm_return)
+		return
+	var card: StringName = flow.session.card
+	var message := _current_objective()
+	if message != _last_hint or _generation != flow.session.generation or _context_card != card:
+		_last_hint = message
+		_generation = flow.session.generation
+		_context_card = card
+		_hint_age = 0.0
+	_hint_age += delta
+	_objective.text = message
+	_objective.offset_top = 91.0 if card in [&"R3", &"R5", &"R5-S", &"B"] else 36.0
+	_objective.visible = not message.is_empty() and (_hint_age <= 6.0 or flow.phase not in ["battle", "clear"])
+	var node: String = flow.can_checkpoint()
+	var live_notice: bool = _notice_generation == flow.session.generation and Time.get_ticks_msec() < _notice_until
+	if not live_notice:
+		_notice_priority = 0
+	_hint.text = _checkpoint_notice if live_notice else "E   %s   修复并记录" % node if not node.is_empty() else ""
+	_hint.add_theme_color_override("font_color", Color("#ffd2ab") if live_notice and _notice_failure else Style.LIGHT)
+
+
+func _acknowledge() -> void:
+	if flow.interact():
+		_dismiss()
+
+
+func _current_objective() -> String:
+	if flow.session.card == &"T1" and flow.phase in ["prepare", "battle"]:
+		return "歼灭射手  ·  WASD 移动 / 鼠标瞄准 / 左键射击\n射击消耗共享能量，松开左键后加快恢复。"
+	return flow.hint()
+
+
+func _notice(message: String, seconds: float, failed := false, priority := 0) -> void:
+	if priority < _notice_priority and _notice_generation == flow.session.generation and Time.get_ticks_msec() < _notice_until:
+		return
+	_checkpoint_notice = message
+	_notice_until = Time.get_ticks_msec() + roundi(seconds * 1000)
+	_notice_generation = flow.session.generation
+	_notice_failure = failed
+	_notice_priority = priority
+
+
+func _on_lifecycle(kind: StringName, _id: int, _gen: int, _sequence: int, _step: int, _seconds: float) -> void:
+	match kind:
+		&"session_ready":
+			flow.session.combat.resolved.connect(_on_combat_event)
+		&"cleanup_started", &"frame_entered":
+			_notice_until = 0
+			_objective.hide()
+
+
+func _on_combat_event(event: Dictionary) -> void:
+	match event.type:
+		"function_claimed":
+			if event.function_id == "Capacity":
+				_notice("F 已领取 · 生命容量扩展至 %d 格" % event.max_hp, 3.2, false, 2)
+			else:
+				_notice("%s 已使用 · 恢复 %d 格生命" % [event.function_id, event.hp - event.before], 3.0, false, 2)
+		"infection_pulse":
+			var grid = flow.session.grid
+			for zone: String in event.change.changed:
+				if zone == "REST.F" and grid.function_state("Capacity") == "ready":
+					_notice("文件 F 已净化 · 靠近容量节点领取", 3.0, false, 1)
+				elif ".H-0" in zone:
+					var id := zone.get_slice(".", 1)
+					var unlocked: bool = grid.function_state(id) == "ready"
+					_notice(id + (" 已净化并解锁 · 受伤时靠近使用" if unlocked else " 已净化"), 3.0, false, 1)
+
+
+func _on_recovery_event(kind: StringName, generation: int, _at: float, detail: Dictionary) -> void:
+	if generation != flow.session.generation:
+		return
+	match kind:
+		&"checkpoint_committed":
+			var message := "%s 已记录 · 生命 %d / %d" % [detail.id, detail.hp, detail.max_hp]
+			if detail.id == "CP-01":
+				message = "FINAL PURGE  /  正式查杀已启动\n" + message
+			_notice(message, 4.3, false, 3)
+		&"control_restored":
+			_notice("传输完成 · 已接入 %s" % flow.session.room.sector, 2.5)
+		&"transfer_failed":
+			_notice("%s 传输失败 · 可再次尝试" % detail.portal, 3.2, true, 3)
+		&"core_activation":
+			_notice("检测到根感染核心 · PANDA CORE", 4.2)
+
+
+func _input(event: InputEvent) -> void:
+	if formal and event is InputEventKey and event.pressed and not event.echo and flow.session.active():
+		var handled := true
+		match page:
+			"story":
+				if event.keycode == KEY_E:
+					_acknowledge()
+				else:
+					handled = false
+			"task", "settings", "retry_confirm", "return_confirm":
+				if event.keycode == KEY_ESCAPE:
+					_back_to_window()
+				else:
+					handled = false
+			_:
+				handled = false
+		if handled:
+			get_viewport().set_input_as_handled()
+			return
+	if not formal or flow.session.active() and page != "initialization":
+		super._input(event)
+
+
+func present_victory() -> bool:
+	if not formal:
+		return super.present_victory()
+	if not flow.victory_locked:
+		return false
+	if _report_generation != flow.session.generation:
+		_report_generation = flow.session.generation
+		_dismiss()
+		page = "complete"
+		_objective.hide()
+		_hint.text = ""
+		report_requested.emit()
+	return true
+
+
+func _page(mode: String, title: String, body: String) -> void:
+	_clear_settings()
+	super._page(mode, title, body)
+	_objective.hide()
+	if formal:
+		_panel.modulate = Color.WHITE
+
+
+func _dismiss() -> void:
+	_clear_settings()
+	super._dismiss()
+
+
+func _clear_settings() -> void:
+	if is_instance_valid(_settings_panel):
+		_column.remove_child(_settings_panel)
+		_settings_panel.queue_free()
+		_settings_panel = null
+
+
 func _pause_page() -> void:
+	if formal:
+		_pause_failure = false
+		_page("pause", "EXECUTION PAUSED", _slot_summary(flow.slot_info()))
+		_button("继续游戏", _close)
+		_button("当前任务", _task)
+		_button("设置", _show_settings)
+		_button("主动重载", _retry_confirm)
+		_button("返回软件", _confirm_return)
+		return
 	super._pause_page()
 	_body.text += "\n\n" + flow.hint()
+
+
+func _task() -> void:
+	var task := _current_objective()
+	_page("task", "CURRENT OBJECTIVE", "%s  /  %s\n\n%s" % [
+		flow.session.room.sector, flow.session.card, task if not task.is_empty() else "继续前往下一任务区域。"])
+	_button("返回暂停菜单", _pause_page)
+
+
+func _show_settings() -> void:
+	_page("settings", "SETTINGS", "")
+	_settings_panel = SettingsPanel.new()
+	_column.add_child(_settings_panel)
+	_settings_panel.setup(settings, false, _back_to_window)
+
+
+func _slot_summary(info: Dictionary) -> String:
+	return Desktop.slot_description(info) if formal else super._slot_summary(info)
+
+
+func _retry_confirm() -> void:
+	if not formal:
+		super._retry_confirm()
+		return
+	var tutorial: bool = flow.session.card in [&"T1", &"T2"]
+	var slot: Dictionary = flow.slot_info()
+	var note := "重新进入当前教学房，恢复 5 / 5 HP。" if tutorial else _slot_summary(slot)
+	_page("retry_confirm", "RELOAD EXECUTION", note + "\n未保存的进度将回滚。")
+	if tutorial or slot.state == "checkpoint":
+		_button("确认重载", _reload_tutorial if tutorial else _retry)
+	_button("返回", _pause_page)
+
+
+func _reload_tutorial() -> void:
+	if flow.reload_tutorial():
+		_dismiss()
+	else:
+		_error()
+
+
+func _show_failure(reason: String) -> void:
+	if not formal:
+		super._show_failure(reason)
+		return
+	_pause_failure = true
+	var slot: Dictionary = flow.slot_info()
+	var tutorial: bool = flow.session.card in [&"T1", &"T2"]
+	var recovery_info := "%s 入口 · 恢复生命 5 / 5" % flow.session.card if tutorial else _slot_summary(slot)
+	if not tutorial and slot.state == "checkpoint" and slot.snapshot.checkpoint == "CP-BOSS":
+		recovery_info += "\n将从 CP-BOSS 恢复，PANDA CORE 的三阶段重新执行。"
+	var reason_text := "守护节点已毁坏。" if reason == "node_destroyed" else "CLEANER 的生命已耗尽。"
+	_page("failure", "DEFENSE FAILED" if reason == "node_destroyed" else "EXECUTION FAILED",
+		"%s\n\n%s\n未保存的房间、感染及物品状态将回滚。" % [reason_text, recovery_info])
+	if tutorial or slot.state in ["checkpoint", "invalid"]:
+		_button("重新执行", _retry)
+	_button("设置", _show_settings)
+	_button("返回软件", _confirm_return)
+
+
+func _confirm_return() -> void:
+	_leave_from = page
+	_return_page(false)
+
+
+func request_window_close() -> void:
+	if page == "initialization" or page == "story":
+		return
+	if page.is_empty() and not flow.pause():
+		return
+	_leave_from = page
+	_return_page(true)
+
+
+func _return_page(quitting: bool) -> void:
+	_page("return_confirm", "RETURN TO PURGE", "返回软件将丢弃当前未保存的进度。已成功记录的检查点保留。")
+	if quitting:
+		_body.text = "退出将丢弃当前未保存的进度。已成功记录的检查点保留。"
+		_button("确认退出", func() -> void: get_tree().quit())
+	else:
+		_button("确认返回", func() -> void: software_requested.emit())
+	_button("取消", _back_to_window)
+
+
+func _back_to_window() -> void:
+	if _pause_failure:
+		_show_failure(flow.failure_reason())
+	elif page == "return_confirm" and _leave_from == "run_error":
+		_dismiss()
+	else:
+		_pause_page()
+
+
+func open_software() -> void:
+	_dismiss()
+	_hint.text = ""
+	_checkpoint_notice = ""
+	_objective.hide()
+	_notice_until = 0
+	_pause_failure = false
 
 
 func offer_continue() -> void:

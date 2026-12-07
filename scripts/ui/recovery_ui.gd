@@ -11,6 +11,8 @@ var _body := Label.new()
 var _feedback := Label.new()
 var _buttons := HBoxContainer.new()
 var _hint := Label.new()
+var _panel: PanelContainer
+var _column: VBoxContainer
 var _focus_button: Button
 var _failure_generation := -1
 var _new_return := ""
@@ -29,12 +31,14 @@ func setup(controller: RefCounted) -> void:
 	center.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var panel := PanelContainer.new()
 	center.add_child(panel)
+	_panel = panel
 	var pad := MarginContainer.new()
 	panel.add_child(pad)
 	for edge in ["left", "right", "top", "bottom"]:
 		pad.add_theme_constant_override("margin_" + edge, 32)
 	var column := VBoxContainer.new()
 	pad.add_child(column)
+	_column = column
 	column.add_theme_constant_override("separation", 18)
 	for widget in [_title, _body, _feedback, _buttons]:
 		column.add_child(widget)

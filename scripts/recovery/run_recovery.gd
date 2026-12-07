@@ -203,6 +203,7 @@ func save_checkpoint() -> bool:
 
 
 func _write_checkpoint(id: String) -> bool:
+	var before := session.combat.hp
 	var hp := _after(id)
 	var world := session.grid.snapshot()
 	world.checkpoints[id] = "active"
@@ -222,7 +223,7 @@ func _write_checkpoint(id: String) -> bool:
 	if modal == "checkpoint":
 		cancel()
 	resolved.emit(&"checkpoint_committed",session.generation,session.logic_seconds,
-		{"id":id,"hp":hp,"max_hp":session.combat.max_hp,"energy":session.resources.energy,
+		{"id":id,"hp":hp,"restored_hp":hp-before,"max_hp":session.combat.max_hp,"energy":session.resources.energy,
 		"fingerprint":result.fingerprint,"resource_sequence":resource_sequence})
 	return true
 

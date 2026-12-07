@@ -68,6 +68,10 @@ static func _read_record(path: String, expected_generation: int) -> Dictionary:
 	if not body is Array or body.size() != 2 or not body[0] is int or body[0] != expected_generation or not body[1] is Dictionary:
 		return _result("invalid", {}, "", "record_generation")
 	var snapshot: Dictionary = body[1]
+	if snapshot.get("version") is int and snapshot.get("config") is String \
+			and not is_same(snapshot.version, Schema.VERSION) \
+			and not is_same(snapshot.version, Schema.BRANCH_VERSION):
+		return _result("invalid", {}, "", "record_version")
 	if not snapshot.is_empty() and not Schema.validate(snapshot):
 		return _result("invalid", {}, "", "record_schema")
 	var kind: String = "empty" if snapshot.is_empty() else snapshot.kind
