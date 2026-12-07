@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL 四区九房、三次单向传输及唯一胜利 at ["B", "victory", "success", (-6.702139, -13.08096), 4, "complete"] actual=[{ "T1": true, "T2": true, "STORY": true, "R1": true, "LINK-02": true, "R2": true, "LINK-03": true, "R3": true, "REST": true, "R4": true, "LINK-04": true, "R5": true, "LINK-05": true, "R6": true, "ACCESS": true, "B": true }, ["P-01", "P-02", "P-03"], { "T1": "success", "T2": "success", "R1": "success", "R2": "success", "R3": "success", "R4": "success", "R5": "success", "R6": "success" }]
+FAIL selected route finished at ["B", "victory", "success", (-6.702139, -13.08096), 4, "complete"] actual=["B", "victory", "success", (-6.702139, -13.08096), 4, "complete"]
+P4B omit steps=12856 failures=["四区九房、三次单向传输及唯一胜利", "selected route finished"]

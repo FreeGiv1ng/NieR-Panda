@@ -1,0 +1,4532 @@
+{
+  "checks": [
+    {
+      "actual": null,
+      "case": "start",
+      "check": "60 Hz physics",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T1",
+        "prepare",
+        "active",
+        [
+          0.0,
+          4.0
+        ],
+        5,
+        ""
+      ],
+      "case": "start",
+      "check": "正式空槽从 T1 开始",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "teaching",
+      "check": "first shot can finish T1 before enemy fire",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "prepare",
+        "active",
+        [
+          0.0,
+          -11.237866401672363
+        ],
+        5,
+        ""
+      ],
+      "case": "teaching",
+      "check": "T2 preparation preserves T1 life",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T1",
+        "clear",
+        "success",
+        [
+          0.0,
+          -5.832868576049805
+        ],
+        5,
+        ""
+      ],
+      "case": "teaching",
+      "check": "return to cleared T1",
+      "passed": true
+    },
+    {
+      "actual": {
+        "T1.N01/1": 1,
+        "T2.N01/1": 1,
+        "T2.N03/1": 3
+      },
+      "case": "teaching",
+      "check": "T2 roster HP paid by three and one real hits",
+      "passed": true
+    },
+    {
+      "actual": {
+        "T1.N01/1": 1,
+        "T2.N01/1": 1,
+        "T2.N03/1": 3
+      },
+      "case": "teaching",
+      "check": "T2 ended by actual hits",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "story",
+        "active",
+        [
+          0.0,
+          -27.52786636352539
+        ],
+        3,
+        ""
+      ],
+      "case": "teaching",
+      "check": "separate teaching marker and required story",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -27.52786636352539
+        ],
+        3,
+        ""
+      ],
+      "case": "STORY / CP-01",
+      "check": "通信异常后接管",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -34.87786865234375
+        ],
+        3,
+        ""
+      ],
+      "case": "STORY / CP-01",
+      "check": "未记录 CP-01 时 P-01 拒绝传输",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.09786605834961
+        ],
+        3,
+        ""
+      ],
+      "case": "STORY / CP-01",
+      "check": "CP-01 在合法交互范围",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.09786605834961
+        ],
+        3,
+        ""
+      ],
+      "case": "STORY / CP-01",
+      "check": "CP-01 长按回声不发起事务",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "STORY",
+          "passage",
+          "active",
+          [
+            0.0,
+            -32.09786605834961
+          ],
+          5,
+          ""
+        ],
+        {
+          "error": "",
+          "fingerprint": "41a4ae5eedcbf429af0b1b7a7fac87bcd7a88b27d6efec0835d4852dfcec66d9",
+          "generation": 1,
+          "ok": true,
+          "snapshot": {
+            "checkpoint": "CP-01",
+            "completed": false,
+            "config": "p4-f-r01",
+            "energy": 100.0,
+            "hp": 5,
+            "inherited_capacity": "none",
+            "inherited_timed_guard": false,
+            "kind": "checkpoint",
+            "max_hp": 5,
+            "missions": {
+              "T1": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "T1",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 0.3711458297943105
+              },
+              "T2": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "T2",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 9.518837417363907
+              }
+            },
+            "room": "STORY",
+            "seed": 0,
+            "spawn": [
+              0.0,
+              0.0,
+              1.5
+            ],
+            "version": 2,
+            "world": {
+              "checkpoints": {
+                "CP-01": "active"
+              },
+              "spent": {},
+              "story_complete": true,
+              "terminals": {
+                "T1": "success",
+                "T2": "success"
+              },
+              "version": 1,
+              "zones": {
+                "B.A": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -3
+                    ],
+                    [
+                      -2,
+                      -2
+                    ],
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -3,
+                      0
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -2,
+                      2
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ]
+                  ]
+                },
+                "B.B": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -3
+                    ],
+                    [
+                      -2,
+                      -2
+                    ],
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -3,
+                      0
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -2,
+                      2
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ]
+                  ]
+                },
+                "B.ROOT": {
+                  "infected": true,
+                  "remaining": []
+                },
+                "LINK-02.H-01": {
+                  "infected": true,
+                  "remaining": []
+                },
+                "LINK-03.H-02": {
+                  "infected": true,
+                  "remaining": []
+                },
+                "LINK-04.H-03": {
+                  "infected": true,
+                  "remaining": []
+                },
+                "R1.A": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1
+                    ]
+                  ]
+                },
+                "R1.B": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1
+                    ]
+                  ]
+                },
+                "R1.C": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1
+                    ]
+                  ]
+                },
+                "R2.A": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -3
+                    ],
+                    [
+                      -2,
+                      -2
+                    ],
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -3,
+                      0
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -2,
+                      2
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ]
+                  ]
+                },
+                "R2.B": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "R3.A": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "R3.B": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "R3.C": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      2
+                    ]
+                  ]
+                },
+                "R3.D": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "R3.E": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1
+                    ]
+                  ]
+                },
+                "R3.S": {
+                  "infected": true,
+                  "remaining": []
+                },
+                "R6.A": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "REST.F": {
+                  "infected": true,
+                  "remaining": []
+                }
+              }
+            }
+          },
+          "state": "checkpoint"
+        }
+      ],
+      "case": "STORY / CP-01",
+      "check": "CP-01 一次按 E 发布并实际修复",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.09786605834961
+        ],
+        5,
+        ""
+      ],
+      "case": "STORY / CP-01",
+      "check": "CP-01 已记录后再次按 E 不重复收益",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.09786605834961
+        ],
+        5,
+        ""
+      ],
+      "case": "STORY / CP-01",
+      "check": "CP-01 放行 P-01",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "STORY / CP-01",
+      "check": "transfer keeps the committed slot identity",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        5,
+        ""
+      ],
+      "case": "STORY / CP-01",
+      "check": "P-01 established R1 and three enemies",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        4,
+        ""
+      ],
+      "case": "STORY / CP-01",
+      "check": "R1 真实受击损失 1 HP",
+      "passed": true
+    },
+    {
+      "actual": 15,
+      "case": "R1 enemies first",
+      "check": "three intact I-05",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        3,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "enemy deaths alone insufficient",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -2.9482290744781494,
+          -7.640492916107178
+        ],
+        3,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "H-01 cleaned across closed gate without award",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "independent A only",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "B recursively cleans distant C",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "clear",
+        "success",
+        [
+          5.416865825653076,
+          -2.9616312980651855
+        ],
+        3,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "R1 objective complete",
+      "passed": true
+    },
+    {
+      "actual": [
+        3,
+        4,
+        "spent"
+      ],
+      "case": "R1 enemies first",
+      "check": "H-01 conditional pickup",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "H-01 repeated visit has no extra heal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LINK-02",
+        "passage",
+        "active",
+        [
+          -0.07426738739013672,
+          -11.052247047424316
+        ],
+        4,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "H-01 实际一次性 +1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R2",
+        "prepare",
+        "active",
+        [
+          0.03481775522232056,
+          -14.088968276977539
+        ],
+        4,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "R2 preparation permits R1 return window",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "clear",
+        "success",
+        [
+          0.03481775522232056,
+          -7.933969497680664
+        ],
+        4,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "R1 revisited without roster reactivation",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R2",
+        "battle",
+        "active",
+        [
+          0.03481775522232056,
+          -16.028968811035156
+        ],
+        3,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "R2 真实受击损失 1 HP",
+      "passed": true
+    },
+    {
+      "actual": 50,
+      "case": "R2 zero",
+      "check": "R2 I-29 + I-21",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "case": "R2 zero",
+      "check": "R2 optional cleansing zero",
+      "passed": true
+    },
+    {
+      "actual": [
+        3,
+        4,
+        "spent"
+      ],
+      "case": "R2 zero",
+      "check": "H-02 conditional pickup",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R2 zero",
+      "check": "H-02 repeated visit has no extra heal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LINK-03",
+        "passage",
+        "active",
+        [
+          -0.011240959167480469,
+          -33.068809509277344
+        ],
+        4,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "H-02 实际一次性 +1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LINK-03",
+        "passage",
+        "active",
+        [
+          0.09421543776988983,
+          -34.775123596191406
+        ],
+        4,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "H-02 passage leads to R3",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "prepare",
+        "active",
+        [
+          0.012971733696758747,
+          -36.06218719482422
+        ],
+        4,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "walk into L preparation before deployment",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R2",
+        "clear",
+        "success",
+        [
+          0.012971733696758747,
+          -30.28219223022461
+        ],
+        4,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "return on foot from R3 preparation to peaceful R2",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "R3",
+          "battle",
+          "active",
+          [
+            0.012971733696758747,
+            -37.56218719482422
+          ],
+          4,
+          ""
+        ],
+        {
+          "R3.N01": true,
+          "R3.N03": true,
+          "R3.N03-R": true,
+          "R3.N04": true
+        },
+        8,
+        40.88333333333275,
+        32.88333333333275
+      ],
+      "case": "R2 zero",
+      "check": "R3 has four necessary actors, eight HP and first full source cycle",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "battle",
+        "active",
+        [
+          0.012971733696758747,
+          -37.56218719482422
+        ],
+        4,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "both upstream stations actually consumed on this run",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "battle",
+        "active",
+        [
+          -7.963747501373291,
+          -51.32102966308594
+        ],
+        2,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "west pulse leaves source live under fire",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "battle",
+        "active",
+        [
+          -7.963747501373291,
+          -51.32102966308594
+        ],
+        1,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "actual warning and propagation restore west templates under fire",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "battle",
+        "failure",
+        [
+          -7.963747501373291,
+          -51.32102966308594
+        ],
+        0,
+        "failure"
+      ],
+      "case": "R2 zero",
+      "check": "R3 actual lethal contact",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -30.5
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "R3 retry restores live state",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -30.5
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "CP-01 rebuild rolls back R1-R3, both stations and unsaved purification",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -30.5
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "selected route finished",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          1,
+          true,
+          true
+        ],
+        [
+          2,
+          true,
+          true
+        ]
+      ],
+      "case": "R2 zero",
+      "check": "old room released and resource account closed",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R2 zero",
+      "check": "real accepted input dash",
+      "passed": true
+    },
+    {
+      "actual": 7,
+      "case": "R2 zero",
+      "check": "real accepted input pulse",
+      "passed": true
+    },
+    {
+      "actual": 43,
+      "case": "R2 zero",
+      "check": "real accepted input shot",
+      "passed": true
+    },
+    {
+      "actual": {
+        "0": {
+          "0": [
+            "y",
+            5.833333333333323,
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "1": [
+            "y",
+            5.833333333333323,
+            [
+              -0.3826834559440613,
+              0.0,
+              -0.9238795042037964
+            ]
+          ],
+          "2": [
+            "y",
+            5.833333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              -0.7071068286895752
+            ]
+          ],
+          "3": [
+            "y",
+            5.833333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              -0.3826834559440613
+            ]
+          ],
+          "4": [
+            "y",
+            5.833333333333323,
+            [
+              -1.0,
+              0.0,
+              4.371138828673793e-08
+            ]
+          ],
+          "5": [
+            "y",
+            5.833333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              0.3826833963394165
+            ]
+          ],
+          "6": [
+            "y",
+            5.833333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "7": [
+            "y",
+            5.833333333333323,
+            [
+              -0.38268348574638367,
+              0.0,
+              0.9238795042037964
+            ]
+          ],
+          "8": [
+            "y",
+            5.833333333333323,
+            [
+              8.742277657347586e-08,
+              0.0,
+              1.0
+            ]
+          ],
+          "9": [
+            "y",
+            5.833333333333323,
+            [
+              0.3826834559440613,
+              0.0,
+              0.9238795638084412
+            ]
+          ],
+          "10": [
+            "y",
+            5.833333333333323,
+            [
+              0.7071067094802856,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "11": [
+            "y",
+            5.833333333333323,
+            [
+              0.9238795042037964,
+              0.0,
+              0.38268357515335083
+            ]
+          ],
+          "12": [
+            "y",
+            5.833333333333323,
+            [
+              1.0,
+              0.0,
+              -1.1924880638503055e-08
+            ]
+          ],
+          "13": [
+            "y",
+            5.833333333333323,
+            [
+              0.9238794445991516,
+              0.0,
+              -0.3826836049556732
+            ]
+          ],
+          "14": [
+            "y",
+            5.833333333333323,
+            [
+              0.70710688829422,
+              0.0,
+              -0.7071066498756409
+            ]
+          ],
+          "15": [
+            "y",
+            5.833333333333323,
+            [
+              0.3826834261417389,
+              0.0,
+              -0.9238795638084412
+            ]
+          ]
+        },
+        "1": {
+          "0": [
+            "n",
+            7.633333333333323,
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "1": [
+            "n",
+            7.633333333333323,
+            [
+              -0.3826834559440613,
+              0.0,
+              -0.9238795042037964
+            ]
+          ],
+          "2": [
+            "n",
+            7.633333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              -0.7071068286895752
+            ]
+          ],
+          "3": [
+            "n",
+            7.633333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              -0.3826834559440613
+            ]
+          ],
+          "4": [
+            "n",
+            7.633333333333323,
+            [
+              -1.0,
+              0.0,
+              4.371138828673793e-08
+            ]
+          ],
+          "5": [
+            "n",
+            7.633333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              0.3826833963394165
+            ]
+          ],
+          "6": [
+            "n",
+            7.633333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "7": [
+            "n",
+            7.633333333333323,
+            [
+              -0.38268348574638367,
+              0.0,
+              0.9238795042037964
+            ]
+          ],
+          "8": [
+            "n",
+            7.633333333333323,
+            [
+              8.742277657347586e-08,
+              0.0,
+              1.0
+            ]
+          ],
+          "9": [
+            "n",
+            7.633333333333323,
+            [
+              0.3826834559440613,
+              0.0,
+              0.9238795638084412
+            ]
+          ],
+          "10": [
+            "n",
+            7.633333333333323,
+            [
+              0.7071067094802856,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "11": [
+            "n",
+            7.633333333333323,
+            [
+              0.9238795042037964,
+              0.0,
+              0.38268357515335083
+            ]
+          ],
+          "12": [
+            "n",
+            7.633333333333323,
+            [
+              1.0,
+              0.0,
+              -1.1924880638503055e-08
+            ]
+          ],
+          "13": [
+            "n",
+            7.633333333333323,
+            [
+              0.9238794445991516,
+              0.0,
+              -0.3826836049556732
+            ]
+          ],
+          "14": [
+            "n",
+            7.633333333333323,
+            [
+              0.70710688829422,
+              0.0,
+              -0.7071066498756409
+            ]
+          ],
+          "15": [
+            "n",
+            7.633333333333323,
+            [
+              0.3826834261417389,
+              0.0,
+              -0.9238795638084412
+            ]
+          ]
+        }
+      },
+      "case": "R2 zero",
+      "check": "two homogeneous alternating N03 rings",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R2 zero",
+      "check": "T2 N01 actual Y delayed against ring",
+      "passed": true
+    },
+    {
+      "actual": {
+        "R1.Left/1": 1,
+        "R1.N02/1": 3,
+        "R1.Right/1": 1,
+        "R2.Flank/1": 1,
+        "R2.N04-S/0": 5,
+        "R2.N04-S/1": 1,
+        "R2.N04/1": 1,
+        "R3.N04/1": 1,
+        "T1.N01/1": 1,
+        "T2.N01/1": 1,
+        "T2.N03/1": 3
+      },
+      "case": "R2 zero",
+      "check": "real white cone interception and black body damage",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R2 zero",
+      "check": "T1.N01 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "case": "R2 zero",
+      "check": "T2.N03 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R2 zero",
+      "check": "T2.N01 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "case": "R2 zero",
+      "check": "R1.N02 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R2 zero",
+      "check": "R1.Left effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R2 zero",
+      "check": "R1.Right effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R2 zero",
+      "check": "R2.N04 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R2 zero",
+      "check": "R2.Flank effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R2 zero",
+      "check": "R2.N04-S effective hit count",
+      "passed": true
+    }
+  ],
+  "combat": {
+    "LINK-02/function_claimed/": 1,
+    "LINK-03/function_claimed/": 1,
+    "LINK-03/infection_pulse/": 1,
+    "LINK-03/pulse/": 1,
+    "R1/cancel/": 8,
+    "R1/contact/": 18,
+    "R1/damage/": 2,
+    "R1/exit/player": 23,
+    "R1/exit/y": 16,
+    "R1/graze_enter/y": 2,
+    "R1/graze_rejected/y": 2,
+    "R1/infection_pulse/": 3,
+    "R1/mission_terminal/": 1,
+    "R1/pulse/": 3,
+    "R1/shot/player": 23,
+    "R1/shot/y": 16,
+    "R1/target_death/": 3,
+    "R1/target_hit/": 5,
+    "R2/contact/": 11,
+    "R2/damage/": 1,
+    "R2/exit/player": 8,
+    "R2/immune/": 10,
+    "R2/mission_terminal/": 1,
+    "R2/shot/player": 8,
+    "R2/target_death/": 3,
+    "R2/target_hit/": 8,
+    "R3/contact/": 145,
+    "R3/damage/": 4,
+    "R3/death/": 1,
+    "R3/exit/n": 40,
+    "R3/exit/player": 1,
+    "R3/exit/y": 142,
+    "R3/graze_enter/n": 4,
+    "R3/graze_enter/y": 10,
+    "R3/graze_rejected/y": 8,
+    "R3/graze_reward/n": 4,
+    "R3/graze_reward/y": 2,
+    "R3/immune/": 21,
+    "R3/infection_pulse/": 3,
+    "R3/mission_terminal/": 1,
+    "R3/pulse/": 3,
+    "R3/reinfection/": 1,
+    "R3/shot/n": 40,
+    "R3/shot/player": 1,
+    "R3/shot/y": 142,
+    "R3/target_death/": 1,
+    "R3/target_hit/": 1,
+    "T1/exit/player": 3,
+    "T1/mission_terminal/": 1,
+    "T1/shot/player": 3,
+    "T1/target_death/": 1,
+    "T1/target_hit/": 1,
+    "T2/cancel/": 1,
+    "T2/contact/": 64,
+    "T2/damage/": 2,
+    "T2/exit/n": 16,
+    "T2/exit/player": 8,
+    "T2/exit/y": 19,
+    "T2/graze_enter/n": 1,
+    "T2/graze_enter/y": 3,
+    "T2/graze_rejected/n": 1,
+    "T2/graze_rejected/y": 3,
+    "T2/immune/": 32,
+    "T2/mission_terminal/": 1,
+    "T2/shot/n": 16,
+    "T2/shot/player": 8,
+    "T2/shot/y": 19,
+    "T2/target_death/": 2,
+    "T2/target_hit/": 4
+  },
+  "display_frames": 8254,
+  "failures": [],
+  "hits": {
+    "R1.Left/1": 1,
+    "R1.N02/1": 3,
+    "R1.Right/1": 1,
+    "R2.Flank/1": 1,
+    "R2.N04-S/0": 5,
+    "R2.N04-S/1": 1,
+    "R2.N04/1": 1,
+    "R3.N04/1": 1,
+    "T1.N01/1": 1,
+    "T2.N01/1": 1,
+    "T2.N03/1": 3
+  },
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      1,
+      "T1/battle"
+    ],
+    [
+      23,
+      "T1/clear"
+    ],
+    [
+      128,
+      "T2/prepare"
+    ],
+    [
+      157,
+      "T1/clear"
+    ],
+    [
+      250,
+      "T2/prepare"
+    ],
+    [
+      266,
+      "T2/battle"
+    ],
+    [
+      572,
+      "T2/clear"
+    ],
+    [
+      694,
+      "STORY/story"
+    ],
+    [
+      695,
+      "STORY/passage"
+    ],
+    [
+      839,
+      "STORY/extract"
+    ],
+    [
+      864,
+      "R1/extract"
+    ],
+    [
+      865,
+      "R1/reconstruct"
+    ],
+    [
+      892,
+      "R1/prepare"
+    ],
+    [
+      893,
+      "R1/battle"
+    ],
+    [
+      1666,
+      "R1/clear"
+    ],
+    [
+      1760,
+      "LINK-02/passage"
+    ],
+    [
+      1973,
+      "R2/prepare"
+    ],
+    [
+      2000,
+      "LINK-02/passage"
+    ],
+    [
+      2040,
+      "R1/clear"
+    ],
+    [
+      2067,
+      "LINK-02/passage"
+    ],
+    [
+      2107,
+      "R2/prepare"
+    ],
+    [
+      2123,
+      "R2/battle"
+    ],
+    [
+      2391,
+      "R2/clear"
+    ],
+    [
+      2482,
+      "LINK-03/passage"
+    ],
+    [
+      2721,
+      "R3/prepare"
+    ],
+    [
+      2748,
+      "LINK-03/passage"
+    ],
+    [
+      2788,
+      "R2/clear"
+    ],
+    [
+      2809,
+      "LINK-03/passage"
+    ],
+    [
+      2849,
+      "R3/prepare"
+    ],
+    [
+      2865,
+      "R3/battle"
+    ],
+    [
+      3439,
+      "STORY/battle"
+    ],
+    [
+      3439,
+      "STORY/passage"
+    ]
+  ],
+  "rounds": {
+    "R1.Left": {
+      "0": {
+        "0": [
+          "y",
+          1.3166666666666667,
+          [
+            0.47885215282440186,
+            0.0,
+            0.8778955936431885
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          2.8666666666666667,
+          [
+            0.47885215282440186,
+            0.0,
+            0.8778955936431885
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          4.416666666666667,
+          [
+            0.47885215282440186,
+            0.0,
+            0.8778955936431885
+          ]
+        ]
+      }
+    },
+    "R1.N02": {
+      "0": {
+        "0": [
+          "y",
+          0.8166666666666668,
+          [
+            -0.6174492239952087,
+            0.0,
+            0.7866107225418091
+          ]
+        ],
+        "1": [
+          "y",
+          0.8166666666666668,
+          [
+            -0.3928203284740448,
+            0.0,
+            0.9196152091026306
+          ]
+        ],
+        "2": [
+          "y",
+          0.8166666666666668,
+          [
+            -0.141421377658844,
+            0.0,
+            0.9899495244026184
+          ]
+        ],
+        "3": [
+          "y",
+          0.8166666666666668,
+          [
+            0.11961522698402405,
+            0.0,
+            0.9928203225135803
+          ]
+        ],
+        "4": [
+          "y",
+          0.8166666666666668,
+          [
+            0.3725002706050873,
+            0.0,
+            0.9280321002006531
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          2.3666666666666667,
+          [
+            -0.6174492239952087,
+            0.0,
+            0.7866107225418091
+          ]
+        ],
+        "1": [
+          "y",
+          2.3666666666666667,
+          [
+            -0.3928203284740448,
+            0.0,
+            0.9196152091026306
+          ]
+        ],
+        "2": [
+          "y",
+          2.3666666666666667,
+          [
+            -0.141421377658844,
+            0.0,
+            0.9899495244026184
+          ]
+        ],
+        "3": [
+          "y",
+          2.3666666666666667,
+          [
+            0.11961522698402405,
+            0.0,
+            0.9928203225135803
+          ]
+        ],
+        "4": [
+          "y",
+          2.3666666666666667,
+          [
+            0.3725002706050873,
+            0.0,
+            0.9280321002006531
+          ]
+        ]
+      }
+    },
+    "R1.Right": {
+      "0": {
+        "0": [
+          "y",
+          1.8166666666666667,
+          [
+            -0.5881717205047607,
+            0.0,
+            0.8087361454963684
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          3.3666666666666667,
+          [
+            -0.5881717205047607,
+            0.0,
+            0.8087361454963684
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          4.916666666666667,
+          [
+            -0.5881717205047607,
+            0.0,
+            0.8087361454963684
+          ]
+        ]
+      }
+    },
+    "R3.N01": {
+      "0": {
+        "0": [
+          "y",
+          33.98333333333275,
+          [
+            0.22659660875797272,
+            0.0,
+            0.9739887118339539
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          35.53333333333275,
+          [
+            -0.4396975040435791,
+            0.0,
+            0.8981459140777588
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          37.083333333332746,
+          [
+            -0.8278046250343323,
+            0.0,
+            0.5610165596008301
+          ]
+        ]
+      },
+      "3": {
+        "0": [
+          "y",
+          38.63333333333274,
+          [
+            -0.9939589500427246,
+            0.0,
+            -0.10975242406129837
+          ]
+        ]
+      },
+      "4": {
+        "0": [
+          "y",
+          40.18333333333274,
+          [
+            -0.9939589500427246,
+            0.0,
+            -0.10975242406129837
+          ]
+        ]
+      },
+      "5": {
+        "0": [
+          "y",
+          41.73333333333274,
+          [
+            -0.9939589500427246,
+            0.0,
+            -0.10975242406129837
+          ]
+        ]
+      }
+    },
+    "R3.N03": {
+      "0": {
+        "0": [
+          "y",
+          34.28333333333275,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          34.28333333333275,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          34.28333333333275,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          34.28333333333275,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          34.28333333333275,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          34.28333333333275,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          34.28333333333275,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          34.28333333333275,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          34.28333333333275,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          34.28333333333275,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          34.28333333333275,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          34.28333333333275,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          34.28333333333275,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          34.28333333333275,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          34.28333333333275,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          34.28333333333275,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          36.083333333332746,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          36.083333333332746,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          36.083333333332746,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          36.083333333332746,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          36.083333333332746,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          36.083333333332746,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          36.083333333332746,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          36.083333333332746,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          36.083333333332746,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          36.083333333332746,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          36.083333333332746,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          36.083333333332746,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          36.083333333332746,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          36.083333333332746,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          36.083333333332746,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          36.083333333332746,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          37.88333333333274,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          37.88333333333274,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          37.88333333333274,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          37.88333333333274,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          37.88333333333274,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          37.88333333333274,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          37.88333333333274,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          37.88333333333274,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          37.88333333333274,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          37.88333333333274,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          37.88333333333274,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          37.88333333333274,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          37.88333333333274,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          37.88333333333274,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          37.88333333333274,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          37.88333333333274,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "3": {
+        "0": [
+          "y",
+          39.68333333333274,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          39.68333333333274,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          39.68333333333274,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          39.68333333333274,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          39.68333333333274,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          39.68333333333274,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          39.68333333333274,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          39.68333333333274,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          39.68333333333274,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          39.68333333333274,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          39.68333333333274,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          39.68333333333274,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          39.68333333333274,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          39.68333333333274,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          39.68333333333274,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          39.68333333333274,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "4": {
+        "0": [
+          "y",
+          41.48333333333274,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          41.48333333333274,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          41.48333333333274,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          41.48333333333274,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          41.48333333333274,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          41.48333333333274,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          41.48333333333274,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          41.48333333333274,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          41.48333333333274,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          41.48333333333274,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          41.48333333333274,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          41.48333333333274,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          41.48333333333274,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          41.48333333333274,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          41.48333333333274,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          41.48333333333274,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      }
+    },
+    "R3.N03-R": {
+      "0": {
+        "0": [
+          "y",
+          33.38333333333275,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "1": [
+          "y",
+          33.38333333333275,
+          [
+            -0.9238795042037964,
+            0.0,
+            0.38268348574638367
+          ]
+        ],
+        "2": [
+          "y",
+          33.38333333333275,
+          [
+            0.38268357515335083,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "3": [
+          "y",
+          33.38333333333275,
+          [
+            0.9238795042037964,
+            0.0,
+            -0.3826834559440613
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          33.63333333333275,
+          [
+            -0.5555702447891235,
+            0.0,
+            -0.8314695954322815
+          ]
+        ],
+        "1": [
+          "y",
+          33.63333333333275,
+          [
+            -0.8314695954322815,
+            0.0,
+            0.5555703043937683
+          ]
+        ],
+        "2": [
+          "y",
+          33.63333333333275,
+          [
+            0.5555703639984131,
+            0.0,
+            0.8314695954322815
+          ]
+        ],
+        "3": [
+          "y",
+          33.63333333333275,
+          [
+            0.8314695954322815,
+            0.0,
+            -0.5555702447891235
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          33.88333333333275,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "1": [
+          "y",
+          33.88333333333275,
+          [
+            -0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "2": [
+          "y",
+          33.88333333333275,
+          [
+            0.7071068286895752,
+            0.0,
+            0.7071067094802856
+          ]
+        ],
+        "3": [
+          "y",
+          33.88333333333275,
+          [
+            0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ]
+      },
+      "3": {
+        "0": [
+          "y",
+          34.13333333333275,
+          [
+            -0.8314695954322815,
+            0.0,
+            -0.5555702447891235
+          ]
+        ],
+        "1": [
+          "y",
+          34.13333333333275,
+          [
+            -0.5555702447891235,
+            0.0,
+            0.8314696550369263
+          ]
+        ],
+        "2": [
+          "y",
+          34.13333333333275,
+          [
+            0.8314696550369263,
+            0.0,
+            0.5555701851844788
+          ]
+        ],
+        "3": [
+          "y",
+          34.13333333333275,
+          [
+            0.5555702447891235,
+            0.0,
+            -0.8314695954322815
+          ]
+        ]
+      },
+      "4": {
+        "0": [
+          "y",
+          34.38333333333275,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "1": [
+          "y",
+          34.38333333333275,
+          [
+            -0.3826834261417389,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "2": [
+          "y",
+          34.38333333333275,
+          [
+            0.9238795638084412,
+            0.0,
+            0.38268333673477173
+          ]
+        ],
+        "3": [
+          "y",
+          34.38333333333275,
+          [
+            0.3826834559440613,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "5": {
+        "0": [
+          "y",
+          34.63333333333275,
+          [
+            -0.9807853102684021,
+            0.0,
+            -0.1950903683900833
+          ]
+        ],
+        "1": [
+          "y",
+          34.63333333333275,
+          [
+            -0.19509032368659973,
+            0.0,
+            0.9807853102684021
+          ]
+        ],
+        "2": [
+          "y",
+          34.63333333333275,
+          [
+            0.9807853102684021,
+            0.0,
+            0.19509027898311615
+          ]
+        ],
+        "3": [
+          "y",
+          34.63333333333275,
+          [
+            0.19509035348892212,
+            0.0,
+            -0.9807853102684021
+          ]
+        ]
+      },
+      "6": {
+        "0": [
+          "y",
+          34.88333333333275,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "1": [
+          "y",
+          34.88333333333275,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "2": [
+          "y",
+          34.88333333333275,
+          [
+            1.0,
+            0.0,
+            -1.3113415775478643e-07
+          ]
+        ],
+        "3": [
+          "y",
+          34.88333333333275,
+          [
+            -5.563627070159782e-08,
+            0.0,
+            -1.0
+          ]
+        ]
+      },
+      "7": {
+        "0": [
+          "y",
+          35.13333333333275,
+          [
+            -0.9807853102684021,
+            0.0,
+            0.19509033858776093
+          ]
+        ],
+        "1": [
+          "y",
+          35.13333333333275,
+          [
+            0.1950903832912445,
+            0.0,
+            0.9807853102684021
+          ]
+        ],
+        "2": [
+          "y",
+          35.13333333333275,
+          [
+            0.9807853102684021,
+            0.0,
+            -0.1950904279947281
+          ]
+        ],
+        "3": [
+          "y",
+          35.13333333333275,
+          [
+            -0.19509035348892212,
+            0.0,
+            -0.9807853102684021
+          ]
+        ]
+      },
+      "8": {
+        "0": [
+          "y",
+          35.38333333333275,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "1": [
+          "y",
+          35.38333333333275,
+          [
+            0.3826834261417389,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "2": [
+          "y",
+          35.38333333333275,
+          [
+            0.9238795042037964,
+            0.0,
+            -0.38268348574638367
+          ]
+        ],
+        "3": [
+          "y",
+          35.38333333333275,
+          [
+            -0.3826833963394165,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "9": {
+        "0": [
+          "y",
+          35.63333333333275,
+          [
+            -0.8314696550369263,
+            0.0,
+            0.5555701851844788
+          ]
+        ],
+        "1": [
+          "y",
+          35.63333333333275,
+          [
+            0.5555702447891235,
+            0.0,
+            0.8314696550369263
+          ]
+        ],
+        "2": [
+          "y",
+          35.63333333333275,
+          [
+            0.8314695954322815,
+            0.0,
+            -0.5555702447891235
+          ]
+        ],
+        "3": [
+          "y",
+          35.63333333333275,
+          [
+            -0.5555701851844788,
+            0.0,
+            -0.8314696550369263
+          ]
+        ]
+      },
+      "10": {
+        "0": [
+          "y",
+          35.88333333333275,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "1": [
+          "y",
+          35.88333333333275,
+          [
+            0.7071068286895752,
+            0.0,
+            0.7071067094802856
+          ]
+        ],
+        "2": [
+          "y",
+          35.88333333333275,
+          [
+            0.7071067094802856,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "y",
+          35.88333333333275,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ]
+      },
+      "11": {
+        "0": [
+          "y",
+          36.13333333333275,
+          [
+            -0.5555701851844788,
+            0.0,
+            0.8314696550369263
+          ]
+        ],
+        "1": [
+          "y",
+          36.13333333333275,
+          [
+            0.831469714641571,
+            0.0,
+            0.5555701851844788
+          ]
+        ],
+        "2": [
+          "y",
+          36.13333333333275,
+          [
+            0.555570125579834,
+            0.0,
+            -0.831469714641571
+          ]
+        ],
+        "3": [
+          "y",
+          36.13333333333275,
+          [
+            -0.8314696550369263,
+            0.0,
+            -0.5555701851844788
+          ]
+        ]
+      },
+      "12": {
+        "0": [
+          "y",
+          38.38333333333275,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "1": [
+          "y",
+          38.38333333333275,
+          [
+            0.38268354535102844,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          38.38333333333275,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.38268348574638367
+          ]
+        ],
+        "3": [
+          "y",
+          38.38333333333275,
+          [
+            -0.38268357515335083,
+            0.0,
+            0.9238795042037964
+          ]
+        ]
+      },
+      "13": {
+        "0": [
+          "y",
+          38.63333333333275,
+          [
+            0.9807853102684021,
+            0.0,
+            0.1950903981924057
+          ]
+        ],
+        "1": [
+          "y",
+          38.63333333333275,
+          [
+            0.19509035348892212,
+            0.0,
+            -0.9807853102684021
+          ]
+        ],
+        "2": [
+          "y",
+          38.63333333333275,
+          [
+            -0.9807853102684021,
+            0.0,
+            -0.19509030878543854
+          ]
+        ],
+        "3": [
+          "y",
+          38.63333333333275,
+          [
+            -0.1950903832912445,
+            0.0,
+            0.9807853102684021
+          ]
+        ]
+      },
+      "14": {
+        "0": [
+          "y",
+          38.88333333333275,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "1": [
+          "y",
+          38.88333333333275,
+          [
+            -5.563627070159782e-08,
+            0.0,
+            -1.0
+          ]
+        ],
+        "2": [
+          "y",
+          38.88333333333275,
+          [
+            -1.0,
+            0.0,
+            9.934765898833575e-08
+          ]
+        ],
+        "3": [
+          "y",
+          38.88333333333275,
+          [
+            2.384976127700611e-08,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "15": {
+        "0": [
+          "y",
+          39.13333333333275,
+          [
+            0.9807853102684021,
+            0.0,
+            -0.1950904279947281
+          ]
+        ],
+        "1": [
+          "y",
+          39.13333333333275,
+          [
+            -0.19509045779705048,
+            0.0,
+            -0.9807852506637573
+          ]
+        ],
+        "2": [
+          "y",
+          39.13333333333275,
+          [
+            -0.9807852506637573,
+            0.0,
+            0.19509050250053406
+          ]
+        ],
+        "3": [
+          "y",
+          39.13333333333275,
+          [
+            0.19509044289588928,
+            0.0,
+            0.9807853102684021
+          ]
+        ]
+      },
+      "16": {
+        "0": [
+          "y",
+          39.38333333333275,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "1": [
+          "y",
+          39.38333333333275,
+          [
+            -0.3826836347579956,
+            0.0,
+            -0.9238794445991516
+          ]
+        ],
+        "2": [
+          "y",
+          39.38333333333275,
+          [
+            -0.9238794445991516,
+            0.0,
+            0.38268372416496277
+          ]
+        ],
+        "3": [
+          "y",
+          39.38333333333275,
+          [
+            0.3826836049556732,
+            0.0,
+            0.9238794445991516
+          ]
+        ]
+      },
+      "17": {
+        "0": [
+          "y",
+          39.63333333333275,
+          [
+            0.831469714641571,
+            0.0,
+            -0.5555700659751892
+          ]
+        ],
+        "1": [
+          "y",
+          39.63333333333275,
+          [
+            -0.555570125579834,
+            0.0,
+            -0.831469714641571
+          ]
+        ],
+        "2": [
+          "y",
+          39.63333333333275,
+          [
+            -0.831469714641571,
+            0.0,
+            0.5555701851844788
+          ]
+        ],
+        "3": [
+          "y",
+          39.63333333333275,
+          [
+            0.5555700659751892,
+            0.0,
+            0.831469714641571
+          ]
+        ]
+      },
+      "18": {
+        "0": [
+          "y",
+          39.88333333333275,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "1": [
+          "y",
+          39.88333333333275,
+          [
+            -0.7071067094802856,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "2": [
+          "y",
+          39.88333333333275,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071067094802856
+          ]
+        ],
+        "3": [
+          "y",
+          39.88333333333275,
+          [
+            0.7071066498756409,
+            0.0,
+            0.70710688829422
+          ]
+        ]
+      },
+      "19": {
+        "0": [
+          "y",
+          40.13333333333275,
+          [
+            0.5555703043937683,
+            0.0,
+            -0.8314695954322815
+          ]
+        ],
+        "1": [
+          "y",
+          40.13333333333275,
+          [
+            -0.8314695954322815,
+            0.0,
+            -0.5555702447891235
+          ]
+        ],
+        "2": [
+          "y",
+          40.13333333333275,
+          [
+            -0.5555702447891235,
+            0.0,
+            0.8314696550369263
+          ]
+        ],
+        "3": [
+          "y",
+          40.13333333333275,
+          [
+            0.8314695954322815,
+            0.0,
+            0.5555703043937683
+          ]
+        ]
+      },
+      "20": {
+        "0": [
+          "y",
+          40.38333333333275,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ],
+        "1": [
+          "y",
+          40.38333333333275,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826833963394165
+          ]
+        ],
+        "2": [
+          "y",
+          40.38333333333275,
+          [
+            -0.38268333673477173,
+            0.0,
+            0.9238796234130859
+          ]
+        ],
+        "3": [
+          "y",
+          40.38333333333275,
+          [
+            0.9238795638084412,
+            0.0,
+            0.3826834261417389
+          ]
+        ]
+      },
+      "21": {
+        "0": [
+          "y",
+          40.63333333333275,
+          [
+            0.19509023427963257,
+            0.0,
+            -0.9807853102684021
+          ]
+        ],
+        "1": [
+          "y",
+          40.63333333333275,
+          [
+            -0.9807853102684021,
+            0.0,
+            -0.195090189576149
+          ]
+        ],
+        "2": [
+          "y",
+          40.63333333333275,
+          [
+            -0.1950901448726654,
+            0.0,
+            0.9807853102684021
+          ]
+        ],
+        "3": [
+          "y",
+          40.63333333333275,
+          [
+            0.9807853102684021,
+            0.0,
+            0.19509021937847137
+          ]
+        ]
+      },
+      "22": {
+        "0": [
+          "y",
+          40.88333333333275,
+          [
+            -1.7484555314695172e-07,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "y",
+          40.88333333333275,
+          [
+            -1.0,
+            0.0,
+            2.18556948539117e-07
+          ]
+        ],
+        "2": [
+          "y",
+          40.88333333333275,
+          [
+            2.6226831550957286e-07,
+            0.0,
+            1.0
+          ]
+        ],
+        "3": [
+          "y",
+          40.88333333333275,
+          [
+            1.0,
+            0.0,
+            -1.867704355618116e-07
+          ]
+        ]
+      },
+      "23": {
+        "0": [
+          "y",
+          41.13333333333275,
+          [
+            -0.19509011507034302,
+            0.0,
+            -0.9807853698730469
+          ]
+        ],
+        "1": [
+          "y",
+          41.13333333333275,
+          [
+            -0.9807853102684021,
+            0.0,
+            0.1950901448726654
+          ]
+        ],
+        "2": [
+          "y",
+          41.13333333333275,
+          [
+            0.195090189576149,
+            0.0,
+            0.9807853102684021
+          ]
+        ],
+        "3": [
+          "y",
+          41.13333333333275,
+          [
+            0.9807853698730469,
+            0.0,
+            -0.1950901299715042
+          ]
+        ]
+      }
+    },
+    "T2.N01": {
+      "0": {
+        "0": [
+          "y",
+          4.933333333333323,
+          [
+            -0.4989771842956543,
+            0.0,
+            0.8666151165962219
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          6.733333333333323,
+          [
+            -0.4989771842956543,
+            0.0,
+            0.8666151165962219
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          8.533333333333323,
+          [
+            -0.4989771842956543,
+            0.0,
+            0.8666151165962219
+          ]
+        ]
+      }
+    },
+    "T2.N03": {
+      "0": {
+        "0": [
+          "y",
+          5.833333333333323,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "y",
+          5.833333333333323,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          5.833333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "y",
+          5.833333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          5.833333333333323,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "y",
+          5.833333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          5.833333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "y",
+          5.833333333333323,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          5.833333333333323,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "y",
+          5.833333333333323,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          5.833333333333323,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "y",
+          5.833333333333323,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          5.833333333333323,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "y",
+          5.833333333333323,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          5.833333333333323,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "y",
+          5.833333333333323,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "n",
+          7.633333333333323,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          7.633333333333323,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "n",
+          7.633333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          7.633333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "n",
+          7.633333333333323,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          7.633333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "n",
+          7.633333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          7.633333333333323,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "n",
+          7.633333333333323,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          7.633333333333323,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "n",
+          7.633333333333323,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          7.633333333333323,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "n",
+          7.633333333333323,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          7.633333333333323,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "n",
+          7.633333333333323,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          7.633333333333323,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      }
+    }
+  },
+  "steps": 3439
+}

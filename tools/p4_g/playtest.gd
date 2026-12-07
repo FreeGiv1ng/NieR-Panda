@@ -22,10 +22,15 @@ func open_review() -> void:
 static func create_campaign(capacity: int) -> Node:
 	var route := "lock-six" if capacity == 6 else "old-five"
 	var sample := CHECKPOINTS.path_join(route).path_join("write").path_join(RECORD + ".bin.gz")
+	return create_from_record(sample,"CP-BOSS",capacity)
+
+
+static func create_from_record(sample: String, checkpoint: String, capacity: int) -> Node:
+	var generation := sample.get_file().trim_suffix(".bin.gz")
 	var bytes := FileAccess.get_file_as_bytes(sample).decompress_dynamic(Store.LIMIT,FileAccess.COMPRESSION_GZIP)
 	# Each launch owns a new slot, separate even from earlier playtest runs.
 	var slot := "user://p4-g-playtest".path_join(Crypto.new().generate_random_bytes(16).hex_encode())
-	var target := ProjectSettings.globalize_path(slot.path_join(RECORD))
+	var target := ProjectSettings.globalize_path(slot.path_join(generation))
 	if bytes.is_empty() or DirAccess.make_dir_recursive_absolute(target) != OK:
 		push_error("无法准备独立 CP-BOSS 试玩档")
 		return null
@@ -35,10 +40,10 @@ static func create_campaign(capacity: int) -> Node:
 		return null
 	file.close()
 	var disk := Store.new(slot).read_slot()
-	if not disk.ok or disk.state != "checkpoint" or disk.snapshot.checkpoint != "CP-BOSS" or disk.snapshot.max_hp != capacity:
+	if not disk.ok or disk.state != "checkpoint" or disk.snapshot.checkpoint != checkpoint or disk.snapshot.max_hp != capacity:
 		push_error("战前存档未通过正式读取校验")
 		return null
 	var game = load("res://scenes/game/campaign.tscn").instantiate()
 	game.slot_directory = slot
-	print("P4-G PLAYTEST CP-BOSS ",capacity," HP ",disk.fingerprint)
+	print("P4 PLAYTEST ",checkpoint," ",capacity," HP ",disk.fingerprint)
 	return game

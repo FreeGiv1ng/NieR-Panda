@@ -1,0 +1,112 @@
+{
+  "runs": [
+    {
+      "mode": "omit",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 91059254,
+      "lines": 57950,
+      "sha256": "2f25fa71c0929f8525d349372522cf499d68954593ee34d8224e9b4ff730a203",
+      "checks": 116,
+      "failures": [
+        "四区九房、三次单向传输及唯一胜利",
+        "selected route finished"
+      ],
+      "steps": 12856,
+      "display_frames": 6429,
+      "passed": false,
+      "cp_boss_sha256": "858356fae996b2abd1782cdd10ee06bfd4937b731bae5f35a8355f955ec47049"
+    },
+    {
+      "mode": "omit",
+      "rate": 144,
+      "exit": 1,
+      "bytes": 91059254,
+      "lines": 57950,
+      "sha256": "2f25fa71c0929f8525d349372522cf499d68954593ee34d8224e9b4ff730a203",
+      "checks": 116,
+      "failures": [
+        "四区九房、三次单向传输及唯一胜利",
+        "selected route finished"
+      ],
+      "steps": 12856,
+      "display_frames": 30855,
+      "passed": false,
+      "cp_boss_sha256": "858356fae996b2abd1782cdd10ee06bfd4937b731bae5f35a8355f955ec47049"
+    },
+    {
+      "mode": "all",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 98390413,
+      "lines": 64341,
+      "sha256": "da4582e50b0fa877baa74e5cad7fe6da9b6299f0eeb192733d5f3f90bb4d6347",
+      "checks": 130,
+      "failures": [
+        "四区九房、三次单向传输及唯一胜利",
+        "selected route finished"
+      ],
+      "steps": 14338,
+      "display_frames": 7170,
+      "passed": false,
+      "cp_boss_sha256": "be278bbbe9a111c402f6dc6fcbffeef228e874a798021629acbe63be8db46077"
+    },
+    {
+      "mode": "all",
+      "rate": 144,
+      "exit": 1,
+      "bytes": 98390413,
+      "lines": 64341,
+      "sha256": "da4582e50b0fa877baa74e5cad7fe6da9b6299f0eeb192733d5f3f90bb4d6347",
+      "checks": 130,
+      "failures": [
+        "四区九房、三次单向传输及唯一胜利",
+        "selected route finished"
+      ],
+      "steps": 14338,
+      "display_frames": 34412,
+      "passed": false,
+      "cp_boss_sha256": "be278bbbe9a111c402f6dc6fcbffeef228e874a798021629acbe63be8db46077"
+    },
+    {
+      "mode": "all-retry",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 107696425,
+      "lines": 69370,
+      "sha256": "02e4307216d7fb277386dc1986421c374a4afb53ae3e0c214dd1624848b572c8",
+      "checks": 136,
+      "failures": [
+        "四区九房、三次单向传输及唯一胜利",
+        "selected route finished"
+      ],
+      "steps": 15090,
+      "display_frames": 7546,
+      "passed": false,
+      "cp_boss_sha256": "6a9cec8902b06473c24fa23d598bac1669891257a1134868ae2650f632e5494f"
+    },
+    {
+      "mode": "all-retry",
+      "rate": 144,
+      "exit": 1,
+      "bytes": 107696425,
+      "lines": 69370,
+      "sha256": "02e4307216d7fb277386dc1986421c374a4afb53ae3e0c214dd1624848b572c8",
+      "checks": 136,
+      "failures": [
+        "四区九房、三次单向传输及唯一胜利",
+        "selected route finished"
+      ],
+      "steps": 15090,
+      "display_frames": 36217,
+      "passed": false,
+      "cp_boss_sha256": "6a9cec8902b06473c24fa23d598bac1669891257a1134868ae2650f632e5494f"
+    }
+  ],
+  "exact_bytes_equal": {
+    "omit": true,
+    "all-retry": true,
+    "all": true
+  },
+  "passed": false
+}

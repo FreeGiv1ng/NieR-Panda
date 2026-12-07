@@ -86,20 +86,22 @@ def run_completion(args):
     dest = args.out/"completion"
     dest.mkdir()
     script = "res://tools/p4_g/completion.gd"
-    source = ROOT/"docs/evidence/p4-g/checkpoint/win30/old-five/write/commit-0000000000000004.bin.gz"
+    source = args.completion_source or ROOT/"docs/evidence/p4-g/checkpoint/win30/old-five/write/commit-0000000000000004.bin.gz"
+    source = source.resolve()
+    generation = int(re.search(r"(\d{16})",source.name)[1])
     raw = gzip.decompress(source.read_bytes())
     base.save(dest/"input.json",{"source":source.relative_to(ROOT).as_posix(),"sha256":base.digest(raw)})
     with tempfile.TemporaryDirectory(dir=ROOT/"build") as local:
         profile = Path(local)
-        fingerprint = base.restore_file(profile/"slot",raw,4)
+        fingerprint = base.restore_file(profile/"slot",raw,generation)
         run(args,profile,dest/"write","completion",fingerprint,True,script)
         base.archive_slots(profile/"slot",dest/"write")
-        final = (profile/"slot/commit-0000000000000005/checkpoint.bin").read_bytes()
+        final = (profile/"slot"/f"commit-{generation+1:016d}"/"checkpoint.bin").read_bytes()
         assert gzip.decompress((dest/"write/denied-1.bin.gz").read_bytes()) == raw
         run(args,profile,dest/"reload","completed-reload",base.digest(final),script=script)
     with tempfile.TemporaryDirectory(dir=ROOT/"build") as local:
         profile = Path(local)
-        base.restore_file(profile/"slot",raw,4)
+        base.restore_file(profile/"slot",raw,generation)
         run(args,profile,dest/"denied-old","unchanged-boss",fingerprint,script=script)
 
 
@@ -140,6 +142,7 @@ if __name__ == "__main__":
     parser.add_argument("--out", type=Path,required=True)
     parser.add_argument("--rate",type=int,choices=(30,144), default=30)
     parser.add_argument("--checkpoint-script",default=SCRIPT)
+    parser.add_argument("--completion-source",type=Path)
     parser.add_argument("--case",choices=(*SOURCES,"completion","compare","compare-completion","compare-history"),required=True)
     args = parser.parse_args()
     args.project = args.project.resolve()

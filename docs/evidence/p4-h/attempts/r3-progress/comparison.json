@@ -1,0 +1,106 @@
+{
+  "runs": [
+    {
+      "mode": "omit",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 16666678,
+      "lines": 12782,
+      "sha256": "49fb80318d2c74e532f4c057ccaa9bc6c98d81aec9dec50fb14c8d7bd77c1149",
+      "checks": 41,
+      "failures": [
+        "R3 四区条件与源净化实际交接",
+        "selected route finished"
+      ],
+      "steps": 3622,
+      "display_frames": 1812,
+      "passed": false
+    },
+    {
+      "mode": "omit",
+      "rate": 144,
+      "exit": 1,
+      "bytes": 16666678,
+      "lines": 12782,
+      "sha256": "49fb80318d2c74e532f4c057ccaa9bc6c98d81aec9dec50fb14c8d7bd77c1149",
+      "checks": 41,
+      "failures": [
+        "R3 四区条件与源净化实际交接",
+        "selected route finished"
+      ],
+      "steps": 3622,
+      "display_frames": 8694,
+      "passed": false
+    },
+    {
+      "mode": "all",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 16666678,
+      "lines": 12782,
+      "sha256": "49fb80318d2c74e532f4c057ccaa9bc6c98d81aec9dec50fb14c8d7bd77c1149",
+      "checks": 41,
+      "failures": [
+        "R3 四区条件与源净化实际交接",
+        "selected route finished"
+      ],
+      "steps": 3622,
+      "display_frames": 1812,
+      "passed": false
+    },
+    {
+      "mode": "all",
+      "rate": 144,
+      "exit": 1,
+      "bytes": 16666678,
+      "lines": 12782,
+      "sha256": "49fb80318d2c74e532f4c057ccaa9bc6c98d81aec9dec50fb14c8d7bd77c1149",
+      "checks": 41,
+      "failures": [
+        "R3 四区条件与源净化实际交接",
+        "selected route finished"
+      ],
+      "steps": 3622,
+      "display_frames": 8694,
+      "passed": false
+    },
+    {
+      "mode": "all-retry",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 16666678,
+      "lines": 12782,
+      "sha256": "49fb80318d2c74e532f4c057ccaa9bc6c98d81aec9dec50fb14c8d7bd77c1149",
+      "checks": 41,
+      "failures": [
+        "R3 四区条件与源净化实际交接",
+        "selected route finished"
+      ],
+      "steps": 3622,
+      "display_frames": 1812,
+      "passed": false
+    },
+    {
+      "mode": "all-retry",
+      "rate": 144,
+      "exit": 1,
+      "bytes": 16666678,
+      "lines": 12782,
+      "sha256": "49fb80318d2c74e532f4c057ccaa9bc6c98d81aec9dec50fb14c8d7bd77c1149",
+      "checks": 41,
+      "failures": [
+        "R3 四区条件与源净化实际交接",
+        "selected route finished"
+      ],
+      "steps": 3622,
+      "display_frames": 8694,
+      "passed": false
+    }
+  ],
+  "exact_bytes_equal": {
+    "omit": true,
+    "all": true,
+    "all-retry": true
+  },
+  "passed": false
+}

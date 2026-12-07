@@ -53,16 +53,18 @@ def main():
         with tempfile.TemporaryDirectory(dir=out.parent) as path:
             scratch = Path(path)
             if mode in ["retries", "resume", "floors", "floors-local"]:
-                record = args.seed or next((out / f"low-{rate}").glob("cp-*.bin.gz"))
+                origin = "low" if "low" in args.modes else "omit"
+                record = args.seed or next((out / f"{origin}-{rate}").glob("cp-*.bin.gz"))
                 seed(scratch, record)
             dest = out / f"{mode}-{rate}"
             script = "res://tools/p4_g/floors.gd" if mode in ["floors", "floors-local"] else args.route_script
             row = run(args, mode, rate, scratch, dest, script)
-            for binary in dest.glob("cp-*.bin"):
+            for binary in [*dest.glob("cp-*.bin"), *dest.glob("completed-*.bin")]:
                 data = binary.read_bytes()
                 binary.with_suffix(".bin.gz").write_bytes(gzip.compress(data,mtime=0))
                 binary.unlink()
-                row["cp_boss_sha256"] = hashlib.sha256(data).hexdigest()
+                label = "cp_boss_sha256" if binary.name.startswith("cp-") else "completed_sha256"
+                row[label] = hashlib.sha256(data).hexdigest()
             return row
 
     results = []

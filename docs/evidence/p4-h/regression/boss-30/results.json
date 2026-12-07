@@ -1,0 +1,1312 @@
+{
+  "checks": [
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "three separately aimed releases",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B01 real Y time 0",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B01 real Y time 1",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B01 real Y time 2",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 twice before 10s",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "20 real ring shots",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 0",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 1",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 2",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 3",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 4",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 5",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 6",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 7",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 8",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 9",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 10",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 11",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 12",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 13",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 14",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 15",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 16",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 17",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 18",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 19",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "ring has 20 distinct headings",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "20 real ring shots",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 0",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 1",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 2",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 3",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 4",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 5",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 6",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 7",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 8",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 9",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 10",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 11",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 12",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 13",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 14",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 15",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 16",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 17",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 18",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "B02 alternating slot 19",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "ring has 20 distinct headings",
+      "case": "B01 B02 complete first loop",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "two simultaneous overkills truncate to first threshold",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "source activates at first legal authored position",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "active source protects and is enrolled",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "two authored fans",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "second fan retains first heading despite relocation",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "exactly two finite perimeter births",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "phase II aimed triple and mixed ring",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "killing source still shields simultaneous Boss contact",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "subsequent overkill truncates to second threshold",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "all remaining II deployment requests cancelled",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "live prior shots retained across threshold",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "prior actors retained",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 charge ends and paths visible before first bullet",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "half-open B03 interval yields ten rounds",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "four-arm B03 round 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "four-arm B03 round 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "four-arm B03 round 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "four-arm B03 round 3",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "four-arm B03 round 4",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "four-arm B03 round 5",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "four-arm B03 round 6",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "four-arm B03 round 7",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "four-arm B03 round 8",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "four-arm B03 round 9",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 clears forecasts after final round",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 round 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 round 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 round 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 round 3",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 round 4",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 round 5",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 round 6",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 round 7",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 round 8",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 round 9",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 round 10",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 0",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 1",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual bullet follows locked lane 2",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "actual parallel lane spacing",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "unique win with living N04",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "threats stopped; root awaits run authority",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "actual terminal instant freezes resource and motion clocks",
+      "case": "B04 held aim B03 B05 locked lines optional two N04",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "two simultaneous overkills truncate to first threshold",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "all three occupied beyond ordinary wave timeout: reservation retained",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "wait remains immune with no phase attack or N04 clock",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "source activates at first legal authored position",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "active source protects and is enrolled",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "killing source still shields simultaneous Boss contact",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "subsequent overkill truncates to second threshold",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "all remaining II deployment requests cancelled",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "same-instant player and Boss death loses",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "failure retains root",
+      "case": "D07 fallback and same-instant final defeat",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "right endpoint phase transition cancels coincident old B01",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "right endpoint phase transition cancels coincident old B01",
+      "passed": true
+    },
+    {
+      "assertion": "endpoint: first phase B01 cancelled by same-instant threshold",
+      "case": "right endpoint phase transition cancels coincident old B01",
+      "passed": true
+    },
+    {
+      "assertion": "same-instant change reschedules actual source",
+      "case": "right endpoint phase transition cancels coincident old B01",
+      "passed": true
+    },
+    {
+      "assertion": "first later anchored instant eligible, no chained tolerance after source death",
+      "case": "right endpoint phase transition cancels coincident old B01",
+      "passed": true
+    },
+    {
+      "assertion": "same-instant overflow does not spill into III",
+      "case": "right endpoint phase transition cancels coincident old B01",
+      "passed": true
+    },
+    {
+      "assertion": "two future N04 reservations cancelled before first warning",
+      "case": "right endpoint phase transition cancels coincident old B01",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "independent 29-cell zones",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "clean one hazard while root and second remain",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "two simultaneous overkills truncate to first threshold",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "source activates at first legal authored position",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "active source protects and is enrolled",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "both optional zones clean without unlocking shield or damaging core",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "killing source still shields simultaneous Boss contact",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "subsequent overkill truncates to second threshold",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "all remaining II deployment requests cancelled",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "prior cleanses persist through III without reinfection",
+      "case": "two optional I29 and protected root",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "D07 comparison only: prevalidated fourth point after three seconds",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "D07 comparison only: prevalidated fourth point after three seconds",
+      "passed": true
+    },
+    {
+      "assertion": "still waiting on three original points",
+      "case": "D07 comparison only: prevalidated fourth point after three seconds",
+      "passed": true
+    },
+    {
+      "assertion": "comparison also needs complete safety telegraph",
+      "case": "D07 comparison only: prevalidated fourth point after three seconds",
+      "passed": true
+    },
+    {
+      "assertion": "fourth point real source activates safely",
+      "case": "D07 comparison only: prevalidated fourth point after three seconds",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "D06 foreign N comparison false",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "D06 foreign N comparison false",
+      "passed": true
+    },
+    {
+      "assertion": "isolate one actual foreign shooter",
+      "case": "D06 foreign N comparison false",
+      "passed": true
+    },
+    {
+      "assertion": "N01 fired across core",
+      "case": "D06 foreign N comparison false",
+      "passed": true
+    },
+    {
+      "assertion": "foreign shot actual crossing/absorption",
+      "case": "D06 foreign N comparison false",
+      "passed": true
+    },
+    {
+      "assertion": "foreign shot has no Boss damage",
+      "case": "D06 foreign N comparison false",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "D06 foreign N comparison true",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "D06 foreign N comparison true",
+      "passed": true
+    },
+    {
+      "assertion": "isolate one actual foreign shooter",
+      "case": "D06 foreign N comparison true",
+      "passed": true
+    },
+    {
+      "assertion": "N01 fired across core",
+      "case": "D06 foreign N comparison true",
+      "passed": true
+    },
+    {
+      "assertion": "foreign shot actual crossing/absorption",
+      "case": "D06 foreign N comparison true",
+      "passed": true
+    },
+    {
+      "assertion": "foreign shot has no Boss damage",
+      "case": "D06 foreign N comparison true",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "isolated complete module B01",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "isolated complete module B01",
+      "passed": true
+    },
+    {
+      "assertion": "B01 three single releases",
+      "case": "isolated complete module B01",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "isolated complete module B02",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "isolated complete module B02",
+      "passed": true
+    },
+    {
+      "assertion": "configured entire rings alternate",
+      "case": "isolated complete module B02",
+      "passed": true
+    },
+    {
+      "assertion": "configured next ring rotates nine degrees",
+      "case": "isolated complete module B02",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "isolated complete module B03",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "isolated complete module B03",
+      "passed": true
+    },
+    {
+      "assertion": "two simultaneous overkills truncate to first threshold",
+      "case": "isolated complete module B03",
+      "passed": true
+    },
+    {
+      "assertion": "source activates at first legal authored position",
+      "case": "isolated complete module B03",
+      "passed": true
+    },
+    {
+      "assertion": "active source protects and is enrolled",
+      "case": "isolated complete module B03",
+      "passed": true
+    },
+    {
+      "assertion": "killing source still shields simultaneous Boss contact",
+      "case": "isolated complete module B03",
+      "passed": true
+    },
+    {
+      "assertion": "subsequent overkill truncates to second threshold",
+      "case": "isolated complete module B03",
+      "passed": true
+    },
+    {
+      "assertion": "all remaining II deployment requests cancelled",
+      "case": "isolated complete module B03",
+      "passed": true
+    },
+    {
+      "assertion": "B03 real 45-degree-per-second spin",
+      "case": "isolated complete module B03",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "isolated complete module B04",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "isolated complete module B04",
+      "passed": true
+    },
+    {
+      "assertion": "two simultaneous overkills truncate to first threshold",
+      "case": "isolated complete module B04",
+      "passed": true
+    },
+    {
+      "assertion": "source activates at first legal authored position",
+      "case": "isolated complete module B04",
+      "passed": true
+    },
+    {
+      "assertion": "active source protects and is enrolled",
+      "case": "isolated complete module B04",
+      "passed": true
+    },
+    {
+      "assertion": "B04 complete fan pair",
+      "case": "isolated complete module B04",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "isolated complete module B05",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "isolated complete module B05",
+      "passed": true
+    },
+    {
+      "assertion": "two simultaneous overkills truncate to first threshold",
+      "case": "isolated complete module B05",
+      "passed": true
+    },
+    {
+      "assertion": "source activates at first legal authored position",
+      "case": "isolated complete module B05",
+      "passed": true
+    },
+    {
+      "assertion": "active source protects and is enrolled",
+      "case": "isolated complete module B05",
+      "passed": true
+    },
+    {
+      "assertion": "killing source still shields simultaneous Boss contact",
+      "case": "isolated complete module B05",
+      "passed": true
+    },
+    {
+      "assertion": "subsequent overkill truncates to second threshold",
+      "case": "isolated complete module B05",
+      "passed": true
+    },
+    {
+      "assertion": "all remaining II deployment requests cancelled",
+      "case": "isolated complete module B05",
+      "passed": true
+    },
+    {
+      "assertion": "B05 actual thirty-three shots and forecast retirement",
+      "case": "isolated complete module B05",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "two simultaneous overkills truncate to first threshold",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "source activates at first legal authored position",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "active source protects and is enrolled",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "killing source still shields simultaneous Boss contact",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "subsequent overkill truncates to second threshold",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "all remaining II deployment requests cancelled",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "actual lock before sweep",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "all thirty-three identities born through CombatWorld",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "Y cancellation at simultaneous actual birth, N remains",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "same-time pulse clears the newborn Y only",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "each unconsumed fast projectile sweeps into an actual wall",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "forecast ends directly after the authored final release",
+      "case": "B05 production clock · same-time cancellation, pulse and wall",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "B05 production clock · continuous hurt contacts",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "B05 production clock · continuous hurt contacts",
+      "passed": true
+    },
+    {
+      "assertion": "two simultaneous overkills truncate to first threshold",
+      "case": "B05 production clock · continuous hurt contacts",
+      "passed": true
+    },
+    {
+      "assertion": "source activates at first legal authored position",
+      "case": "B05 production clock · continuous hurt contacts",
+      "passed": true
+    },
+    {
+      "assertion": "active source protects and is enrolled",
+      "case": "B05 production clock · continuous hurt contacts",
+      "passed": true
+    },
+    {
+      "assertion": "killing source still shields simultaneous Boss contact",
+      "case": "B05 production clock · continuous hurt contacts",
+      "passed": true
+    },
+    {
+      "assertion": "subsequent overkill truncates to second threshold",
+      "case": "B05 production clock · continuous hurt contacts",
+      "passed": true
+    },
+    {
+      "assertion": "all remaining II deployment requests cancelled",
+      "case": "B05 production clock · continuous hurt contacts",
+      "passed": true
+    },
+    {
+      "assertion": "actual lock before sweep",
+      "case": "B05 production clock · continuous hurt contacts",
+      "passed": true
+    },
+    {
+      "assertion": "swept contact hits once, without tunnelling or immunity stacking",
+      "case": "B05 production clock · continuous hurt contacts",
+      "passed": true
+    },
+    {
+      "assertion": "subsequent N contacts respect the actual hurt protection",
+      "case": "B05 production clock · continuous hurt contacts",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "B05 production clock · birth overlapping player",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "B05 production clock · birth overlapping player",
+      "passed": true
+    },
+    {
+      "assertion": "two simultaneous overkills truncate to first threshold",
+      "case": "B05 production clock · birth overlapping player",
+      "passed": true
+    },
+    {
+      "assertion": "source activates at first legal authored position",
+      "case": "B05 production clock · birth overlapping player",
+      "passed": true
+    },
+    {
+      "assertion": "active source protects and is enrolled",
+      "case": "B05 production clock · birth overlapping player",
+      "passed": true
+    },
+    {
+      "assertion": "killing source still shields simultaneous Boss contact",
+      "case": "B05 production clock · birth overlapping player",
+      "passed": true
+    },
+    {
+      "assertion": "subsequent overkill truncates to second threshold",
+      "case": "B05 production clock · birth overlapping player",
+      "passed": true
+    },
+    {
+      "assertion": "all remaining II deployment requests cancelled",
+      "case": "B05 production clock · birth overlapping player",
+      "passed": true
+    },
+    {
+      "assertion": "actual lock before sweep",
+      "case": "B05 production clock · birth overlapping player",
+      "passed": true
+    },
+    {
+      "assertion": "a real first Y born over the player settles that physical contact immediately",
+      "case": "B05 production clock · birth overlapping player",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "B05 production clock · live dash across the first arrivals",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "B05 production clock · live dash across the first arrivals",
+      "passed": true
+    },
+    {
+      "assertion": "two simultaneous overkills truncate to first threshold",
+      "case": "B05 production clock · live dash across the first arrivals",
+      "passed": true
+    },
+    {
+      "assertion": "source activates at first legal authored position",
+      "case": "B05 production clock · live dash across the first arrivals",
+      "passed": true
+    },
+    {
+      "assertion": "active source protects and is enrolled",
+      "case": "B05 production clock · live dash across the first arrivals",
+      "passed": true
+    },
+    {
+      "assertion": "killing source still shields simultaneous Boss contact",
+      "case": "B05 production clock · live dash across the first arrivals",
+      "passed": true
+    },
+    {
+      "assertion": "subsequent overkill truncates to second threshold",
+      "case": "B05 production clock · live dash across the first arrivals",
+      "passed": true
+    },
+    {
+      "assertion": "all remaining II deployment requests cancelled",
+      "case": "B05 production clock · live dash across the first arrivals",
+      "passed": true
+    },
+    {
+      "assertion": "actual lock before sweep",
+      "case": "B05 production clock · live dash across the first arrivals",
+      "passed": true
+    },
+    {
+      "assertion": "paid dash crosses a real high-speed shot contact without damage",
+      "case": "B05 production clock · live dash across the first arrivals",
+      "passed": true
+    },
+    {
+      "assertion": "sealed before CP-BOSS",
+      "case": "B05 production clock · terminal cancels the rest of the burst",
+      "passed": true
+    },
+    {
+      "assertion": "start once with active checkpoint",
+      "case": "B05 production clock · terminal cancels the rest of the burst",
+      "passed": true
+    },
+    {
+      "assertion": "two simultaneous overkills truncate to first threshold",
+      "case": "B05 production clock · terminal cancels the rest of the burst",
+      "passed": true
+    },
+    {
+      "assertion": "source activates at first legal authored position",
+      "case": "B05 production clock · terminal cancels the rest of the burst",
+      "passed": true
+    },
+    {
+      "assertion": "active source protects and is enrolled",
+      "case": "B05 production clock · terminal cancels the rest of the burst",
+      "passed": true
+    },
+    {
+      "assertion": "killing source still shields simultaneous Boss contact",
+      "case": "B05 production clock · terminal cancels the rest of the burst",
+      "passed": true
+    },
+    {
+      "assertion": "subsequent overkill truncates to second threshold",
+      "case": "B05 production clock · terminal cancels the rest of the burst",
+      "passed": true
+    },
+    {
+      "assertion": "all remaining II deployment requests cancelled",
+      "case": "B05 production clock · terminal cancels the rest of the burst",
+      "passed": true
+    },
+    {
+      "assertion": "actual lock before sweep",
+      "case": "B05 production clock · terminal cancels the rest of the burst",
+      "passed": true
+    },
+    {
+      "assertion": "three real rounds in flight while warning remains locked",
+      "case": "B05 production clock · terminal cancels the rest of the burst",
+      "passed": true
+    },
+    {
+      "assertion": "terminal prevents unissued rounds and clears threats and resource ledger",
+      "case": "B05 production clock · terminal cancels the rest of the burst",
+      "passed": true
+    }
+  ],
+  "displayed_frames": 3634,
+  "engine": "4.7.2-stable (official)",
+  "failed": 0
+}

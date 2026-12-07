@@ -85,3 +85,6 @@ docs/evidence/p4-g/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-e
 docs/evidence/p4-g-r01/**/*.json -text whitespace=cr-at-eol
 docs/evidence/p4-g-r01/**/*.csv -text whitespace=cr-at-eol
 docs/evidence/p4-g-r01/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+docs/evidence/p4-h/**/*.json -text whitespace=cr-at-eol
+docs/evidence/p4-h/**/*.csv -text whitespace=cr-at-eol
+docs/evidence/p4-h/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

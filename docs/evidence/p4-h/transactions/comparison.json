@@ -1,0 +1,42 @@
+[
+  {
+    "case": "all-readback",
+    "checks": 8,
+    "steps": 0,
+    "bytes": 9761,
+    "lines": 15,
+    "sha256": "4b5c14f60d15767b95238f25298e4de6a07c6bbc745aa5b759c66e64b6533c8e"
+  },
+  {
+    "case": "completion/denied-old",
+    "checks": 6,
+    "steps": 0,
+    "bytes": 9052,
+    "lines": 13,
+    "sha256": "0be2bbf45b306587bc8ccb6df54e70e36dd508669e2eea3ef8ef611b0d374fd5"
+  },
+  {
+    "case": "completion/reload",
+    "checks": 5,
+    "steps": 0,
+    "bytes": 10794,
+    "lines": 5,
+    "sha256": "5d3fa883ffd83e255390ee01ccdfc3ee38d2933c77d8a0a052f9c8d7f5d026d5"
+  },
+  {
+    "case": "completion/write",
+    "checks": 10,
+    "steps": 6559,
+    "bytes": 54033518,
+    "lines": 32614,
+    "sha256": "873ff385515876cf2c6ac031619b38bc184b172dfe968c63741871a9d8718b4e"
+  },
+  {
+    "case": "omit-readback",
+    "checks": 8,
+    "steps": 0,
+    "bytes": 9443,
+    "lines": 15,
+    "sha256": "2b1080c697ff1357303cba099fa5b6864eaf4a4a049136ec7d9629d3386f1d73"
+  }
+]

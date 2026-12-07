@@ -1,0 +1,903 @@
+{
+	"checks": [
+		[
+			"prepare does not start the clock",
+			"thirty seconds in preparation consumes no guard time or supply",
+			true
+		],
+		[
+			"prepare does not start the clock",
+			"no autonomous wave in preparation",
+			true
+		],
+		[
+			"prepare does not start the clock",
+			"authored deployment starts successfully",
+			true
+		],
+		[
+			"prepare does not start the clock",
+			"all requests use this real battle start",
+			true
+		],
+		[
+			"prepare does not start the clock",
+			"resources first receive supply after activation",
+			true
+		],
+		[
+			"prepare does not start the clock",
+			"repeated start cannot reset guard",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"formal guard started",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"finite recipe rejects a ninth or sixth reservation",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"actual HP and attack role R5.A1",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"actual node-qualified Y R5.A1",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"actual HP and attack role R5.B1",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"actual node-qualified Y R5.B1",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"actual HP and attack role R5.B2",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"actual HP and attack role R5.C1",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"actual node-qualified Y R5.C1",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"complete warning and safe active pose R5.A1",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"complete warning and safe active pose R5.B1",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"complete warning and safe active pose R5.B2",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"complete warning and safe active pose R5.C1",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"last slots prioritize node attacker",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"liveness and finite roster bounds",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"unavailable identities expire once",
+			true
+		],
+		[
+			"bounded partial wave, five",
+			"terminal retires optional survivors without inventing kills",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"formal guard started",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"finite recipe rejects a ninth or sixth reservation",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"actual HP and attack role R5.A1",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"actual node-qualified Y R5.A1",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"actual HP and attack role R5.A2",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"actual node-qualified Y R5.A2",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"actual HP and attack role R5.B1",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"actual node-qualified Y R5.B1",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"actual HP and attack role R5.B2",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"actual HP and attack role R5.B3",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"actual HP and attack role R5.C1",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"actual node-qualified Y R5.C1",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"complete warning and safe active pose R5.A1",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"complete warning and safe active pose R5.A2",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"complete warning and safe active pose R5.B1",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"complete warning and safe active pose R5.B2",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"complete warning and safe active pose R5.B3",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"complete warning and safe active pose R5.C1",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"last slots prioritize node attacker",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"liveness and finite roster bounds",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"unavailable identities expire once",
+			true
+		],
+		[
+			"bounded partial wave, eight",
+			"terminal retires optional survivors without inventing kills",
+			true
+		],
+		[
+			"occupied second first-batch footprint",
+			"formal guard started",
+			true
+		],
+		[
+			"occupied second first-batch footprint",
+			"independent A1 deploys; occupied A2 expires and cannot compensate",
+			true
+		],
+		[
+			"occupied after warning starts",
+			"formal guard started",
+			true
+		],
+		[
+			"occupied after warning starts",
+			"unsafe birth withdrawn after complete warning",
+			true
+		],
+		[
+			"occupied after warning starts",
+			"full warning restarts after safety returns",
+			true
+		],
+		[
+			"failure cancels warnings before activation",
+			"formal guard started",
+			true
+		],
+		[
+			"failure cancels warnings before activation",
+			"player death cancels all pending waves and all markers immediately",
+			true
+		],
+		[
+			"one orb vulnerable node_first=false",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb vulnerable node_first=false",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb vulnerable node_first=false",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"one orb protected node_first=false",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb protected node_first=false",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb protected node_first=false",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"one orb dash node_first=false",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb dash node_first=false",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb dash node_first=false",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"one orb dash node_first=false",
+			"real dash paid",
+			true
+		],
+		[
+			"one orb white node_first=false",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb white node_first=false",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb white node_first=false",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"one orb white node_first=false",
+			"real white paid and simultaneous cancellation",
+			true
+		],
+		[
+			"one orb earlier_player node_first=false",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb earlier_player node_first=false",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb earlier_player node_first=false",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"one orb earlier_node node_first=false",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb earlier_node node_first=false",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb earlier_node node_first=false",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"one orb vulnerable node_first=true",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb vulnerable node_first=true",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb vulnerable node_first=true",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"one orb protected node_first=true",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb protected node_first=true",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb protected node_first=true",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"one orb dash node_first=true",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb dash node_first=true",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb dash node_first=true",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"one orb dash node_first=true",
+			"real dash paid",
+			true
+		],
+		[
+			"one orb white node_first=true",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb white node_first=true",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb white node_first=true",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"one orb white node_first=true",
+			"real white paid and simultaneous cancellation",
+			true
+		],
+		[
+			"one orb earlier_player node_first=true",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb earlier_player node_first=true",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb earlier_player node_first=true",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"one orb earlier_node node_first=true",
+			"formal guard started",
+			true
+		],
+		[
+			"one orb earlier_node node_first=true",
+			"measured HP and independent integrity",
+			true
+		],
+		[
+			"one orb earlier_node node_first=true",
+			"single exit has expected chronological owner",
+			true
+		],
+		[
+			"shared payment order on first supplied tick",
+			"formal guard started",
+			true
+		],
+		[
+			"shared payment order on first supplied tick",
+			"dash then pulse paid before unaffordable white",
+			true
+		],
+		[
+			"shared payment order on first supplied tick",
+			"requests debit actual shared balance",
+			true
+		],
+		[
+			"shared payment order on first supplied tick",
+			"supply credits actual occupied time after the requests",
+			true
+		],
+		[
+			"node hurt radius offset -0.001",
+			"formal guard started",
+			true
+		],
+		[
+			"node hurt radius offset -0.001",
+			"swept tangent uses node radius 0.75 independent of physical blocker 0.60",
+			true
+		],
+		[
+			"node hurt radius offset 0.001",
+			"formal guard started",
+			true
+		],
+		[
+			"node hurt radius offset 0.001",
+			"swept tangent uses node radius 0.75 independent of physical blocker 0.60",
+			true
+		],
+		[
+			"player fatal contact at deadline -0.001",
+			"player fatal contact before/tied wins; after deadline retires",
+			true
+		],
+		[
+			"player fatal contact at deadline -0.001",
+			"node and account settle once",
+			true
+		],
+		[
+			"player fatal contact at deadline 0.0",
+			"player fatal contact before/tied wins; after deadline retires",
+			true
+		],
+		[
+			"player fatal contact at deadline 0.0",
+			"node and account settle once",
+			true
+		],
+		[
+			"player fatal contact at deadline 0.001",
+			"player fatal contact before/tied wins; after deadline retires",
+			true
+		],
+		[
+			"player fatal contact at deadline 0.001",
+			"node and account settle once",
+			true
+		],
+		[
+			"deadline during a legal outstanding telegraph",
+			"finite directed wave installed",
+			true
+		],
+		[
+			"deadline during a legal outstanding telegraph",
+			"late warning accepted",
+			true
+		],
+		[
+			"deadline during a legal outstanding telegraph",
+			"warned identity never activates past cutoff",
+			true
+		],
+		[
+			"D05_false_walk",
+			"real path crosses A or stops at independent B collider",
+			true
+		],
+		[
+			"D05_false_walk",
+			"closest center follows independent physical radius",
+			true
+		],
+		[
+			"D05_false_walk",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"D05_false_dash",
+			"real path crosses A or stops at independent B collider",
+			true
+		],
+		[
+			"D05_false_dash",
+			"closest center follows independent physical radius",
+			true
+		],
+		[
+			"D05_false_dash",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"D05_false_detour",
+			"side route reaches far side",
+			true
+		],
+		[
+			"D05_false_detour",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"D05_true_walk",
+			"real path crosses A or stops at independent B collider",
+			true
+		],
+		[
+			"D05_true_walk",
+			"closest center follows independent physical radius",
+			true
+		],
+		[
+			"D05_true_walk",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"D05_true_dash",
+			"real path crosses A or stops at independent B collider",
+			true
+		],
+		[
+			"D05_true_dash",
+			"closest center follows independent physical radius",
+			true
+		],
+		[
+			"D05_true_dash",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"D05_true_detour",
+			"side route reaches far side",
+			true
+		],
+		[
+			"D05_true_detour",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"supply_square_(0.0, 0.0, 2.0)",
+			"stationary boundary and full overflow",
+			true
+		],
+		[
+			"supply_square_(-6.0, 0.0, 1.0)",
+			"stationary boundary and full overflow",
+			true
+		],
+		[
+			"supply_square_(6.0, 0.0, 7.0)",
+			"stationary boundary and full overflow",
+			true
+		],
+		[
+			"supply_square_(6.001, 0.0, 7.0)",
+			"stationary boundary and full overflow",
+			true
+		],
+		[
+			"supply_square_(0.0, 0.0, 0.99)",
+			"stationary boundary and full overflow",
+			true
+		],
+		[
+			"supply_rect_integral",
+			"normal and dash crossing integrate measured occupancy",
+			true
+		],
+		[
+			"supply_rect_integral",
+			"finite payments and clamped credit",
+			true
+		],
+		[
+			"supply_rect_integral",
+			"room exit retires supply and resource generation",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_false",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_false",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_false",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_false",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_true",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_true",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_true",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_true",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_false",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_false",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_false",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_false",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_true",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_true",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_true",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_true",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_false",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_false",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_false",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_false",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_true",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_true",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_true",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_true",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"guardian_contact_eligible",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_eligible",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_eligible",
+			"same shot retires exactly once",
+			true
+		],
+		[
+			"guardian_contact_unauthorized",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_unauthorized",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_player_first",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_player_first",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_player_first",
+			"same shot retires exactly once",
+			true
+		],
+		[
+			"guardian_contact_node_first",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_node_first",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_node_first",
+			"same shot retires exactly once",
+			true
+		],
+		[
+			"guardian_contact_pulse",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_pulse",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_pulse",
+			"same shot retires exactly once",
+			true
+		],
+		[
+			"guardian_contact_intercept",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_intercept",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_intercept",
+			"same shot retires exactly once",
+			true
+		],
+		[
+			"guardian_contact_paid_white",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_paid_white",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"pulse_cannot_repair_guard",
+			"pulse leaves damaged integrity intact",
+			true
+		],
+		[
+			"body_node_tie_false",
+			"single owner consumes tie candidate",
+			true
+		],
+		[
+			"body_node_tie_true",
+			"single owner consumes tie candidate",
+			true
+		]
+	],
+	"display_frames": 60248,
+	"engine": "4.7.2-stable (official)",
+	"failures": [],
+	"steps": 25045
+}

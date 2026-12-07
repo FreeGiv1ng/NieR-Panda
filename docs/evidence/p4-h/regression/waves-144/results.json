@@ -1,0 +1,217 @@
+{
+  "checks": [
+    {
+      "assertion": "production sequence starts",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "30.5 seconds with no safe birth cannot finish or drop any reservation",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "wave 1 enrolled all authored identities",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "all held spawns resolved",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "next wave warning reservations start on last death instant",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "next wave remains active before first birth",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "wave 2 enrolled all authored identities",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "all held spawns resolved",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "next wave warning reservations start on last death instant",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "next wave remains active before first birth",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "wave 3 enrolled all authored identities",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "all held spawns resolved",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "six total live bodies and held warnings",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "real tied node death wins, otherwise complete third clear wins",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "single terminal stops supply at actual integrity",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "success uses measured absolute time beyond old deadline",
+      "case": "guard variable absolute terminal",
+      "passed": true
+    },
+    {
+      "assertion": "production sequence starts",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "wave 1 enrolled all authored identities",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "all held spawns resolved",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "next wave warning reservations start on last death instant",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "next wave remains active before first birth",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "wave 2 enrolled all authored identities",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "all held spawns resolved",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "next wave warning reservations start on last death instant",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "next wave remains active before first birth",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "wave 3 enrolled all authored identities",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "all held spawns resolved",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "six total live bodies and held warnings",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "real tied node death wins, otherwise complete third clear wins",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "single terminal stops supply at actual integrity",
+      "case": "guard last clear node tie",
+      "passed": true
+    },
+    {
+      "assertion": "production sequence starts",
+      "case": "real warning point occupied before birth",
+      "passed": true
+    },
+    {
+      "assertion": "player occupation prevents birth and restarts telegraph on alternate point",
+      "case": "real warning point occupied before birth",
+      "passed": true
+    },
+    {
+      "assertion": "three deaths with required reservation still pending do not advance",
+      "case": "real warning point occupied before birth",
+      "passed": true
+    },
+    {
+      "assertion": "replacement point completes full safe warning",
+      "case": "real warning point occupied before birth",
+      "passed": true
+    },
+    {
+      "assertion": "production sequence starts",
+      "case": "side shield copy and delayed six-slot deployment",
+      "passed": true
+    },
+    {
+      "assertion": "protected gun takes zero while source survives",
+      "case": "side shield copy and delayed six-slot deployment",
+      "passed": true
+    },
+    {
+      "assertion": "real shield death and first clear permit six new bodies",
+      "case": "side shield copy and delayed six-slot deployment",
+      "passed": true
+    },
+    {
+      "assertion": "live six defer copy without spending room budget",
+      "case": "side shield copy and delayed six-slot deployment",
+      "passed": true
+    },
+    {
+      "assertion": "safe delayed first child enrolled after slot release",
+      "case": "side shield copy and delayed six-slot deployment",
+      "passed": true
+    },
+    {
+      "assertion": "second real child completes finite copy budget",
+      "case": "side shield copy and delayed six-slot deployment",
+      "passed": true
+    },
+    {
+      "assertion": "both mandatory offspring keep exit locked after source death",
+      "case": "side shield copy and delayed six-slot deployment",
+      "passed": true
+    },
+    {
+      "assertion": "all necessary side actors settle with no guard or countdown",
+      "case": "side shield copy and delayed six-slot deployment",
+      "passed": true
+    }
+  ],
+  "displayed_frames": 6717,
+  "engine": "4.7.2-stable (official)",
+  "failed": 0
+}

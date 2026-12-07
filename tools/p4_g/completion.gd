@@ -22,7 +22,7 @@ func play() -> bool:
 		return false
 	observe_room()
 	if scenario == "unchanged-boss":
-		return check("拒绝时保留的第4代跨进程真实恢复",s.card == &"ACCESS" and s.combat.hp == 5 and s.combat.max_hp == 5
+		return check("拒绝时保留的原代跨进程真实恢复",s.card == &"ACCESS" and s.combat.hp == 5 and s.combat.max_hp == 5
 				and s.grid.snapshot() == seed_slot.snapshot.world and s.grid.infected("B.ROOT") and s.boss == null,where())
 	var outcome := []
 	flow.resolved.connect(func(kind,gen,at,detail):
@@ -36,12 +36,12 @@ func play() -> bool:
 		return false
 	var released := media.release_lock()
 	var diag: Dictionary = media.last_write_failure.duplicate(true)
-	if not check("真实三阶段结束后同槽发布被拒，胜利、净化和第4代文件保留",released and not media.timed_out
+	if not check("真实三阶段结束后同槽发布被拒，胜利、净化和原代文件保留",released and not media.timed_out
 			and flow.victory_locked and not flow.completion_saved and s.suspended and not s.resources.active
 			and s.combat.shots.is_empty() and s.combat.hp > 0 and not s.grid.infected("B.ROOT")
 			and flow.slot_info() == seed_slot and ui.page == "complete" and ui._body.text.contains("战前检查点")
 			and diag.get("stage") == "publish_candidate" and diag.godot_error != OK and diag.before == diag.after
-			and diag.expected_generation == 5 and diag.cleanup.record_error == OK and diag.cleanup.directory_error != OK
+			and diag.expected_generation == seed_slot.generation + 1 and diag.cleanup.record_error == OK and diag.cleanup.directory_error != OK
 			and outcome.map(func(e): return e[0]) == ["victory_locked","final_root_released"],[where(),diag,outcome]):
 		return false
 	media.armed = false
@@ -51,7 +51,7 @@ func play() -> bool:
 	if not press_button("重试写入"):
 		return false
 	var final: Dictionary = flow.slot_info()
-	return check("原窗口只重写完成档，根、生命、资源和容量无重复收益",final.state == "completed" and final.generation == 5
+	return check("原窗口只重写完成档，根、生命、资源和容量无重复收益",final.state == "completed" and final.generation == seed_slot.generation + 1
 			and final.snapshot.hp == hp and final.snapshot.max_hp == 5 and final.snapshot.energy == energy
 			and final.snapshot.world == world and s.grid.snapshot() == world and s.combat.hp == hp and s.resources.energy == energy
 			and not world.spent.has("Capacity") and not flow.retry_completion()

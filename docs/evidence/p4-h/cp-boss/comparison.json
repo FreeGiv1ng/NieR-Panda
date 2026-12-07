@@ -1,0 +1,42 @@
+[
+  {
+    "case": "lock-six/denied-old",
+    "checks": 6,
+    "steps": 0,
+    "bytes": 17291,
+    "lines": 13,
+    "sha256": "03949f5f221d5afccd80e297417837f0a064d99ca30504fb29721fe2f89c6d16"
+  },
+  {
+    "case": "lock-six/reload",
+    "checks": 6,
+    "steps": 0,
+    "bytes": 18045,
+    "lines": 13,
+    "sha256": "d870dcc14e2e413353a91efdc34371dc7014d74f0379d4894129f4af32e62a5a"
+  },
+  {
+    "case": "lock-six/write",
+    "checks": 21,
+    "steps": 844,
+    "bytes": 6553675,
+    "lines": 3704,
+    "sha256": "00789fb93c9548708a62db08c445c60e7eb7842124e5b48b3fedfdb6501f7dc0"
+  },
+  {
+    "case": "old-five/reload",
+    "checks": 6,
+    "steps": 0,
+    "bytes": 16962,
+    "lines": 13,
+    "sha256": "06fef10ba81b2e9e3a8c0c48f0178a9f934e5447a4f0c9a045f1297bf587b675"
+  },
+  {
+    "case": "old-five/write",
+    "checks": 20,
+    "steps": 844,
+    "bytes": 6551205,
+    "lines": 3702,
+    "sha256": "210079e6b2dc39ab1bfa770a99b72dacbc61dcd09781d232f93cf443c073ce93"
+  }
+]
