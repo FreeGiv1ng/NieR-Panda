@@ -1,0 +1,111 @@
+{
+  "input/1/1": {
+    "first_step": 3801,
+    "count": 626,
+    "first_values": [
+      518.09375,
+      518.496826171875
+    ]
+  },
+  "r3_state/aim_ground/2": {
+    "first_step": 3801,
+    "count": 627,
+    "first_values": [
+      -0.3266735076904297,
+      -0.3374958038330078
+    ]
+  },
+  "r3_state/view_sector_focus_and_depth/0": {
+    "first_step": 3801,
+    "count": 627,
+    "first_values": [
+      -47.67667770385742,
+      -47.6875
+    ]
+  },
+  "step/camera/0/2": {
+    "first_step": 3801,
+    "count": 627,
+    "first_values": [
+      16.639793395996094,
+      16.628971099853516
+    ]
+  },
+  "step/motion/2/0": {
+    "first_step": 3801,
+    "count": 627,
+    "first_values": [
+      0.8650559782981873,
+      0.8655665516853333
+    ]
+  },
+  "step/motion/2/2": {
+    "first_step": 3801,
+    "count": 615,
+    "first_values": [
+      0.5016754865646362,
+      0.5007940530776978
+    ]
+  },
+  "r3_state/view_sector_focus_and_depth/1": {
+    "first_step": 4326,
+    "count": 102,
+    "first_values": [
+      21.0,
+      20.998817443847656
+    ]
+  },
+  "step/camera/0/1": {
+    "first_step": 4326,
+    "count": 102,
+    "first_values": [
+      39.736454010009766,
+      39.73457336425781
+    ]
+  },
+  "r3_state/pointer_valid": {
+    "first_step": 4411,
+    "count": 17,
+    "first_values": [
+      true,
+      false
+    ]
+  },
+  "-recovery": {
+    "first_step": 4424,
+    "count": 1,
+    "first_values": [
+      null,
+      null
+    ]
+  },
+  "-phase": {
+    "first_step": 4425,
+    "count": 1,
+    "first_values": [
+      null,
+      null
+    ]
+  },
+  "step/phase": {
+    "first_step": 4425,
+    "count": 3,
+    "first_values": [
+      "boundary",
+      "clear"
+    ]
+  },
+  "finish/1/1": {
+    "first_step": 4427,
+    "count": 1,
+    "first_values": [
+      "boundary",
+      "clear"
+    ]
+  },
+  "finish/2": {
+    "first_step": 4427,
+    "count": 1,
+    "first_values": "see complete traces"
+  }
+}

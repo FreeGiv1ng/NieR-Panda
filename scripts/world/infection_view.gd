@@ -30,6 +30,8 @@ func setup(world: World, room_id: String) -> void:
 	room = room_id
 	for id: String in grid.zones:
 		var zone: Dictionary = grid.zones[id]
+		if id == "REST.F" and not grid.capacity_content_enabled:
+			continue
 		if zone.room != room or (zone.original.is_empty() and id != "R3.S"):
 			continue
 		var region := Region.new()
@@ -42,6 +44,8 @@ func setup(world: World, room_id: String) -> void:
 		regions[id] = region
 	for id: String in Config.FUNCTIONS:
 		var row: Array = Config.FUNCTIONS[id]
+		if id in Config.SHOULD and not grid.capacity_content_enabled:
+			continue
 		if row[1] != room or row[2] == null:
 			continue
 		var obj := Entity.new()

@@ -1,0 +1,456 @@
+{
+  "checks": [
+    {
+      "assertion": "initial roster installed",
+      "case": "occupied G1 then safe G2",
+      "passed": true
+    },
+    {
+      "assertion": "three initial identities enrolled and sealed",
+      "case": "occupied G1 then safe G2",
+      "passed": true
+    },
+    {
+      "assertion": "real coordinates and HP R4.S-V01",
+      "case": "occupied G1 then safe G2",
+      "passed": true
+    },
+    {
+      "assertion": "real coordinates and HP R4.S-V02",
+      "case": "occupied G1 then safe G2",
+      "passed": true
+    },
+    {
+      "assertion": "real coordinates and HP R4.N01",
+      "case": "occupied G1 then safe G2",
+      "passed": true
+    },
+    {
+      "assertion": "only the shooter has ordinary protection",
+      "case": "occupied G1 then safe G2",
+      "passed": true
+    },
+    {
+      "assertion": "full visible marker at G1 starts at first reservation",
+      "case": "occupied G1 then safe G2",
+      "passed": true
+    },
+    {
+      "assertion": "unactivated warning consumes no cumulative count or roster identity",
+      "case": "occupied G1 then safe G2",
+      "passed": true
+    },
+    {
+      "assertion": "occupancy at activation cancels G1 and restarts all 0.9 seconds at G2",
+      "case": "occupied G1 then safe G2",
+      "passed": true
+    },
+    {
+      "assertion": "only actual G2 birth enters budget and roster, with one vulnerable HP",
+      "case": "occupied G1 then safe G2",
+      "passed": true
+    },
+    {
+      "assertion": "one effective hit kills child and only releases live slot",
+      "case": "occupied G1 then safe G2",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "both G1 and G2 unavailable across multiple periods",
+      "passed": true
+    },
+    {
+      "assertion": "two blocked candidates across periods retain a single waiting request",
+      "case": "both G1 and G2 unavailable across multiple periods",
+      "passed": true
+    },
+    {
+      "assertion": "clearance starts a fresh warning and activates exactly one child",
+      "case": "both G1 and G2 unavailable across multiple periods",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "full source and room budgets",
+      "passed": true
+    },
+    {
+      "assertion": "two actual children consume both budgets",
+      "case": "full source and room budgets",
+      "passed": true
+    },
+    {
+      "assertion": "single generation unprotected one HP chase @copy/R4.S-V01/1",
+      "case": "full source and room budgets",
+      "passed": true
+    },
+    {
+      "assertion": "single generation unprotected one HP chase @copy/R4.S-V01/2",
+      "case": "full source and room budgets",
+      "passed": true
+    },
+    {
+      "assertion": "necessary child keeps chasing and holds gate after all initial enemies die",
+      "case": "full source and room budgets",
+      "passed": false
+    },
+    {
+      "assertion": "no refills or late reservations",
+      "case": "full source and room budgets",
+      "passed": true
+    },
+    {
+      "assertion": "last required identity opens mission once, no healing or threats",
+      "case": "full source and room budgets",
+      "passed": false
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "source death vs birth -0.001",
+      "passed": true
+    },
+    {
+      "assertion": "source death before or within birth group cancels uncommitted identity",
+      "case": "source death vs birth -0.001",
+      "passed": true
+    },
+    {
+      "assertion": "zero or one actual birth can complete room",
+      "case": "source death vs birth -0.001",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "source death vs birth 0.000",
+      "passed": true
+    },
+    {
+      "assertion": "source death before or within birth group cancels uncommitted identity",
+      "case": "source death vs birth 0.000",
+      "passed": true
+    },
+    {
+      "assertion": "zero or one actual birth can complete room",
+      "case": "source death vs birth 0.000",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "source death vs birth 0.001",
+      "passed": true
+    },
+    {
+      "assertion": "source death before or within birth group cancels uncommitted identity",
+      "case": "source death vs birth 0.001",
+      "passed": true
+    },
+    {
+      "assertion": "zero or one actual birth can complete room",
+      "case": "source death vs birth 0.001",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "H-03 early pulse then real eligibility and geometric boundary",
+      "passed": true
+    },
+    {
+      "assertion": "starts infected",
+      "case": "H-03 early pulse then real eligibility and geometric boundary",
+      "passed": false
+    },
+    {
+      "assertion": "paid R4 pulse precleans through gate and cannot claim during battle",
+      "case": "H-03 early pulse then real eligibility and geometric boundary",
+      "passed": true
+    },
+    {
+      "assertion": "actual R4 completion unlocks H-03",
+      "case": "H-03 early pulse then real eligibility and geometric boundary",
+      "passed": true
+    },
+    {
+      "assertion": "directed LINK-04 start [1.101, 4]",
+      "case": "H-03 early pulse then real eligibility and geometric boundary",
+      "passed": true
+    },
+    {
+      "assertion": "claim at inclusive radius only when wounded [1.101, 4]",
+      "case": "H-03 early pulse then real eligibility and geometric boundary",
+      "passed": true
+    },
+    {
+      "assertion": "directed LINK-04 start [1.1, 4]",
+      "case": "H-03 early pulse then real eligibility and geometric boundary",
+      "passed": true
+    },
+    {
+      "assertion": "claim at inclusive radius only when wounded [1.1, 4]",
+      "case": "H-03 early pulse then real eligibility and geometric boundary",
+      "passed": true
+    },
+    {
+      "assertion": "directed LINK-04 start [1.1, 5]",
+      "case": "H-03 early pulse then real eligibility and geometric boundary",
+      "passed": true
+    },
+    {
+      "assertion": "claim at inclusive radius only when wounded [1.1, 5]",
+      "case": "H-03 early pulse then real eligibility and geometric boundary",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset -0.00001 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset -0.00001 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset -0.00001 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset -0.00001 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset -0.00001 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset -0.00001 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset -0.00001 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset -0.00001 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset -0.00001 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset -0.00001 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset -0.00001 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset -0.00001 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset -0.00001 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset -0.00001 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset -0.00001 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset -0.00001 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset 0.0 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset 0.0 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset 0.0 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset 0.0 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset 0.0 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset 0.0 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset 0.0 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset 0.0 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset 0.0 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset 0.0 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset 0.0 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset 0.0 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset 0.0 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset 0.0 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset 0.0 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset 0.0 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset 0.00001 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset 0.00001 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset 0.00001 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset 0.00001 reverse roster false reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset 0.00001 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset 0.00001 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset 0.00001 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset 0.00001 reverse roster false reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset 0.00001 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset 0.00001 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset 0.00001 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset 0.00001 reverse roster true reverse shots false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "DEC-055 offset 0.00001 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "pulse leaves protection live, both cores take white damage, protected N01 gives feedback and fires",
+      "case": "DEC-055 offset 0.00001 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "true contact order controls independent white damage at core death",
+      "case": "DEC-055 offset 0.00001 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "exactly one effective unprotected hit kills shooter",
+      "case": "DEC-055 offset 0.00001 reverse roster true reverse shots true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "lethal contact at final target group",
+      "passed": true
+    },
+    {
+      "assertion": "real same-instant player death locks failure",
+      "case": "lethal contact at final target group",
+      "passed": true
+    }
+  ],
+  "engine": "4.7.2-stable (official)",
+  "failed": 3
+}

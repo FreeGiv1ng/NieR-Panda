@@ -18,6 +18,9 @@ const ROOMS := {
 		["N03", "N03", Vector3(7,0,0), {"pattern":"YNYN"}],
 		["N01", "N01", Vector3(4,0,-4), {"first":1.10}],
 		["N04", "N04", Vector3(-9,0,-2), {}]],
+	"R4":[["S-V01", "S-V01", Vector3(-5,0,-2), {}],
+		["S-V02", "S-V02", Vector3(5,0,-4), {}],
+		["N01", "N01", Vector3(6,0,0), {}]],
 }
 
 
@@ -29,3 +32,19 @@ static func roster(card: String) -> Array:
 		result.append({"key":card + "." + row[0], "kind":row[1], "point":row[2],
 			"required":true, "overrides":config})
 	return result
+
+
+static func protections(card: String) -> Dictionary:
+	return {"R4.N01":"R4.S-V02"} if card == "R4" else {}
+
+
+static func sources(card: String) -> Dictionary:
+	if card != "R4":
+		return {}
+	return {"R4.S-V01":{"points":[Vector3(-7,0,0),Vector3(-3,0,0)],
+		"first":1.8,"interval":3.0,"warning":0.9,"child_kind":"N04",
+		"child_hp":HEALTH.N04,"total":2,"live":2,"required":true}}
+
+
+static func budget(card: String) -> int:
+	return 2 if card == "R4" else 0

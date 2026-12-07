@@ -1,0 +1,125 @@
+{
+  "base": "inputs.json",
+  "actual_project_deltas": {
+    "p4d-journal-final": {
+      "checked_paths": 582,
+      "omit_from_final_manifest": [],
+      "substitute_rows": []
+    },
+    "p4d-window-stage": {
+      "checked_paths": 581,
+      "omit_from_final_manifest": [
+        "tools/p4_d/combat_storage.py"
+      ],
+      "substitute_rows": [
+        {
+          "path": "tools/p4_d/combat.gd",
+          "git_blob": "a66b1b82a7a7e4271aebab8c67fd633f057af45d",
+          "sha256": "6ba8fabb9d59953f196d42f80195bc83e68d45df640af115ebe1952fb6555ff7",
+          "copy_sha256": "6ba8fabb9d59953f196d42f80195bc83e68d45df640af115ebe1952fb6555ff7"
+        },
+        {
+          "path": "tools/p4_d/combat.gd.uid",
+          "git_blob": "6557ad0527eae50e30205a296bfeadef9a1b472b",
+          "sha256": "c88fb3021ba6fe2891726ff941f1a34637472f2be129a9c9d04e6506490c1b33",
+          "copy_sha256": "c88fb3021ba6fe2891726ff941f1a34637472f2be129a9c9d04e6506490c1b33"
+        },
+        {
+          "path": "tools/p4_d/route.gd.uid",
+          "git_blob": "4707313a7f38979624890ace6c6d1acc750f8888",
+          "sha256": "2c20d5ff2d70821ac6892af8cfeb7e781a0b307af0eca99a74ee4e3ce9b1ea4e",
+          "copy_sha256": "2c20d5ff2d70821ac6892af8cfeb7e781a0b307af0eca99a74ee4e3ce9b1ea4e"
+        },
+        {
+          "path": "tools/p4_d/run_routes.py",
+          "git_blob": "e0213c1f58c74d0ef39b070efe65c860c6182217",
+          "sha256": "279d2b7be978d61809b9945a94520c6cab5f45629c11e6f1694f29cb9f381bda",
+          "copy_sha256": "279d2b7be978d61809b9945a94520c6cab5f45629c11e6f1694f29cb9f381bda"
+        }
+      ]
+    },
+    "p4d-history": {
+      "checked_paths": 579,
+      "omit_from_final_manifest": [
+        "tools/p4_d/combat_storage.py",
+        "tools/p4_d/storage.gd",
+        "tools/p4_d/storage.gd.uid"
+      ],
+      "substitute_rows": [
+        {
+          "path": "tools/p4_d/camera.gd.uid",
+          "git_blob": "4a0075ab74b4ce7eec2eadcc1c3cd7ccf765de11",
+          "sha256": "90ec588e23338f258632083341d0d800a1f87faccb549a2bb8afc36536b59277",
+          "copy_sha256": "90ec588e23338f258632083341d0d800a1f87faccb549a2bb8afc36536b59277"
+        },
+        {
+          "path": "tools/p4_d/camera_report.py",
+          "git_blob": "f2440b6cb48578fbc5a01426311773856cc0db34",
+          "sha256": "89f57a3fe9262a46ac1b2455f84b80f95cbf5774ec3c184ae862933238dc190a",
+          "copy_sha256": "89f57a3fe9262a46ac1b2455f84b80f95cbf5774ec3c184ae862933238dc190a"
+        },
+        {
+          "path": "tools/p4_d/camera_space.gd",
+          "git_blob": "c2ce16339ffca3c68fe8d572137c76d62aa4292d",
+          "sha256": "3ed65e6dfaee5232c34bd3ae143f1de1926ebc5432b8a4878bbc95f85c500979",
+          "copy_sha256": "3ed65e6dfaee5232c34bd3ae143f1de1926ebc5432b8a4878bbc95f85c500979"
+        },
+        {
+          "path": "tools/p4_d/camera_space.gd.uid",
+          "git_blob": "d77c45b0e26e4f242745585e0cd1cb0642b6517a",
+          "sha256": "697b5e9048e4be06001b54ea8fd2acac0fa1debc244ecddd4725b87e447542d5",
+          "copy_sha256": "697b5e9048e4be06001b54ea8fd2acac0fa1debc244ecddd4725b87e447542d5"
+        },
+        {
+          "path": "tools/p4_d/combat.gd",
+          "git_blob": "a66b1b82a7a7e4271aebab8c67fd633f057af45d",
+          "sha256": "6ba8fabb9d59953f196d42f80195bc83e68d45df640af115ebe1952fb6555ff7",
+          "copy_sha256": "6ba8fabb9d59953f196d42f80195bc83e68d45df640af115ebe1952fb6555ff7"
+        },
+        {
+          "path": "tools/p4_d/combat.gd.uid",
+          "git_blob": "6557ad0527eae50e30205a296bfeadef9a1b472b",
+          "sha256": "c88fb3021ba6fe2891726ff941f1a34637472f2be129a9c9d04e6506490c1b33",
+          "copy_sha256": "c88fb3021ba6fe2891726ff941f1a34637472f2be129a9c9d04e6506490c1b33"
+        },
+        {
+          "path": "tools/p4_d/route.gd",
+          "git_blob": "217afb4d6584b7595f1ec4da9d646a7522fb47f8",
+          "sha256": "6f5a721ecc09328dcd5101292225a95ee6eebc8cbb6f69588de8a1cfe9e0a0a8",
+          "copy_sha256": "6f5a721ecc09328dcd5101292225a95ee6eebc8cbb6f69588de8a1cfe9e0a0a8"
+        },
+        {
+          "path": "tools/p4_d/run_routes.py",
+          "git_blob": "e0213c1f58c74d0ef39b070efe65c860c6182217",
+          "sha256": "279d2b7be978d61809b9945a94520c6cab5f45629c11e6f1694f29cb9f381bda",
+          "copy_sha256": "279d2b7be978d61809b9945a94520c6cab5f45629c11e6f1694f29cb9f381bda"
+        }
+      ]
+    },
+    "p4d-edges": {
+      "checked_paths": 582,
+      "omit_from_final_manifest": [],
+      "substitute_rows": []
+    },
+    "p4d-camera": {
+      "checked_paths": 581,
+      "omit_from_final_manifest": [
+        "tools/p4_d/combat_storage.py"
+      ],
+      "substitute_rows": [
+        {
+          "path": "tools/p4_d/combat.gd",
+          "git_blob": "a66b1b82a7a7e4271aebab8c67fd633f057af45d",
+          "sha256": "6ba8fabb9d59953f196d42f80195bc83e68d45df640af115ebe1952fb6555ff7",
+          "copy_sha256": "6ba8fabb9d59953f196d42f80195bc83e68d45df640af115ebe1952fb6555ff7"
+        },
+        {
+          "path": "tools/p4_d/run_routes.py",
+          "git_blob": "e0213c1f58c74d0ef39b070efe65c860c6182217",
+          "sha256": "279d2b7be978d61809b9945a94520c6cab5f45629c11e6f1694f29cb9f381bda",
+          "copy_sha256": "279d2b7be978d61809b9945a94520c6cab5f45629c11e6f1694f29cb9f381bda"
+        }
+      ]
+    }
+  }
+}

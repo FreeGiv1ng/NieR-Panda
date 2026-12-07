@@ -9,6 +9,7 @@ const INERTIA := Config.INERTIA
 var zones := {} # stable ID -> immutable local definition and original offsets
 var revision := 0
 var configuration_error := ""
+var capacity_content_enabled := true
 var _state := {} # stable ID -> remaining offsets and anchor flag
 var _children := {}
 var _terminals := {}
@@ -100,6 +101,8 @@ func pulse(room: String, center: Vector3, radius: float = T.PULSE_RADIUS) -> Dic
 	for id: String in zones:
 		var zone: Dictionary = zones[id]
 		var to: Array = Config.FRAMES[zone.room]
+		if id == "REST.F" and not capacity_content_enabled:
+			continue
 		if from[0] != to[0] or id == "B.ROOT":
 			continue
 		var local := Vector2(center.x,center.z + float(from[1]) - float(to[1])) - Vector2(zone.center)
@@ -260,7 +263,7 @@ func function_state(id: String) -> String:
 		"crystal":
 			if _spent.has(id):
 				return "spent"
-			return "locked" if infected("REST.F") else "ready"
+			return "locked" if not capacity_content_enabled or infected("REST.F") else "ready"
 		"checkpoint":
 			return _checkpoints.get(id,"ready")
 		"portal":

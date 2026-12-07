@@ -1,0 +1,305 @@
+{
+  "engine": "4.7.2-stable (official)",
+  "route": "budget",
+  "steps": 5455,
+  "checks": 87,
+  "failures": [],
+  "restores": [
+    {
+      "at": 0.0,
+      "detail": {
+        "energy": 100.0,
+        "hp": 5,
+        "id": "CP-02",
+        "max_hp": 5,
+        "room": "REST"
+      },
+      "from_failed_room": "",
+      "generation": 4,
+      "tick": 4869,
+      "timing": {
+        "control_us": 10594,
+        "prepare_us": 191,
+        "read_validate_us": 698,
+        "rebuild_us": 9662
+      }
+    },
+    {
+      "at": 0.0,
+      "detail": {
+        "energy": 100.0,
+        "hp": 5,
+        "id": "CP-02",
+        "max_hp": 5,
+        "room": "REST"
+      },
+      "from_failed_room": "R4",
+      "generation": 6,
+      "tick": 5380,
+      "timing": {
+        "control_us": 10170,
+        "prepare_us": 174,
+        "read_validate_us": 743,
+        "rebuild_us": 9221
+      }
+    }
+  ],
+  "releases": [
+    {
+      "account_closed": true,
+      "card": "STORY",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 1,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "REST",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 2,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "LINK-04",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 3,
+      "orphans": 6,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "REST",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 4,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "R4",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 5,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "REST",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 6,
+      "orphans": 0,
+      "room_released": true
+    }
+  ],
+  "groups": {
+    "all": {
+      "p50_ms": 16.663,
+      "p95_ms": 17.0,
+      "p99_ms": 18.174,
+      "p100_ms": 141.965,
+      "n": 5325,
+      "above_16_67_ms": 2574,
+      "above_25_ms": 11,
+      "longest": {
+        "route_tick": "855",
+        "card": "R1",
+        "phase": "reconstruct",
+        "interval_us": "141965"
+      }
+    },
+    "r4_battle": {
+      "p50_ms": 16.663,
+      "p95_ms": 16.964,
+      "p99_ms": 17.605,
+      "p100_ms": 97.098,
+      "n": 941,
+      "above_16_67_ms": 459,
+      "above_25_ms": 3,
+      "longest": {
+        "route_tick": "3846",
+        "card": "R4",
+        "phase": "battle",
+        "interval_us": "97098"
+      }
+    },
+    "p02_reconstruct": {
+      "p50_ms": 16.656,
+      "p95_ms": 16.91,
+      "p99_ms": 42.848,
+      "p100_ms": 42.848,
+      "n": 81,
+      "above_16_67_ms": 37,
+      "above_25_ms": 3,
+      "longest": {
+        "route_tick": "3818",
+        "card": "R4",
+        "phase": "reconstruct",
+        "interval_us": "42848"
+      }
+    },
+    "p02_extract": {
+      "p50_ms": 16.674,
+      "p95_ms": 16.931,
+      "p99_ms": 18.456,
+      "p100_ms": 18.456,
+      "n": 78,
+      "above_16_67_ms": 42,
+      "above_25_ms": 0,
+      "longest": {
+        "route_tick": "5403",
+        "card": "REST",
+        "phase": "extract",
+        "interval_us": "18456"
+      }
+    }
+  },
+  "r4_live_actors": 5,
+  "long_frames": [
+    {
+      "route_tick": "297",
+      "card": "T2",
+      "phase": "battle",
+      "interval_us": "42354"
+    },
+    {
+      "route_tick": "855",
+      "card": "R1",
+      "phase": "reconstruct",
+      "interval_us": "141965"
+    },
+    {
+      "route_tick": "1172",
+      "card": "R1",
+      "phase": "battle",
+      "interval_us": "49960"
+    },
+    {
+      "route_tick": "3818",
+      "card": "R4",
+      "phase": "reconstruct",
+      "interval_us": "42848"
+    },
+    {
+      "route_tick": "3846",
+      "card": "R4",
+      "phase": "battle",
+      "interval_us": "97098"
+    },
+    {
+      "route_tick": "3955",
+      "card": "R4",
+      "phase": "battle",
+      "interval_us": "55323"
+    },
+    {
+      "route_tick": "4870",
+      "card": "REST",
+      "phase": "passage",
+      "interval_us": "74420"
+    },
+    {
+      "route_tick": "4916",
+      "card": "R4",
+      "phase": "reconstruct",
+      "interval_us": "25059"
+    },
+    {
+      "route_tick": "5053",
+      "card": "R4",
+      "phase": "battle",
+      "interval_us": "25033"
+    },
+    {
+      "route_tick": "5382",
+      "card": "REST",
+      "phase": "passage",
+      "interval_us": "48539"
+    },
+    {
+      "route_tick": "5429",
+      "card": "R4",
+      "phase": "reconstruct",
+      "interval_us": "25426"
+    }
+  ],
+  "peak_player_shots": 6,
+  "peak_enemy_shots": 2,
+  "peak_created": 2,
+  "peak_live_children": 2,
+  "peak_pending": 1,
+  "peak_combined": 6,
+  "events_by_generation": {
+    "combat": {
+      "target_hit": 2
+    },
+    "3": {
+      "reserved": 2,
+      "warning": 2,
+      "unprotect": 1,
+      "activated": 2,
+      "copy_committed": 2,
+      "copy_exited": 2
+    },
+    "5": {
+      "reserved": 2,
+      "warning": 2,
+      "activated": 2,
+      "copy_committed": 2
+    }
+  },
+  "sync_us": {
+    "battle": {
+      "count": 944,
+      "p50_us": 35,
+      "p95_us": 57,
+      "p99_us": 90,
+      "p100_us": 125
+    },
+    "with_warning_or_wait": {
+      "count": 216,
+      "p50_us": 51,
+      "p95_us": 68,
+      "p99_us": 90,
+      "p100_us": 121
+    },
+    "with_children": {
+      "count": 617,
+      "p50_us": 30,
+      "p95_us": 57,
+      "p99_us": 79,
+      "p100_us": 115
+    }
+  },
+  "r4_combat_step_us": {
+    "count": 944,
+    "p50_us": 108,
+    "p95_us": 245,
+    "p99_us": 413,
+    "p100_us": 20558
+  },
+  "screens": {
+    "extract.png": "0c19ac8895f3cb5e4a9bf91efd9ec0d84c359ec9e9bb1ac596adc48a7d02c648",
+    "failure.png": "2fc06b07ac0295d05e61db5989e68761f4906066a4a998395236211a80517aeb",
+    "LINK-04-boundary.png": "123f48aed8331a78b4f613a43c3b3d97053a74c456a61aebbc57665358f2ac59",
+    "LINK-04-H03.png": "ca7a30de40c3ecd7eb9a68d9668cef40059dac94d364bcacd3f78fc4681043bd",
+    "LINK-04-passage.png": "0c25934b06fe8555c6be3881e5b74a75a1c95715ed2d500860e9b3801135ad6c",
+    "R4-battle.png": "81dcdcae7d3b42d3e13affe117ff84ac9adc897f7bed5bd69f03bf3b9b4c7ed1",
+    "R4-clear.png": "5aee2c46bc2c13c8bfdc98563ef93dc1b64fc587fc568934b9424d6215585d1d",
+    "R4-copy-warning.png": "d4ac9917c1fe48a2257745b0477f3f86ce5b8047c3791ae836040e2f599a9d8c",
+    "R4-full-budget.png": "dfb6739503957da561ee1996e56cc0e2f7a045045e7a259d3bbc6d7b68c5aaa5",
+    "R4-prepare.png": "3bb65231b2163dca0b01aac4c8945db860991d45fdc653f8d63a0c23dc5248d1",
+    "R4-protected-impact.png": "9475b65bd87c39b0bb4738e6e9820e5b0de9144c2d0e5559bec7df3df6127d26",
+    "reconstruct.png": "37bf1362eb5c31dfbb363457a936af85328ebf00b2855170fef62c056c6126c2",
+    "REST-after-R4-failure.png": "5fccd89a6a936921358eb1c52612d19534066b511b283a8d7c7cd3c207c5990d",
+    "REST-passage.png": "c564a35da4985a195c6cfec1c00306f991c94bfcaf052061382a18abf0dae4af"
+  }
+}

@@ -9,11 +9,11 @@ import re
 import subprocess
 import tempfile
 
-def run(args, mode, rate, scratch, folder):
+def run(args, mode, rate, scratch, folder, script="res://tools/p4_c/route.gd"):
     folder.mkdir(parents=True,exist_ok=False)
     env=dict(os.environ,APPDATA=str(scratch),LOCALAPPDATA=str(scratch))
     cmd=[args.godot,"--headless","--fixed-fps",str(rate),"--path",str(args.project),
-         "--log-file",str(scratch/"godot.log"),"--script","res://tools/p4_c/route.gd","--",
+         "--log-file",str(scratch/"godot.log"),"--script",script,"--",
          folder.as_posix(),(scratch/"slot").as_posix(),mode]
     proc=subprocess.run(cmd,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,timeout=180)
     msg=re.sub(r"\x1b\[[0-9;]*m","",proc.stdout.decode("utf8","replace"))

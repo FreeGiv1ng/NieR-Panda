@@ -1,10 +1,12 @@
 # 正式场景、会话与玩家控制
 
-Godot 4.7.2 的 F5 进入正式流程。首次游戏从 T1 (0,0,4) 出发，WASD 移动，鼠标即时瞄准，−Z 为推进方向。P4-C 从 R2 经 H-02 连接 R3，止于休整区入口前。根 `main.tscn` 保留 P3 的 R1 单房入口，历史专项继续使用当时的配置。[正式入口](../scenes/game/campaign.tscn) · [P3-A 架构验收](evidence/p3-a/README.md) · [P3-B 实现与复现](evidence/p3-b/README.md)
+Godot 4.7.2 的 F5 进入正式流程。首次游戏从 T1 (0,0,4) 出发，WASD 移动，鼠标即时瞄准，−Z 为推进方向。P4-D 从 R3 北门连到休整区，经 P-02 实际重建 PROCESS 扇区，R4 清场后开放 H-03 及 R5 接入口。根 `main.tscn` 保留 P3 的 R1 单房入口，历史专项继续使用当时的配置。[正式入口](../scenes/game/campaign.tscn) · [P4-D 工程](evidence/p4-d/README.md) · [P3-A 架构验收](evidence/p3-a/README.md) · [P3-B 实现与复现](evidence/p3-b/README.md)
 
 正式 R3 在准备期携带世界格集合，允许折返，传播截止为无穷。跨过激活线后部署四个稳定身份，锁门并从开战时刻安排首次传播。HUD 读取现有 InfectionWorld 的五区比例；RoomMission 统一判断存活、必要名单与当前比例。F5 在失败物理步开放已有重试界面，使同一次死亡在不同绘制率下均可于同一物理步确认。M→L 机位独立平移与改变镜距，按区域坐标跨帧保留滤波队列。本卡门边满速与连闪的入场延迟已获用户接受。[正式时序与回归](evidence/p4-c/README.md) · [接受范围](DECISIONS.md#dec-122)
 
 ## P4-B 区域与会话
+
+P4-D 复用 RunRecovery 的候选发布与单槽代次。CP-02 成功提交后或明确跳过后，P-02 接收 E 输入，抽离与重组各 0.45 逻辑秒。恢复 CP-02 时按快照重建休整区、R2/R3 已封入口与 P-02 资格。F5 按当前批次控制 F / 容量内容的显示、净化与领取；历史试件保留原配置与存档格式。复制配置可为本源的实际子代覆盖 HP，统一部署器仍在实际激活后登记必要身份并消费预算。[正式编排](../scripts/levels/p4_b_flow.gd) · [部署](../scripts/enemies/deployment.gd) · [事务与读回](evidence/p4-d/storage/README.md)
 
 | 部件 | 正式运行职责 |
 | --- | --- |

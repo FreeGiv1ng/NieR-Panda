@@ -1,0 +1,73 @@
+{
+  "runs": [
+    {
+      "mode": "suppress",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 20256758,
+      "lines": 18216,
+      "sha256": "ddadbd0ee2e23724370a6112169fbff9d8bca5a648dde6568f444fb7790880f7",
+      "checks": 71,
+      "failures": [],
+      "steps": 4958,
+      "display_frames": 2480,
+      "passed": true
+    },
+    {
+      "mode": "readback",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 120189,
+      "lines": 278,
+      "sha256": "40699bc521b3b2bad9a34b9061ac0645289cef5c788a9775e7dec4276bd53744",
+      "checks": 10,
+      "failures": [],
+      "steps": 75,
+      "display_frames": 38,
+      "passed": true
+    },
+    {
+      "mode": "shield",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 20776187,
+      "lines": 18446,
+      "sha256": "06ee92cc42f4648ee1800a11ec1346ec3134cd4be05eb7c70db7212fc8c8ae13",
+      "checks": 71,
+      "failures": [],
+      "steps": 5013,
+      "display_frames": 2507,
+      "passed": true
+    },
+    {
+      "mode": "budget",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 22393897,
+      "lines": 20586,
+      "sha256": "fff54565fc361b53e767595e9f0d4ea84b820303de7d37f57bd40599d4cf7d52",
+      "checks": 86,
+      "failures": [
+        "\u6e05\u9664\u6838\u5fc3\u3001\u5c04\u624b\u3001\u6e90\u540e\uff0c\u5b58\u6d3b\u5fc5\u8981\u5b50\u4ee3\u7ee7\u7eed\u963b\u6b62\u5f00\u95e8"
+      ],
+      "steps": 5465,
+      "display_frames": 2733,
+      "passed": false
+    },
+    {
+      "mode": "skip_failure",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 18193216,
+      "lines": 15570,
+      "sha256": "ee8aea2c7f329b95ec768122753391fada96e13a7d1912cb40850d9f05522ee6",
+      "checks": 68,
+      "failures": [],
+      "steps": 4317,
+      "display_frames": 2159,
+      "passed": true
+    }
+  ],
+  "exact_bytes_equal": {},
+  "passed": false
+}

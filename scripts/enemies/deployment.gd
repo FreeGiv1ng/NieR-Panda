@@ -127,8 +127,10 @@ func _valid_source(def) -> bool:
 	if not def is Dictionary or not _valid_points(def.get("points")) or def.get("child_kind","N04") not in ORDINARY:
 		return false
 	for field in def:
-		if field not in ["points","child_kind","required","total","live","first","warning","interval"]:
+		if field not in ["points","child_kind","child_hp","required","total","live","first","warning","interval"]:
 			return false
+	if def.has("child_hp") and (not def.child_hp is int or def.child_hp < 1):
+		return false
 	if not def.get("total",2) is int or not def.get("live",2) is int or def.get("total",2) < 0 or def.get("live",2) < 0:
 		return false
 	if not def.get("required",true) is bool or not _positive(def.get("first",2.0),true):
@@ -247,7 +249,10 @@ func advance(at: float, player: Vector3) -> void:
 			continue
 		src.sequence += 1
 		var child := "%s%s/%d" % [COPY_PREFIX,key,src.sequence]
-		_reserve({"key":child,"kind":src.child_kind,"required":src.required},src.points,key,at,src.warning,INF,at)
+		var row := {"key":child,"kind":src.child_kind,"required":src.required}
+		if src.has("child_hp"):
+			row.overrides = {"hp":src.child_hp}
+		_reserve(row,src.points,key,at,src.warning,INF,at)
 	for key: String in pending.keys():
 		var req: Dictionary = pending[key]
 		if req.due > at:

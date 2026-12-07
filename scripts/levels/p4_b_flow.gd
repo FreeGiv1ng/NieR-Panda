@@ -14,6 +14,7 @@ var _next_marker_attempt := 0.0
 
 func start_campaign(seed_value: int) -> bool:
 	session.room_factory = Area.create
+	session.capacity_content_enabled = false
 	if not session.start(_spec("T1"), seed_value):
 		return false
 	_reset_phase()
@@ -30,8 +31,8 @@ func new_game(confirmed: bool, skip_tutorial := false) -> bool:
 func retry() -> bool:
 	if session.card not in [&"T1", &"T2"] or failure_reason().is_empty():
 		var record := slot_info()
-		if record.state != "checkpoint" or record.snapshot.checkpoint != "CP-01":
-			return _reject("当前阶段没有可恢复的 CP-01")
+		if record.state != "checkpoint" or record.snapshot.checkpoint not in ["CP-01", "CP-02"]:
+			return _reject("当前阶段没有可恢复的检查点")
 	if not super.retry():
 		return false
 	_reset_phase()
@@ -55,6 +56,10 @@ func _reset_phase() -> void:
 		if not played_t2:
 			_sealed_entries.STORY_ENTRY = true
 		_enter_story()
+	elif session.card == &"REST":
+		_sealed_entries.R2_ENTRY = true
+		_sealed_entries.R3_ENTRY = true
+		phase = "passage"
 	else:
 		phase = "prepare"
 	_refresh_gates()
@@ -96,7 +101,7 @@ func advance(delta: float) -> void:
 	if phase == "prepare":
 		var edge: float = session.room.clear_rows * 0.5 - 2.0
 		if position.z < edge:
-			if not session.deploy_enemies(Cards.roster(card), {}, {}, 0):
+			if not session.deploy_enemies(Cards.roster(card), Cards.protections(card), Cards.sources(card), Cards.budget(card)):
 				phase = "error"
 				last_error = "必要敌人部署失败 · " + card
 				session.suspend_controls(true)
@@ -147,11 +152,22 @@ func _walk(card: String, p: Vector3) -> void:
 		"R3":
 			if phase == "prepare" and p.z > 10.5:
 				_cross("LINK-03")
-			elif phase == "clear" and p.z <= -13.5:
+			elif phase == "clear" and p.z < -14.5:
+				_cross("REST")
+		"REST":
+			if p.z > 6.5:
+				_cross("R3")
+		"R4":
+			if phase == "clear" and p.z < -8.5:
+				_cross("LINK-04")
+		"LINK-04":
+			if p.z > 2.5:
+				_cross("R4")
+			elif phase == "passage" and p.z <= -1.5:
 				phase = "boundary"
 				_event("delivery_boundary", {"room":card})
-			elif phase == "boundary" and p.z > -10.5:
-				phase = "clear"
+			elif phase == "boundary" and p.z > -1.5:
+				phase = "passage"
 
 
 func _cross(destination: String) -> void:
@@ -167,7 +183,7 @@ func _cross(destination: String) -> void:
 		phase = "clear"
 	elif destination == "STORY":
 		_enter_story()
-	elif destination.begins_with("LINK-"):
+	elif destination == "REST" or destination.begins_with("LINK-"):
 		phase = "passage"
 	else:
 		phase = "prepare"
@@ -186,6 +202,8 @@ func _refresh_gates() -> void:
 		gates[id] = session.grid.room_terminal(id) != "success"
 	if session.room.sector == "DATA":
 		gates.R3 = session.grid.room_terminal("R3") != "success"
+	elif session.room.sector == "PROCESS":
+		gates.R4 = session.grid.room_terminal("R4") != "success"
 	gates.STORY = not session.grid.access_ready("P-01")
 	if gates != closed_gates:
 		closed_gates = gates
@@ -194,7 +212,7 @@ func _refresh_gates() -> void:
 
 
 func interact() -> bool:
-	if not modal.is_empty() or session.card != &"STORY":
+	if not modal.is_empty() or session.card not in [&"STORY", &"REST"]:
 		return false
 	if phase == "story":
 		if not acknowledge_story():
@@ -203,13 +221,18 @@ func interact() -> bool:
 		session.suspend_controls(false)
 		_event("independent_execution", {"room":"STORY"})
 		return true
-	if phase == "passage" and session.grid.access_ready("P-01"):
+	var portal := "P-02" if session.card == &"REST" else "P-01"
+	if phase == "passage" and session.grid.access_ready(portal):
 		var p: Vector3 = session.room.get_node("Cleaner").position
-		if p.distance_to(Area.PORTAL_POINT) <= 1.1:
+		var center := Area.PORTAL_POINT
+		if portal == "P-02":
+			var point: Vector2 = World.Config.FUNCTIONS[portal][2]
+			center = Vector3(point.x, 0, point.y)
+		if p.distance_to(center) <= 1.1:
 			phase = "extract"
 			_transfer_age = 0.0
 			session.suspend_controls(true)
-			_event("transfer_departure", {"portal":"P-01"})
+			_event("transfer_departure", {"portal":portal})
 			return true
 	return false
 
@@ -223,10 +246,12 @@ func _advance_transfer(delta: float) -> void:
 	if _transfer_age + 1e-12 < TRANSFER_SECONDS:
 		return
 	if phase == "extract":
-		if not super.transition("R1"):
+		var portal := "P-02" if session.card == &"REST" else "P-01"
+		var destination := "R4" if portal == "P-02" else "R1"
+		if not super.transition(destination):
 			phase = "passage"
 			session.suspend_controls(false)
-			_event("transfer_failed", {"portal":"P-01", "reason":last_error})
+			_event("transfer_failed", {"portal":portal, "reason":last_error})
 			return
 		phase = "reconstruct"
 		_transfer_age = 0.0
@@ -235,11 +260,11 @@ func _advance_transfer(delta: float) -> void:
 		_refresh_gates()
 		session.room.sync_space(session.grid, session.logic_seconds)
 		session.suspend_controls(true)
-		_event("transfer_arrival", {"portal":"P-01", "room":"R1"})
+		_event("transfer_arrival", {"portal":portal, "room":destination})
 	else:
 		phase = "prepare"
 		session.suspend_controls(false)
-		_event("control_restored", {"room":"R1"})
+		_event("control_restored", {"room":str(session.card)})
 
 
 func pause() -> bool:
@@ -256,9 +281,9 @@ func hint() -> String:
 	match phase:
 		"story":
 			return "中央支持异常 · 通信失败\nCLEANER 将转入紧急独立执行。按 E 接管控制。"
-		"extract": return "P-01  ·  正在抽离"
-		"reconstruct": return "DATA SECTOR  ·  正在重组"
-		"boundary": return "R3 出口  ·  前方为中段休整区接续边界"
+		"extract": return ("P-02" if session.card == &"REST" else "P-01") + "  ·  正在抽离"
+		"reconstruct": return session.room.sector + " SECTOR  ·  正在重组"
+		"boundary": return "PROCESS SECTOR  ·  前方为 R5 接入口"
 		"error": return last_error
 		"clear": return "%s 完成  ·  出口已开放" % session.card
 	match session.card:
@@ -273,5 +298,10 @@ func hint() -> String:
 		&"R1": return "歼灭敌群并净化文件 A、B、C"
 		&"R2": return "歼灭追击者  ·  避开白锥，攻击黑色部位。地面净化可选。"
 		&"R3": return "歼灭敌群并同时净化五区中的四区  ·  净化活动源 S 可阻止再感染"
-		&"LINK-02", &"LINK-03": return "侧舱净化后，受伤时靠近可修复 1 HP"
+		&"REST":
+			if not session.grid.access_ready("P-02"):
+				return "中段休整区  ·  在 CP-02 按 E 选择修复并记录或跳过"
+			return "北侧 P-02  ·  按 E 单向传输至 PROCESS SECTOR"
+		&"R4": return "歼灭复制源、保护核心、射手及已生成的追击者"
+		&"LINK-02", &"LINK-03", &"LINK-04": return "侧舱净化后，受伤时靠近可修复 1 HP"
 	return ""

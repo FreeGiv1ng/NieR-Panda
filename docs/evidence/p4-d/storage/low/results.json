@@ -1,0 +1,4100 @@
+{
+  "checks": [
+    {
+      "actual": null,
+      "case": "teaching",
+      "check": "first shot can finish T1 before enemy fire",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "prepare",
+        "active",
+        [
+          0.0,
+          -11.237866401672363
+        ],
+        5,
+        ""
+      ],
+      "case": "teaching",
+      "check": "T2 preparation preserves T1 life",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T1",
+        "clear",
+        "success",
+        [
+          0.0,
+          -5.832868576049805
+        ],
+        5,
+        ""
+      ],
+      "case": "teaching",
+      "check": "return to cleared T1",
+      "passed": true
+    },
+    {
+      "actual": {
+        "T1.N01/1": 1,
+        "T2.N01/1": 1,
+        "T2.N03/1": 3
+      },
+      "case": "teaching",
+      "check": "T2 roster HP paid by three and one real hits",
+      "passed": true
+    },
+    {
+      "actual": {
+        "T1.N01/1": 1,
+        "T2.N01/1": 1,
+        "T2.N03/1": 3
+      },
+      "case": "teaching",
+      "check": "T2 ended by actual hits",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "story",
+        "active",
+        [
+          0.0,
+          -27.52786636352539
+        ],
+        3,
+        ""
+      ],
+      "case": "teaching",
+      "check": "separate teaching marker and required story",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -27.52786636352539
+        ],
+        3,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "story acknowledged explicitly",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -34.98731231689453
+        ],
+        3,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "portal denied before CP-01",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.057865142822266
+        ],
+        3,
+        "checkpoint"
+      ],
+      "case": "story / checkpoint",
+      "check": "CP window pauses controls",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.057865142822266
+        ],
+        3,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "CP cancel preserves empty slot",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.057865142822266
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "CP-01 committed once at 5 HP and full energy",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "story / checkpoint",
+      "check": "transfer keeps the committed slot identity",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "P-01 established R1 and three enemies",
+      "passed": true
+    },
+    {
+      "actual": 15,
+      "case": "R1 enemies first",
+      "check": "three intact I-05",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "enemy deaths alone insufficient",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -2.9482290744781494,
+          -7.640492916107178
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "H-01 cleaned across closed gate without award",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "independent A only",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "B recursively cleans distant C",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "clear",
+        "success",
+        [
+          5.416865825653076,
+          -2.9616312980651855
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "R1 objective complete",
+      "passed": true
+    },
+    {
+      "actual": [
+        5,
+        5,
+        "ready"
+      ],
+      "case": "R1 enemies first",
+      "check": "H-01 conditional pickup",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "H-01 repeated visit has no extra heal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R2",
+        "prepare",
+        "active",
+        [
+          0.03481775522232056,
+          -14.088968276977539
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "R2 preparation permits R1 return window",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "clear",
+        "success",
+        [
+          0.03481775522232056,
+          -7.933969497680664
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "R1 revisited without roster reactivation",
+      "passed": true
+    },
+    {
+      "actual": 50,
+      "case": "R2 zero",
+      "check": "R2 I-29 + I-21",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "case": "R2 zero",
+      "check": "R2 optional cleansing zero",
+      "passed": true
+    },
+    {
+      "actual": [
+        5,
+        5,
+        "ready"
+      ],
+      "case": "R2 zero",
+      "check": "H-02 conditional pickup",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R2 zero",
+      "check": "H-02 repeated visit has no extra heal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LINK-03",
+        "passage",
+        "active",
+        [
+          0.08389925956726074,
+          -34.75030517578125
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "H-02 passage leads to R3",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "prepare",
+        "active",
+        [
+          0.042199358344078064,
+          -36.086666107177734
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "walk into L preparation before deployment",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R2",
+        "clear",
+        "success",
+        [
+          0.042199358344078064,
+          -30.181669235229492
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "return on foot from R3 preparation to peaceful R2",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "R3",
+          "battle",
+          "active",
+          [
+            0.042199358344078064,
+            -37.586666107177734
+          ],
+          5,
+          ""
+        ],
+        {
+          "R3.N01": true,
+          "R3.N03": true,
+          "R3.N03-R": true,
+          "R3.N04": true
+        },
+        8,
+        35.583333333333044,
+        27.583333333333048
+      ],
+      "case": "R2 zero",
+      "check": "R3 has four necessary actors, eight HP and first full source cycle",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.03417818620800972,
+          -64.87838745117188
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "F5 reaches REST from three successful rooms",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "clear",
+        "success",
+        [
+          0.03417818620800972,
+          -60.098388671875
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "before decision return to completed R3, original entry remains closed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.03417818620800972,
+          -68.87838745117188
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "before decision walk back into REST",
+      "passed": true
+    },
+    {
+      "actual": {
+        "clock": 41.699999999998916,
+        "energy": 100.0,
+        "gates": {
+          "R1": false,
+          "R2": false,
+          "R2_ENTRY": true,
+          "R3": false,
+          "R3_ENTRY": true,
+          "STORY": false,
+          "T1": false,
+          "T2": false
+        },
+        "hp": 5,
+        "page": "",
+        "phase": "passage",
+        "session_generation": 2,
+        "slot": {
+          "cp": "CP-01",
+          "fingerprint": "afa75c5f1eb45d9e92f10d4fa20ca541b1d03090f63ac68e32a587745af19d26",
+          "generation": 1,
+          "room": "STORY",
+          "saved_hp": 5,
+          "state": "checkpoint"
+        },
+        "suspended": false,
+        "transfer": false,
+        "world": {
+          "checkpoints": {
+            "CP-01": "active"
+          },
+          "spent": {},
+          "story_complete": true,
+          "terminals": {
+            "R1": "success",
+            "R2": "success",
+            "R3": "success",
+            "T1": "success",
+            "T2": "success"
+          },
+          "version": 1,
+          "zones": {
+            "B.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "B.B": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "B.ROOT": {
+              "infected": true,
+              "remaining": []
+            },
+            "LINK-02.H-01": {
+              "infected": false,
+              "remaining": []
+            },
+            "LINK-03.H-02": {
+              "infected": false,
+              "remaining": []
+            },
+            "LINK-04.H-03": {
+              "infected": true,
+              "remaining": []
+            },
+            "R1.A": {
+              "infected": false,
+              "remaining": []
+            },
+            "R1.B": {
+              "infected": false,
+              "remaining": []
+            },
+            "R1.C": {
+              "infected": false,
+              "remaining": []
+            },
+            "R2.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "R2.B": {
+              "infected": true,
+              "remaining": [
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "R3.A": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.B": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.C": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.D": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.E": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            "R3.S": {
+              "infected": false,
+              "remaining": []
+            },
+            "R6.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "REST.F": {
+              "infected": true,
+              "remaining": []
+            }
+          }
+        }
+      },
+      "case": "R2 zero",
+      "check": "no automatic save or skip and P-02 refuses departure",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.03417818620800972,
+          -67.38783264160156
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "passing by dash is not a decision",
+      "passed": true
+    },
+    {
+      "actual": "当前生命 1 / 5     修复后 3 / 5\n最近有效检查点    CP-01  ·  已存 5 HP\n确认后以本次记录覆盖单槽中的有效进度。\n跳过将放弃此次 2 HP 修复。再试将返回 CP-01（STORY），\n从该点至今的房间、感染和物品进度将回滚。",
+      "case": "R2 zero",
+      "check": "real choice displays current health, postrepair, old CP-01, overwrite and skip destination",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.03417818620800972,
+          -69.191162109375
+        ],
+        1,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "cancel resumes and keeps choice eligible",
+      "passed": true
+    },
+    {
+      "actual": {
+        "after": {
+          "error": "",
+          "fingerprint": "afa75c5f1eb45d9e92f10d4fa20ca541b1d03090f63ac68e32a587745af19d26",
+          "generation": 1,
+          "state": "checkpoint"
+        },
+        "before": {
+          "error": "",
+          "fingerprint": "afa75c5f1eb45d9e92f10d4fa20ca541b1d03090f63ac68e32a587745af19d26",
+          "generation": 1,
+          "state": "checkpoint"
+        },
+        "cleanup": {
+          "directory_error": 0,
+          "record_error": 0,
+          "source_remains": false
+        },
+        "expected_generation": 2,
+        "godot_error": 12,
+        "source_exists": true,
+        "stage": "open_candidate",
+        "target_exists": false
+      },
+      "case": "R2 zero",
+      "check": "real candidate-open failure leaves original disk, resources, eligibility and P-02 unchanged",
+      "passed": true
+    },
+    {
+      "actual": {
+        "clock": 42.43333333333221,
+        "energy": 100.0,
+        "gates": {
+          "R1": false,
+          "R2": false,
+          "R2_ENTRY": true,
+          "R3": false,
+          "R3_ENTRY": true,
+          "STORY": false,
+          "T1": false,
+          "T2": false
+        },
+        "hp": 3,
+        "page": "",
+        "phase": "passage",
+        "session_generation": 2,
+        "slot": {
+          "cp": "CP-02",
+          "fingerprint": "0549a53c7cf3198adaaa55a93cd8dbef825596391e5262224493a254591c748b",
+          "generation": 2,
+          "room": "REST",
+          "saved_hp": 3,
+          "state": "checkpoint"
+        },
+        "suspended": false,
+        "transfer": true,
+        "world": {
+          "checkpoints": {
+            "CP-01": "active",
+            "CP-02": "active"
+          },
+          "spent": {},
+          "story_complete": true,
+          "terminals": {
+            "R1": "success",
+            "R2": "success",
+            "R3": "success",
+            "T1": "success",
+            "T2": "success"
+          },
+          "version": 1,
+          "zones": {
+            "B.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "B.B": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "B.ROOT": {
+              "infected": true,
+              "remaining": []
+            },
+            "LINK-02.H-01": {
+              "infected": false,
+              "remaining": []
+            },
+            "LINK-03.H-02": {
+              "infected": false,
+              "remaining": []
+            },
+            "LINK-04.H-03": {
+              "infected": true,
+              "remaining": []
+            },
+            "R1.A": {
+              "infected": false,
+              "remaining": []
+            },
+            "R1.B": {
+              "infected": false,
+              "remaining": []
+            },
+            "R1.C": {
+              "infected": false,
+              "remaining": []
+            },
+            "R2.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "R2.B": {
+              "infected": true,
+              "remaining": [
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "R3.A": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.B": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.C": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.D": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.E": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            "R3.S": {
+              "infected": false,
+              "remaining": []
+            },
+            "R6.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "REST.F": {
+              "infected": true,
+              "remaining": []
+            }
+          }
+        }
+      },
+      "case": "R2 zero",
+      "check": "one committed CP-02 installs generation 2 with same-window repair and reset",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.03417818620800972,
+          -69.191162109375
+        ],
+        3,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "decision grants passage exactly once",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "clear",
+        "success",
+        [
+          0.03417818620800972,
+          -60.091163635253906
+        ],
+        3,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "after decision return to completed R3, original entry remains closed",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.03417818620800972,
+          -68.87116241455078
+        ],
+        3,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "after decision walk back into REST",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.03417818620800972,
+          -68.87116241455078
+        ],
+        3,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "selected transaction path finished",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "final_slot": {
+    "cp": "CP-02",
+    "fingerprint": "0549a53c7cf3198adaaa55a93cd8dbef825596391e5262224493a254591c748b",
+    "generation": 2,
+    "room": "REST",
+    "saved_hp": 3,
+    "state": "checkpoint"
+  },
+  "mode": "low",
+  "observations": [
+    {
+      "before": {
+        "clock": 42.43333333333221,
+        "energy": 55.86666666666633,
+        "gates": {
+          "R1": false,
+          "R2": false,
+          "R2_ENTRY": true,
+          "R3": false,
+          "R3_ENTRY": true,
+          "STORY": false,
+          "T1": false,
+          "T2": false
+        },
+        "hp": 1,
+        "page": "checkpoint",
+        "phase": "passage",
+        "session_generation": 2,
+        "slot": {
+          "cp": "CP-01",
+          "fingerprint": "afa75c5f1eb45d9e92f10d4fa20ca541b1d03090f63ac68e32a587745af19d26",
+          "generation": 1,
+          "room": "STORY",
+          "saved_hp": 5,
+          "state": "checkpoint"
+        },
+        "suspended": true,
+        "transfer": false,
+        "world": {
+          "checkpoints": {
+            "CP-01": "active"
+          },
+          "spent": {},
+          "story_complete": true,
+          "terminals": {
+            "R1": "success",
+            "R2": "success",
+            "R3": "success",
+            "T1": "success",
+            "T2": "success"
+          },
+          "version": 1,
+          "zones": {
+            "B.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "B.B": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "B.ROOT": {
+              "infected": true,
+              "remaining": []
+            },
+            "LINK-02.H-01": {
+              "infected": false,
+              "remaining": []
+            },
+            "LINK-03.H-02": {
+              "infected": false,
+              "remaining": []
+            },
+            "LINK-04.H-03": {
+              "infected": true,
+              "remaining": []
+            },
+            "R1.A": {
+              "infected": false,
+              "remaining": []
+            },
+            "R1.B": {
+              "infected": false,
+              "remaining": []
+            },
+            "R1.C": {
+              "infected": false,
+              "remaining": []
+            },
+            "R2.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "R2.B": {
+              "infected": true,
+              "remaining": [
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "R3.A": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.B": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.C": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.D": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.E": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            "R3.S": {
+              "infected": false,
+              "remaining": []
+            },
+            "R6.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "REST.F": {
+              "infected": true,
+              "remaining": []
+            }
+          }
+        }
+      },
+      "fixture_hp": 1,
+      "window": "当前生命 1 / 5     修复后 3 / 5\n最近有效检查点    CP-01  ·  已存 5 HP\n确认后以本次记录覆盖单槽中的有效进度。\n跳过将放弃此次 2 HP 修复。再试将返回 CP-01（STORY），\n从该点至今的房间、感染和物品进度将回滚。"
+    },
+    {
+      "after_failure": {
+        "clock": 42.43333333333221,
+        "energy": 55.86666666666633,
+        "gates": {
+          "R1": false,
+          "R2": false,
+          "R2_ENTRY": true,
+          "R3": false,
+          "R3_ENTRY": true,
+          "STORY": false,
+          "T1": false,
+          "T2": false
+        },
+        "hp": 1,
+        "page": "checkpoint",
+        "phase": "passage",
+        "session_generation": 2,
+        "slot": {
+          "cp": "CP-01",
+          "fingerprint": "afa75c5f1eb45d9e92f10d4fa20ca541b1d03090f63ac68e32a587745af19d26",
+          "generation": 1,
+          "room": "STORY",
+          "saved_hp": 5,
+          "state": "checkpoint"
+        },
+        "suspended": true,
+        "transfer": false,
+        "world": {
+          "checkpoints": {
+            "CP-01": "active"
+          },
+          "spent": {},
+          "story_complete": true,
+          "terminals": {
+            "R1": "success",
+            "R2": "success",
+            "R3": "success",
+            "T1": "success",
+            "T2": "success"
+          },
+          "version": 1,
+          "zones": {
+            "B.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "B.B": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "B.ROOT": {
+              "infected": true,
+              "remaining": []
+            },
+            "LINK-02.H-01": {
+              "infected": false,
+              "remaining": []
+            },
+            "LINK-03.H-02": {
+              "infected": false,
+              "remaining": []
+            },
+            "LINK-04.H-03": {
+              "infected": true,
+              "remaining": []
+            },
+            "R1.A": {
+              "infected": false,
+              "remaining": []
+            },
+            "R1.B": {
+              "infected": false,
+              "remaining": []
+            },
+            "R1.C": {
+              "infected": false,
+              "remaining": []
+            },
+            "R2.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "R2.B": {
+              "infected": true,
+              "remaining": [
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "R3.A": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.B": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.C": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.D": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.E": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            "R3.S": {
+              "infected": false,
+              "remaining": []
+            },
+            "R6.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "REST.F": {
+              "infected": true,
+              "remaining": []
+            }
+          }
+        }
+      },
+      "io": {
+        "after": {
+          "error": "",
+          "fingerprint": "afa75c5f1eb45d9e92f10d4fa20ca541b1d03090f63ac68e32a587745af19d26",
+          "generation": 1,
+          "state": "checkpoint"
+        },
+        "before": {
+          "error": "",
+          "fingerprint": "afa75c5f1eb45d9e92f10d4fa20ca541b1d03090f63ac68e32a587745af19d26",
+          "generation": 1,
+          "state": "checkpoint"
+        },
+        "cleanup": {
+          "directory_error": 0,
+          "record_error": 0,
+          "source_remains": false
+        },
+        "expected_generation": 2,
+        "godot_error": 12,
+        "source_exists": true,
+        "stage": "open_candidate",
+        "target_exists": false
+      }
+    },
+    {
+      "commits": [
+        "0549a53c7cf3198adaaa55a93cd8dbef825596391e5262224493a254591c748b"
+      ],
+      "decided": {
+        "clock": 42.43333333333221,
+        "energy": 100.0,
+        "gates": {
+          "R1": false,
+          "R2": false,
+          "R2_ENTRY": true,
+          "R3": false,
+          "R3_ENTRY": true,
+          "STORY": false,
+          "T1": false,
+          "T2": false
+        },
+        "hp": 3,
+        "page": "",
+        "phase": "passage",
+        "session_generation": 2,
+        "slot": {
+          "cp": "CP-02",
+          "fingerprint": "0549a53c7cf3198adaaa55a93cd8dbef825596391e5262224493a254591c748b",
+          "generation": 2,
+          "room": "REST",
+          "saved_hp": 3,
+          "state": "checkpoint"
+        },
+        "suspended": false,
+        "transfer": true,
+        "world": {
+          "checkpoints": {
+            "CP-01": "active",
+            "CP-02": "active"
+          },
+          "spent": {},
+          "story_complete": true,
+          "terminals": {
+            "R1": "success",
+            "R2": "success",
+            "R3": "success",
+            "T1": "success",
+            "T2": "success"
+          },
+          "version": 1,
+          "zones": {
+            "B.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "B.B": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "B.ROOT": {
+              "infected": true,
+              "remaining": []
+            },
+            "LINK-02.H-01": {
+              "infected": false,
+              "remaining": []
+            },
+            "LINK-03.H-02": {
+              "infected": false,
+              "remaining": []
+            },
+            "LINK-04.H-03": {
+              "infected": true,
+              "remaining": []
+            },
+            "R1.A": {
+              "infected": false,
+              "remaining": []
+            },
+            "R1.B": {
+              "infected": false,
+              "remaining": []
+            },
+            "R1.C": {
+              "infected": false,
+              "remaining": []
+            },
+            "R2.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -3
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  2,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -3,
+                  0
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -2,
+                  2
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            "R2.B": {
+              "infected": true,
+              "remaining": [
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "R3.A": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.B": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.C": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.D": {
+              "infected": false,
+              "remaining": []
+            },
+            "R3.E": {
+              "infected": true,
+              "remaining": [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            "R3.S": {
+              "infected": false,
+              "remaining": []
+            },
+            "R6.A": {
+              "infected": true,
+              "remaining": [
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  0,
+                  -2
+                ],
+                [
+                  1,
+                  -2
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  -1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            "REST.F": {
+              "infected": true,
+              "remaining": []
+            }
+          }
+        }
+      },
+      "resets": [
+        "0549a53c7cf3198adaaa55a93cd8dbef825596391e5262224493a254591c748b"
+      ]
+    }
+  ],
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      1,
+      "T1/battle"
+    ],
+    [
+      23,
+      "T1/clear"
+    ],
+    [
+      128,
+      "T2/prepare"
+    ],
+    [
+      157,
+      "T1/clear"
+    ],
+    [
+      250,
+      "T2/prepare"
+    ],
+    [
+      266,
+      "T2/battle"
+    ],
+    [
+      572,
+      "T2/clear"
+    ],
+    [
+      694,
+      "STORY/story"
+    ],
+    [
+      695,
+      "STORY/passage"
+    ],
+    [
+      829,
+      "STORY/extract"
+    ],
+    [
+      855,
+      "R1/reconstruct"
+    ],
+    [
+      882,
+      "R1/prepare"
+    ],
+    [
+      883,
+      "R1/battle"
+    ],
+    [
+      1472,
+      "R1/clear"
+    ],
+    [
+      1566,
+      "LINK-02/passage"
+    ],
+    [
+      1779,
+      "R2/prepare"
+    ],
+    [
+      1806,
+      "LINK-02/passage"
+    ],
+    [
+      1846,
+      "R1/clear"
+    ],
+    [
+      1873,
+      "LINK-02/passage"
+    ],
+    [
+      1913,
+      "R2/prepare"
+    ],
+    [
+      1929,
+      "R2/battle"
+    ],
+    [
+      2050,
+      "R2/clear"
+    ],
+    [
+      2149,
+      "LINK-03/passage"
+    ],
+    [
+      2391,
+      "R3/prepare"
+    ],
+    [
+      2418,
+      "LINK-03/passage"
+    ],
+    [
+      2458,
+      "R2/clear"
+    ],
+    [
+      2481,
+      "LINK-03/passage"
+    ],
+    [
+      2521,
+      "R3/prepare"
+    ],
+    [
+      2537,
+      "R3/battle"
+    ],
+    [
+      3020,
+      "R3/clear"
+    ],
+    [
+      3188,
+      "REST/passage"
+    ],
+    [
+      3276,
+      "R3/clear"
+    ],
+    [
+      3300,
+      "REST/passage"
+    ],
+    [
+      3502,
+      "R3/clear"
+    ],
+    [
+      3527,
+      "REST/passage"
+    ]
+  ],
+  "steps": 3593
+}

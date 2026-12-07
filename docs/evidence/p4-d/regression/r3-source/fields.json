@@ -1,0 +1,111 @@
+{
+  "input/1/1": {
+    "first_step": 4044,
+    "count": 101,
+    "first_values": [
+      456.880859375,
+      456.9224548339844
+    ]
+  },
+  "r3_state/aim_ground/2": {
+    "first_step": 4044,
+    "count": 102,
+    "first_values": [
+      -0.009187698364257812,
+      -0.010335922241210938
+    ]
+  },
+  "r3_state/view_sector_focus_and_depth/0": {
+    "first_step": 4044,
+    "count": 102,
+    "first_values": [
+      -46.009185791015625,
+      -46.01033401489258
+    ]
+  },
+  "step/camera/0/2": {
+    "first_step": 4044,
+    "count": 102,
+    "first_values": [
+      18.30728530883789,
+      18.306137084960938
+    ]
+  },
+  "step/motion/2/0": {
+    "first_step": 4044,
+    "count": 102,
+    "first_values": [
+      -0.39878517389297485,
+      -0.39897096157073975
+    ]
+  },
+  "step/motion/2/2": {
+    "first_step": 4044,
+    "count": 101,
+    "first_values": [
+      0.9170444011688232,
+      0.9169635772705078
+    ]
+  },
+  "r3_state/view_sector_focus_and_depth/1": {
+    "first_step": 4099,
+    "count": 47,
+    "first_values": [
+      21.0,
+      20.99979591369629
+    ]
+  },
+  "step/camera/0/1": {
+    "first_step": 4099,
+    "count": 47,
+    "first_values": [
+      39.736454010009766,
+      39.73612976074219
+    ]
+  },
+  "r3_state/pointer_valid": {
+    "first_step": 4132,
+    "count": 14,
+    "first_values": [
+      true,
+      false
+    ]
+  },
+  "-recovery": {
+    "first_step": 4142,
+    "count": 1,
+    "first_values": [
+      null,
+      null
+    ]
+  },
+  "-phase": {
+    "first_step": 4143,
+    "count": 1,
+    "first_values": [
+      null,
+      null
+    ]
+  },
+  "step/phase": {
+    "first_step": 4143,
+    "count": 3,
+    "first_values": [
+      "boundary",
+      "clear"
+    ]
+  },
+  "finish/1/1": {
+    "first_step": 4145,
+    "count": 1,
+    "first_values": [
+      "boundary",
+      "clear"
+    ]
+  },
+  "finish/2": {
+    "first_step": 4145,
+    "count": 1,
+    "first_values": "see complete traces"
+  }
+}

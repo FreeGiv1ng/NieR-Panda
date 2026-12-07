@@ -1,0 +1,91 @@
+{
+  "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cap": 60,
+  "display": "Windows",
+  "driver": "vulkan",
+  "engine": "4.7.2-stable (official)",
+  "msaa": 2,
+  "physics_hz": 60,
+  "releases": [
+    {
+      "account_closed": true,
+      "card": "STORY",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 1,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "REST",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 2,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "LINK-04",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 3,
+      "orphans": 6,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "REST",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 4,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "R4",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 5,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "REST",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 6,
+      "orphans": 0,
+      "room_released": true
+    }
+  ],
+  "renderer": "forward_plus",
+  "screenshots": {
+    "LINK-04-H03": 0,
+    "LINK-04-boundary": 0,
+    "LINK-04-passage": 0,
+    "R4-battle": 0,
+    "R4-clear": 0,
+    "R4-copy-warning": 0,
+    "R4-full-budget": 0,
+    "R4-prepare": 0,
+    "R4-protected-impact": 0,
+    "REST-after-R4-failure": 0,
+    "REST-passage": 0,
+    "extract": 0,
+    "failure": 0,
+    "reconstruct": 0
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "texture": [
+    1920,
+    1080
+  ],
+  "vsync": 1
+}

@@ -1,0 +1,167 @@
+{
+  "engine": "4.7.2-stable (official)",
+  "route": "suppress",
+  "steps": 4958,
+  "checks": 71,
+  "failures": [],
+  "restores": [],
+  "releases": [
+    {
+      "account_closed": true,
+      "card": "STORY",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 1,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "REST",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 2,
+      "orphans": 0,
+      "room_released": true
+    }
+  ],
+  "groups": {
+    "all": {
+      "p50_ms": 16.666,
+      "p95_ms": 17.002,
+      "p99_ms": 17.996,
+      "p100_ms": 144.287,
+      "n": 4828,
+      "above_16_67_ms": 2353,
+      "above_25_ms": 5,
+      "longest": {
+        "route_tick": "855",
+        "card": "R1",
+        "phase": "reconstruct",
+        "interval_us": "144287"
+      }
+    },
+    "r4_battle": {
+      "p50_ms": 16.677,
+      "p95_ms": 17.089,
+      "p99_ms": 17.487,
+      "p100_ms": 118.776,
+      "n": 186,
+      "above_16_67_ms": 99,
+      "above_25_ms": 1,
+      "longest": {
+        "route_tick": "4167",
+        "card": "R4",
+        "phase": "battle",
+        "interval_us": "118776"
+      }
+    },
+    "p02_reconstruct": {
+      "p50_ms": 16.653,
+      "p95_ms": 16.966,
+      "p99_ms": 47.262,
+      "p100_ms": 47.262,
+      "n": 27,
+      "above_16_67_ms": 10,
+      "above_25_ms": 1,
+      "longest": {
+        "route_tick": "4139",
+        "card": "R4",
+        "phase": "reconstruct",
+        "interval_us": "47262"
+      }
+    },
+    "p02_extract": {
+      "p50_ms": 16.65,
+      "p95_ms": 16.889,
+      "p99_ms": 18.047,
+      "p100_ms": 18.047,
+      "n": 26,
+      "above_16_67_ms": 11,
+      "above_25_ms": 0,
+      "longest": {
+        "route_tick": "4113",
+        "card": "REST",
+        "phase": "extract",
+        "interval_us": "18047"
+      }
+    }
+  },
+  "r4_live_actors": 3,
+  "long_frames": [
+    {
+      "route_tick": "297",
+      "card": "T2",
+      "phase": "battle",
+      "interval_us": "41518"
+    },
+    {
+      "route_tick": "855",
+      "card": "R1",
+      "phase": "reconstruct",
+      "interval_us": "144287"
+    },
+    {
+      "route_tick": "1172",
+      "card": "R1",
+      "phase": "battle",
+      "interval_us": "48629"
+    },
+    {
+      "route_tick": "4139",
+      "card": "R4",
+      "phase": "reconstruct",
+      "interval_us": "47262"
+    },
+    {
+      "route_tick": "4167",
+      "card": "R4",
+      "phase": "battle",
+      "interval_us": "118776"
+    }
+  ],
+  "peak_player_shots": 6,
+  "peak_enemy_shots": 1,
+  "peak_created": 0,
+  "peak_live_children": 0,
+  "peak_pending": 0,
+  "peak_combined": 7,
+  "events_by_generation": {
+    "3": {
+      "unprotect": 1
+    }
+  },
+  "sync_us": {
+    "battle": {
+      "count": 190,
+      "p50_us": 36,
+      "p95_us": 59,
+      "p99_us": 111,
+      "p100_us": 138
+    },
+    "with_warning_or_wait": {
+      "count": 0
+    },
+    "with_children": {
+      "count": 0
+    }
+  },
+  "r4_combat_step_us": {
+    "count": 190,
+    "p50_us": 187,
+    "p95_us": 332,
+    "p99_us": 394,
+    "p100_us": 466
+  },
+  "screens": {
+    "extract.png": "71d3bd49c7f1dad1fdc1b74311ce3f817076be550aea6c2da9cef49cefdc6d7c",
+    "LINK-04-boundary.png": "46132b841fef08fd01d9ed18bf085d2ae668dcd6b11ec6408386a66ee8f439eb",
+    "LINK-04-H03.png": "d588a1cda176f79f8d732af8a06f3a2ee4f5c513ff223651a25388db2108a10f",
+    "LINK-04-passage.png": "8e543b4827061540da88ef1e9a05a14266e8bd91ba3092bc46fd9120d8427610",
+    "R4-battle.png": "09f57e668c984119e1de738857c3516571cfb12389443763550201be6a15fa68",
+    "R4-clear.png": "5586ec2466a6d62609fca4b1056db4dced3e65bbc9c2ccdecad4fcd18ea8f226",
+    "R4-prepare.png": "77117fe9185f60a16838059273bdd050624711b0a072d56e5e24c60b3325ce89",
+    "reconstruct.png": "292ef9cf567cdebfdd84cd34a93da01dc929f124480dbc775678bf63008c98a0",
+    "REST-passage.png": "b066f6d8526f5a27cdff77d9082301296cd0ced64e3f3a6ebceb32121eb86101"
+  }
+}

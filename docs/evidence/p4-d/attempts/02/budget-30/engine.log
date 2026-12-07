@@ -1,0 +1,4 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL 清除核心、射手、源后，存活必要子代继续阻止开门 at ["R4", "battle", "active", (-1.0, 6.0), 4, ""] actual=[{ "R4.S-V01": true, "R4.S-V02": true, "R4.N01": true, "@copy/R4.S-V01/1": true, "@copy/R4.S-V01/2": true }, { "generation": 3, "room_count": 2, "room_budget": 2, "sources": { "R4.S-V01": { "created": 2, "children": ["@copy/R4.S-V01/2"], "next": -1.0, "total": 2, "live": 2 } }, "pending": {  }, "actors": ["R4.S-V01", "R4.S-V02", "R4.N01", "@copy/R4.S-V01/1", "@copy/R4.S-V01/2"] }]
+P4B budget steps=5465 failures=["清除核心、射手、源后，存活必要子代继续阻止开门"]

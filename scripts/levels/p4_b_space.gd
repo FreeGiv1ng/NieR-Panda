@@ -12,10 +12,15 @@ const PORTAL_POINT := Vector3(0,0,-3)
 const SCAN_LINKS := [Rect2i(-1,-10,3,4), Rect2i(-1,-27,3,4)]
 const DATA_LINKS := [Rect2i(-1,-13,3,5), Rect2i(-1,-35,3,5),
 	Rect2i(-4,-12,3,3), Rect2i(-4,-34,3,3), Rect2i(-1,-60,3,4)]
+const PROCESS_LINKS := [Rect2i(-1,-13,3,5), Rect2i(-4,-12,3,3)]
 const SCAN_GATES := {"T1":-7, "T2_ENTRY":-10, "T2":-24, "STORY_ENTRY":-27}
 const DATA_GATES := {"R1":-9, "R2_ENTRY":-13, "R2":-31, "R3_ENTRY":-35, "R3":-57}
-const SCAN_VIEWS := ["STORY"]
-const DATA_VIEWS := ["R1","R2","LINK-02","LINK-03","R3"]
+const PROCESS_GATES := {"R4":-9}
+const SECTORS := {
+	"SCAN":{"rooms":["T1","T2","STORY"],"links":SCAN_LINKS,"gates":SCAN_GATES,"views":["STORY"]},
+	"DATA":{"rooms":["R1","R2","R3","REST"],"links":DATA_LINKS,"gates":DATA_GATES,
+		"views":["R1","R2","LINK-02","LINK-03","R3","REST"]},
+	"PROCESS":{"rooms":["R4"],"links":PROCESS_LINKS,"gates":PROCESS_GATES,"views":["LINK-04"]}}
 
 # At 60 physics ticks/s the last 12 limited poses cover 0.20 s. Their
 # mean rounds both ends of a pan and converges exactly after a stop.
@@ -46,7 +51,7 @@ var _closed := {}
 
 
 static func create(spec) -> Node3D:
-	if spec == null or str(spec.card) not in ["T1","T2","STORY","R1","LINK-02","R2","LINK-03","R3"]:
+	if spec == null or str(spec.card) not in ["T1","T2","STORY","R1","LINK-02","R2","LINK-03","R3","REST","R4","LINK-04"]:
 		return null
 	var packed: PackedScene = load("res://scenes/world/p4_b_space.tscn")
 	var room = packed.instantiate()
@@ -82,7 +87,7 @@ func _ready() -> void:
 		add_child(body)
 
 	var walkable := {}
-	var rooms := ["T1","T2","STORY"] if sector == "SCAN" else ["R1","R2","R3"]
+	var rooms: Array = SECTORS[sector].rooms
 	for id: String in rooms:
 		var spec := Spec.new()
 		spec.card = StringName(id)
@@ -90,7 +95,7 @@ func _ready() -> void:
 		var center_z: int = Frames.FRAMES[id][1]
 		var first := Vector2i(-floori(size.x * 0.5), center_z - floori(size.y * 0.5))
 		_add_floor(Rect2i(first, size), walkable)
-	for link: Rect2i in SCAN_LINKS if sector == "SCAN" else DATA_LINKS:
+	for link: Rect2i in SECTORS[sector].links:
 		_add_floor(link, walkable)
 	_build_edges(walkable)
 	_build_doors()
@@ -103,19 +108,18 @@ func _ready() -> void:
 		_portal.position = PORTAL_POINT + Vector3.BACK * float(Frames.FRAMES.STORY[1])
 		_views_root.add_child(_portal)
 		_portal.configure("portal")
-	else:
-		# The four-cell passage ends at the future rest area's clear boundary.
+	elif sector == "PROCESS":
 		var boundary := Label3D.new()
 		boundary.name = "DeliveryBoundary"
-		boundary.text = "DATA SECTOR   /   休整区接口"
-		boundary.position = Vector3(0,1.3,-61)
+		boundary.text = "PROCESS SECTOR   /   R5 接口"
+		boundary.position = Vector3(0,1.3,-14)
 		boundary.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 		boundary.pixel_size = 0.008
 		boundary.font_size = 38
 		boundary.outline_size = 4
 		_views_root.add_child(boundary)
 	_place_frame()
-	var depth := 21.0 if card == "R3" else (17.0 if sector == "DATA" else 13.0)
+	var depth := 21.0 if card == "R3" else (13.0 if sector == "SCAN" or card == "REST" else 17.0)
 	_camera_view = Vector2(origin_z, 9.0 if card == "STORY" else depth)
 	_limited_view = _camera_view
 	_recent_views.resize(CAMERA_SAMPLES)
@@ -143,7 +147,7 @@ func _build_outer_decks(rooms: Array) -> void:
 	var strata := _matte(Color("#8c8d85"),0.88)
 	for id: String in rooms:
 		var z: int = Frames.FRAMES[id][1]
-		var side := 14.0 if sector == "DATA" else 11.0
+		var side := 11.0 if sector == "SCAN" else 14.0
 		_box($Surround,id+"Spine",Vector3(-side,-3.1,z-2),Vector3(2.2,3.1,5.8),strata)
 		_box($Surround,id+"Leaf",Vector3(-side-1.9,-3.8,z),Vector3(1.0,1.7,6.2),strata)
 		_box($Surround,id+"Slab",Vector3(side+1,-3.4,z+1),Vector3(3.9,2.4,6.4),strata)
@@ -203,7 +207,7 @@ func _barrier(body: StaticBody3D, id: String, mid: Vector2, size: Vector2i) -> C
 
 
 func _build_doors() -> void:
-	var rows := SCAN_GATES if sector == "SCAN" else DATA_GATES
+	var rows: Dictionary = SECTORS[sector].gates
 	var striped := ShaderMaterial.new()
 	striped.shader = GATE_SHADER
 	for id: String in rows:
@@ -302,13 +306,17 @@ func _camera_target() -> Vector2:
 		# pan has covered most of the distance to STORY.
 		zoom = minf(zoom, smoothstep(28.0, 32.0, -_camera_view.x))
 		return Vector2(-17.0 * first - 15.0 * story, lerpf(13.0, 9.0, zoom))
+	if sector == "PROCESS":
+		return Vector2(-11.0 * _crossing(distance, 2.0, 10.75, "R4"), 17)
 	var r2 := _crossing(distance, 1.75, 12.75, "R1", "R2_ENTRY")
 	var last_link := _crossing(distance, 24.0, 33.0, "R2", "R3_ENTRY")
 	var r3 := _crossing(distance, 26.0, 35.5, "R2", "R3_ENTRY")
 	var depth := _crossing(distance, 25.0, 34.75, "R2", "R3_ENTRY")
-	var exit := _crossing(distance, 48.0, 57.0, "R3")
-	return Vector2(-22.0 * r2 - 11.0 * last_link - 13.0 * r3 - 12.0 * exit,
-		lerpf(17.0, 21.0, depth))
+	# Move towards the rest area across the exit, then ease into its S framing.
+	var rest := _crossing(distance, 48.0, 62.0, "R3")
+	var zoom_rest := _crossing(distance, 54.0, 63.0, "R3")
+	return Vector2(-22.0 * r2 - 11.0 * last_link - 13.0 * r3 - 21.0 * rest,
+		lerpf(17.0, 21.0, depth) - 8.0 * zoom_rest)
 
 
 func _place_camera() -> void:
@@ -345,10 +353,12 @@ func sync_space(grid, seconds: float) -> void:
 	advance_camera(seconds - _camera_seconds)
 	_camera_seconds = seconds
 	_sample_doors(seconds)
-	for id: String in SCAN_VIEWS if sector == "SCAN" else DATA_VIEWS:
+	for id: String in SECTORS[sector].views:
 		# The L room cannot enter the frustum during R1 or LINK-02. Delay
 		# its six infection views until the player reaches the adjacent room.
 		if id == "R3" and card in ["R1","LINK-02"]:
+			continue
+		if id == "REST" and card not in ["R3","REST"]:
 			continue
 		if not _views.has(id) and id != card:
 			var view := InfectionView.new()

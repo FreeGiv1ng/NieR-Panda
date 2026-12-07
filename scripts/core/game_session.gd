@@ -38,6 +38,7 @@ var card: StringName:
 
 var _spec: RoomSpec
 var room_factory: Callable
+var capacity_content_enabled := true
 var _room: Node3D
 var _seed := 0
 var _generation := 0
@@ -55,6 +56,7 @@ var infection_view: InfectionView
 var mission: RoomMission
 var deployment: Deployment
 var last_view_usec := 0
+var last_enemy_view_usec := 0
 var _paid_pulse := Vector3.INF
 # Optional extra veto for isolated P3-C fixtures. Every grant still pays
 # from this generation's real balance inside the validated spawn transaction.
@@ -151,6 +153,7 @@ func _begin(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null,
 		_player.position = spawn
 	_player.set_physics_process(false)
 	grid = world_state if world_state != null else InfectionWorld.new()
+	grid.capacity_content_enabled = capacity_content_enabled
 	mission = RoomMission.new(str(spec.card), grid, 0.0)
 	_player.ordinary_response = _floor_response
 	combat = CombatWorld.new()
@@ -313,10 +316,13 @@ func _physics_process(delta: float) -> void:
 		_logic_seconds = combat.failed_at
 	elif mission.status == "failure":
 		_logic_seconds = mission.terminal_at
+	last_enemy_view_usec = 0
 	if deployment != null:
+		var enemy_view_start := Time.get_ticks_usec()
 		deployment.sync_views(_logic_seconds)
 		for actor in deployment.actors.values():
 			actor.sync(_logic_seconds)
+		last_enemy_view_usec = Time.get_ticks_usec() - enemy_view_start
 	_sync_view(_logic_seconds)
 	_transitioning = false
 

@@ -1,0 +1,199 @@
+{
+  "checks": [
+    {
+      "actual": null,
+      "case": "start",
+      "check": "60 Hz physics",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "REST",
+          "passage",
+          "active",
+          [
+            0.0,
+            -69.0
+          ],
+          3,
+          ""
+        ],
+        "6082709ab3e315866037ecc87283a2f525d3f6c7a28fa1b2bd94ae2a8fb02a4b",
+        2
+      ],
+      "case": "start",
+      "check": "恢复实际快照、旧威胁退出",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.0,
+          -69.0
+        ],
+        3,
+        ""
+      ],
+      "case": "start",
+      "check": "CP-02 恢复后 R1～R3 仍已清、H-03 与 R4 回滚",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "extract",
+        "active",
+        [
+          0.0,
+          -70.9749984741211
+        ],
+        3,
+        ""
+      ],
+      "case": "P-02",
+      "check": "P-02 抽离时锁定输入",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "reconstruct",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        3,
+        ""
+      ],
+      "case": "P-02",
+      "check": "真实重组建立 PROCESS 并交接原余额",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "reconstruct",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        3,
+        ""
+      ],
+      "case": "P-02",
+      "check": "单向替换释放 DATA 与旧账户",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        3,
+        ""
+      ],
+      "case": "P-02",
+      "check": "R4 重组后恢复控制，部署三名必要敌人",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        3,
+        ""
+      ],
+      "case": "P-02",
+      "check": "通过 P-02 重新部署、预算及保护完整重建",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        3,
+        ""
+      ],
+      "case": "P-02",
+      "check": "selected route finished",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          1,
+          true,
+          true
+        ],
+        [
+          2,
+          true,
+          true
+        ]
+      ],
+      "case": "P-02",
+      "check": "old room released and resource account closed",
+      "passed": true
+    }
+  ],
+  "combat": {},
+  "display_frames": 181,
+  "failures": [],
+  "hits": {},
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      0,
+      "REST/prepare"
+    ],
+    [
+      0,
+      "REST/passage"
+    ],
+    [
+      21,
+      "REST/extract"
+    ],
+    [
+      46,
+      "R4/extract"
+    ],
+    [
+      47,
+      "R4/reconstruct"
+    ],
+    [
+      74,
+      "R4/prepare"
+    ],
+    [
+      75,
+      "R4/battle"
+    ]
+  ],
+  "rounds": {},
+  "steps": 75
+}

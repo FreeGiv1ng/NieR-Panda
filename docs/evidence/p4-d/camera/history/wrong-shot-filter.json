@@ -1,0 +1,799 @@
+{
+  "cases": {
+    "R3/out/walk": {
+      "steps": 273,
+      "cards": [
+        [
+          "R3",
+          1
+        ],
+        [
+          "REST",
+          136
+        ]
+      ],
+      "peak_pan": 11.250457763671875,
+      "peak_depth_speed": 4.500141428490849,
+      "outside_player": 0,
+      "max_reprojection_px": 6.103515625e-05,
+      "max_pan_step_change": 0.938292148327946,
+      "max_depth_speed_step_change": 0.3752637855639307,
+      "max_static_reference_shift_px": 11.342062764888306,
+      "final_stable_tick": 201,
+      "last_movement_input_tick": 188,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R3/out/dash": {
+      "steps": 231,
+      "cards": [
+        [
+          "R3",
+          1
+        ],
+        [
+          "REST",
+          110
+        ]
+      ],
+      "peak_pan": 27.000125521041838,
+      "peak_depth_speed": 4.500141428490849,
+      "outside_player": 0,
+      "max_reprojection_px": 6.103515625e-05,
+      "max_pan_step_change": 2.2508060984119993,
+      "max_depth_speed_step_change": 0.3752637855639307,
+      "max_static_reference_shift_px": 20.889724978918903,
+      "final_stable_tick": 201,
+      "last_movement_input_tick": 146,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R3/out/stop": {
+      "steps": 373,
+      "cards": [
+        [
+          "R3",
+          1
+        ],
+        [
+          "REST",
+          236
+        ]
+      ],
+      "peak_pan": 11.250457763671875,
+      "peak_depth_speed": 4.500141428490849,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 0.9381338940985984,
+      "max_depth_speed_step_change": 0.3752637855639307,
+      "max_static_reference_shift_px": 12.015420275755966,
+      "final_stable_tick": 289,
+      "last_movement_input_tick": 288,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R3/out/reverse": {
+      "steps": 313,
+      "cards": [
+        [
+          "R3",
+          1
+        ],
+        [
+          "REST",
+          176
+        ]
+      ],
+      "peak_pan": 11.250457763671875,
+      "peak_depth_speed": 4.500141428490849,
+      "outside_player": 0,
+      "max_reprojection_px": 6.103515625e-05,
+      "max_pan_step_change": 1.200577579761699,
+      "max_depth_speed_step_change": 0.7502395712916154,
+      "max_static_reference_shift_px": 11.781703095520111,
+      "final_stable_tick": 233,
+      "last_movement_input_tick": 228,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R3/out/aim": {
+      "steps": 273,
+      "cards": [
+        [
+          "R3",
+          1
+        ],
+        [
+          "REST",
+          136
+        ]
+      ],
+      "peak_pan": 11.250457763671875,
+      "peak_depth_speed": 4.500141428490849,
+      "outside_player": 0,
+      "max_reprojection_px": 6.103515625e-05,
+      "max_pan_step_change": 0.938292148327946,
+      "max_depth_speed_step_change": 0.3752637855639307,
+      "max_static_reference_shift_px": 11.342062764888306,
+      "final_stable_tick": 201,
+      "last_movement_input_tick": 188,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R3/return/walk": {
+      "steps": 586,
+      "cards": [
+        [
+          "R3",
+          1
+        ],
+        [
+          "REST",
+          136
+        ],
+        [
+          "R3",
+          314
+        ]
+      ],
+      "peak_pan": 11.25081914159253,
+      "peak_depth_speed": 4.500213428449484,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 0.9386444091796875,
+      "max_depth_speed_step_change": 0.3752637855639307,
+      "max_static_reference_shift_px": 13.51410464586105,
+      "final_stable_tick": 511,
+      "last_movement_input_tick": 516,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R3/return/dash": {
+      "steps": 536,
+      "cards": [
+        [
+          "R3",
+          1
+        ],
+        [
+          "REST",
+          136
+        ],
+        [
+          "R3",
+          314
+        ]
+      ],
+      "peak_pan": 27.000020018222983,
+      "peak_depth_speed": 4.500213428449484,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 2.2507005955927184,
+      "max_depth_speed_step_change": 0.3752637855639307,
+      "max_static_reference_shift_px": 23.32389803539581,
+      "final_stable_tick": 411,
+      "last_movement_input_tick": 466,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R3/return/stop": {
+      "steps": 686,
+      "cards": [
+        [
+          "R3",
+          1
+        ],
+        [
+          "REST",
+          136
+        ],
+        [
+          "R3",
+          314
+        ]
+      ],
+      "peak_pan": 11.25081914159253,
+      "peak_depth_speed": 4.500213428449484,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 0.9386444091796875,
+      "max_depth_speed_step_change": 0.3754077854814142,
+      "max_static_reference_shift_px": 13.51410464586105,
+      "final_stable_tick": 611,
+      "last_movement_input_tick": 616,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R3/return/reverse": {
+      "steps": 626,
+      "cards": [
+        [
+          "R3",
+          1
+        ],
+        [
+          "REST",
+          136
+        ],
+        [
+          "R3",
+          314
+        ]
+      ],
+      "peak_pan": 11.25081914159253,
+      "peak_depth_speed": 4.500213428449484,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 1.200819614147406,
+      "max_depth_speed_step_change": 0.7502395712918286,
+      "max_static_reference_shift_px": 13.51410464586105,
+      "final_stable_tick": 551,
+      "last_movement_input_tick": 556,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R3/return/aim": {
+      "steps": 586,
+      "cards": [
+        [
+          "R3",
+          1
+        ],
+        [
+          "REST",
+          136
+        ],
+        [
+          "R3",
+          314
+        ]
+      ],
+      "peak_pan": 11.25081914159253,
+      "peak_depth_speed": 4.500213428449484,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 0.9386444091796875,
+      "max_depth_speed_step_change": 0.3752637855639307,
+      "max_static_reference_shift_px": 13.51410464586105,
+      "final_stable_tick": 511,
+      "last_movement_input_tick": 516,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/out/walk": {
+      "steps": 207,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0.7858085632324219,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703797751514384,
+      "final_stable_tick": 117,
+      "last_movement_input_tick": 122,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/out/dash": {
+      "steps": 171,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          64
+        ]
+      ],
+      "peak_pan": 23.417701721191406,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 2.095355987548828,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 15.746866404669579,
+      "final_stable_tick": 88,
+      "last_movement_input_tick": 86,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/out/stop": {
+      "steps": 307,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          188
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0.7858657836914062,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.689179880241863,
+      "final_stable_tick": 217,
+      "last_movement_input_tick": 222,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/out/reverse": {
+      "steps": 247,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          128
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 1.0057640075683594,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703706212135594,
+      "final_stable_tick": 157,
+      "last_movement_input_tick": 162,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/out/aim": {
+      "steps": 207,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0.7858085632324219,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703797751514384,
+      "final_stable_tick": 117,
+      "last_movement_input_tick": 122,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/return/walk": {
+      "steps": 452,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ],
+        [
+          "R4",
+          228
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0.7858657836914062,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703797751514384,
+      "final_stable_tick": 291,
+      "last_movement_input_tick": 382,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/return/dash": {
+      "steps": 415,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ],
+        [
+          "R4",
+          227
+        ]
+      ],
+      "peak_pan": 23.417644500732422,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 2.0952987670898438,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 15.511236265066552,
+      "final_stable_tick": 269,
+      "last_movement_input_tick": 345,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/return/stop": {
+      "steps": 553,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ],
+        [
+          "R4",
+          228
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0.7858657836914062,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703797751514384,
+      "final_stable_tick": 392,
+      "last_movement_input_tick": 483,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/return/reverse": {
+      "steps": 492,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ],
+        [
+          "R4",
+          228
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 1.0057640075683594,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703797751514384,
+      "final_stable_tick": 331,
+      "last_movement_input_tick": 422,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/return/aim": {
+      "steps": 452,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ],
+        [
+          "R4",
+          228
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0.7858657836914062,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703797751514384,
+      "final_stable_tick": 291,
+      "last_movement_input_tick": 382,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/bay/walk": {
+      "steps": 385,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0.7858085632324219,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703797751514384,
+      "final_stable_tick": 117,
+      "last_movement_input_tick": 310,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/bay/dash": {
+      "steps": 351,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0.7858085632324219,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703797751514384,
+      "final_stable_tick": 117,
+      "last_movement_input_tick": 276,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/bay/stop": {
+      "steps": 505,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0.7858085632324219,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703797751514384,
+      "final_stable_tick": 117,
+      "last_movement_input_tick": 430,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/bay/reverse": {
+      "steps": 405,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0.7858085632324219,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703797751514384,
+      "final_stable_tick": 117,
+      "last_movement_input_tick": 330,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/bay/aim": {
+      "steps": 385,
+      "cards": [
+        [
+          "R4",
+          1
+        ],
+        [
+          "LINK-04",
+          88
+        ]
+      ],
+      "peak_pan": 9.428672790527344,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0.7858085632324219,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 6.703797751514384,
+      "final_stable_tick": 117,
+      "last_movement_input_tick": 310,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    },
+    "R4/battle/fixed": {
+      "steps": 195,
+      "cards": [
+        [
+          "R4",
+          1
+        ]
+      ],
+      "peak_pan": 0.0,
+      "peak_depth_speed": 0.0,
+      "outside_player": 0,
+      "max_reprojection_px": 0.0,
+      "max_pan_step_change": 0,
+      "max_depth_speed_step_change": 0,
+      "max_static_reference_shift_px": 0,
+      "final_stable_tick": 1,
+      "last_movement_input_tick": 195,
+      "paid_white_shots": 0,
+      "max_direction_error": 0
+    }
+  },
+  "checks": {
+    "R3/out/walk/field": true,
+    "R3/out/walk/limits": true,
+    "R3/out/walk/projection": true,
+    "R3/out/walk/settled": true,
+    "R3/out/dash/field": true,
+    "R3/out/dash/limits": true,
+    "R3/out/dash/projection": true,
+    "R3/out/dash/settled": true,
+    "R3/out/stop/field": true,
+    "R3/out/stop/limits": true,
+    "R3/out/stop/projection": true,
+    "R3/out/stop/settled": true,
+    "R3/out/reverse/field": true,
+    "R3/out/reverse/limits": true,
+    "R3/out/reverse/projection": true,
+    "R3/out/reverse/settled": true,
+    "R3/out/aim/field": true,
+    "R3/out/aim/limits": true,
+    "R3/out/aim/projection": true,
+    "R3/out/aim/settled": true,
+    "R3/out/aim/shot_direction": false,
+    "R3/return/walk/field": true,
+    "R3/return/walk/limits": true,
+    "R3/return/walk/projection": true,
+    "R3/return/walk/settled": true,
+    "R3/return/walk/return_room": true,
+    "R3/return/dash/field": true,
+    "R3/return/dash/limits": true,
+    "R3/return/dash/projection": true,
+    "R3/return/dash/settled": true,
+    "R3/return/dash/return_room": true,
+    "R3/return/stop/field": true,
+    "R3/return/stop/limits": true,
+    "R3/return/stop/projection": true,
+    "R3/return/stop/settled": true,
+    "R3/return/stop/return_room": true,
+    "R3/return/reverse/field": true,
+    "R3/return/reverse/limits": true,
+    "R3/return/reverse/projection": true,
+    "R3/return/reverse/settled": true,
+    "R3/return/reverse/return_room": true,
+    "R3/return/aim/field": true,
+    "R3/return/aim/limits": true,
+    "R3/return/aim/projection": true,
+    "R3/return/aim/settled": true,
+    "R3/return/aim/shot_direction": false,
+    "R3/return/aim/return_room": true,
+    "R4/out/walk/field": true,
+    "R4/out/walk/limits": true,
+    "R4/out/walk/projection": true,
+    "R4/out/walk/settled": true,
+    "R4/out/dash/field": true,
+    "R4/out/dash/limits": true,
+    "R4/out/dash/projection": true,
+    "R4/out/dash/settled": true,
+    "R4/out/stop/field": true,
+    "R4/out/stop/limits": true,
+    "R4/out/stop/projection": true,
+    "R4/out/stop/settled": true,
+    "R4/out/reverse/field": true,
+    "R4/out/reverse/limits": true,
+    "R4/out/reverse/projection": true,
+    "R4/out/reverse/settled": true,
+    "R4/out/aim/field": true,
+    "R4/out/aim/limits": true,
+    "R4/out/aim/projection": true,
+    "R4/out/aim/settled": true,
+    "R4/out/aim/shot_direction": false,
+    "R4/return/walk/field": true,
+    "R4/return/walk/limits": true,
+    "R4/return/walk/projection": true,
+    "R4/return/walk/settled": true,
+    "R4/return/walk/return_room": true,
+    "R4/return/dash/field": true,
+    "R4/return/dash/limits": true,
+    "R4/return/dash/projection": true,
+    "R4/return/dash/settled": true,
+    "R4/return/dash/return_room": true,
+    "R4/return/stop/field": true,
+    "R4/return/stop/limits": true,
+    "R4/return/stop/projection": true,
+    "R4/return/stop/settled": true,
+    "R4/return/stop/return_room": true,
+    "R4/return/reverse/field": true,
+    "R4/return/reverse/limits": true,
+    "R4/return/reverse/projection": true,
+    "R4/return/reverse/settled": true,
+    "R4/return/reverse/return_room": true,
+    "R4/return/aim/field": true,
+    "R4/return/aim/limits": true,
+    "R4/return/aim/projection": true,
+    "R4/return/aim/settled": true,
+    "R4/return/aim/shot_direction": false,
+    "R4/return/aim/return_room": true,
+    "R4/bay/walk/field": true,
+    "R4/bay/walk/limits": true,
+    "R4/bay/walk/projection": true,
+    "R4/bay/walk/settled": true,
+    "R4/bay/walk/reached_bay": true,
+    "R4/bay/dash/field": true,
+    "R4/bay/dash/limits": true,
+    "R4/bay/dash/projection": true,
+    "R4/bay/dash/settled": true,
+    "R4/bay/dash/reached_bay": true,
+    "R4/bay/stop/field": true,
+    "R4/bay/stop/limits": true,
+    "R4/bay/stop/projection": true,
+    "R4/bay/stop/settled": true,
+    "R4/bay/stop/reached_bay": true,
+    "R4/bay/reverse/field": true,
+    "R4/bay/reverse/limits": true,
+    "R4/bay/reverse/projection": true,
+    "R4/bay/reverse/settled": true,
+    "R4/bay/reverse/reached_bay": true,
+    "R4/bay/aim/field": true,
+    "R4/bay/aim/limits": true,
+    "R4/bay/aim/projection": true,
+    "R4/bay/aim/settled": true,
+    "R4/bay/aim/shot_direction": false,
+    "R4/bay/aim/reached_bay": true,
+    "R4/battle/fixed/field": true,
+    "R4/battle/fixed/limits": true,
+    "R4/battle/fixed/projection": true,
+    "R4/battle/fixed/settled": true,
+    "R4/battle/fixed/shot_direction": false,
+    "R4/battle/fixed/anchored": true,
+    "R4/battle/fixed/actual_enemies": true,
+    "traversal_fixture": true,
+    "geometry_and_repair": true
+  },
+  "steps": 10212,
+  "bytes": 9068951,
+  "sha256": "590fecc5bfd74473bb572b8e49cdfad6306b97cc33afccf7cd360f75cb005f79",
+  "engine": "4.7.2-stable (official)"
+}
