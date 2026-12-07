@@ -14,6 +14,9 @@ const N04_POINTS := [Vector3(8,0,-5),Vector3(9,0,3)]
 const PERIODS := [10.0,12.0,12.0]
 const MAX_HP := 180
 const FLOORS := [126,54,0]
+const SCAN_ROUNDS := 11
+const SCAN_INTERVAL := 0.032
+const SCAN_SPEED := 30.0
 const PHASE_ONE := [[1.0,"B01"],[1.45,"B01"],[1.9,"B01"],[4.2,"B02"],[6.4,"B02"]]
 const PHASE_TWO := [[1.5,"B04a"],[2.2,"B04b"],[5.5,"B01"],[5.95,"B01"],[6.4,"B01"],[10.5,"B02"]]
 
@@ -24,7 +27,7 @@ var next_fire := INF
 var scan_charging := false
 var scan_origins: Array[Vector3] = []
 var scan_direction := Vector3.FORWARD
-var block_foreign_shots := false # D06 comparison switch, provisional through-flight default.
+var block_foreign_shots := false # D06 uses through-flight. The isolated comparison enables absorption.
 var ring_pattern := "YNYN"
 var ring_offset_degrees := 0.0
 var _session
@@ -104,7 +107,10 @@ func settle_phase(at: float) -> bool:
 		var pattern := []
 		for i in 10:
 			pattern.append([0.8+0.3*i,"B03",i])
-		pattern.append_array([[5.5,"charge"],[5.8,"lock"],[7.0,"B05"],[7.16,"B05"],[7.32,"B05"],[10.5,"B02"]])
+		pattern.append_array([[5.5,"charge"],[5.8,"lock"]])
+		for i in SCAN_ROUNDS:
+			pattern.append([7.0 + SCAN_INTERVAL * i,"B05"])
+		pattern.append([10.5,"B02"])
 		_set_pattern(pattern,at)
 	_event("boss_phase",at,{"phase":phase,"hp":body.hp})
 	return true
@@ -138,7 +144,7 @@ func volley_plan(_at: float, player: Vector3) -> Array[Dictionary]:
 				_add(plan,"y",heading.rotated(Vector3.UP,deg_to_rad(angle)))
 		"B05":
 			for i in scan_origins.size():
-				plan.append({"kind":"n" if i == 1 else "y","dir":scan_direction,"origin":scan_origins[i],"speed":10.0,"slot":i})
+				plan.append({"kind":"n" if i == 1 else "y","dir":scan_direction,"origin":scan_origins[i],"speed":SCAN_SPEED,"slot":i})
 	return plan
 
 func _add(plan: Array[Dictionary], kind: String, direction: Vector3) -> void:

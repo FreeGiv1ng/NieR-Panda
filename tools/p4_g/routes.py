@@ -42,6 +42,7 @@ def main():
     p.add_argument("--rates", type=int, nargs="+", default=[30, 144])
     p.add_argument("--seed", type=Path)
     p.add_argument("--workers", type=int, default=2)
+    p.add_argument("--route-script", default="res://tools/p4_g/route.gd")
     args = p.parse_args()
     args.project = args.project.resolve()
     out = args.out.resolve()
@@ -55,7 +56,7 @@ def main():
                 record = args.seed or next((out / f"low-{rate}").glob("cp-*.bin.gz"))
                 seed(scratch, record)
             dest = out / f"{mode}-{rate}"
-            script = "res://tools/p4_g/floors.gd" if mode in ["floors", "floors-local"] else "res://tools/p4_g/route.gd"
+            script = "res://tools/p4_g/floors.gd" if mode in ["floors", "floors-local"] else args.route_script
             row = run(args, mode, rate, scratch, dest, script)
             for binary in dest.glob("cp-*.bin"):
                 data = binary.read_bytes()
@@ -65,9 +66,10 @@ def main():
             return row
 
     results = []
+    seeded = {"resume", "retries", "floors", "floors-local"}
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        for group in (["low", "capacity"], ["resume", "retries", "floors", "floors-local"]):
-            pairs = [(m,r) for m in args.modes if m in group for r in args.rates]
+        for needs_seed in (False, True):
+            pairs = [(m,r) for m in args.modes if (m in seeded) == needs_seed for r in args.rates]
             results.extend(pool.map(trial, pairs))
             if not all(r["passed"] for r in results) and args.seed is None:
                 break

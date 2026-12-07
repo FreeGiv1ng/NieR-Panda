@@ -1,0 +1,92 @@
+{
+  "runs": [
+    {
+      "mode": "low",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 96586771,
+      "lines": 60669,
+      "sha256": "b913cafbec0e999d8c7ca4da1ae534c7e300b70ddde87bad855bf85bd2712d69",
+      "checks": 113,
+      "failures": [],
+      "steps": 13336,
+      "display_frames": 6669,
+      "passed": true,
+      "cp_boss_sha256": "87c3f0281f327cb681eaa6a3dd395aae84d89b8a8d7cb977662ee400a94da57c"
+    },
+    {
+      "mode": "low",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 96586771,
+      "lines": 60669,
+      "sha256": "b913cafbec0e999d8c7ca4da1ae534c7e300b70ddde87bad855bf85bd2712d69",
+      "checks": 113,
+      "failures": [],
+      "steps": 13336,
+      "display_frames": 32007,
+      "passed": true,
+      "cp_boss_sha256": "87c3f0281f327cb681eaa6a3dd395aae84d89b8a8d7cb977662ee400a94da57c"
+    },
+    {
+      "mode": "capacity",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 98368740,
+      "lines": 64315,
+      "sha256": "406830281dad36ed51c4c71068485e625ae0157bce8357cff51e65ad6822692a",
+      "checks": 118,
+      "failures": [],
+      "steps": 14337,
+      "display_frames": 7169,
+      "passed": true,
+      "cp_boss_sha256": "be278bbbe9a111c402f6dc6fcbffeef228e874a798021629acbe63be8db46077"
+    },
+    {
+      "mode": "capacity",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 98368740,
+      "lines": 64315,
+      "sha256": "406830281dad36ed51c4c71068485e625ae0157bce8357cff51e65ad6822692a",
+      "checks": 118,
+      "failures": [],
+      "steps": 14337,
+      "display_frames": 34410,
+      "passed": true,
+      "cp_boss_sha256": "be278bbbe9a111c402f6dc6fcbffeef228e874a798021629acbe63be8db46077"
+    },
+    {
+      "mode": "retries",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 104310541,
+      "lines": 69252,
+      "sha256": "bb973007364ae4f49613932748f9cea65c00845a81dd252af473b53b39811eff",
+      "checks": 32,
+      "failures": [],
+      "steps": 13913,
+      "display_frames": 6957,
+      "passed": true
+    },
+    {
+      "mode": "retries",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 104310541,
+      "lines": 69252,
+      "sha256": "bb973007364ae4f49613932748f9cea65c00845a81dd252af473b53b39811eff",
+      "checks": 32,
+      "failures": [],
+      "steps": 13913,
+      "display_frames": 33392,
+      "passed": true
+    }
+  ],
+  "exact_bytes_equal": {
+    "retries": true,
+    "capacity": true,
+    "low": true
+  },
+  "passed": true
+}

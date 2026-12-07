@@ -10,7 +10,7 @@
 | P1 | 游戏策划与 GDD | 已完成。GDD v1.0 独立复审通过，首版制作范围正式冻结。 |
 | P2 | 三维视觉原型 | 正式结项。A～F 各批验收及固定提交独立复审通过。F.6 零阻塞项、零必要修订项，最终工程归档基线为 [179aabf07e2377d2dc8e31219a9c37fba470a415](https://github.com/FreeGiv1ng/NieR-Panda/commit/179aabf07e2377d2dc8e31219a9c37fba470a415)。F.3 限 60 时 P95 未达标，用户按 DEC-114 接受 P2 风险。P6-C 按原门槛复验正式负载。[全阶段索引](evidence/p2/ARCHIVE.md) · [F.6 归档](evidence/p2-f/ARCHIVE.md) · [用户验收单](evidence/p2-f/USER_REVIEW.md) |
 | P3 | 核心玩法实现 | 正式验收完成。FG-Final 固定提交独立复审零阻塞、零必要修订。沿用 DEC-118 限定移交。[阶段总表](evidence/p3/README.md) · [复审及验收边界](evidence/p3-final/review.md) |
-| P4 | 敌人、关卡与 Boss | A～F 最终验收完成。P4-G 已交付 CP-BOSS、三阶段 B 与同槽完成记录，待独立复审、玩家整战及 D06／D07／阻挡尺寸裁决。P4-H 待授权。[G 工程](evidence/p4-g/README.md) · [F 最终归档](evidence/p4-f/ARCHIVE.md) · [A 归档](evidence/p4-a/ARCHIVE.md) · [B 归档](evidence/p4-b/ARCHIVE.md) · [C 归档](evidence/p4-c/ARCHIVE.md) · [D 工程](evidence/p4-d/README.md) |
+| P4 | 敌人、关卡与 Boss | A～F 最终验收完成。P4-G 已交付 CP-BOSS、三阶段 B 与同槽完成记录，主体独立复审通过，D06／D07／阻挡尺寸已裁决。R01 验证及 G 归档后获准执行 P4-H，综合试玩待完成。[G 工程](evidence/p4-g/README.md) · [F 最终归档](evidence/p4-f/ARCHIVE.md) · [A 归档](evidence/p4-a/ARCHIVE.md) · [B 归档](evidence/p4-b/ARCHIVE.md) · [C 归档](evidence/p4-c/ARCHIVE.md) · [D 工程](evidence/p4-d/README.md) |
 | P5 | 剧情、UI、音效与视觉特效 | 待开展 |
 | P6 | 测试与打磨 | 待开展 |
 | P7 | 打包交付与结课报告 | 待开展 |
@@ -191,14 +191,14 @@ P4-A 归档时，P4-B 待用户明确授权。正式房卡首轮按 DEC-120 试�
 | P4-D | C 最终归档、A 的复制与保护 | 正式主线已接通休整区、CP-02、P-02、R4、LINK-04/H-03 与 R5 接入口。原三敌通过用户五项与主体独立复审，七敌按授权完成工程检查后归档，七敌后续已随 E 获用户整体接受与增量复审通过。[最终归档](evidence/p4-d/ARCHIVE.md) [工程证据](evidence/p4-d/README.md) |
 | P4-E | A、节点与部署系统 | 工程已接通 R5 固定 30 秒守护和 LINK-05 边界，五敌与八敌三战术、两种失败恢复及双率轨迹已实跑。七敌 R4 与 R5 已获用户整体接受，合并增量独立复审通过，DEC-124 已结案。[最终归档](evidence/p4-e/ARCHIVE.md) [工程](evidence/p4-e/README.md) · [集中试玩](evidence/p4-e/PLAYTEST.md) |
 | P4-F | A、P3-F 与房卡配置 | 基线已独立复审，用户通过 CP-03、R6 两类入场、七敌战斗与恢复、P-03。R01 的 F 独立支线和 R5 三波守护均已通过实际试玩，无补充意见。固定版增量独立复审通过，最终验收及归档完成。[最终归档](evidence/p4-f/ARCHIVE.md) · [P4-F-R01](evidence/p4-f-r01/README.md) [工程](evidence/p4-f/README.md) · [试玩](evidence/p4-f/PLAYTEST.md) |
-| P4-G | P2 Boss 造型、P3 战斗及 A 的保护和生成 | G1～G5 工程与 G6 自动整战完成。两条容量路线真实击败并写档，I／II／III 均从 CP-BOSS 恢复；G6 用户体验和三项裁决待完成。[需求与实测](evidence/p4-g/COVERAGE.md) · [待裁决](evidence/p4-g/DECISION_REVIEW.md) · [试玩](evidence/p4-g/PLAYTEST.md) |
+| P4-G | P2 Boss 造型、P3 战斗及 A 的保护和生成 | G1～G5 工程与 G6 自动整战完成。两条容量路线真实击败并写档，I／II／III 均从 CP-BOSS 恢复；主体独立复审通过并接受五项用户体验。三项裁决已登记，R01 新版 B05、直接记录及整战体验移交 H。[需求与实测](evidence/p4-g/COVERAGE.md) · [待裁决](evidence/p4-g/DECISION_REVIEW.md) · [试玩](evidence/p4-g/PLAYTEST.md) |
 | P4-H | A～G 的阵容、房卡和资源 | 连通四区九房、连接走廊、三座单向传输及真实区域切换，核对全部 H/CP/F、必要门禁和终局。实际走完未领 F 的 5 HP 路线。 |
 
 | P4-G 内部任务 | 交付与观察 |
 | --- | --- |
 | G1 | 主体、实体阻挡、受击及发射结构。裁决 D06 的其他敌弹与 Boss 碰撞。 |
 | G2 | B01～B04 四个模块逐个验证，保留真实弹丸、属性与攻击时序。 |
-| G3 | B05 三香扫描，核预警、锁定平行三线和三轮九颗实弹。 |
+| G3 | B05 三香扫描。主体为三轮九弹，R01 强化首轮试制为十一轮三十三弹、30 格/秒，核同一预警和锁定平行路径。 |
 | G4 | 阈值、三阶段、等待及激活单保护核心、有限外围 N04 与防死锁。裁决 D07 长期占点回退。 |
 | G5 | 胜败时序、从 CP-BOSS 完整重试、最终根逻辑净化与同槽终局写入。 |
 | G6 | 整场用户实玩、公平性及回归，检查同死、保护等待和空间压力。 |

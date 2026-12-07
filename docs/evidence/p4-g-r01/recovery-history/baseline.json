@@ -1,0 +1,50 @@
+[
+  {
+    "suite": "chain",
+    "rate": 30,
+    "exact": true,
+    "bytes": 4417587,
+    "lines": 4731,
+    "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197"
+  },
+  {
+    "suite": "chain",
+    "rate": 144,
+    "exact": true,
+    "bytes": 4417587,
+    "lines": 4731,
+    "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197"
+  },
+  {
+    "suite": "edges",
+    "rate": 30,
+    "exact": true,
+    "bytes": 5493220,
+    "lines": 6373,
+    "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e"
+  },
+  {
+    "suite": "edges",
+    "rate": 144,
+    "exact": true,
+    "bytes": 5493220,
+    "lines": 6373,
+    "sha256": "4d1f9b7ca4086fd9f3c215b1c07406a9a5223499a57f4fda5f529cae0d3c239e"
+  },
+  {
+    "suite": "integration",
+    "rate": 30,
+    "exact": true,
+    "bytes": 4177912,
+    "lines": 3233,
+    "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8"
+  },
+  {
+    "suite": "integration",
+    "rate": 144,
+    "exact": true,
+    "bytes": 4177912,
+    "lines": 3233,
+    "sha256": "9516fb9d8e0ebc53c84d90d5c643e82cab4dc606d2e92d267451e0971bea94a8"
+  }
+]

@@ -79,10 +79,9 @@ func _input(event: InputEvent) -> void:
 	if flow == null or not event is InputEventKey or not event.pressed or event.echo:
 		return
 	var key: Key = event.keycode
-	if key == KEY_E and page.is_empty() and not flow.can_checkpoint().is_empty():
-		var info: Dictionary = flow.preview()
-		if not info.is_empty():
-			_checkpoint(info)
+	var id: String = flow.can_checkpoint() if key == KEY_E and page.is_empty() else ""
+	if not id.is_empty():
+		_activate_checkpoint(id)
 	elif key == KEY_ESCAPE:
 		if page in ["checkpoint", "pause"]:
 			_close()
@@ -97,6 +96,12 @@ func _input(event: InputEvent) -> void:
 	else:
 		return
 	get_viewport().set_input_as_handled()
+
+func _activate_checkpoint(_id: String) -> void:
+	var info: Dictionary = flow.preview()
+	if not info.is_empty():
+		_checkpoint(info)
+
 
 func _page(mode: String, title: String, body: String) -> void:
 	page = mode

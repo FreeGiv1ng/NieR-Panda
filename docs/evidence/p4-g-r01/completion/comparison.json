@@ -1,0 +1,26 @@
+[
+  {
+    "case": "completion/denied-old",
+    "checks": 6,
+    "steps": 0,
+    "bytes": 8980,
+    "lines": 13,
+    "sha256": "6d7077e0ee83856fdd2d9a4dffb2e36fe9b823c3cfb10bcb276236a114578a4e"
+  },
+  {
+    "case": "completion/reload",
+    "checks": 5,
+    "steps": 0,
+    "bytes": 10646,
+    "lines": 5,
+    "sha256": "655278e7ce0fcaf2341a42c8138412ef6e68cdb8be4da6661c54d68d9ba9bdd5"
+  },
+  {
+    "case": "completion/write",
+    "checks": 10,
+    "steps": 6559,
+    "bytes": 54033214,
+    "lines": 32614,
+    "sha256": "e0a2bb4f22617b7f5c88e6fdcd301003b839a5f157775ee8f37ce91e701d3e8d"
+  }
+]

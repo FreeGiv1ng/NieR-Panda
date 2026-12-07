@@ -37,6 +37,12 @@ func volley(module: String) -> Array:
 func shot_rows(ids: Array) -> Array:
 	return events.filter(func(e): return e.type == "shot" and e.id in ids)
 
+func scan_expectations() -> Dictionary:
+	return {"rounds":3,"interval":0.16,"speed":10.0}
+
+func extra_cases() -> void:
+	pass
+
 func pattern_one() -> void:
 	begin("B01 B02 complete first loop")
 	s.combat.immunity_intervals.append(Vector2(0,20))
@@ -124,13 +130,14 @@ func pattern_two_three() -> void:
 		var row_: Dictionary = arms[i]
 		check(row_.shots.size()==4 and absf(row_.time-third-0.8-i*0.3)<1e-8,"four-arm B03 round %d"%i)
 	var scans := volley("B05")
-	check(scans.size()==3 and not s.boss.scan_charging and s.boss.scan_origins.is_empty(),"B05 clears forecasts after final round")
+	var scan := scan_expectations()
+	check(scans.size()==scan.rounds and not s.boss.scan_charging and s.boss.scan_origins.is_empty(),"B05 clears forecasts after final round")
 	for i in scans.size():
 		var rounds := shot_rows(scans[i].shots)
-		check(rounds.size()==3 and absf(scans[i].time-third-7.0-i*.16)<1e-8,"B05 round %d"%i)
+		check(rounds.size()==3 and absf(scans[i].time-third-7.0-i*scan.interval)<1e-8,"B05 round %d"%i)
 		for j in rounds.size():
 			var shot_: Dictionary = rounds[j]
-			check(shot_.position==paths[j] and shot_.direction.dot(heading)>0.99999 and shot_.speed==10 and shot_.kind==("n" if j==1 else "y"),"B05 actual bullet follows locked lane %d"%j)
+			check(shot_.position==paths[j] and shot_.direction.dot(heading)>0.99999 and shot_.speed==scan.speed and shot_.kind==("n" if j==1 else "y"),"B05 actual bullet follows locked lane %d"%j)
 	check(absf(paths[0].distance_to(paths[1])-1.8)<1e-5 and absf((paths[0]-paths[1]).dot(heading))<1e-5,"actual parallel lane spacing")
 	hit(s.boss.key,s.logic_seconds+.004)
 	await ticks(5)
@@ -244,7 +251,9 @@ func module_scene(module: String) -> void:
 			check(volley("B04a")[0].shots.size()==5 and volley("B04b")[0].shots.size()==4,"B04 complete fan pair")
 		"B05":
 			var scans:=volley("B05")
-			check(scans.size()==3 and scans.all(func(r):return r.shots.size()==3) and s.boss.scan_origins.is_empty(),"B05 actual nine shots and forecast retirement")
+			var expected: int = scan_expectations().rounds
+			var message := "B05 actual nine shots and forecast retirement" if expected == 3 else "B05 actual thirty-three shots and forecast retirement"
+			check(scans.size()==expected and scans.all(func(r):return r.shots.size()==3) and s.boss.scan_origins.is_empty(),message)
 
 func run() -> void:
 	var dest := OS.get_cmdline_user_args()[0]
@@ -269,6 +278,7 @@ func run() -> void:
 		await foreign(true)
 		for module: String in modules:
 			await module_scene(module)
+		await extra_cases()
 	s.stop()
 	s.free()
 	trace.close()

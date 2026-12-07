@@ -168,9 +168,13 @@ func cp03_approach(skip_it: bool) -> bool:
 	return await enter_r6()
 
 
-func play() -> bool:
+func selected_itinerary() -> String:
 	var args := OS.get_cmdline_user_args()
-	itinerary = args[3] if args.size()>3 else mode
+	return args[3] if args.size()>3 else mode
+
+
+func play() -> bool:
+	itinerary = selected_itinerary()
 	flow.r6_expanded = itinerary!="original"
 	var low := itinerary=="low"
 	var both_skipped := itinerary=="skip_both"

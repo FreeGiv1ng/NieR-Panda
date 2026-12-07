@@ -1,0 +1,235 @@
+{
+  "actions": {
+    "B01": 54,
+    "B02": 23,
+    "B03": 40,
+    "B04a": 11,
+    "B04b": 11,
+    "B05": 22,
+    "charge": 3,
+    "lock": 3
+  },
+  "milestones": [
+    {
+      "balance": 82.63333333333301,
+      "event": {
+        "hp": 180,
+        "phase": 1,
+        "time": 1.8833333333333315,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 134
+    },
+    {
+      "event": {
+        "integrity": 6,
+        "reason": "player_dead",
+        "room": "B",
+        "status": "failure",
+        "time": 6.783004610747857,
+        "type": "mission_terminal"
+      },
+      "player": 0,
+      "tick": 428
+    },
+    {
+      "balance": 82.63333333333301,
+      "event": {
+        "hp": 180,
+        "phase": 1,
+        "time": 1.8833333333333315,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 563
+    },
+    {
+      "balance": 1.0333333333311785,
+      "event": {
+        "hp": 126,
+        "phase": 2,
+        "time": 25.688558117205478,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 1992
+    },
+    {
+      "event": {
+        "integrity": 6,
+        "reason": "player_dead",
+        "room": "B",
+        "status": "failure",
+        "time": 30.5996712774143,
+        "type": "mission_terminal"
+      },
+      "player": 0,
+      "tick": 2286
+    },
+    {
+      "balance": 82.63333333333301,
+      "event": {
+        "hp": 180,
+        "phase": 1,
+        "time": 1.8833333333333315,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 2421
+    },
+    {
+      "balance": 1.0333333333311785,
+      "event": {
+        "hp": 126,
+        "phase": 2,
+        "time": 25.688558117205478,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 3850
+    },
+    {
+      "balance": 0.9666666666396253,
+      "event": {
+        "hp": 54,
+        "phase": 3,
+        "time": 79.00522478386912,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 7049
+    },
+    {
+      "event": {
+        "integrity": 6,
+        "reason": "player_dead",
+        "room": "B",
+        "status": "failure",
+        "time": 83.91633794407795,
+        "type": "mission_terminal"
+      },
+      "player": 0,
+      "tick": 7343
+    },
+    {
+      "balance": 82.63333333333301,
+      "event": {
+        "hp": 180,
+        "phase": 1,
+        "time": 1.8833333333333315,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 7478
+    },
+    {
+      "balance": 1.0333333333311785,
+      "event": {
+        "hp": 126,
+        "phase": 2,
+        "time": 25.688558117205478,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 8907
+    },
+    {
+      "balance": 0.9666666666396253,
+      "event": {
+        "hp": 54,
+        "phase": 3,
+        "time": 79.00522478386912,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 12106
+    },
+    {
+      "event": {
+        "integrity": 6,
+        "reason": "core_defeated",
+        "room": "B",
+        "status": "success",
+        "time": 108.93550892830267,
+        "type": "mission_terminal"
+      },
+      "player": 3,
+      "tick": 13902
+    }
+  ],
+  "passed": true,
+  "phases": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    3,
+    1,
+    2,
+    3
+  ],
+  "recoveries": [
+    {
+      "fingerprint": "87c3f0281f327cb681eaa6a3dd395aae84d89b8a8d7cb977662ee400a94da57c",
+      "phase": 1,
+      "restored": [
+        "ACCESS",
+        "boundary",
+        "active",
+        [
+          0.0,
+          1.5
+        ],
+        5,
+        ""
+      ],
+      "tick": 429
+    },
+    {
+      "fingerprint": "87c3f0281f327cb681eaa6a3dd395aae84d89b8a8d7cb977662ee400a94da57c",
+      "phase": 2,
+      "restored": [
+        "ACCESS",
+        "boundary",
+        "active",
+        [
+          0.0,
+          1.5
+        ],
+        5,
+        ""
+      ],
+      "tick": 2287
+    },
+    {
+      "fingerprint": "87c3f0281f327cb681eaa6a3dd395aae84d89b8a8d7cb977662ee400a94da57c",
+      "phase": 3,
+      "restored": [
+        "ACCESS",
+        "boundary",
+        "active",
+        [
+          0.0,
+          1.5
+        ],
+        5,
+        ""
+      ],
+      "tick": 7344
+    }
+  ],
+  "route": "retries",
+  "state": [
+    "B",
+    "victory",
+    "success",
+    [
+      -10.134527206420898,
+      -13.235514640808105
+    ],
+    3,
+    "complete"
+  ]
+}

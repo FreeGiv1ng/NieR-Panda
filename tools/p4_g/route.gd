@@ -36,8 +36,12 @@ func save_record() -> bool:
 	return check("保存实际发布的战前二进制供独立进程继续",
 		DirAccess.copy_absolute(path,folder.path_join("cp-%016d.bin"%id))==OK and FileAccess.get_sha256(path)==seed_slot.fingerprint,seed_slot)
 
+func approach_core_access() -> bool:
+	return await super.portal()
+
+
 func portal() -> bool:
-	if not await super.portal(): return false
+	if not await approach_core_access(): return false
 	scenario = "CP-BOSS"
 	if not await walk(Vector2.ZERO): return false
 	var prior: Dictionary = flow.slot_info()
@@ -156,6 +160,10 @@ func encounter(die_in: int) -> bool:
 			and flow.slot_info().state=="completed" and not s.grid.infected("B.ROOT") and s.combat.hp>0
 			and s.combat.max_hp==seed_slot.snapshot.max_hp and s.combat.shots.is_empty(),actual)
 
+func campaign_to_boundary() -> bool:
+	return await super.play()
+
+
 func play() -> bool:
 	flow.resolved.connect(func(kind,_gen,_at,_detail):
 		var event := str(kind)
@@ -165,7 +173,7 @@ func play() -> bool:
 	var selected: String = args[3] if args.size()>3 else mode
 	var full := selected in ["low","capacity"]
 	if full:
-		if not await super.play(): return false
+		if not await campaign_to_boundary(): return false
 	else:
 		# These runs begin at the startup menu with a genuine binary CP-BOSS.
 		# The inherited end-of-run tutorial assertions apply only to full routes.

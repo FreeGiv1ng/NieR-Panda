@@ -1,0 +1,26 @@
+[
+  {
+    "case": "abandon02",
+    "checks": 84,
+    "steps": 5832,
+    "bytes": 34116352,
+    "lines": 23839,
+    "sha256": "ce1099e8f808afc8efbfff4a4f18672d6859431b36bc97e74e63673ebef51439"
+  },
+  {
+    "case": "abandon03",
+    "checks": 94,
+    "steps": 7314,
+    "bytes": 44168734,
+    "lines": 31359,
+    "sha256": "0744d64ea7c39270d6ce405537e6e905378de5d095f5e03b714554a620acc092"
+  },
+  {
+    "case": "retry02",
+    "checks": 107,
+    "steps": 7666,
+    "bytes": 43354725,
+    "lines": 31525,
+    "sha256": "611d303b06cbf549dac8213f157a9fee0e4bd17ff663502d798b1498e689c828"
+  }
+]

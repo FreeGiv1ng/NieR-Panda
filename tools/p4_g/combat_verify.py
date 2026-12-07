@@ -17,8 +17,9 @@ def main():
     parser.add_argument("--godot", required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--only-boss", action="store_true")
+    parser.add_argument("--boss-script", default="p4_g/boss_checks")
     args = parser.parse_args()
-    rows = [verify(args, f"boss-{hz}", "p4_g/boss_checks", hz, {}) for hz in (30, 144)]
+    rows = [verify(args, f"boss-{hz}", args.boss_script, hz, {}) for hz in (30, 144)]
     if not args.only_boss:
         baseline = ROOT / "docs/evidence/p4-f-r01/waves/checks.json"
         for old in json.loads(baseline.read_bytes()):

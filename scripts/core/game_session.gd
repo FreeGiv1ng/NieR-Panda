@@ -41,6 +41,7 @@ var _spec: RoomSpec
 var room_factory: Callable
 var capacity_content_enabled := true
 var side_capacity := false
+var implicit_checkpoint_skips := false
 var _room: Node3D
 var _seed := 0
 var _generation := 0
@@ -157,6 +158,7 @@ func _begin(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null,
 	_player.set_physics_process(false)
 	grid = world_state if world_state != null else InfectionWorld.new()
 	grid.capacity_content_enabled = capacity_content_enabled
+	grid.implicit_checkpoint_skips = implicit_checkpoint_skips
 	grid.set_capacity_layout(side_capacity)
 	mission = RoomMission.new(str(spec.card), grid, 0.0)
 	_player.ordinary_response = _floor_response

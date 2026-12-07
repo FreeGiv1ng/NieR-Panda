@@ -26,6 +26,7 @@ def run(args, profile, dest, scenario, fingerprint, lock=False, script=SCRIPT):
     cmd = [str(args.godot), "--headless", "--fixed-fps", str(args.rate), "--path", str(args.project),
            "--log-file", str(profile/"engine.log"), "--script", script, "--", dest.as_posix(),
            (profile/"slot").as_posix(), "readback", scenario, fingerprint]
+    host_error = None
     with (profile/"stdout").open("wb") as log:
         with subprocess.Popen(cmd,stdout=log,stderr=subprocess.STDOUT,
                               env=dict(os.environ,APPDATA=str(profile),LOCALAPPDATA=str(profile))) as process:
@@ -33,23 +34,27 @@ def run(args, profile, dest, scenario, fingerprint, lock=False, script=SCRIPT):
                 if lock:
                     base.deny_rename(process,profile,1,dest)
                 code = process.wait(timeout=180)
-            finally:
+            except (OSError, RuntimeError, subprocess.TimeoutExpired) as exc:
+                host_error = str(exc)
                 if process.poll() is None:
                     process.kill()
+                code = process.wait()
     log_text = re.sub(r"\x1b\[[0-9;]*m","",(profile/"stdout").read_text("utf8",errors="replace"))
     for path in (profile,args.project,ROOT,Path.home()):
         for spelling in (str(path),path.as_posix()):
             log_text = re.sub(re.escape(spelling),"<local>",log_text,flags=re.I)
     (dest/"engine.log").write_text(log_text,"utf8",newline="\n")
     trace = dest/"trace.jsonl"
-    raw = trace.read_bytes()
-    (dest/"trace.jsonl.gz").write_bytes(gzip.compress(raw,compresslevel=6,mtime=0))
-    trace.unlink()
-    report = json.loads((dest/"results.json").read_bytes())
-    passed = code == 0 and not report["failures"] and "SCRIPT ERROR:" not in log_text
-    base.save(dest/"run.json",dict(passed=passed,exit=code,checks=len(report["checks"]),steps=report["steps"],
-                                   failures=report["failures"],rate=args.rate))
-    print(scenario,passed,report["failures"],flush=True)
+    if trace.is_file():
+        raw = trace.read_bytes()
+        (dest/"trace.jsonl.gz").write_bytes(gzip.compress(raw,compresslevel=6,mtime=0))
+        trace.unlink()
+    result = dest/"results.json"
+    report = json.loads(result.read_bytes()) if result.is_file() else {}
+    passed = code == 0 and host_error is None and report.get("failures") == [] and "SCRIPT ERROR:" not in log_text
+    base.save(dest/"run.json",dict(passed=passed,exit=code,checks=len(report.get("checks",[])),steps=report.get("steps"),
+                                   failures=report.get("failures"),host_error=host_error,rate=args.rate))
+    print(scenario,passed,report.get("failures"),host_error or "",flush=True)
     assert passed
 
 
@@ -62,11 +67,11 @@ def run_case(args, case):
         dest = args.out / case
         dest.mkdir()
         base.save(dest / "input.json", {"source": src.relative_to(ROOT).as_posix(), "sha256": src_hash})
-        run(args,profile,dest/"write",case,src_hash,case=="lock-six")
+        run(args,profile,dest/"write",case,src_hash,case=="lock-six",args.checkpoint_script)
         base.archive_slots(profile/"slot", dest/"write")
         current = profile/"slot"/"commit-0000000000000004"/"checkpoint.bin"
         successful = current.read_bytes()
-        run(args,profile,dest/"reload","reload",base.digest(successful))
+        run(args,profile,dest/"reload","reload",base.digest(successful),script=args.checkpoint_script)
         assert successful == current.read_bytes()
         if case == "lock-six":
             denied = gzip.decompress((dest/"write/denied-1.bin.gz").read_bytes())
@@ -74,7 +79,7 @@ def run_case(args, case):
             with tempfile.TemporaryDirectory(dir=ROOT/"build") as prior:
                 previous = Path(prior)
                 base.restore_file(previous/"slot", denied, 3)
-                run(args,previous,dest/"denied-old","denied-old",src_hash)
+                run(args,previous,dest/"denied-old","denied-old",src_hash,script=args.checkpoint_script)
 
 
 def run_completion(args):
@@ -134,6 +139,7 @@ if __name__ == "__main__":
     parser.add_argument("--project", type=Path,required=True)
     parser.add_argument("--out", type=Path,required=True)
     parser.add_argument("--rate",type=int,choices=(30,144), default=30)
+    parser.add_argument("--checkpoint-script",default=SCRIPT)
     parser.add_argument("--case",choices=(*SOURCES,"completion","compare","compare-completion","compare-history"),required=True)
     args = parser.parse_args()
     args.project = args.project.resolve()

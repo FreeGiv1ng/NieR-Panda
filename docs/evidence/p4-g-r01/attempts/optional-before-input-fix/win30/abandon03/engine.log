@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+CHECKPOINT_PUBLISH_FAILURE {"after":{"error":"","fingerprint":"ee28937102cc317b5090fdb289d37629b58a8243ead78472cd51bf484086b484","generation":2,"state":"checkpoint"},"before":{"error":"","fingerprint":"ee28937102cc317b5090fdb289d37629b58a8243ead78472cd51bf484086b484","generation":2,"state":"checkpoint"},"cleanup":{"directory_error":1,"record_error":0,"source_remains":true},"expected_generation":3,"godot_error":1,"source_exists":true,"stage":"publish_candidate","target_exists":false}
+SCRIPT ERROR: Invalid access to property or key 'R5' on a base object of type 'Dictionary'.
+   at: cp03_approach (res://tools/p4_g_r01/route.gd:156)
+   GDScript backtrace (most recent call first):
+       [0] cp03_approach (res://tools/p4_g_r01/route.gd:156)
+       [1] walk (res://tools/p4_b/route.gd:184)
+       [2] tick (res://tools/p4_b/route.gd:161)
+FAIL selected route finished at ["LINK-05", "passage", "active", (-0.059972, -31.93461), 4, ""] actual=["LINK-05", "passage", "active", (-0.059972, -31.93461), 4, ""]
+P4B main steps=5475 failures=["selected route finished"]

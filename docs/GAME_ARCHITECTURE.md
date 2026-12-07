@@ -180,6 +180,8 @@ PROCESS 的 R4、R5 与相邻通道共用区域空间。R5 准备期可以原路
 
 ### P4-G · 同一战斗时钟、胜利授权与存储
 
+P4-G-R01 正式主线在 CampaignUI 收到非回声 E 输入后直接调用同一 RunRecovery 发布事务，界面以非模态提示回执。P-02 在成功换区后登记未保存的 CP-02。R6 入口在任务正式部署、准备区封返时登记未保存的 CP-03。登记只改变世界当前状态，不触发磁盘或资源账本。P3 恢复隔离试件保留原预览和显式跳过接口。v1/v2 字段与严格校验未修改。[DEC-128](DECISIONS.md#dec-128) · [实际事务](evidence/p4-g-r01/COVERAGE.md)
+
 PandaCore 向 GameSession 提供下个绝对动作时刻、逐发计划与实际射击。CombatWorld 仍统一计算运动、Y 抵消、净化、保护与同刻终态。阶段切换在一组真实接触结清后推进；必要 S-V02 用 Deployment 的有序候选、安全重查与完整预警。B 房的 RoomMission 以 III 归零、玩家存活作终态依据，允许非必要 N04 存活。CoreBody 的移动实体、CombatWorld 的受击截面、挂点与真实投影各自独立，BossView 直接消费实际保护者与已锁三线，HUD 读取同一血池。[战斗时钟](../scripts/combat/panda_core.gd) · [逐组验证](evidence/p4-g/combat/README.md)
 
 胜利时截断当步路径与资源时钟。正式 Flow 将本代战斗权威提交给 RunRecovery，锁定威胁后释放 B.ROOT 并尝试同槽完成记录。磁盘拒绝时维持当局胜利，可在原窗口单独重试发布。继续沿用 v1/v2 校验与旧扩容权益。P5 可分别订阅 victory_locked、final_root_released 与 completion_recorded 三个实际结果。[阶段与回滚](evidence/p4-g/routes/README.md) · [终局事务](evidence/p4-g/completion/README.md)

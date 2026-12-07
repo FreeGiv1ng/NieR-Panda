@@ -150,7 +150,7 @@ func _eligible(id: String) -> bool:
 
 
 func can_checkpoint() -> String:
-	if not session.active() or session._transitioning or modal != "" or victory_locked or failure_reason() != "":
+	if not session.active() or _writing or session._transitioning or modal != "" or victory_locked or failure_reason() != "":
 		return ""
 	var player := session.room.get_node("Cleaner") as CharacterBody3D
 	for id: String in Schema.POINTS:
@@ -192,7 +192,17 @@ func _valid_choice() -> bool:
 func confirm() -> bool:
 	if not _valid_choice():
 		return _reject("选择已失效")
-	var id := _decision
+	return _write_checkpoint(_decision)
+
+
+func save_checkpoint() -> bool:
+	var id := can_checkpoint()
+	if id.is_empty() or session.suspended:
+		return _reject("此处无法记录检查点")
+	return _write_checkpoint(id)
+
+
+func _write_checkpoint(id: String) -> bool:
 	var hp := _after(id)
 	var world := session.grid.snapshot()
 	world.checkpoints[id] = "active"
@@ -209,7 +219,8 @@ func confirm() -> bool:
 	var resource_sequence := session.resources.checkpoint_reset(id,result.fingerprint,session.logic_seconds,candidate.energy)
 	_writing = false
 	last_error = ""
-	cancel()
+	if modal == "checkpoint":
+		cancel()
 	resolved.emit(&"checkpoint_committed",session.generation,session.logic_seconds,
 		{"id":id,"hp":hp,"max_hp":session.combat.max_hp,"energy":session.resources.energy,
 		"fingerprint":result.fingerprint,"resource_sequence":resource_sequence})
@@ -238,9 +249,14 @@ func _snapshot(id: String, hp: int, energy: float, world: Dictionary, completed:
 func skip() -> bool:
 	if not _valid_choice() or _decision not in ["CP-02","CP-03"]:
 		return _reject("此节点无法跳过")
-	var id := _decision
-	session.grid.mark_checkpoint(id,"skipped")
-	cancel()
+	return _skip_checkpoint(_decision)
+
+
+func _skip_checkpoint(id: String) -> bool:
+	if not session.grid.mark_checkpoint(id,"skipped"):
+		return false
+	if modal == "checkpoint":
+		cancel()
 	resolved.emit(&"checkpoint_skipped",session.generation,session.logic_seconds,
 		{"id":id,"latest":_owned_checkpoint})
 	return true

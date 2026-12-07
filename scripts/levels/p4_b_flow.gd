@@ -22,6 +22,7 @@ var _boss_repeat := false
 func start_campaign(seed_value: int) -> bool:
 	session.room_factory = Area.create
 	session.side_capacity = true
+	session.implicit_checkpoint_skips = true
 	if not session.start(_spec("T1"), seed_value):
 		return false
 	_reset_phase()
@@ -157,6 +158,9 @@ func advance(delta: float) -> void:
 				session.mission.next_spread = session.logic_seconds + session.mission.spread_period
 			if card in ["T2", "R2", "R3", "R5", "R6"]:
 				_sealed_entries[card + "_ENTRY"] = true
+			# The R6 preparation strip still permits returning to CP-03.
+			if card == "R6":
+				_skip_checkpoint("CP-03")
 			_event("battle_started", {"room":card})
 	_refresh_gates()
 	_walk(card, position)
@@ -301,6 +305,18 @@ func _refresh_gates() -> void:
 		session.combat.set_room_walls(session.room)
 
 
+func can_checkpoint() -> String:
+	var id := super.can_checkpoint()
+	if session.suspended:
+		return ""
+	if id == "CP-02" and session.grid.access_ready("P-02"):
+		var position: Vector3 = session.room.get_node("Cleaner").position
+		var portal_distance := position.distance_to(_portal_center("P-02"))
+		if portal_distance <= 1.1 and portal_distance < position.distance_to(Schema.POINTS[id][1]):
+			return ""
+	return id
+
+
 func interact() -> bool:
 	if not modal.is_empty() or session.card not in [&"STORY", &"REST", &"R6"]:
 		return false
@@ -314,19 +330,23 @@ func interact() -> bool:
 	var portal := _outgoing_portal()
 	if phase in ["passage", "clear"] and session.grid.access_ready(portal):
 		var p: Vector3 = session.room.get_node("Cleaner").position
-		var center := Area.PORTAL_POINT
-		if portal == "P-02":
-			var point: Vector2 = World.Config.FUNCTIONS[portal][2]
-			center = Vector3(point.x, 0, point.y)
-		elif portal == "P-03":
-			center = Area.P03_POINT
-		if p.distance_to(center) <= 1.1:
+		if p.distance_to(_portal_center(portal)) <= 1.1:
 			phase = "extract"
 			_transfer_age = 0.0
 			session.suspend_controls(true)
 			_event("transfer_departure", {"portal":portal})
 			return true
 	return false
+
+
+func _portal_center(portal: String) -> Vector3:
+	match portal:
+		"P-02":
+			var point: Vector2 = World.Config.FUNCTIONS[portal][2]
+			return Vector3(point.x, 0, point.y)
+		"P-03":
+			return Area.P03_POINT
+	return Area.PORTAL_POINT
 
 
 func _outgoing_portal() -> String:
@@ -353,7 +373,9 @@ func _advance_transfer(delta: float) -> void:
 			session.suspend_controls(false)
 			_event("transfer_failed", {"portal":portal, "reason":last_error})
 			return
-		if portal == "P-03":
+		if portal == "P-02":
+			_skip_checkpoint("CP-02")
+		elif portal == "P-03":
 			session._next_shot = shot_delay
 		phase = "reconstruct"
 		_transfer_age = 0.0
@@ -408,7 +430,7 @@ func hint() -> String:
 		&"T2": return "歼灭敌群  ·  暖橙 Y 可抵消，深紫 N 须避开。空格闪避，右键净化，安全擦过敌弹可回能。"
 		&"STORY":
 			if not session.grid.access_ready("P-01"):
-				return "到中央 CP-01 确认修复并记录。失败后回到最近检查点，此后的进度将回滚。"
+				return "到中央 CP-01 按 E 修复并记录。失败后回到最近检查点，此后的进度将回滚。"
 			if session.room.get_node("Cleaner").position.distance_to(Area.PORTAL_POINT) <= 1.1:
 				return "P-01  ·  按 E 单向传输至 DATA SECTOR"
 			return "正式查杀已启动  ·  前往北侧 P-01 传输台"
@@ -416,14 +438,12 @@ func hint() -> String:
 		&"R2": return "歼灭追击者  ·  避开白锥，攻击黑色部位。地面净化可选。"
 		&"R3": return "歼灭敌群并同时净化五区中的四区  ·  净化活动源 S 可阻止再感染"
 		&"REST":
-			if not session.grid.access_ready("P-02"):
-				return "中段休整区  ·  前往 CP-02 按 E 记录或跳过"
-			return "北侧 P-02  ·  按 E 单向传输至 PROCESS SECTOR"
+			return "CP-02 可选记录  ·  北侧 P-02 按 E 单向传输至 PROCESS SECTOR" if session.grid.function_state("CP-02") == "ready" else "北侧 P-02  ·  按 E 单向传输至 PROCESS SECTOR"
 		&"R4": return "歼灭复制源、保护核心、射手及已生成的追击者"
 		&"R5": return "消灭三波敌人，保护数据节点  ·  可拦截来弹，节点周围可额外回能"
 		&"R5-S": return "可选容量支线  ·  消灭两波敌人后可净化 F 并领取容量"
 		&"LINK-05":
-			return "北侧 R6 已开放" if session.grid.access_ready("R6") else "CP-03  ·  按 E 选择修复并记录或跳过"
+			return "CP-03 可选记录  ·  向北进入 R6" if session.grid.function_state("CP-03") == "ready" else "向北进入 R6"
 		&"R6": return "突破核心防线  ·  解除保护并歼灭敌群，惯性区可净化"
 		&"B": return "PANDA CORE  ·  攻击黑色球核，白网期间先摧毁保护核心"
 		&"LINK-02", &"LINK-03", &"LINK-04": return "侧舱净化后，受伤时靠近可修复 1 HP"

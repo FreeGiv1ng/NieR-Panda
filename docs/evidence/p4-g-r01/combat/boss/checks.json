@@ -1,0 +1,48 @@
+[
+  {
+    "case": "boss-30",
+    "script": "p4_g_r01/boss",
+    "rate": 30,
+    "exit": 0,
+    "files": [
+      {
+        "file": "results.json",
+        "sha256": "2d4c40d2b76f7e2562b2e08275fdf456a520be03f1978001b0d729b8ddc22985",
+        "bytes": 40051,
+        "lines": 1312
+      },
+      {
+        "file": "trace.jsonl",
+        "sha256": "0d999e220f302d2b9d1764cd3770494f561ff932d66314125e0ea85ea1ef9c51",
+        "bytes": 12613200,
+        "lines": 12391
+      }
+    ],
+    "checks": 261,
+    "failures": 0,
+    "ok": true
+  },
+  {
+    "case": "boss-144",
+    "script": "p4_g_r01/boss",
+    "rate": 144,
+    "exit": 0,
+    "files": [
+      {
+        "file": "results.json",
+        "sha256": "5bf12c888b19c9dbebba8953fbf0237b0daf6fe4990b62b65377f9d4e4d25ffa",
+        "bytes": 40052,
+        "lines": 1312
+      },
+      {
+        "file": "trace.jsonl",
+        "sha256": "0d999e220f302d2b9d1764cd3770494f561ff932d66314125e0ea85ea1ef9c51",
+        "bytes": 12613200,
+        "lines": 12391
+      }
+    ],
+    "checks": 261,
+    "failures": 0,
+    "ok": true
+  }
+]

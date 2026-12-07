@@ -11,6 +11,7 @@ var revision := 0
 var configuration_error := ""
 var capacity_content_enabled := true
 var side_capacity := false
+var implicit_checkpoint_skips := false
 var _state := {} # stable ID -> remaining offsets and anchor flag
 var _children := {}
 var _terminals := {}
@@ -295,9 +296,11 @@ func function_state(id: String) -> String:
 func access_ready(destination: String) -> bool:
 	match destination:
 		"P-01": return _story_complete and function_state("CP-01") == "active"
-		"P-02": return function_state("CP-02") in ["active","skipped"]
+		"P-02":
+			return room_terminal("R3") == "success" if implicit_checkpoint_skips else function_state("CP-02") in ["active","skipped"]
 		"P-03": return room_terminal("R6") == "success"
-		"R6": return room_terminal("R5") == "success" and function_state("CP-03") in ["active","skipped"]
+		"R6":
+			return room_terminal("R5") == "success" and (implicit_checkpoint_skips or function_state("CP-03") in ["active","skipped"])
 		"B": return function_state("CP-BOSS") == "active"
 	return false
 

@@ -1,0 +1,1495 @@
+{
+	"checks": [
+		[
+			"D04_A_01_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_01_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_01_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_01_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_01_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_01_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_02_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_02_rev_false",
+			"peripheral only; unchanged infected anchor, A count reflects order",
+			true
+		],
+		[
+			"D04_A_02_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_02_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_02_rev_true",
+			"peripheral only; unchanged infected anchor, A count reflects order",
+			true
+		],
+		[
+			"D04_A_02_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_03_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_03_rev_false",
+			"source disabled, all dynamic anchors clean",
+			true
+		],
+		[
+			"D04_A_03_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_03_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_03_rev_true",
+			"source disabled, all dynamic anchors clean",
+			true
+		],
+		[
+			"D04_A_03_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_04_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_04_rev_false",
+			"source disabled, all dynamic anchors clean",
+			true
+		],
+		[
+			"D04_A_04_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_04_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_04_rev_true",
+			"source disabled, all dynamic anchors clean",
+			true
+		],
+		[
+			"D04_A_04_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_05_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_05_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_05_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_05_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_05_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_05_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_06_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_06_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_06_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_06_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_06_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_06_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_07_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_07_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_07_rev_false",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_A_07_rev_false",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_A_07_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_07_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_07_rev_true",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_A_07_rev_true",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_A_08_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_08_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_08_rev_false",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_A_08_rev_false",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_A_08_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_08_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_08_rev_true",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_A_08_rev_true",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_A_09_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_09_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_09_rev_false",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_A_09_rev_false",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_A_09_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_09_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_09_rev_true",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_A_09_rev_true",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_A_10_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_10_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_10_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_10_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_10_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_10_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_11_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_11_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_11_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_A_11_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_A_11_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_A_11_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_01_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_01_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_01_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_01_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_01_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_01_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_02_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_02_rev_false",
+			"peripheral only; unchanged infected anchor, A count reflects order",
+			true
+		],
+		[
+			"D04_B_02_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_02_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_02_rev_true",
+			"peripheral only; unchanged infected anchor, A count reflects order",
+			true
+		],
+		[
+			"D04_B_02_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_03_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_03_rev_false",
+			"source disabled, all dynamic anchors clean",
+			true
+		],
+		[
+			"D04_B_03_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_03_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_03_rev_true",
+			"source disabled, all dynamic anchors clean",
+			true
+		],
+		[
+			"D04_B_03_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_04_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_04_rev_false",
+			"source disabled, all dynamic anchors clean",
+			true
+		],
+		[
+			"D04_B_04_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_04_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_04_rev_true",
+			"source disabled, all dynamic anchors clean",
+			true
+		],
+		[
+			"D04_B_04_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_05_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_05_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_05_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_05_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_05_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_05_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_06_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_06_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_06_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_06_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_06_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_06_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_07_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_07_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_07_rev_false",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_B_07_rev_false",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_B_07_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_07_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_07_rev_true",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_B_07_rev_true",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_B_08_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_08_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_08_rev_false",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_B_08_rev_false",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_B_08_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_08_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_08_rev_true",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_B_08_rev_true",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_B_09_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_09_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_09_rev_false",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_B_09_rev_false",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_B_09_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_09_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_09_rev_true",
+			"terminal from committed state",
+			true
+		],
+		[
+			"D04_B_09_rev_true",
+			"equal-weight threshold value",
+			true
+		],
+		[
+			"D04_B_10_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_10_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_10_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_10_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_10_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_10_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_11_rev_false",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_11_rev_false",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_11_rev_false",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"D04_B_11_rev_true",
+			"paid once",
+			true
+		],
+		[
+			"D04_B_11_rev_true",
+			"anchor follows absolute time and candidate",
+			true
+		],
+		[
+			"D04_B_11_rev_true",
+			"remaining necessary enemy keeps mission active",
+			true
+		],
+		[
+			"R1_order_false",
+			"C directly cleared; A/B retain their anchors",
+			true
+		],
+		[
+			"R1_order_false",
+			"files alone insufficient",
+			true
+		],
+		[
+			"R1_order_false",
+			"both required conditions open gate",
+			true
+		],
+		[
+			"R1_order_true",
+			"C directly cleared; A/B retain their anchors",
+			true
+		],
+		[
+			"R1_order_true",
+			"both required conditions open gate",
+			true
+		],
+		[
+			"R2_optional_0",
+			"zero, partial and full optional states all open gate",
+			true
+		],
+		[
+			"R2_optional_0",
+			"optional template count",
+			true
+		],
+		[
+			"R2_optional_0",
+			"safe post-success pulse still clears optional floor",
+			true
+		],
+		[
+			"R2_optional_1",
+			"zero, partial and full optional states all open gate",
+			true
+		],
+		[
+			"R2_optional_1",
+			"optional template count",
+			true
+		],
+		[
+			"R2_optional_2",
+			"zero, partial and full optional states all open gate",
+			true
+		],
+		[
+			"R2_optional_2",
+			"optional template count",
+			true
+		],
+		[
+			"R3_route_source_false",
+			"current four regions win",
+			true
+		],
+		[
+			"R3_route_source_true",
+			"source alone is three complete regions",
+			true
+		],
+		[
+			"R3_route_source_true",
+			"current four regions win",
+			true
+		],
+		[
+			"R4_actual_child",
+			"unspawned request rejected",
+			true
+		],
+		[
+			"R4_actual_child",
+			"surviving generated child holds mission",
+			true
+		],
+		[
+			"R4_actual_child",
+			"no cancelled-request debt",
+			true
+		],
+		[
+			"R6_actual_child",
+			"unspawned request rejected",
+			true
+		],
+		[
+			"R6_actual_child",
+			"surviving generated child holds mission",
+			true
+		],
+		[
+			"R6_actual_child",
+			"no cancelled-request debt",
+			true
+		],
+		[
+			"peripheral_file_and_cross_wall",
+			"single peripheral file tile leaves required anchor incomplete",
+			true
+		],
+		[
+			"peripheral_file_and_cross_wall",
+			"actual player behind closed wall cleans connector H center and leaves life intact",
+			true
+		],
+		[
+			"peripheral_file_and_cross_wall",
+			"B clears C while A and H eligibility remain independent",
+			true
+		],
+		[
+			"peripheral_file_and_cross_wall",
+			"upstream success now unlocks already-clean H without claim",
+			true
+		],
+		[
+			"peripheral_file_and_cross_wall",
+			"rebuild logical world in memory",
+			true
+		],
+		[
+			"peripheral_file_and_cross_wall",
+			"next room uses carried cross-wall H-01",
+			true
+		],
+		[
+			"peripheral_file_and_cross_wall",
+			"return to R1 keeps successful files in new room view",
+			true
+		],
+		[
+			"damage_square_(-7.5, 0.0, 0.5)",
+			"closed square includes its corner",
+			true
+		],
+		[
+			"damage_square_(-7.5, 0.0, 0.5)",
+			"protection ends at one second in live hazard",
+			true
+		],
+		[
+			"damage_square_(-7.5, 0.0, 0.5)",
+			"standing pulse stops further tile damage",
+			true
+		],
+		[
+			"damage_square_(-7.5002, 0.0, 0.5)",
+			"closed square includes its corner",
+			true
+		],
+		[
+			"damage_square_(-4.0, 0.0, 0.0)",
+			"closed square includes its corner",
+			true
+		],
+		[
+			"damage_square_(-4.0, 0.0, 0.0)",
+			"protection ends at one second in live hazard",
+			true
+		],
+		[
+			"damage_square_(-4.0, 0.0, 0.0)",
+			"standing pulse stops further tile damage",
+			true
+		],
+		[
+			"danger_priority",
+			"tile, orb and body resolve once at max 3",
+			true
+		],
+		[
+			"dash_cross_into_hazard",
+			"swept dash enters dangerous floor while immune",
+			true
+		],
+		[
+			"dash_cross_into_hazard",
+			"stationary/normal tail resumes danger at exact end",
+			true
+		],
+		[
+			"kill_on_hazard",
+			"mission disables still-infected damage",
+			true
+		],
+		[
+			"inertia_false",
+			"reference 48 acceleration and .45 floor multiplier",
+			true
+		],
+		[
+			"inertia_false",
+			"reversal continuous",
+			true
+		],
+		[
+			"inertia_false",
+			"deceleration stops without overshoot",
+			true
+		],
+		[
+			"inertia_false",
+			"normal maximum stays at 7.5",
+			true
+		],
+		[
+			"inertia_true",
+			"reference 48 acceleration and .45 floor multiplier",
+			true
+		],
+		[
+			"inertia_true",
+			"reversal continuous",
+			true
+		],
+		[
+			"inertia_true",
+			"deceleration stops without overshoot",
+			true
+		],
+		[
+			"inertia_true",
+			"normal maximum stays at 7.5",
+			true
+		],
+		[
+			"inertia_true",
+			"pulse while moving preserves speed and clears tile",
+			true
+		],
+		[
+			"inertia_true",
+			"normal acceleration restored on reverse",
+			true
+		],
+		[
+			"dash_into_inertia",
+			"dash distance preserved; inertia samples tail after dash",
+			true
+		],
+		[
+			"dash_into_inertia",
+			"normal motion exits inertia without clamping to zero",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_false",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_false",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_false",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_false",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_true",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_true",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_true",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_-0.001000_reverse_true",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_false",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_false",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_false",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_false",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_true",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_true",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_true",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_0.000000_reverse_true",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_false",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_false",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_false",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_false",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_true",
+			"separate node failure with living player or protected first success",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_true",
+			"absolute terminal time",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_true",
+			"node supply stops at locked terminal",
+			true
+		],
+		[
+			"deadline_0.001000_reverse_true",
+			"no later spawn can defeat locked task",
+			true
+		],
+		[
+			"guardian_contact_eligible",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_eligible",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_eligible",
+			"same shot retires exactly once",
+			true
+		],
+		[
+			"guardian_contact_unauthorized",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_unauthorized",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_player_first",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_player_first",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_player_first",
+			"same shot retires exactly once",
+			true
+		],
+		[
+			"guardian_contact_node_first",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_node_first",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_node_first",
+			"same shot retires exactly once",
+			true
+		],
+		[
+			"guardian_contact_pulse",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_pulse",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_pulse",
+			"same shot retires exactly once",
+			true
+		],
+		[
+			"guardian_contact_intercept",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_intercept",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"guardian_contact_intercept",
+			"same shot retires exactly once",
+			true
+		],
+		[
+			"guardian_contact_paid_white",
+			"only independently eligible unobstructed orb hurts node",
+			true
+		],
+		[
+			"guardian_contact_paid_white",
+			"guard projectile may hit intervening player",
+			true
+		],
+		[
+			"pulse_cannot_repair_guard",
+			"pulse leaves damaged integrity intact",
+			true
+		],
+		[
+			"body_node_tie_false",
+			"single owner consumes tie candidate",
+			true
+		],
+		[
+			"body_node_tie_true",
+			"single owner consumes tie candidate",
+			true
+		],
+		[
+			"supply_square_(0.0, 0.0, 2.0)",
+			"stationary boundary and full overflow",
+			true
+		],
+		[
+			"supply_square_(-6.0, 0.0, 1.0)",
+			"stationary boundary and full overflow",
+			true
+		],
+		[
+			"supply_square_(6.0, 0.0, 7.0)",
+			"stationary boundary and full overflow",
+			true
+		],
+		[
+			"supply_square_(6.001, 0.0, 7.0)",
+			"stationary boundary and full overflow",
+			true
+		],
+		[
+			"supply_square_(0.0, 0.0, 0.99)",
+			"stationary boundary and full overflow",
+			true
+		],
+		[
+			"supply_rect_integral",
+			"normal and dash crossing integrate measured occupancy",
+			true
+		],
+		[
+			"supply_rect_integral",
+			"finite payments and clamped credit",
+			true
+		],
+		[
+			"supply_rect_integral",
+			"room exit retires supply and resource generation",
+			true
+		],
+		[
+			"D05_false_walk",
+			"real path crosses A or stops at independent B collider",
+			true
+		],
+		[
+			"D05_false_walk",
+			"closest center follows independent physical radius",
+			true
+		],
+		[
+			"D05_false_walk",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"D05_false_dash",
+			"real path crosses A or stops at independent B collider",
+			true
+		],
+		[
+			"D05_false_dash",
+			"closest center follows independent physical radius",
+			true
+		],
+		[
+			"D05_false_dash",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"D05_false_detour",
+			"side route reaches far side",
+			true
+		],
+		[
+			"D05_false_detour",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"D05_true_walk",
+			"real path crosses A or stops at independent B collider",
+			true
+		],
+		[
+			"D05_true_walk",
+			"closest center follows independent physical radius",
+			true
+		],
+		[
+			"D05_true_walk",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"D05_true_dash",
+			"real path crosses A or stops at independent B collider",
+			true
+		],
+		[
+			"D05_true_dash",
+			"closest center follows independent physical radius",
+			true
+		],
+		[
+			"D05_true_dash",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"D05_true_detour",
+			"side route reaches far side",
+			true
+		],
+		[
+			"D05_true_detour",
+			"one ballistic recipient despite candidate change",
+			true
+		],
+		[
+			"release_1",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_2",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_3",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_4",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_5",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_6",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_7",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_8",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_9",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_10",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_11",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_12",
+			"player/view freed and energy retired",
+			true
+		],
+		[
+			"release_12",
+			"finite live nodes/resources stable",
+			true
+		]
+	],
+	"display_frames": 6967,
+	"failures": [],
+	"release": [
+		{
+			"bytes": 30706613,
+			"cycle": 1,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		},
+		{
+			"bytes": 30707977,
+			"cycle": 2,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		},
+		{
+			"bytes": 30709181,
+			"cycle": 3,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		},
+		{
+			"bytes": 30710433,
+			"cycle": 4,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		},
+		{
+			"bytes": 30711733,
+			"cycle": 5,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		},
+		{
+			"bytes": 30712937,
+			"cycle": 6,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		},
+		{
+			"bytes": 30714285,
+			"cycle": 7,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		},
+		{
+			"bytes": 30715489,
+			"cycle": 8,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		},
+		{
+			"bytes": 30716693,
+			"cycle": 9,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		},
+		{
+			"bytes": 30718093,
+			"cycle": 10,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		},
+		{
+			"bytes": 30719297,
+			"cycle": 11,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		},
+		{
+			"bytes": 30720501,
+			"cycle": 12,
+			"nodes": 2.0,
+			"orphans": 0.0,
+			"resources": 102.0,
+			"retired": true
+		}
+	],
+	"steps": 13823
+}

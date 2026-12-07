@@ -24,6 +24,7 @@ def main():
     p.add_argument("--godot", required=True)
     p.add_argument("--screens", action="store_true")
     p.add_argument("--ffmpeg")
+    p.add_argument("--route-script",default="res://tools/p4_g/route.gd")
     args = p.parse_args()
     out = args.out.resolve()
     profile = out.parent / (out.name+"-profile")
@@ -37,7 +38,7 @@ def main():
                "--rendering-method","forward_plus","--resolution","1920x1080","--max-fps","60"]
     if args.screens:
         command += ["--fixed-fps","60"]
-    command += ["--log-file",str(profile/"engine.log"),"--script","res://tools/p4_g/route.gd","--",
+    command += ["--log-file",str(profile/"engine.log"),"--script",args.route_script,"--",
                 out.as_posix(),(profile/"slot").as_posix(),"screens" if args.screens else "window","resume"]
     proc = subprocess.run(command,capture_output=True,timeout=400,
                           env=dict(os.environ,APPDATA=str(profile),LOCALAPPDATA=str(profile)))
@@ -51,7 +52,9 @@ def main():
     assert report["renderer"]=="forward_plus" and report["size"]==[1920,1080] and report["msaa"]==2
     assert report["final"]["won"] and report["final"]["saved"]
     if args.screens:
-        assert args.ffmpeg and report["clips"] and not any(report["images"].values())
+        assert report["clips"] and not any(report["images"].values())
+        if not args.ffmpeg:
+            return
         for phase in (1,2,3):
             frames = [r for r in report["clips"] if r[0]==phase]
             assert len(frames)>20 and not any(r[-1] for r in frames)

@@ -1,0 +1,7 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL CP window pauses controls at ["STORY", "passage", "active", (-0.333333, -32.05787), 5, ""] actual=["STORY", "passage", "active", (-0.333333, -32.05787), 5, ""]
+FAIL CP cancel preserves empty slot at ["STORY", "passage", "active", (-0.333333, -32.05787), 5, "pause"] actual=["STORY", "passage", "active", (-0.333333, -32.05787), 5, "pause"]
+FAIL visible button 修复并记录 at ["STORY", "passage", "active", (-0.333333, -32.05787), 5, "pause"] actual=pause
+FAIL selected route finished at ["STORY", "passage", "active", (-0.333333, -32.05787), 5, "pause"] actual=["STORY", "passage", "active", (-0.333333, -32.05787), 5, "pause"]
+P4B source steps=800 failures=["CP window pauses controls", "CP cancel preserves empty slot", "visible button 修复并记录", "selected route finished"]
