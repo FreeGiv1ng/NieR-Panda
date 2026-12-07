@@ -1,0 +1,14 @@
+{
+  "route": "budget",
+  "script": "res://tools/p4_d/route.gd",
+  "source_sha256": "b844f4e0b233a17de12e7086a28fc86df8490fdfb04b34a0c12e405ad2810ed0",
+  "instrumented_sha256": "9c704f2bea0c9c8f8051327a86e5780c9761960f9c6245b2383fe0242e63f6cc",
+  "exit": 1,
+  "failures": [
+    "T1 active deployment",
+    "selected route finished"
+  ],
+  "logic_journal_sha256": "bc434701b9e12eb95b91ed82e4d091c1f59721dc7e31d4d5774055f3382ec48c",
+  "matches_reference_bytes": false,
+  "rooms": {}
+}

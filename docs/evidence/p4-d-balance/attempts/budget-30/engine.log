@@ -1,0 +1,4 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL 两子代必要名单及源累计预算 at ["R4", "battle", "active", (-1.0, 6.0), 5, ""] actual={ "generation": 3, "room_count": 2, "room_budget": 2, "sources": { "R4.S-V01": { "created": 2, "children": ["@copy/R4.S-V01/2"], "next": 7.81666666666667, "total": 2, "live": 2 } }, "pending": {  }, "actors": ["R4.S-V01", "R4.S-V02", "R4.N01", "R4.WestGun", "R4.EastGun", "R4.WestChaser", "R4.EastChaser", "@copy/R4.S-V01/1", "@copy/R4.S-V01/2"] }
+P4B budget steps=5395 failures=["两子代必要名单及源累计预算"]

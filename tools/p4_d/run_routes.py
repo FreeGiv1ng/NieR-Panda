@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "p4_c"))
 from run_routes import run
 
 
-def main():
+def main(script="res://tools/p4_d/route.gd"):
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--project", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
@@ -28,7 +28,7 @@ def main():
             with tempfile.TemporaryDirectory() as name:
                 for branch in ([mode, "readback"] if mode == "suppress" else [mode]):
                     entry = run(args, branch, rate, Path(name), out / f"{branch}-{rate}",
-                                script="res://tools/p4_d/route.gd")
+                                script=script)
                     runs.append(entry)
                     if not entry["passed"]:
                         break

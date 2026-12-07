@@ -1,0 +1,20 @@
+{
+  "route": "budget",
+  "script": "res://tools/p4_d_balance/route.gd",
+  "source_sha256": "b844f4e0b233a17de12e7086a28fc86df8490fdfb04b34a0c12e405ad2810ed0",
+  "instrumented_sha256": "9c704f2bea0c9c8f8051327a86e5780c9761960f9c6245b2383fe0242e63f6cc",
+  "exit": 0,
+  "failures": [],
+  "logic_journal_sha256": "bf2860b6ee6255c618d542b172c9f96d490c80b72912d07279051be44ef9e45d",
+  "matches_reference_bytes": true,
+  "rooms": {
+    "R4": {
+      "emitters": 45,
+      "projection": 0,
+      "component": 0,
+      "pool": 0,
+      "subset": 0,
+      "max_dispatch_group": 6
+    }
+  }
+}

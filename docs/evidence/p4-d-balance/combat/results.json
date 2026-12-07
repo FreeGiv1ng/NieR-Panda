@@ -1,0 +1,141 @@
+{
+  "checks": [
+    {
+      "assertion": "initial roster installed",
+      "case": "seven source versus birth -0.001",
+      "passed": true
+    },
+    {
+      "assertion": "only actual birth changes seven-actor roster",
+      "case": "seven source versus birth -0.001",
+      "passed": true
+    },
+    {
+      "assertion": "complete real required identities",
+      "case": "seven source versus birth -0.001",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "seven source versus birth 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "only actual birth changes seven-actor roster",
+      "case": "seven source versus birth 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "complete real required identities",
+      "case": "seven source versus birth 0.0",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "seven source versus birth 0.001",
+      "passed": true
+    },
+    {
+      "assertion": "only actual birth changes seven-actor roster",
+      "case": "seven source versus birth 0.001",
+      "passed": true
+    },
+    {
+      "assertion": "complete real required identities",
+      "case": "seven source versus birth 0.001",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "seven protector -0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "protection timing with independent additional arrows",
+      "case": "seven protector -0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "seven protector -0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "protection timing with independent additional arrows",
+      "case": "seven protector -0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "seven protector 0.0 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "protection timing with independent additional arrows",
+      "case": "seven protector 0.0 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "seven protector 0.0 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "protection timing with independent additional arrows",
+      "case": "seven protector 0.0 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "seven protector 0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "protection timing with independent additional arrows",
+      "case": "seven protector 0.00001 reverse false",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "seven protector 0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "protection timing with independent additional arrows",
+      "case": "seven protector 0.00001 reverse true",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "lethal versus final seven",
+      "passed": true
+    },
+    {
+      "assertion": "real lethal contact wins simultaneous final seven",
+      "case": "lethal versus final seven",
+      "passed": true
+    },
+    {
+      "assertion": "initial roster installed",
+      "case": "new formation G1 lost during warning",
+      "passed": true
+    },
+    {
+      "assertion": "G1 fully warned with no budget or roster charge",
+      "case": "new formation G1 lost during warning",
+      "passed": true
+    },
+    {
+      "assertion": "G2 requires fresh full warning",
+      "case": "new formation G1 lost during warning",
+      "passed": true
+    },
+    {
+      "assertion": "actual alternative birth charged once",
+      "case": "new formation G1 lost during warning",
+      "passed": true
+    }
+  ],
+  "engine": "4.7.2-stable (official)",
+  "failed": 0
+}

@@ -20,7 +20,11 @@ const ROOMS := {
 		["N04", "N04", Vector3(-9,0,-2), {}]],
 	"R4":[["S-V01", "S-V01", Vector3(-5,0,-2), {}],
 		["S-V02", "S-V02", Vector3(5,0,-4), {}],
-		["N01", "N01", Vector3(6,0,0), {}]],
+		["N01", "N01", Vector3(6,0,0), {}],
+		["WestGun", "N01", Vector3(-8,0,-5), {"first":1.35}],
+		["EastGun", "N01", Vector3(8,0,3), {"first":1.85}],
+		["WestChaser", "N04", Vector3(-8,0,2), {}],
+		["EastChaser", "N04", Vector3(8,0,-5), {}]],
 }
 
 

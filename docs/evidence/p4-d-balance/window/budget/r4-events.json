@@ -1,0 +1,326 @@
+{
+  "events": [
+    {
+      "event": {
+        "amount": 0,
+        "born_inside": false,
+        "hp": 1,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(5.385002, 0.58, 0.527141)",
+        "protected": true,
+        "relative_velocity_by_part": {
+          "black": "(12.14811, 0.0, -10.41266)"
+        },
+        "root_relative_velocity": "(12.14811, 0.0, -10.41266)",
+        "target": "R4.N01",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (-0.650791, 0.0, -0.759257), Y: (0.0, 1.0, 0.0), Z: (0.759257, 0.0, -0.650791), O: (6.0, 0.0, 0.0)]",
+        "time": 0.5107006656013081,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(5.582409, 0.357935)"
+        }
+      },
+      "tick": 3876
+    },
+    {
+      "event": {
+        "amount": 0,
+        "born_inside": false,
+        "hp": 1,
+        "id": 2,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(5.385002, 0.58, 0.527141)",
+        "protected": true,
+        "relative_velocity_by_part": {
+          "black": "(12.14811, 0.0, -10.41266)"
+        },
+        "root_relative_velocity": "(12.14811, 0.0, -10.41266)",
+        "target": "R4.N01",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (-0.650791, 0.0, -0.759257), Y: (0.0, 1.0, 0.0), Z: (0.759257, 0.0, -0.650791), O: (6.0, 0.0, 0.0)]",
+        "time": 0.6773673322679753,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(5.582409, 0.357935)"
+        }
+      },
+      "tick": 3886
+    },
+    {
+      "event": {
+        "due": 1.8166666666666667,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/1",
+        "source": "R4.S-V01",
+        "time": 1.8166666666666667,
+        "type": "reserved"
+      },
+      "tick": 3955
+    },
+    {
+      "event": {
+        "due": 2.716666666666667,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/1",
+        "point": "(-7.0, 0.0, 0.0)",
+        "source": "R4.S-V01",
+        "time": 1.8166666666666667,
+        "type": "warning"
+      },
+      "tick": 3955
+    },
+    {
+      "event": {
+        "generation": 3,
+        "key": "R4.N01",
+        "source": "R4.S-V02",
+        "time": 1.82751482251748,
+        "type": "unprotect"
+      },
+      "tick": 3955
+    },
+    {
+      "event": {
+        "generation": 3,
+        "key": "@copy/R4.S-V01/1",
+        "kind": "N04",
+        "point": "(-7.0, 0.0, 0.0)",
+        "required": true,
+        "time": 2.716666666666667,
+        "type": "activated"
+      },
+      "tick": 4009
+    },
+    {
+      "event": {
+        "alive": 1,
+        "created": 1,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/1",
+        "room_count": 1,
+        "source": "R4.S-V01",
+        "time": 2.716666666666667,
+        "type": "copy_committed"
+      },
+      "tick": 4009
+    },
+    {
+      "event": {
+        "due": 4.816666666666666,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/2",
+        "source": "R4.S-V01",
+        "time": 4.816666666666666,
+        "type": "reserved"
+      },
+      "tick": 4135
+    },
+    {
+      "event": {
+        "due": 5.716666666666667,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/2",
+        "point": "(-7.0, 0.0, 0.0)",
+        "source": "R4.S-V01",
+        "time": 4.816666666666666,
+        "type": "warning"
+      },
+      "tick": 4135
+    },
+    {
+      "event": {
+        "generation": 3,
+        "key": "@copy/R4.S-V01/2",
+        "kind": "N04",
+        "point": "(-7.0, 0.0, 0.0)",
+        "required": true,
+        "time": 5.716666666666667,
+        "type": "activated"
+      },
+      "tick": 4189
+    },
+    {
+      "event": {
+        "alive": 2,
+        "created": 2,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/2",
+        "room_count": 2,
+        "source": "R4.S-V01",
+        "time": 5.716666666666667,
+        "type": "copy_committed"
+      },
+      "tick": 4189
+    },
+    {
+      "event": {
+        "alive": 1,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/2",
+        "room_count": 2,
+        "source": "R4.S-V01",
+        "time": 8.733333333333347,
+        "type": "copy_exited"
+      },
+      "tick": 4370
+    },
+    {
+      "event": {
+        "alive": 0,
+        "generation": 3,
+        "key": "@copy/R4.S-V01/1",
+        "room_count": 2,
+        "source": "R4.S-V01",
+        "time": 8.900000000000022,
+        "type": "copy_exited"
+      },
+      "tick": 4380
+    },
+    {
+      "event": {
+        "due": 1.8166666666666667,
+        "generation": 5,
+        "key": "@copy/R4.S-V01/1",
+        "source": "R4.S-V01",
+        "time": 1.8166666666666667,
+        "type": "reserved"
+      },
+      "tick": 5081
+    },
+    {
+      "event": {
+        "due": 2.716666666666667,
+        "generation": 5,
+        "key": "@copy/R4.S-V01/1",
+        "point": "(-7.0, 0.0, 0.0)",
+        "source": "R4.S-V01",
+        "time": 1.8166666666666667,
+        "type": "warning"
+      },
+      "tick": 5081
+    },
+    {
+      "event": {
+        "generation": 5,
+        "key": "@copy/R4.S-V01/1",
+        "kind": "N04",
+        "point": "(-7.0, 0.0, 0.0)",
+        "required": true,
+        "time": 2.716666666666667,
+        "type": "activated"
+      },
+      "tick": 5135
+    },
+    {
+      "event": {
+        "alive": 1,
+        "created": 1,
+        "generation": 5,
+        "key": "@copy/R4.S-V01/1",
+        "room_count": 1,
+        "source": "R4.S-V01",
+        "time": 2.716666666666667,
+        "type": "copy_committed"
+      },
+      "tick": 5135
+    },
+    {
+      "event": {
+        "due": 4.816666666666666,
+        "generation": 5,
+        "key": "@copy/R4.S-V01/2",
+        "source": "R4.S-V01",
+        "time": 4.816666666666666,
+        "type": "reserved"
+      },
+      "tick": 5261
+    },
+    {
+      "event": {
+        "due": 5.716666666666667,
+        "generation": 5,
+        "key": "@copy/R4.S-V01/2",
+        "point": "(-7.0, 0.0, 0.0)",
+        "source": "R4.S-V01",
+        "time": 4.816666666666666,
+        "type": "warning"
+      },
+      "tick": 5261
+    },
+    {
+      "event": {
+        "generation": 5,
+        "key": "@copy/R4.S-V01/2",
+        "kind": "N04",
+        "point": "(-7.0, 0.0, 0.0)",
+        "required": true,
+        "time": 5.716666666666667,
+        "type": "activated"
+      },
+      "tick": 5315
+    },
+    {
+      "event": {
+        "alive": 2,
+        "created": 2,
+        "generation": 5,
+        "key": "@copy/R4.S-V01/2",
+        "room_count": 2,
+        "source": "R4.S-V01",
+        "time": 5.716666666666667,
+        "type": "copy_committed"
+      },
+      "tick": 5315
+    }
+  ],
+  "restores": [
+    {
+      "at": 0.0,
+      "detail": {
+        "energy": 100.0,
+        "hp": 5,
+        "id": "CP-02",
+        "max_hp": 5,
+        "room": "REST"
+      },
+      "from_failed_room": "",
+      "generation": 4,
+      "tick": 4897,
+      "timing": {
+        "control_us": 7857,
+        "prepare_us": 172,
+        "read_validate_us": 696,
+        "rebuild_us": 6953
+      }
+    },
+    {
+      "at": 0.0,
+      "detail": {
+        "energy": 100.0,
+        "hp": 5,
+        "id": "CP-02",
+        "max_hp": 5,
+        "room": "REST"
+      },
+      "from_failed_room": "R4",
+      "generation": 6,
+      "tick": 5358,
+      "timing": {
+        "control_us": 8210,
+        "prepare_us": 172,
+        "read_validate_us": 839,
+        "rebuild_us": 7174
+      }
+    }
+  ]
+}

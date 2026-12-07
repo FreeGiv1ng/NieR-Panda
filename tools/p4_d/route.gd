@@ -94,6 +94,9 @@ func p02() -> bool:
 	for i in 100:
 		if flow.phase=="battle": break
 		await tick()
+	return verify_r4_entry()
+
+func verify_r4_entry() -> bool:
 	return check("R4 重组后恢复控制，部署三名必要敌人",flow.phase=="battle" and not s.suspended and live_count()==3 and s.mission.required.size()==3 and s.combat.targets[SOURCE].hp==5 and s.combat.targets[CORE].hp==5 and s.combat.targets[GUN].hp==1 and s.deployment.room_count==0,where())
 
 func fight_r4() -> bool:

@@ -1,0 +1,142 @@
+{
+  "runs": [
+    {
+      "mode": "suppress",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 23125801,
+      "lines": 19028,
+      "sha256": "a2b5cb76ac62b87405247c5d341aeb6556a1f51b44ba262e502f47418f105e27",
+      "checks": 78,
+      "failures": [],
+      "steps": 5138,
+      "display_frames": 2570,
+      "passed": true
+    },
+    {
+      "mode": "readback",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 122773,
+      "lines": 282,
+      "sha256": "1cd8f3c5f0a1d9a79159d907822c8d2d1e31606454e0ac7bb67bb77a352c3acc",
+      "checks": 17,
+      "failures": [],
+      "steps": 75,
+      "display_frames": 38,
+      "passed": true
+    },
+    {
+      "mode": "suppress",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 23125801,
+      "lines": 19028,
+      "sha256": "a2b5cb76ac62b87405247c5d341aeb6556a1f51b44ba262e502f47418f105e27",
+      "checks": 78,
+      "failures": [],
+      "steps": 5138,
+      "display_frames": 12332,
+      "passed": true
+    },
+    {
+      "mode": "readback",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 122773,
+      "lines": 282,
+      "sha256": "1cd8f3c5f0a1d9a79159d907822c8d2d1e31606454e0ac7bb67bb77a352c3acc",
+      "checks": 17,
+      "failures": [],
+      "steps": 75,
+      "display_frames": 181,
+      "passed": true
+    },
+    {
+      "mode": "shield",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 23355189,
+      "lines": 18960,
+      "sha256": "a6292f32b208199d9d851d6030c9b25a972136f492fda414a64bf71c5fb43b8e",
+      "checks": 79,
+      "failures": [],
+      "steps": 5122,
+      "display_frames": 2562,
+      "passed": true
+    },
+    {
+      "mode": "shield",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 23355189,
+      "lines": 18960,
+      "sha256": "a6292f32b208199d9d851d6030c9b25a972136f492fda414a64bf71c5fb43b8e",
+      "checks": 79,
+      "failures": [],
+      "steps": 5122,
+      "display_frames": 12294,
+      "passed": true
+    },
+    {
+      "mode": "budget",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 26276657,
+      "lines": 21425,
+      "sha256": "bf2860b6ee6255c618d542b172c9f96d490c80b72912d07279051be44ef9e45d",
+      "checks": 109,
+      "failures": [],
+      "steps": 5432,
+      "display_frames": 2717,
+      "passed": true
+    },
+    {
+      "mode": "budget",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 26276657,
+      "lines": 21425,
+      "sha256": "bf2860b6ee6255c618d542b172c9f96d490c80b72912d07279051be44ef9e45d",
+      "checks": 109,
+      "failures": [],
+      "steps": 5432,
+      "display_frames": 13038,
+      "passed": true
+    },
+    {
+      "mode": "skip_failure",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 18535374,
+      "lines": 15558,
+      "sha256": "74ab775671c35dd6034241c83c3c38e45356b33cdbba815274d2c01c1ff7c22b",
+      "checks": 75,
+      "failures": [],
+      "steps": 4312,
+      "display_frames": 2157,
+      "passed": true
+    },
+    {
+      "mode": "skip_failure",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 18535374,
+      "lines": 15558,
+      "sha256": "74ab775671c35dd6034241c83c3c38e45356b33cdbba815274d2c01c1ff7c22b",
+      "checks": 75,
+      "failures": [],
+      "steps": 4312,
+      "display_frames": 10350,
+      "passed": true
+    }
+  ],
+  "exact_bytes_equal": {
+    "budget": true,
+    "readback": true,
+    "shield": true,
+    "skip_failure": true,
+    "suppress": true
+  },
+  "passed": true
+}

@@ -1,0 +1,31 @@
+--- a/tools/p4_d_balance/route.gd
++++ b/tools/p4_d_balance/route.gd
+@@ -27,9 +27,9 @@
+ 		check("受护射手挡住真实白弹",s.combat.targets[GUN].hp==1 and hits.get(GUN+"/0",0)>0,where())
+ 	var early := [SOURCE,CHASE_W,EAST,CHASE_E,WEST,CORE,GUN]
+ 	if route_name=="shield":
+-		early = [CORE,GUN,CHASE_W,EAST,CHASE_E,SOURCE]
++		early = [CORE,GUN,CHASE_W,EAST,CHASE_E,SOURCE,WEST]
+ 	elif route_name=="budget":
+-		early = [CORE,GUN,CHASE_W,EAST,CHASE_E]
++		early = [CORE,GUN,CHASE_W,EAST,CHASE_E,WEST]
+ 	for id: String in early:
+ 		if not await shoot_actor(id): return false
+ 	if route_name=="budget":
+@@ -38,7 +38,7 @@
+ 			await tick()
+ 		check("两子代必要名单及源累计预算",s.deployment.sources[SOURCE].children.size()==2
+ 			and s.mission.required.size()==9,s.deployment.snapshot())
+-		if not await walk(Vector2(0,-4)) or not await shoot_actor(WEST) or not await shoot_actor(SOURCE): return false
++		if not await walk(Vector2(0,-4)) or not await shoot_actor(SOURCE): return false
+ 	var children: Array = s.deployment.sources[SOURCE].children.keys()
+ 	if not check("按战术实际生成子代，源死后无预约",s.deployment.room_count==expected and
+ 			s.deployment.pending.is_empty() and s.combat.targets[SOURCE].hp==0,s.deployment.snapshot()): return false
+@@ -46,7 +46,6 @@
+ 		check("存活必要子代仍闭锁门",children.size()>0 and s.mission.status=="active" and flow.closed_gates.R4,children)
+ 		for id: String in children:
+ 			if not await shoot_actor(id): return false
+-	if route_name=="shield" and not await shoot_actor(WEST): return false
+ 	await idle(2)
+ 	if not check("七名初始及全部实际子代死亡才开门",s.mission.status=="success" and s.combat.hp>0
+ 			and live_count()==0 and s.combat.shots.is_empty() and not flow.closed_gates.R4
