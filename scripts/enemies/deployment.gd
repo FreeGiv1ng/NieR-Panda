@@ -27,6 +27,8 @@ var _wave_keys := {}
 var _wave_total_limit := -1
 var _wave_live_limit := -1
 var _markers := {}
+var _sequence: Array = []
+var _sequence_warning := 0.0
 
 
 func setup(session, budget := 2) -> bool:
@@ -88,13 +90,7 @@ func install(initial: Array, protections := {}, copy_sources := {}) -> bool:
 		target.protection = "ordinary"
 		_event("protect",key,at,{"source":target.protector})
 	for key: String in copy_sources:
-		var def: Dictionary = copy_sources[key].duplicate(true)
-		def.merge({"child_kind":"N04","required":true,"total":2,"live":2,"interval":4.0,"first":2.0,"warning":1.15})
-		def.created = 0
-		def.sequence = 0
-		def.children = {}
-		def.next = at + def.first
-		sources[key] = def
+		_install_source(key, copy_sources[key], at)
 	_installed = true
 	_session.mission.seal_roster()
 	for actor in actors.values():
@@ -189,8 +185,45 @@ func _activate(row: Dictionary, point: Vector3, at: float) -> bool:
 		actor.free()
 		return false
 	actors[row.key] = actor
+	if not _sequence.is_empty() and row.has("protector"):
+		var body: Dictionary = _session.combat.targets[row.key]
+		body.protector = row.protector
+		body.protection = "ordinary"
+	if not _sequence.is_empty() and row.has("source"):
+		_install_source(row.key, row.source, at)
 	_event("activated",row.key,at,{"kind":row.kind,"point":point,"required":row.get("required",true)})
 	return true
+
+
+func _install_source(key: String, settings: Dictionary, at: float) -> void:
+	var def := settings.duplicate(true)
+	def.merge({"child_kind":"N04","required":true,"total":2,"live":2,"interval":4.0,"first":2.0,"warning":1.15})
+	def.created = 0
+	def.sequence = 0
+	def.children = {}
+	def.next = at + def.first
+	sources[key] = def
+
+
+func begin_sequence(batches: Array, live: int, warning: float, at: float, player: Vector3) -> void:
+	_sequence = batches
+	_sequence_warning = warning
+	_wave_live_limit = live
+	_session.mission.wave_total = batches.size()
+	begin_next_wave(at, player)
+
+
+func begin_next_wave(at: float, player: Vector3) -> void:
+	var mission = _session.mission
+	var batch: Array = _sequence[mission.wave_index]
+	mission.wave_index += 1
+	mission.expected.clear()
+	for row: Dictionary in batch:
+		mission.expected.append(row.key)
+		# Required identities keep their reservation until safe or task failure.
+		_reserve(row, row.points, "", at, _sequence_warning, INF, at)
+	_event("wave_started",mission.room,at,{"wave":mission.wave_index,"expected":mission.expected.duplicate()})
+	advance(at, player)
 
 
 ## An authored finite wave consumes its identity even on expiry. A warning
@@ -207,6 +240,16 @@ func _wave_slot_free(exclude: String) -> bool:
 	if _wave_live_limit < 0:
 		return true
 	var used := 0
+	if not _sequence.is_empty():
+		for key: String in actors:
+			if _session.combat.targets[key].hp > 0:
+				used += 1
+		for key: String in pending:
+			if key != exclude and pending[key].state == "warning":
+				used += 1
+		return used < _wave_live_limit
+	if pending.has(exclude) and pending[exclude].source != "":
+		return true
 	for id: String in _wave_keys:
 		if actors.has(id) and _session.combat.targets[id].hp > 0:
 			used += 1
@@ -217,6 +260,8 @@ func _wave_slot_free(exclude: String) -> bool:
 
 ## Bounded single-use wave identity. Copies additionally hold one budget slot.
 func request_wave(row: Dictionary, points: Array, at: float, warning := 1.15, wait_limit := 2.5) -> bool:
+	if not _sequence.is_empty():
+		return false
 	if not _installed or not _active() or not _valid_row(row) or not _valid_points(points):
 		return false
 	if not _positive(warning) or warning <= T.TIME_EPS or not _positive(wait_limit,true) or not is_finite(at) or at < _session.logic_seconds:
@@ -284,7 +329,7 @@ func advance(at: float, player: Vector3) -> void:
 		if req.due > at:
 			continue
 		if req.state == "warning":
-			if (req.source != "" or _wave_slot_free(key)) and safe_point(req.point,req.radius,player,key,{},at):
+			if _wave_slot_free(key) and safe_point(req.point,req.radius,player,key,{},at):
 				_remove_marker(key)
 				pending.erase(key)
 				if _activate(req.row,req.point,at):
@@ -305,7 +350,7 @@ func advance(at: float, player: Vector3) -> void:
 			continue
 		var chosen := false
 		for p: Vector3 in req.points:
-			if req.source == "" and not _wave_slot_free(key):
+			if not _wave_slot_free(key):
 				break
 			if safe_point(p,req.radius,player,key,{},at):
 				req.point = p

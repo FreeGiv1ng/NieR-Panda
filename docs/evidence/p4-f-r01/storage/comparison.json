@@ -1,0 +1,115 @@
+{
+  "pairs": [
+    {
+      "name": "legacy-read/archived-cp03",
+      "assertions_per_rate": 22,
+      "lines": 10630,
+      "bytes": 15468569,
+      "sha256": "73a9ae90accf91c689579993953baf22ceac1b0d99689394560e25d1f48865e2",
+      "equal": true
+    },
+    {
+      "name": "legacy-read/five-cp02",
+      "assertions_per_rate": 33,
+      "lines": 9448,
+      "bytes": 12978939,
+      "sha256": "1ef81bc52426cdac90f280f7ecdc6c9c1013d129dcc5db1954fab39295cd6608",
+      "equal": true
+    },
+    {
+      "name": "legacy-read/five-cp02-migrated",
+      "assertions_per_rate": 25,
+      "lines": 10632,
+      "bytes": 15555343,
+      "sha256": "d519706064373a1ecb12c779f17fdba0dd7411060a4a5d241b314f01007b8382",
+      "equal": true
+    },
+    {
+      "name": "legacy-read/five-cp03",
+      "assertions_per_rate": 22,
+      "lines": 9936,
+      "bytes": 13938676,
+      "sha256": "af447676fe4770ea3c9389d12d15c6843c9ee7481254b0227654c2c6eef9cb02",
+      "equal": true
+    },
+    {
+      "name": "legacy-read/full-cp02",
+      "assertions_per_rate": 33,
+      "lines": 9446,
+      "bytes": 12975045,
+      "sha256": "97c1ba4382d5c8e2b3357e7d374685b965e23196e40f0acd593899368dbb5313",
+      "equal": true
+    },
+    {
+      "name": "legacy-read/full-cp02-migrated",
+      "assertions_per_rate": 25,
+      "lines": 10630,
+      "bytes": 15551859,
+      "sha256": "a8e00df2c9d37367e5379448633e4764d20b38757990be776eb910f6f3a8ff23",
+      "equal": true
+    },
+    {
+      "name": "legacy-read/full-cp03",
+      "assertions_per_rate": 22,
+      "lines": 10630,
+      "bytes": 15499007,
+      "sha256": "55f5e6ab0d81d0fd3c93ebfa05244c37e80ae107d6bce1c36fa9c245aabd1a1e",
+      "equal": true
+    },
+    {
+      "name": "locks/denied-1",
+      "assertions_per_rate": 6,
+      "lines": 13,
+      "bytes": 11146,
+      "sha256": "5ebc48ead02fe3151b3ecb0d358ffa01364d380c95298dd03ca05bf904cd17d9",
+      "equal": true
+    },
+    {
+      "name": "locks/denied-2",
+      "assertions_per_rate": 6,
+      "lines": 13,
+      "bytes": 11438,
+      "sha256": "369591ee24c5a7a47a62cf5f979fa099737b882839b630c553809f1b2c1cf321",
+      "equal": true
+    },
+    {
+      "name": "locks/locks",
+      "assertions_per_rate": 94,
+      "lines": 31234,
+      "bytes": 43258079,
+      "sha256": "93c714fe612315a91cafcf829974fa8e5425c96610e2d3cd447f68107428f255",
+      "equal": true
+    },
+    {
+      "name": "locks/locks-reload",
+      "assertions_per_rate": 27,
+      "lines": 8785,
+      "bytes": 10981008,
+      "sha256": "4307b2ee4abd050bd5cf336e7ccc5cb3799827634a8c104c3c757aa1412b6011",
+      "equal": true
+    },
+    {
+      "name": "scope/scope",
+      "assertions_per_rate": 6
+    },
+    {
+      "name": "unclaimed/unclaimed",
+      "assertions_per_rate": 93,
+      "lines": 29461,
+      "bytes": 41685701,
+      "sha256": "88f4c4e8b1b9c362d39380e00aed664e49454552caacd97e86537b708069df10",
+      "equal": true
+    },
+    {
+      "name": "unclaimed/unclaimed-reload",
+      "assertions_per_rate": 27,
+      "lines": 8787,
+      "bytes": 10983162,
+      "sha256": "78ca77bbd05cd7ea4a1cd43a42a723197941f7d270d0f8dff758c8d8fc0f7dcd",
+      "equal": true
+    }
+  ],
+  "assertions_per_rate": 441,
+  "lines_per_rate": 149645,
+  "bytes_per_rate": 208897972
+}

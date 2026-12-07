@@ -46,7 +46,7 @@ func setup(world: World, room_id: String) -> void:
 		var row: Array = Config.FUNCTIONS[id]
 		if id in Config.SHOULD and not grid.capacity_content_enabled:
 			continue
-		if row[1] != room or row[2] == null:
+		if grid.function_room(id) != room or row[2] == null:
 			continue
 		var obj := Entity.new()
 		obj.name = "Function_" + id.replace(".","_")

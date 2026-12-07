@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL 指定失败来自真实接触 node_destroyed at ["R5", "battle", "failure", (-4.22065, -16.15538), 0, "failure"] actual=["R5", "battle", "failure", (-4.22065, -16.15538), 0, "failure"]
+FAIL selected route finished at ["R5", "battle", "failure", (-4.22065, -16.15538), 0, "failure"] actual=["R5", "battle", "failure", (-4.22065, -16.15538), 0, "failure"]
+P4B node_retry steps=5038 failures=["指定失败来自真实接触 node_destroyed", "selected route finished"]

@@ -1,0 +1,1046 @@
+{
+  "capacity": {
+    "lines": 31226,
+    "bytes": 43208067,
+    "sha256": "2d3580c4a86b25fc7d7054b52e072b92753af29dd06f0b72743dea704e8a4593",
+    "milestones": [
+      {
+        "tick": 3668,
+        "kind": "decision",
+        "data": {
+          "id": "CP-02",
+          "before": [
+            1,
+            100.0
+          ],
+          "after": [
+            3,
+            100.0
+          ],
+          "new_checkpoint": "CP-02"
+        }
+      },
+      {
+        "data": {
+          "at": 24.565442424914217,
+          "blocking": true,
+          "deadline": "inf",
+          "energy": 100.0,
+          "expanded": true,
+          "generation": 3,
+          "guard_started_at": 15.183333333333668,
+          "hp": 4,
+          "integrity": 6,
+          "node_first": false,
+          "reason": "guard_waves_completed",
+          "start": 15.183333333333668,
+          "status": "success",
+          "tactic": "kill",
+          "total": 3,
+          "wave": 3
+        },
+        "kind": "guard_end",
+        "tick": 5216
+      },
+      {
+        "data": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.38210909158055,
+          "end": 24.565442424914217,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            4,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 15.183333333333668,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "kind": "wave_result",
+        "tick": 5217
+      },
+      {
+        "data": {
+          "card": "R5-S",
+          "copy_count": 0,
+          "duration": 7.09182012133115,
+          "end": 36.325153454664104,
+          "initial": 11,
+          "integrity": 6,
+          "life": [
+            4,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "goals_completed",
+          "required": [
+            "R5-S.W1.1",
+            "R5-S.W1.2",
+            "R5-S.W1.3",
+            "R5-S.W1.5",
+            "R5-S.W1.4",
+            "R5-S.W2.1",
+            "R5-S.W2.2",
+            "R5-S.W2.3",
+            "R5-S.W2.4",
+            "R5-S.W2.5",
+            "R5-S.W2.6"
+          ],
+          "start": 29.233333333332954,
+          "waves": [
+            1,
+            2
+          ]
+        },
+        "kind": "wave_result",
+        "tick": 5923
+      },
+      {
+        "tick": 6736,
+        "kind": "decision",
+        "data": {
+          "id": "CP-03",
+          "before": [
+            5,
+            100.0
+          ],
+          "after": [
+            6,
+            100.0
+          ],
+          "new_checkpoint": "CP-03"
+        }
+      },
+      {
+        "data": {
+          "copies": 2,
+          "duration": 8.598786813170115,
+          "energy": 80.19999999999342,
+          "hp": 5,
+          "infected": false,
+          "remaining_tiles": 0,
+          "required": {
+            "@copy/R6.S-V01/1": true,
+            "@copy/R6.S-V01/2": true,
+            "R6.EastChaser": true,
+            "R6.EastGun": true,
+            "R6.N03-R": true,
+            "R6.S-V01": true,
+            "R6.S-V02": true,
+            "R6.WestChaser": true,
+            "R6.WestGun": true
+          },
+          "start_hp": 6,
+          "status": "success"
+        },
+        "kind": "r6_result",
+        "tick": 7381
+      }
+    ]
+  },
+  "low": {
+    "lines": 27602,
+    "bytes": 41477345,
+    "sha256": "2e001099c33ede08408422941390a7132b12e76300c7f0d0e270739c28e1eaf2",
+    "milestones": [
+      {
+        "tick": 3668,
+        "kind": "decision",
+        "data": {
+          "id": "CP-02",
+          "before": [
+            1,
+            100.0
+          ],
+          "after": [
+            1,
+            100.0
+          ],
+          "new_checkpoint": "CP-01"
+        }
+      },
+      {
+        "data": {
+          "at": 22.760805917327943,
+          "blocking": true,
+          "deadline": "inf",
+          "energy": 100.0,
+          "expanded": true,
+          "generation": 3,
+          "guard_started_at": 13.400000000000245,
+          "hp": 1,
+          "integrity": 6,
+          "node_first": false,
+          "reason": "guard_waves_completed",
+          "start": 13.400000000000245,
+          "status": "success",
+          "tactic": "kill",
+          "total": 3,
+          "wave": 3
+        },
+        "kind": "guard_end",
+        "tick": 5108
+      },
+      {
+        "data": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.360805917327697,
+          "end": 22.760805917327943,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            1,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 13.400000000000245,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "kind": "wave_result",
+        "tick": 5109
+      },
+      {
+        "tick": 5341,
+        "kind": "decision",
+        "data": {
+          "id": "CP-03",
+          "before": [
+            1,
+            100.0
+          ],
+          "after": [
+            3,
+            100.0
+          ],
+          "new_checkpoint": "CP-03"
+        }
+      },
+      {
+        "data": {
+          "copies": 0,
+          "duration": 5.834512546967245,
+          "energy": 54.66666666666721,
+          "hp": 2,
+          "infected": true,
+          "remaining_tiles": 21,
+          "required": {
+            "R6.EastChaser": true,
+            "R6.EastGun": true,
+            "R6.N03-R": true,
+            "R6.S-V01": true,
+            "R6.S-V02": true,
+            "R6.WestChaser": true,
+            "R6.WestGun": true
+          },
+          "start_hp": 3,
+          "status": "success"
+        },
+        "kind": "r6_result",
+        "tick": 6398
+      }
+    ]
+  },
+  "node_retry": {
+    "lines": 35421,
+    "bytes": 46353081,
+    "sha256": "3f50f35e0ad16f25fe5157fe2e9818116f64348d52e9c21125cf36b9be3e33a5",
+    "milestones": [
+      {
+        "tick": 3668,
+        "kind": "decision",
+        "data": {
+          "id": "CP-02",
+          "before": [
+            1,
+            100.0
+          ],
+          "after": [
+            3,
+            100.0
+          ],
+          "new_checkpoint": "CP-02"
+        }
+      },
+      {
+        "data": {
+          "at": 32.24483337720197,
+          "blocking": true,
+          "deadline": "inf",
+          "energy": 100.0,
+          "expanded": true,
+          "generation": 3,
+          "guard_started_at": 15.183333333333668,
+          "hp": 4,
+          "integrity": 0,
+          "node_first": false,
+          "reason": "node_destroyed",
+          "start": 15.183333333333668,
+          "status": "failure",
+          "tactic": "node_failure",
+          "total": 3,
+          "wave": 1
+        },
+        "kind": "guard_end",
+        "tick": 5677
+      },
+      {
+        "data": {
+          "at": 24.565442424914217,
+          "blocking": true,
+          "deadline": "inf",
+          "energy": 100.0,
+          "expanded": true,
+          "generation": 5,
+          "guard_started_at": 15.183333333333668,
+          "hp": 4,
+          "integrity": 6,
+          "node_first": false,
+          "reason": "guard_waves_completed",
+          "start": 15.183333333333668,
+          "status": "success",
+          "tactic": "kill",
+          "total": 3,
+          "wave": 3
+        },
+        "kind": "guard_end",
+        "tick": 7225
+      },
+      {
+        "data": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.38210909158055,
+          "end": 24.565442424914217,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            4,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 15.183333333333668,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "kind": "wave_result",
+        "tick": 7226
+      },
+      {
+        "tick": 7459,
+        "kind": "decision",
+        "data": {
+          "id": "CP-03",
+          "before": [
+            4,
+            100.0
+          ],
+          "after": [
+            5,
+            100.0
+          ],
+          "new_checkpoint": "CP-03"
+        }
+      },
+      {
+        "data": {
+          "copies": 1,
+          "duration": 6.10617958028006,
+          "energy": 48.499999999996504,
+          "hp": 5,
+          "infected": true,
+          "remaining_tiles": 21,
+          "required": {
+            "@copy/R6.S-V01/1": true,
+            "R6.EastChaser": true,
+            "R6.EastGun": true,
+            "R6.N03-R": true,
+            "R6.S-V01": true,
+            "R6.S-V02": true,
+            "R6.WestChaser": true,
+            "R6.WestGun": true
+          },
+          "start_hp": 5,
+          "status": "success"
+        },
+        "kind": "r6_result",
+        "tick": 7956
+      }
+    ]
+  },
+  "original": {
+    "lines": 24050,
+    "bytes": 32252102,
+    "sha256": "767b434d0ab0bf090005d3f6a2c281197c54b4041cd667d5966d71e28343b496",
+    "milestones": [
+      {
+        "tick": 3668,
+        "kind": "decision",
+        "data": {
+          "id": "CP-02",
+          "before": [
+            1,
+            100.0
+          ],
+          "after": [
+            3,
+            100.0
+          ],
+          "new_checkpoint": "CP-02"
+        }
+      },
+      {
+        "data": {
+          "at": 24.565442424914217,
+          "blocking": true,
+          "deadline": "inf",
+          "energy": 100.0,
+          "expanded": true,
+          "generation": 3,
+          "guard_started_at": 15.183333333333668,
+          "hp": 4,
+          "integrity": 6,
+          "node_first": false,
+          "reason": "guard_waves_completed",
+          "start": 15.183333333333668,
+          "status": "success",
+          "tactic": "kill",
+          "total": 3,
+          "wave": 3
+        },
+        "kind": "guard_end",
+        "tick": 5216
+      },
+      {
+        "data": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.38210909158055,
+          "end": 24.565442424914217,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            4,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 15.183333333333668,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "kind": "wave_result",
+        "tick": 5217
+      },
+      {
+        "tick": 5450,
+        "kind": "decision",
+        "data": {
+          "id": "CP-03",
+          "before": [
+            4,
+            100.0
+          ],
+          "after": [
+            5,
+            100.0
+          ],
+          "new_checkpoint": "CP-03"
+        }
+      },
+      {
+        "data": {
+          "copies": 0,
+          "duration": 2.777406445370598,
+          "energy": 63.26666666666543,
+          "hp": 4,
+          "infected": true,
+          "remaining_tiles": 21,
+          "required": {
+            "R6.N03-R": true,
+            "R6.S-V01": true,
+            "R6.S-V02": true
+          },
+          "start_hp": 5,
+          "status": "success"
+        },
+        "kind": "r6_result",
+        "tick": 5747
+      }
+    ]
+  },
+  "side_retry": {
+    "lines": 24247,
+    "bytes": 32615734,
+    "sha256": "69397cfe2bbe3eb005456272d4bdd820786d1b28eacebd570db2a80afea43b18",
+    "milestones": [
+      {
+        "tick": 3668,
+        "kind": "decision",
+        "data": {
+          "id": "CP-02",
+          "before": [
+            1,
+            100.0
+          ],
+          "after": [
+            3,
+            100.0
+          ],
+          "new_checkpoint": "CP-02"
+        }
+      },
+      {
+        "data": {
+          "at": 24.565442424914217,
+          "blocking": true,
+          "deadline": "inf",
+          "energy": 100.0,
+          "expanded": true,
+          "generation": 3,
+          "guard_started_at": 15.183333333333668,
+          "hp": 4,
+          "integrity": 6,
+          "node_first": false,
+          "reason": "guard_waves_completed",
+          "start": 15.183333333333668,
+          "status": "success",
+          "tactic": "kill",
+          "total": 3,
+          "wave": 3
+        },
+        "kind": "guard_end",
+        "tick": 5216
+      },
+      {
+        "data": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.38210909158055,
+          "end": 24.565442424914217,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            4,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 15.183333333333668,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "kind": "wave_result",
+        "tick": 5217
+      }
+    ]
+  },
+  "skip_both": {
+    "lines": 23792,
+    "bytes": 34139622,
+    "sha256": "b317393eb3c6a32e4dd2cd131bd552480bdf52cc88d18d32f8f8643ae34db851",
+    "milestones": [
+      {
+        "tick": 3668,
+        "kind": "decision",
+        "data": {
+          "id": "CP-02",
+          "before": [
+            1,
+            100.0
+          ],
+          "after": [
+            1,
+            100.0
+          ],
+          "new_checkpoint": "CP-01"
+        }
+      },
+      {
+        "data": {
+          "at": 24.298775758247565,
+          "blocking": true,
+          "deadline": "inf",
+          "energy": 100.0,
+          "expanded": true,
+          "generation": 3,
+          "guard_started_at": 14.916666666666988,
+          "hp": 2,
+          "integrity": 6,
+          "node_first": false,
+          "reason": "guard_waves_completed",
+          "start": 14.916666666666988,
+          "status": "success",
+          "tactic": "kill",
+          "total": 3,
+          "wave": 3
+        },
+        "kind": "guard_end",
+        "tick": 5200
+      },
+      {
+        "data": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.382109091580578,
+          "end": 24.298775758247565,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            2,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 14.916666666666988,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "kind": "wave_result",
+        "tick": 5201
+      },
+      {
+        "tick": 5434,
+        "kind": "decision",
+        "data": {
+          "id": "CP-03",
+          "before": [
+            2,
+            100.0
+          ],
+          "after": [
+            2,
+            100.0
+          ],
+          "new_checkpoint": "CP-01"
+        }
+      }
+    ]
+  },
+  "skip_third": {
+    "lines": 31290,
+    "bytes": 44176008,
+    "sha256": "c13c7fce36c894c8936c2a6e1b596f39f863e91b83600191345bca30fb08fb8f",
+    "milestones": [
+      {
+        "tick": 3668,
+        "kind": "decision",
+        "data": {
+          "id": "CP-02",
+          "before": [
+            1,
+            100.0
+          ],
+          "after": [
+            3,
+            100.0
+          ],
+          "new_checkpoint": "CP-02"
+        }
+      },
+      {
+        "data": {
+          "at": 24.565442424914217,
+          "blocking": true,
+          "deadline": "inf",
+          "energy": 100.0,
+          "expanded": true,
+          "generation": 3,
+          "guard_started_at": 15.183333333333668,
+          "hp": 4,
+          "integrity": 6,
+          "node_first": false,
+          "reason": "guard_waves_completed",
+          "start": 15.183333333333668,
+          "status": "success",
+          "tactic": "kill",
+          "total": 3,
+          "wave": 3
+        },
+        "kind": "guard_end",
+        "tick": 5216
+      },
+      {
+        "data": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.38210909158055,
+          "end": 24.565442424914217,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            4,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 15.183333333333668,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "kind": "wave_result",
+        "tick": 5217
+      },
+      {
+        "data": {
+          "card": "R5-S",
+          "copy_count": 0,
+          "duration": 7.09182012133115,
+          "end": 36.325153454664104,
+          "initial": 11,
+          "integrity": 6,
+          "life": [
+            4,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "goals_completed",
+          "required": [
+            "R5-S.W1.1",
+            "R5-S.W1.2",
+            "R5-S.W1.3",
+            "R5-S.W1.5",
+            "R5-S.W1.4",
+            "R5-S.W2.1",
+            "R5-S.W2.2",
+            "R5-S.W2.3",
+            "R5-S.W2.4",
+            "R5-S.W2.5",
+            "R5-S.W2.6"
+          ],
+          "start": 29.233333333332954,
+          "waves": [
+            1,
+            2
+          ]
+        },
+        "kind": "wave_result",
+        "tick": 5923
+      },
+      {
+        "tick": 6736,
+        "kind": "decision",
+        "data": {
+          "id": "CP-03",
+          "before": [
+            5,
+            100.0
+          ],
+          "after": [
+            5,
+            100.0
+          ],
+          "new_checkpoint": "CP-02"
+        }
+      }
+    ]
+  },
+  "unclaimed": {
+    "lines": 29461,
+    "bytes": 41685701,
+    "sha256": "88f4c4e8b1b9c362d39380e00aed664e49454552caacd97e86537b708069df10",
+    "milestones": [
+      {
+        "tick": 3668,
+        "kind": "decision",
+        "data": {
+          "id": "CP-02",
+          "before": [
+            1,
+            100.0
+          ],
+          "after": [
+            3,
+            100.0
+          ],
+          "new_checkpoint": "CP-02"
+        }
+      },
+      {
+        "data": {
+          "at": 24.565442424914217,
+          "blocking": true,
+          "deadline": "inf",
+          "energy": 100.0,
+          "expanded": true,
+          "generation": 3,
+          "guard_started_at": 15.183333333333668,
+          "hp": 4,
+          "integrity": 6,
+          "node_first": false,
+          "reason": "guard_waves_completed",
+          "start": 15.183333333333668,
+          "status": "success",
+          "tactic": "kill",
+          "total": 3,
+          "wave": 3
+        },
+        "kind": "guard_end",
+        "tick": 5216
+      },
+      {
+        "data": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.38210909158055,
+          "end": 24.565442424914217,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            4,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 15.183333333333668,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "kind": "wave_result",
+        "tick": 5217
+      },
+      {
+        "data": {
+          "card": "R5-S",
+          "copy_count": 0,
+          "duration": 7.09182012133115,
+          "end": 36.325153454664104,
+          "initial": 11,
+          "integrity": 6,
+          "life": [
+            4,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "goals_completed",
+          "required": [
+            "R5-S.W1.1",
+            "R5-S.W1.2",
+            "R5-S.W1.3",
+            "R5-S.W1.5",
+            "R5-S.W1.4",
+            "R5-S.W2.1",
+            "R5-S.W2.2",
+            "R5-S.W2.3",
+            "R5-S.W2.4",
+            "R5-S.W2.5",
+            "R5-S.W2.6"
+          ],
+          "start": 29.233333333332954,
+          "waves": [
+            1,
+            2
+          ]
+        },
+        "kind": "wave_result",
+        "tick": 5923
+      },
+      {
+        "tick": 6451,
+        "kind": "decision",
+        "data": {
+          "id": "CP-03",
+          "before": [
+            4,
+            100.0
+          ],
+          "after": [
+            5,
+            100.0
+          ],
+          "new_checkpoint": "CP-03"
+        }
+      },
+      {
+        "data": {
+          "copies": 0,
+          "duration": 5.835234374519452,
+          "energy": 54.6666666666633,
+          "hp": 4,
+          "infected": true,
+          "remaining_tiles": 21,
+          "required": {
+            "R6.EastChaser": true,
+            "R6.EastGun": true,
+            "R6.N03-R": true,
+            "R6.S-V01": true,
+            "R6.S-V02": true,
+            "R6.WestChaser": true,
+            "R6.WestGun": true
+          },
+          "start_hp": 5,
+          "status": "success"
+        },
+        "kind": "r6_result",
+        "tick": 6931
+      }
+    ]
+  }
+}

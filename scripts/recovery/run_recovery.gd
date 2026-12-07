@@ -29,6 +29,8 @@ var _decision := ""
 var _decision_generation := -1
 var _completion_payload := {}
 var _missions := {}
+var _inherited_capacity := "none"
+var _inherited_timed_guard := false
 var _teaching_entry := {}
 var _writing := false
 
@@ -78,7 +80,7 @@ func _capture_terminal() -> void:
 	if session.mission.status != "success" or session.mission.reason.is_empty():
 		return
 	# Keep the original guard clock across revisits to the cleared room.
-	if session.card == &"R5" and _missions.has("R5"):
+	if session.card in [&"R5",&"R5-S"] and _missions.has(str(session.card)):
 		return
 	var state := session.mission.export_state(session.logic_seconds)
 	if session.card == &"R5":
@@ -216,15 +218,21 @@ func confirm() -> bool:
 
 func _snapshot(id: String, hp: int, energy: float, world: Dictionary, completed: bool) -> Dictionary:
 	var missions := _missions.duplicate(true)
-	if missions.has("R5") and missions.R5.has("guard_started_at"):
+	if missions.has("R5") and missions.R5.has("guard_started_at") and missions.R5.reason == "guard_completed":
 		# Version 1 stores the elapsed guard time. Live events use the
 		# generation clock. A loaded v1 record is already normalized.
 		missions.R5.terminal_at -= missions.R5.guard_started_at
 		missions.R5.erase("guard_started_at")
-	return {"version":Schema.VERSION,"config":Schema.CONFIG,"kind":"completed" if completed else "checkpoint",
+	var candidate := {"version":Schema.VERSION,"config":Schema.CONFIG,"kind":"completed" if completed else "checkpoint",
 		"checkpoint":id,"room":Schema.POINTS[id][0],"spawn":Schema.POINTS[id][2],
 		"hp":hp,"max_hp":session.combat.max_hp,"seed":session.initial_seed,"energy":energy,
 		"world":world,"missions":missions,"completed":completed}
+	if session.side_capacity:
+		candidate.version = Schema.BRANCH_VERSION
+		candidate.config = Schema.BRANCH_CONFIG
+		candidate.inherited_capacity = _inherited_capacity
+		candidate.inherited_timed_guard = _inherited_timed_guard
+	return candidate
 
 
 func skip() -> bool:
@@ -275,6 +283,15 @@ func retry() -> bool:
 		return _reject("房间重建失败")
 	var rebuilt := Time.get_ticks_usec()
 	_missions = s.missions.duplicate(true)
+	_inherited_timed_guard = s.inherited_timed_guard if s.version == Schema.BRANCH_VERSION else s.missions.has("R5")
+	if s.version == Schema.BRANCH_VERSION:
+		_inherited_capacity = s.inherited_capacity
+	elif s.world.spent.has("Capacity"):
+		_inherited_capacity = "claimed"
+	elif not grid.infected("REST.F"):
+		_inherited_capacity = "cleansed"
+	else:
+		_inherited_capacity = "none"
 	_owned_fingerprint = record.fingerprint
 	_owned_checkpoint = s.checkpoint
 	_teaching_entry = {}
@@ -326,6 +343,8 @@ func new_game(confirmed: bool, skip_tutorial := false) -> bool:
 	_owned_fingerprint = record.fingerprint
 	_owned_checkpoint = ""
 	_missions.clear()
+	_inherited_capacity = "none"
+	_inherited_timed_guard = false
 	_completion_payload.clear()
 	completion_saved = false
 	victory_locked = false

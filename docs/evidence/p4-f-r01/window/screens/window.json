@@ -1,0 +1,77 @@
+{
+  "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cap": 60,
+  "display": "Windows",
+  "driver": "vulkan",
+  "engine": "4.7.2-stable (official)",
+  "msaa": 2,
+  "physics_hz": 60,
+  "releases": [
+    {
+      "account_closed": true,
+      "card": "STORY",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 1,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "REST",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 2,
+      "orphans": 0,
+      "room_released": true
+    },
+    {
+      "account_closed": true,
+      "card": "R6",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 3,
+      "orphans": 0,
+      "room_released": true
+    }
+  ],
+  "renderer": "forward_plus",
+  "screenshots": {
+    "ACCESS-boundary": 0,
+    "ACCESS-reconstruct": 0,
+    "LINK-04-H03": 0,
+    "LINK-04-passage": 0,
+    "LINK-05-passage": 0,
+    "R4-battle": 0,
+    "R4-clear": 0,
+    "R4-prepare": 0,
+    "R5-S-battle-wave-1": 0,
+    "R5-S-battle-wave-2": 0,
+    "R5-S-clear-locked": 0,
+    "R5-S-clear-ready": 0,
+    "R5-S-clear-spent": 0,
+    "R5-S-prepare": 0,
+    "R5-battle-wave-1": 0,
+    "R5-battle-wave-2": 0,
+    "R5-battle-wave-3": 0,
+    "R5-clear": 0,
+    "R5-prepare": 0,
+    "R6-battle": 0,
+    "R6-battle-copies": 0,
+    "R6-clear-copies": 0,
+    "R6-extract-copies": 0,
+    "R6-prepare": 0,
+    "REST-passage": 0,
+    "extract": 0,
+    "reconstruct": 0
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "texture": [
+    1920,
+    1080
+  ],
+  "vsync": 1
+}

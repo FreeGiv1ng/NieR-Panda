@@ -1,0 +1,70 @@
+{
+  "whole": {
+    "count": 7458,
+    "p50_p95_p99_max_ms": [
+      16.668,
+      17.039,
+      17.921,
+      157.925
+    ],
+    "over_16670us": 3667,
+    "over_25ms": 15,
+    "longest": {
+      "route_tick": "855",
+      "card": "R1",
+      "phase": "reconstruct",
+      "interval_us": "157925"
+    }
+  },
+  "R5": {
+    "count": 563,
+    "p50_p95_p99_max_ms": [
+      16.674,
+      17.176,
+      17.583,
+      54.299
+    ],
+    "over_16670us": 285,
+    "over_25ms": 3,
+    "longest": {
+      "route_tick": "4654",
+      "card": "R5",
+      "phase": "battle",
+      "interval_us": "54299"
+    }
+  },
+  "R5-S": {
+    "count": 428,
+    "p50_p95_p99_max_ms": [
+      16.669,
+      17.07,
+      17.897,
+      26.446
+    ],
+    "over_16670us": 210,
+    "over_25ms": 2,
+    "longest": {
+      "route_tick": "5495",
+      "card": "R5-S",
+      "phase": "battle",
+      "interval_us": "26446"
+    }
+  },
+  "R6": {
+    "count": 516,
+    "p50_p95_p99_max_ms": [
+      16.662,
+      17.125,
+      17.494,
+      24.897
+    ],
+    "over_16670us": 249,
+    "over_25ms": 0,
+    "longest": {
+      "route_tick": "6986",
+      "card": "R6",
+      "phase": "battle",
+      "interval_us": "24897"
+    }
+  }
+}

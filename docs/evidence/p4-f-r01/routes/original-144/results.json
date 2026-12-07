@@ -1,0 +1,5051 @@
+{
+  "checks": [
+    {
+      "actual": null,
+      "case": "start",
+      "check": "60 Hz physics",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "teaching",
+      "check": "first shot can finish T1 before enemy fire",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "prepare",
+        "active",
+        [
+          0.0,
+          -11.237866401672363
+        ],
+        5,
+        ""
+      ],
+      "case": "teaching",
+      "check": "T2 preparation preserves T1 life",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T1",
+        "clear",
+        "success",
+        [
+          0.0,
+          -5.832868576049805
+        ],
+        5,
+        ""
+      ],
+      "case": "teaching",
+      "check": "return to cleared T1",
+      "passed": true
+    },
+    {
+      "actual": {
+        "T1.N01/1": 1,
+        "T2.N01/1": 1,
+        "T2.N03/1": 3
+      },
+      "case": "teaching",
+      "check": "T2 roster HP paid by three and one real hits",
+      "passed": true
+    },
+    {
+      "actual": {
+        "T1.N01/1": 1,
+        "T2.N01/1": 1,
+        "T2.N03/1": 3
+      },
+      "case": "teaching",
+      "check": "T2 ended by actual hits",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "story",
+        "active",
+        [
+          0.0,
+          -27.52786636352539
+        ],
+        3,
+        ""
+      ],
+      "case": "teaching",
+      "check": "separate teaching marker and required story",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -27.52786636352539
+        ],
+        3,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "story acknowledged explicitly",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -34.98731231689453
+        ],
+        3,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "portal denied before CP-01",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.057865142822266
+        ],
+        3,
+        "checkpoint"
+      ],
+      "case": "story / checkpoint",
+      "check": "CP window pauses controls",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.057865142822266
+        ],
+        3,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "CP cancel preserves empty slot",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.057865142822266
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "CP-01 committed once at 5 HP and full energy",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "story / checkpoint",
+      "check": "transfer keeps the committed slot identity",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "P-01 established R1 and three enemies",
+      "passed": true
+    },
+    {
+      "actual": 15,
+      "case": "R1 enemies first",
+      "check": "three intact I-05",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "enemy deaths alone insufficient",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -2.9482290744781494,
+          -7.640492916107178
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "H-01 cleaned across closed gate without award",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "independent A only",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "B recursively cleans distant C",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "clear",
+        "success",
+        [
+          5.416865825653076,
+          -2.9616312980651855
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "R1 objective complete",
+      "passed": true
+    },
+    {
+      "actual": [
+        5,
+        5,
+        "ready"
+      ],
+      "case": "R1 enemies first",
+      "check": "H-01 conditional pickup",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "H-01 repeated visit has no extra heal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R2",
+        "prepare",
+        "active",
+        [
+          0.03481775522232056,
+          -14.088968276977539
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "R2 preparation permits R1 return window",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "clear",
+        "success",
+        [
+          0.03481775522232056,
+          -7.933969497680664
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "R1 revisited without roster reactivation",
+      "passed": true
+    },
+    {
+      "actual": 50,
+      "case": "R2 zero",
+      "check": "R2 I-29 + I-21",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "case": "R2 zero",
+      "check": "R2 optional cleansing zero",
+      "passed": true
+    },
+    {
+      "actual": [
+        5,
+        5,
+        "ready"
+      ],
+      "case": "R2 zero",
+      "check": "H-02 conditional pickup",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R2 zero",
+      "check": "H-02 repeated visit has no extra heal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LINK-03",
+        "passage",
+        "active",
+        [
+          0.08389925956726074,
+          -34.75030517578125
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "H-02 passage leads to R3",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "prepare",
+        "active",
+        [
+          0.042199358344078064,
+          -36.086666107177734
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "walk into L preparation before deployment",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R2",
+        "clear",
+        "success",
+        [
+          0.042199358344078064,
+          -30.181669235229492
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "return on foot from R3 preparation to peaceful R2",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "R3",
+          "battle",
+          "active",
+          [
+            0.042199358344078064,
+            -37.586666107177734
+          ],
+          5,
+          ""
+        ],
+        {
+          "R3.N01": true,
+          "R3.N03": true,
+          "R3.N03-R": true,
+          "R3.N04": true
+        },
+        8,
+        35.583333333333044,
+        27.583333333333048
+      ],
+      "case": "R2 zero",
+      "check": "R3 has four necessary actors, eight HP and first full source cycle",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "battle",
+        "active",
+        [
+          0.042199358344078064,
+          -38.02666473388672
+        ],
+        1,
+        ""
+      ],
+      "case": "R3 / REST",
+      "check": "R3 真实受击降至 1 HP",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "clear",
+        "success",
+        [
+          6.266289234161377,
+          -43.33430480957031
+        ],
+        1,
+        ""
+      ],
+      "case": "R3 / REST",
+      "check": "R3 正式四敌全灭且净化达标",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.03417818620800972,
+          -61.878387451171875
+        ],
+        1,
+        ""
+      ],
+      "case": "R3 / REST",
+      "check": "进入 REST 安全区",
+      "passed": true
+    },
+    {
+      "actual": "当前生命 1 / 5     修复后 3 / 5\n最近有效检查点    CP-01  ·  已存 5 HP\n确认后以本次记录覆盖单槽中的有效进度。\n跳过将放弃此次 2 HP 修复。再试将返回 CP-01（STORY），\n从该点至今的房间、感染和物品进度将回滚。",
+      "case": "CP-02",
+      "check": "主动窗口含旧档与预计生命 CP-02",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.03417818620800972,
+          -68.87838745117188
+        ],
+        1,
+        ""
+      ],
+      "case": "CP-02",
+      "check": "取消后原档可重开 CP-02",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "REST",
+          "passage",
+          "active",
+          [
+            0.03417818620800972,
+            -68.87838745117188
+          ],
+          3,
+          ""
+        ],
+        {
+          "error": "",
+          "fingerprint": "ee28937102cc317b5090fdb289d37629b58a8243ead78472cd51bf484086b484",
+          "generation": 2,
+          "ok": true,
+          "snapshot": {
+            "checkpoint": "CP-02",
+            "completed": false,
+            "config": "p4-f-r01",
+            "energy": 100.0,
+            "hp": 3,
+            "inherited_capacity": "none",
+            "inherited_timed_guard": false,
+            "kind": "checkpoint",
+            "max_hp": 5,
+            "missions": {
+              "R1": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "R1",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 9.816666666666734
+              },
+              "R2": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "R2",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 19.465337610244926
+              },
+              "R3": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "R3",
+                "sealed": true,
+                "spread_left": 1.1000000000008399,
+                "status": "success",
+                "terminal_at": 42.46666666666554
+              },
+              "T1": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "T1",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 0.3711458297943105
+              },
+              "T2": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "T2",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 9.518837417363907
+              }
+            },
+            "room": "REST",
+            "seed": 0,
+            "spawn": [
+              0.0,
+              0.0,
+              -2.0
+            ],
+            "version": 2,
+            "world": {
+              "checkpoints": {
+                "CP-01": "active",
+                "CP-02": "active"
+              },
+              "spent": {},
+              "story_complete": true,
+              "terminals": {
+                "R1": "success",
+                "R2": "success",
+                "R3": "success",
+                "T1": "success",
+                "T2": "success"
+              },
+              "version": 1,
+              "zones": {
+                "B.A": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -3
+                    ],
+                    [
+                      -2,
+                      -2
+                    ],
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -3,
+                      0
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -2,
+                      2
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ]
+                  ]
+                },
+                "B.B": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -3
+                    ],
+                    [
+                      -2,
+                      -2
+                    ],
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -3,
+                      0
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -2,
+                      2
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ]
+                  ]
+                },
+                "B.ROOT": {
+                  "infected": true,
+                  "remaining": []
+                },
+                "LINK-02.H-01": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "LINK-03.H-02": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "LINK-04.H-03": {
+                  "infected": true,
+                  "remaining": []
+                },
+                "R1.A": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R1.B": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R1.C": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R2.A": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -3
+                    ],
+                    [
+                      -2,
+                      -2
+                    ],
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -3,
+                      0
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -2,
+                      2
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ]
+                  ]
+                },
+                "R2.B": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "R3.A": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R3.B": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R3.C": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R3.D": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R3.E": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1
+                    ]
+                  ]
+                },
+                "R3.S": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R6.A": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "REST.F": {
+                  "infected": true,
+                  "remaining": []
+                }
+              }
+            }
+          },
+          "state": "checkpoint"
+        }
+      ],
+      "case": "CP-02",
+      "check": "正式提交后一次修复、满能、关窗 CP-02",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "extract",
+        "active",
+        [
+          0.03417818620800972,
+          -70.97838592529297
+        ],
+        3,
+        ""
+      ],
+      "case": "P-02",
+      "check": "P-02 抽离时锁定输入",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "reconstruct",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        3,
+        ""
+      ],
+      "case": "P-02",
+      "check": "真实重组建立 PROCESS 并交接原余额",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "reconstruct",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        3,
+        ""
+      ],
+      "case": "P-02",
+      "check": "单向替换释放 DATA 与旧账户",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        3,
+        ""
+      ],
+      "case": "P-02",
+      "check": "七名必要敌人部署并封闭名单",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          -5.0,
+          0.0,
+          -2.0
+        ],
+        5,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.S-V01",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          5.0,
+          0.0,
+          -4.0
+        ],
+        5,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.S-V02",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          6.0,
+          0.0,
+          0.0
+        ],
+        1,
+        "R4.S-V02"
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.N01",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          -8.0,
+          0.0,
+          -5.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.WestGun",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          8.0,
+          0.0,
+          3.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.EastGun",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          -8.0,
+          0.0,
+          2.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.WestChaser",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          8.0,
+          0.0,
+          -5.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.EastChaser",
+      "passed": true
+    },
+    {
+      "actual": {
+        "actors": [
+          "R4.S-V01",
+          "R4.S-V02",
+          "R4.N01",
+          "R4.WestGun",
+          "R4.EastGun",
+          "R4.WestChaser",
+          "R4.EastChaser"
+        ],
+        "generation": 3,
+        "pending": {},
+        "room_budget": 2,
+        "room_count": 0,
+        "sources": {
+          "R4.S-V01": {
+            "children": [],
+            "created": 0,
+            "live": 2,
+            "next": -1.0,
+            "total": 2
+          }
+        }
+      },
+      "case": "七敌 R4 suppress",
+      "check": "按战术实际生成子代，源死后无预约",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "R4",
+          "clear",
+          "success",
+          [
+            -1.0,
+            6.0
+          ],
+          3,
+          ""
+        ],
+        {
+          "R4.EastChaser": true,
+          "R4.EastGun": true,
+          "R4.N01": true,
+          "R4.S-V01": true,
+          "R4.S-V02": true,
+          "R4.WestChaser": true,
+          "R4.WestGun": true
+        }
+      ],
+      "case": "七敌 R4 suppress",
+      "check": "七名初始及全部实际子代死亡才开门",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "clear",
+        "success",
+        [
+          -1.0,
+          6.0
+        ],
+        3,
+        ""
+      ],
+      "case": "七敌 R4 suppress",
+      "check": "终态后无后续生成",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LINK-04",
+        "passage",
+        "active",
+        [
+          -0.1037898063659668,
+          -10.95117473602295
+        ],
+        4,
+        ""
+      ],
+      "case": "七敌 R4 suppress",
+      "check": "H-03 实际领取",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R5",
+        "prepare",
+        "active",
+        [
+          0.06470504403114319,
+          -14.379861831665039
+        ],
+        4,
+        ""
+      ],
+      "case": "七敌 R4 suppress",
+      "check": "R5 准备区未启动守护",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "R5",
+          "battle",
+          "active",
+          [
+            -2.208097457885742,
+            -15.585796356201172
+          ],
+          4,
+          ""
+        ],
+        15.183333333333668
+      ],
+      "case": "七敌 R4 suppress",
+      "check": "R5 从第一波完整六段开战",
+      "passed": true
+    },
+    {
+      "actual": {
+        "card": "R5",
+        "copy_count": 0,
+        "duration": 9.38210909158055,
+        "end": 24.565442424914217,
+        "initial": 15,
+        "integrity": 6,
+        "life": [
+          4,
+          5
+        ],
+        "peak_live": 6,
+        "reason": "guard_waves_completed",
+        "required": [
+          "R5.W1.1",
+          "R5.W1.2",
+          "R5.W1.3",
+          "R5.W1.4",
+          "R5.W2.1",
+          "R5.W2.2",
+          "R5.W2.3",
+          "R5.W2.4",
+          "R5.W2.5",
+          "R5.W3.1",
+          "R5.W3.2",
+          "R5.W3.3",
+          "R5.W3.4",
+          "R5.W3.5",
+          "R5.W3.6"
+        ],
+        "start": 15.183333333333668,
+        "waves": [
+          1,
+          2,
+          3
+        ]
+      },
+      "case": "R5 波次清剿",
+      "check": "全部波次与必要子代清剿后成功 R5",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LINK-05",
+        "passage",
+        "active",
+        [
+          0.0442361906170845,
+          -33.069000244140625
+        ],
+        4,
+        ""
+      ],
+      "case": "LINK-05",
+      "check": "未决闸阻止 R6，路过与闪避无自动选择",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R5",
+        "clear",
+        "success",
+        [
+          0.0442361906170845,
+          -29.5939998626709
+        ],
+        4,
+        ""
+      ],
+      "case": "LINK-05",
+      "check": "回返守护保持实际绝对终态",
+      "passed": true
+    },
+    {
+      "actual": "当前生命 4 / 5     修复后 5 / 5\n最近有效检查点    CP-02  ·  已存 3 HP\n确认后以本次记录覆盖单槽中的有效进度。\n跳过将放弃此次 1 HP 修复。再试将返回 CP-02（REST），\n从该点至今的房间、感染和物品进度将回滚。",
+      "case": "CP-03",
+      "check": "主动窗口含旧档与预计生命 CP-03",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LINK-05",
+        "passage",
+        "active",
+        [
+          0.0442361906170845,
+          -31.873998641967773
+        ],
+        4,
+        ""
+      ],
+      "case": "CP-03",
+      "check": "取消后原档可重开 CP-03",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "LINK-05",
+          "passage",
+          "active",
+          [
+            0.0442361906170845,
+            -31.873998641967773
+          ],
+          5,
+          ""
+        ],
+        {
+          "error": "",
+          "fingerprint": "ef5849db602706f2c6fddcaf93c345d72625cd53afc33f8afb6bf46a96dd4966",
+          "generation": 3,
+          "ok": true,
+          "snapshot": {
+            "checkpoint": "CP-03",
+            "completed": false,
+            "config": "p4-f-r01",
+            "energy": 100.0,
+            "hp": 5,
+            "inherited_capacity": "none",
+            "inherited_timed_guard": false,
+            "kind": "checkpoint",
+            "max_hp": 5,
+            "missions": {
+              "R1": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "R1",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 9.816666666666734
+              },
+              "R2": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "R2",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 19.465337610244926
+              },
+              "R3": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "R3",
+                "sealed": true,
+                "spread_left": 1.1000000000008399,
+                "status": "success",
+                "terminal_at": 42.46666666666554
+              },
+              "R4": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "R4",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 6.177367332267958
+              },
+              "R5": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "guard_started_at": 15.183333333333668,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "guard_waves_completed",
+                "required": [],
+                "room": "R5",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 24.565442424914217,
+                "wave_index": 3,
+                "wave_total": 3
+              },
+              "T1": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "T1",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 0.3711458297943105
+              },
+              "T2": {
+                "d04": "A",
+                "deadline_left": -1.0,
+                "integrity": 6,
+                "node_first": false,
+                "period": 8.0,
+                "reason": "goals_completed",
+                "required": [],
+                "room": "T2",
+                "sealed": true,
+                "spread_left": -1.0,
+                "status": "success",
+                "terminal_at": 9.518837417363907
+              }
+            },
+            "room": "LINK-05",
+            "seed": 0,
+            "spawn": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "version": 2,
+            "world": {
+              "checkpoints": {
+                "CP-01": "active",
+                "CP-02": "active",
+                "CP-03": "active"
+              },
+              "spent": {
+                "H-03": true
+              },
+              "story_complete": true,
+              "terminals": {
+                "R1": "success",
+                "R2": "success",
+                "R3": "success",
+                "R4": "success",
+                "R5": "success",
+                "T1": "success",
+                "T2": "success"
+              },
+              "version": 1,
+              "zones": {
+                "B.A": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -3
+                    ],
+                    [
+                      -2,
+                      -2
+                    ],
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -3,
+                      0
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -2,
+                      2
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ]
+                  ]
+                },
+                "B.B": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -3
+                    ],
+                    [
+                      -2,
+                      -2
+                    ],
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -3,
+                      0
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -2,
+                      2
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ]
+                  ]
+                },
+                "B.ROOT": {
+                  "infected": true,
+                  "remaining": []
+                },
+                "LINK-02.H-01": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "LINK-03.H-02": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "LINK-04.H-03": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R1.A": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R1.B": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R1.C": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R2.A": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -3
+                    ],
+                    [
+                      -2,
+                      -2
+                    ],
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -3,
+                      0
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -2,
+                      2
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      0,
+                      3
+                    ]
+                  ]
+                },
+                "R2.B": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "R3.A": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R3.B": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R3.C": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R3.D": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R3.E": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1
+                    ]
+                  ]
+                },
+                "R3.S": {
+                  "infected": false,
+                  "remaining": []
+                },
+                "R6.A": {
+                  "infected": true,
+                  "remaining": [
+                    [
+                      -1,
+                      -2
+                    ],
+                    [
+                      0,
+                      -2
+                    ],
+                    [
+                      1,
+                      -2
+                    ],
+                    [
+                      -2,
+                      -1
+                    ],
+                    [
+                      -1,
+                      -1
+                    ],
+                    [
+                      0,
+                      -1
+                    ],
+                    [
+                      1,
+                      -1
+                    ],
+                    [
+                      2,
+                      -1
+                    ],
+                    [
+                      -2,
+                      0
+                    ],
+                    [
+                      -1,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      -2,
+                      1
+                    ],
+                    [
+                      -1,
+                      1
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      -1,
+                      2
+                    ],
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ]
+                },
+                "REST.F": {
+                  "infected": true,
+                  "remaining": []
+                }
+              }
+            }
+          },
+          "state": "checkpoint"
+        }
+      ],
+      "case": "CP-03",
+      "check": "正式提交后一次修复、满能、关窗 CP-03",
+      "passed": true
+    },
+    {
+      "actual": [
+        15.183333333333668,
+        24.565442424914217,
+        {
+          "d04": "A",
+          "deadline_left": -1.0,
+          "guard_started_at": 15.183333333333668,
+          "integrity": 6,
+          "node_first": false,
+          "period": 8.0,
+          "reason": "guard_waves_completed",
+          "required": [],
+          "room": "R5",
+          "sealed": true,
+          "spread_left": -1.0,
+          "status": "success",
+          "terminal_at": 24.565442424914217,
+          "wave_index": 3,
+          "wave_total": 3
+        }
+      ],
+      "case": "CP-03",
+      "check": "CP-03 保留三波守护真实终态",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R6",
+        "prepare",
+        "active",
+        [
+          0.0442361906170845,
+          -35.3489990234375
+        ],
+        5,
+        ""
+      ],
+      "case": "CP-03",
+      "check": "R6 准备区可返回",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R6",
+        "battle",
+        "active",
+        [
+          0.0442361906170845,
+          -36.5989990234375
+        ],
+        5,
+        ""
+      ],
+      "case": "CP-03",
+      "check": "R6 首次越线后封返",
+      "passed": true
+    },
+    {
+      "actual": {
+        "R6.N03-R": true,
+        "R6.S-V01": true,
+        "R6.S-V02": true
+      },
+      "case": "CP-03",
+      "check": "R6 实际保护关系",
+      "passed": true
+    },
+    {
+      "actual": {
+        "copies": 0,
+        "duration": 2.777406445370598,
+        "energy": 63.26666666666543,
+        "hp": 4,
+        "infected": true,
+        "remaining_tiles": 21,
+        "required": {
+          "R6.N03-R": true,
+          "R6.S-V01": true,
+          "R6.S-V02": true
+        },
+        "start_hp": 5,
+        "status": "success"
+      },
+      "case": "CP-03",
+      "check": "R6 实际子代与全部必要目标清场",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R6",
+        "extract",
+        "success",
+        [
+          0.036636773496866226,
+          -52.99293899536133
+        ],
+        4,
+        ""
+      ],
+      "case": "P-03",
+      "check": "传输抽离锁定输入",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "ACCESS",
+          "reconstruct",
+          "active",
+          [
+            0.0,
+            3.0
+          ],
+          4,
+          ""
+        ],
+        [
+          4,
+          5
+        ],
+        62.99999999999625,
+        62.99999999999625,
+        [
+          2.4833333333333343,
+          0.7833333333333314,
+          0.14333333333333087
+        ],
+        [
+          2.4833333333333343,
+          0.7833333333333314,
+          0.14333333333333087
+        ]
+      ],
+      "case": "P-03",
+      "check": "CORE ACCESS 单向重组继承生命能量、冷却与世界",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ACCESS",
+        "reconstruct",
+        "active",
+        [
+          0.0,
+          3.0
+        ],
+        4,
+        ""
+      ],
+      "case": "P-03",
+      "check": "旧房间、战斗、部署器已释放且旧账户已关闭",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ACCESS",
+        "boundary",
+        "active",
+        [
+          1.993862509727478,
+          1.9304742813110352
+        ],
+        4,
+        ""
+      ],
+      "case": "P-03",
+      "check": "安全入口恢复控制，无反向传输、Boss 检查点或胜利",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ACCESS",
+        "boundary",
+        "active",
+        [
+          1.993862509727478,
+          1.9304742813110352
+        ],
+        4,
+        ""
+      ],
+      "case": "P-03",
+      "check": "selected route finished",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          1,
+          true,
+          true
+        ],
+        [
+          2,
+          true,
+          true
+        ],
+        [
+          3,
+          true,
+          true
+        ]
+      ],
+      "case": "P-03",
+      "check": "old room released and resource account closed",
+      "passed": true
+    },
+    {
+      "actual": 2,
+      "case": "P-03",
+      "check": "real accepted input dash",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "case": "P-03",
+      "check": "real accepted input pulse",
+      "passed": true
+    },
+    {
+      "actual": 155,
+      "case": "P-03",
+      "check": "real accepted input shot",
+      "passed": true
+    },
+    {
+      "actual": {
+        "0": {
+          "0": [
+            "y",
+            5.833333333333323,
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "1": [
+            "y",
+            5.833333333333323,
+            [
+              -0.3826834559440613,
+              0.0,
+              -0.9238795042037964
+            ]
+          ],
+          "2": [
+            "y",
+            5.833333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              -0.7071068286895752
+            ]
+          ],
+          "3": [
+            "y",
+            5.833333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              -0.3826834559440613
+            ]
+          ],
+          "4": [
+            "y",
+            5.833333333333323,
+            [
+              -1.0,
+              0.0,
+              4.371138828673793e-08
+            ]
+          ],
+          "5": [
+            "y",
+            5.833333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              0.3826833963394165
+            ]
+          ],
+          "6": [
+            "y",
+            5.833333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "7": [
+            "y",
+            5.833333333333323,
+            [
+              -0.38268348574638367,
+              0.0,
+              0.9238795042037964
+            ]
+          ],
+          "8": [
+            "y",
+            5.833333333333323,
+            [
+              8.742277657347586e-08,
+              0.0,
+              1.0
+            ]
+          ],
+          "9": [
+            "y",
+            5.833333333333323,
+            [
+              0.3826834559440613,
+              0.0,
+              0.9238795638084412
+            ]
+          ],
+          "10": [
+            "y",
+            5.833333333333323,
+            [
+              0.7071067094802856,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "11": [
+            "y",
+            5.833333333333323,
+            [
+              0.9238795042037964,
+              0.0,
+              0.38268357515335083
+            ]
+          ],
+          "12": [
+            "y",
+            5.833333333333323,
+            [
+              1.0,
+              0.0,
+              -1.1924880638503055e-08
+            ]
+          ],
+          "13": [
+            "y",
+            5.833333333333323,
+            [
+              0.9238794445991516,
+              0.0,
+              -0.3826836049556732
+            ]
+          ],
+          "14": [
+            "y",
+            5.833333333333323,
+            [
+              0.70710688829422,
+              0.0,
+              -0.7071066498756409
+            ]
+          ],
+          "15": [
+            "y",
+            5.833333333333323,
+            [
+              0.3826834261417389,
+              0.0,
+              -0.9238795638084412
+            ]
+          ]
+        },
+        "1": {
+          "0": [
+            "n",
+            7.633333333333323,
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "1": [
+            "n",
+            7.633333333333323,
+            [
+              -0.3826834559440613,
+              0.0,
+              -0.9238795042037964
+            ]
+          ],
+          "2": [
+            "n",
+            7.633333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              -0.7071068286895752
+            ]
+          ],
+          "3": [
+            "n",
+            7.633333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              -0.3826834559440613
+            ]
+          ],
+          "4": [
+            "n",
+            7.633333333333323,
+            [
+              -1.0,
+              0.0,
+              4.371138828673793e-08
+            ]
+          ],
+          "5": [
+            "n",
+            7.633333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              0.3826833963394165
+            ]
+          ],
+          "6": [
+            "n",
+            7.633333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "7": [
+            "n",
+            7.633333333333323,
+            [
+              -0.38268348574638367,
+              0.0,
+              0.9238795042037964
+            ]
+          ],
+          "8": [
+            "n",
+            7.633333333333323,
+            [
+              8.742277657347586e-08,
+              0.0,
+              1.0
+            ]
+          ],
+          "9": [
+            "n",
+            7.633333333333323,
+            [
+              0.3826834559440613,
+              0.0,
+              0.9238795638084412
+            ]
+          ],
+          "10": [
+            "n",
+            7.633333333333323,
+            [
+              0.7071067094802856,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "11": [
+            "n",
+            7.633333333333323,
+            [
+              0.9238795042037964,
+              0.0,
+              0.38268357515335083
+            ]
+          ],
+          "12": [
+            "n",
+            7.633333333333323,
+            [
+              1.0,
+              0.0,
+              -1.1924880638503055e-08
+            ]
+          ],
+          "13": [
+            "n",
+            7.633333333333323,
+            [
+              0.9238794445991516,
+              0.0,
+              -0.3826836049556732
+            ]
+          ],
+          "14": [
+            "n",
+            7.633333333333323,
+            [
+              0.70710688829422,
+              0.0,
+              -0.7071066498756409
+            ]
+          ],
+          "15": [
+            "n",
+            7.633333333333323,
+            [
+              0.3826834261417389,
+              0.0,
+              -0.9238795638084412
+            ]
+          ]
+        }
+      },
+      "case": "P-03",
+      "check": "two homogeneous alternating N03 rings",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "P-03",
+      "check": "T2 N01 actual Y delayed against ring",
+      "passed": true
+    },
+    {
+      "actual": {
+        "R1.Left/1": 1,
+        "R1.N02/1": 3,
+        "R1.Right/1": 1,
+        "R2.Flank/1": 1,
+        "R2.N04-S/0": 7,
+        "R2.N04-S/1": 1,
+        "R2.N04/1": 1,
+        "R3.N01/1": 1,
+        "R3.N03-R/1": 3,
+        "R3.N03/1": 3,
+        "R3.N04/1": 1,
+        "R4.EastChaser/1": 1,
+        "R4.EastGun/1": 1,
+        "R4.N01/1": 1,
+        "R4.S-V01/1": 5,
+        "R4.S-V02/1": 5,
+        "R4.WestChaser/1": 1,
+        "R4.WestGun/1": 1,
+        "R5.W1.1/1": 1,
+        "R5.W1.2/1": 1,
+        "R5.W1.3/1": 1,
+        "R5.W1.4/1": 1,
+        "R5.W2.1/1": 1,
+        "R5.W2.2/1": 3,
+        "R5.W2.3/1": 1,
+        "R5.W2.4/1": 1,
+        "R5.W2.5/1": 1,
+        "R5.W3.1/1": 1,
+        "R5.W3.2/1": 1,
+        "R5.W3.3/1": 3,
+        "R5.W3.4/1": 1,
+        "R5.W3.5/1": 1,
+        "R5.W3.6/1": 1,
+        "R6.N03-R/1": 3,
+        "R6.S-V01/0": 2,
+        "R6.S-V01/1": 5,
+        "R6.S-V02/1": 5,
+        "T1.N01/1": 1,
+        "T2.N01/1": 1,
+        "T2.N03/1": 3
+      },
+      "case": "P-03",
+      "check": "real white cone interception and black body damage",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "P-03",
+      "check": "T1.N01 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "case": "P-03",
+      "check": "T2.N03 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "P-03",
+      "check": "T2.N01 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "case": "P-03",
+      "check": "R1.N02 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "P-03",
+      "check": "R1.Left effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "P-03",
+      "check": "R1.Right effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "P-03",
+      "check": "R2.N04 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "P-03",
+      "check": "R2.Flank effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "P-03",
+      "check": "R2.N04-S effective hit count",
+      "passed": true
+    }
+  ],
+  "combat": {
+    "LINK-03/infection_pulse/": 1,
+    "LINK-03/pulse/": 1,
+    "LINK-04/function_claimed/": 1,
+    "LINK-04/infection_pulse/": 1,
+    "LINK-04/pulse/": 1,
+    "R1/cancel/": 2,
+    "R1/contact/": 10,
+    "R1/exit/player": 17,
+    "R1/exit/y": 2,
+    "R1/infection_pulse/": 3,
+    "R1/mission_terminal/": 1,
+    "R1/pulse/": 3,
+    "R1/shot/player": 17,
+    "R1/shot/y": 2,
+    "R1/target_death/": 3,
+    "R1/target_hit/": 5,
+    "R2/contact/": 3,
+    "R2/exit/player": 13,
+    "R2/mission_terminal/": 1,
+    "R2/shot/player": 13,
+    "R2/target_death/": 3,
+    "R2/target_hit/": 10,
+    "R3/cancel/": 15,
+    "R3/contact/": 66,
+    "R3/damage/": 4,
+    "R3/exit/n": 16,
+    "R3/exit/player": 33,
+    "R3/exit/y": 55,
+    "R3/graze_enter/y": 5,
+    "R3/graze_rejected/y": 5,
+    "R3/infection_pulse/": 2,
+    "R3/mission_terminal/": 1,
+    "R3/pulse/": 2,
+    "R3/reinfection/": 1,
+    "R3/shot/n": 16,
+    "R3/shot/player": 33,
+    "R3/shot/y": 55,
+    "R3/target_death/": 4,
+    "R3/target_hit/": 8,
+    "R4/cancel/": 7,
+    "R4/contact/": 12,
+    "R4/exit/player": 37,
+    "R4/exit/y": 7,
+    "R4/graze_enter/y": 2,
+    "R4/graze_rejected/y": 2,
+    "R4/mission_terminal/": 1,
+    "R4/shot/player": 37,
+    "R4/shot/y": 7,
+    "R4/target_death/": 7,
+    "R4/target_hit/": 15,
+    "R5/cancel/": 8,
+    "R5/contact/": 3,
+    "R5/exit/player": 27,
+    "R5/exit/y": 14,
+    "R5/mission_terminal/": 1,
+    "R5/shot/player": 27,
+    "R5/shot/y": 14,
+    "R5/supply/": 2,
+    "R5/target_death/": 15,
+    "R5/target_hit/": 19,
+    "R6/cancel/": 1,
+    "R6/contact/": 2,
+    "R6/damage/": 1,
+    "R6/exit/n": 20,
+    "R6/exit/player": 17,
+    "R6/exit/y": 20,
+    "R6/graze_enter/y": 3,
+    "R6/graze_rejected/y": 2,
+    "R6/graze_reward/y": 1,
+    "R6/infection_pulse/": 1,
+    "R6/mission_terminal/": 1,
+    "R6/pulse/": 1,
+    "R6/shot/n": 20,
+    "R6/shot/player": 17,
+    "R6/shot/y": 20,
+    "R6/target_death/": 3,
+    "R6/target_hit/": 15,
+    "T1/exit/player": 3,
+    "T1/mission_terminal/": 1,
+    "T1/shot/player": 3,
+    "T1/target_death/": 1,
+    "T1/target_hit/": 1,
+    "T2/cancel/": 1,
+    "T2/contact/": 64,
+    "T2/damage/": 2,
+    "T2/exit/n": 16,
+    "T2/exit/player": 8,
+    "T2/exit/y": 19,
+    "T2/graze_enter/n": 1,
+    "T2/graze_enter/y": 3,
+    "T2/graze_rejected/n": 1,
+    "T2/graze_rejected/y": 3,
+    "T2/immune/": 32,
+    "T2/mission_terminal/": 1,
+    "T2/shot/n": 16,
+    "T2/shot/player": 8,
+    "T2/shot/y": 19,
+    "T2/target_death/": 2,
+    "T2/target_hit/": 4
+  },
+  "display_frames": 14257,
+  "failures": [],
+  "hits": {
+    "R1.Left/1": 1,
+    "R1.N02/1": 3,
+    "R1.Right/1": 1,
+    "R2.Flank/1": 1,
+    "R2.N04-S/0": 7,
+    "R2.N04-S/1": 1,
+    "R2.N04/1": 1,
+    "R3.N01/1": 1,
+    "R3.N03-R/1": 3,
+    "R3.N03/1": 3,
+    "R3.N04/1": 1,
+    "R4.EastChaser/1": 1,
+    "R4.EastGun/1": 1,
+    "R4.N01/1": 1,
+    "R4.S-V01/1": 5,
+    "R4.S-V02/1": 5,
+    "R4.WestChaser/1": 1,
+    "R4.WestGun/1": 1,
+    "R5.W1.1/1": 1,
+    "R5.W1.2/1": 1,
+    "R5.W1.3/1": 1,
+    "R5.W1.4/1": 1,
+    "R5.W2.1/1": 1,
+    "R5.W2.2/1": 3,
+    "R5.W2.3/1": 1,
+    "R5.W2.4/1": 1,
+    "R5.W2.5/1": 1,
+    "R5.W3.1/1": 1,
+    "R5.W3.2/1": 1,
+    "R5.W3.3/1": 3,
+    "R5.W3.4/1": 1,
+    "R5.W3.5/1": 1,
+    "R5.W3.6/1": 1,
+    "R6.N03-R/1": 3,
+    "R6.S-V01/0": 2,
+    "R6.S-V01/1": 5,
+    "R6.S-V02/1": 5,
+    "T1.N01/1": 1,
+    "T2.N01/1": 1,
+    "T2.N03/1": 3
+  },
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      1,
+      "T1/battle"
+    ],
+    [
+      23,
+      "T1/clear"
+    ],
+    [
+      128,
+      "T2/prepare"
+    ],
+    [
+      157,
+      "T1/clear"
+    ],
+    [
+      250,
+      "T2/prepare"
+    ],
+    [
+      266,
+      "T2/battle"
+    ],
+    [
+      572,
+      "T2/clear"
+    ],
+    [
+      694,
+      "STORY/story"
+    ],
+    [
+      695,
+      "STORY/passage"
+    ],
+    [
+      829,
+      "STORY/extract"
+    ],
+    [
+      854,
+      "R1/extract"
+    ],
+    [
+      855,
+      "R1/reconstruct"
+    ],
+    [
+      882,
+      "R1/prepare"
+    ],
+    [
+      883,
+      "R1/battle"
+    ],
+    [
+      1472,
+      "R1/clear"
+    ],
+    [
+      1566,
+      "LINK-02/passage"
+    ],
+    [
+      1779,
+      "R2/prepare"
+    ],
+    [
+      1806,
+      "LINK-02/passage"
+    ],
+    [
+      1846,
+      "R1/clear"
+    ],
+    [
+      1873,
+      "LINK-02/passage"
+    ],
+    [
+      1913,
+      "R2/prepare"
+    ],
+    [
+      1929,
+      "R2/battle"
+    ],
+    [
+      2050,
+      "R2/clear"
+    ],
+    [
+      2149,
+      "LINK-03/passage"
+    ],
+    [
+      2391,
+      "R3/prepare"
+    ],
+    [
+      2418,
+      "LINK-03/passage"
+    ],
+    [
+      2458,
+      "R2/clear"
+    ],
+    [
+      2481,
+      "LINK-03/passage"
+    ],
+    [
+      2521,
+      "R3/prepare"
+    ],
+    [
+      2537,
+      "R3/battle"
+    ],
+    [
+      3431,
+      "R3/clear"
+    ],
+    [
+      3601,
+      "REST/passage"
+    ],
+    [
+      3690,
+      "REST/extract"
+    ],
+    [
+      3715,
+      "R4/extract"
+    ],
+    [
+      3716,
+      "R4/reconstruct"
+    ],
+    [
+      3743,
+      "R4/prepare"
+    ],
+    [
+      3744,
+      "R4/battle"
+    ],
+    [
+      4114,
+      "R4/clear"
+    ],
+    [
+      4438,
+      "LINK-04/passage"
+    ],
+    [
+      4568,
+      "R5/prepare"
+    ],
+    [
+      4600,
+      "LINK-04/passage"
+    ],
+    [
+      4633,
+      "R5/prepare"
+    ],
+    [
+      4654,
+      "R5/battle"
+    ],
+    [
+      5217,
+      "R5/clear"
+    ],
+    [
+      5334,
+      "LINK-05/passage"
+    ],
+    [
+      5407,
+      "R5/clear"
+    ],
+    [
+      5440,
+      "LINK-05/passage"
+    ],
+    [
+      5476,
+      "R6/prepare"
+    ],
+    [
+      5507,
+      "LINK-05/passage"
+    ],
+    [
+      5564,
+      "R6/prepare"
+    ],
+    [
+      5580,
+      "R6/battle"
+    ],
+    [
+      5747,
+      "R6/clear"
+    ],
+    [
+      5861,
+      "R6/extract"
+    ],
+    [
+      5886,
+      "ACCESS/extract"
+    ],
+    [
+      5887,
+      "ACCESS/reconstruct"
+    ],
+    [
+      5914,
+      "ACCESS/boundary"
+    ]
+  ],
+  "rounds": {
+    "R1.Left": {
+      "0": {
+        "0": [
+          "y",
+          1.3166666666666667,
+          [
+            0.47885215282440186,
+            0.0,
+            0.8778955936431885
+          ]
+        ]
+      }
+    },
+    "R1.Right": {
+      "0": {
+        "0": [
+          "y",
+          1.8166666666666667,
+          [
+            -0.5881717205047607,
+            0.0,
+            0.8087361454963684
+          ]
+        ]
+      }
+    },
+    "R3.N01": {
+      "0": {
+        "0": [
+          "y",
+          28.68333333333305,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          30.23333333333305,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          31.78333333333305,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "3": {
+        "0": [
+          "y",
+          33.33333333333305,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "4": {
+        "0": [
+          "y",
+          34.88333333333305,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "5": {
+        "0": [
+          "y",
+          36.433333333333046,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "6": {
+        "0": [
+          "y",
+          37.98333333333304,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      }
+    },
+    "R3.N03": {
+      "0": {
+        "0": [
+          "y",
+          28.983333333333047,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          28.983333333333047,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          28.983333333333047,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          28.983333333333047,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          28.983333333333047,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          28.983333333333047,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          28.983333333333047,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          28.983333333333047,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          28.983333333333047,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          28.983333333333047,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          28.983333333333047,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          28.983333333333047,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          28.983333333333047,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          28.983333333333047,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          28.983333333333047,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          28.983333333333047,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          30.783333333333047,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          30.783333333333047,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          30.783333333333047,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          30.783333333333047,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          30.783333333333047,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          30.783333333333047,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          30.783333333333047,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          30.783333333333047,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          30.783333333333047,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          30.783333333333047,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          30.783333333333047,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          30.783333333333047,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          30.783333333333047,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          30.783333333333047,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          30.783333333333047,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          30.783333333333047,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      }
+    },
+    "R3.N03-R": {
+      "0": {
+        "0": [
+          "y",
+          28.083333333333048,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "1": [
+          "y",
+          28.083333333333048,
+          [
+            -0.9238795042037964,
+            0.0,
+            0.38268348574638367
+          ]
+        ],
+        "2": [
+          "y",
+          28.083333333333048,
+          [
+            0.38268357515335083,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "3": [
+          "y",
+          28.083333333333048,
+          [
+            0.9238795042037964,
+            0.0,
+            -0.3826834559440613
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          28.333333333333048,
+          [
+            -0.5555702447891235,
+            0.0,
+            -0.8314695954322815
+          ]
+        ],
+        "1": [
+          "y",
+          28.333333333333048,
+          [
+            -0.8314695954322815,
+            0.0,
+            0.5555703043937683
+          ]
+        ],
+        "2": [
+          "y",
+          28.333333333333048,
+          [
+            0.5555703639984131,
+            0.0,
+            0.8314695954322815
+          ]
+        ],
+        "3": [
+          "y",
+          28.333333333333048,
+          [
+            0.8314695954322815,
+            0.0,
+            -0.5555702447891235
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          28.583333333333048,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "1": [
+          "y",
+          28.583333333333048,
+          [
+            -0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "2": [
+          "y",
+          28.583333333333048,
+          [
+            0.7071068286895752,
+            0.0,
+            0.7071067094802856
+          ]
+        ],
+        "3": [
+          "y",
+          28.583333333333048,
+          [
+            0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ]
+      },
+      "3": {
+        "0": [
+          "y",
+          28.833333333333048,
+          [
+            -0.8314695954322815,
+            0.0,
+            -0.5555702447891235
+          ]
+        ],
+        "1": [
+          "y",
+          28.833333333333048,
+          [
+            -0.5555702447891235,
+            0.0,
+            0.8314696550369263
+          ]
+        ],
+        "2": [
+          "y",
+          28.833333333333048,
+          [
+            0.8314696550369263,
+            0.0,
+            0.5555701851844788
+          ]
+        ],
+        "3": [
+          "y",
+          28.833333333333048,
+          [
+            0.5555702447891235,
+            0.0,
+            -0.8314695954322815
+          ]
+        ]
+      },
+      "4": {
+        "0": [
+          "y",
+          29.083333333333048,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "1": [
+          "y",
+          29.083333333333048,
+          [
+            -0.3826834261417389,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "2": [
+          "y",
+          29.083333333333048,
+          [
+            0.9238795638084412,
+            0.0,
+            0.38268333673477173
+          ]
+        ],
+        "3": [
+          "y",
+          29.083333333333048,
+          [
+            0.3826834559440613,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "5": {
+        "0": [
+          "y",
+          29.333333333333048,
+          [
+            -0.9807853102684021,
+            0.0,
+            -0.1950903683900833
+          ]
+        ],
+        "1": [
+          "y",
+          29.333333333333048,
+          [
+            -0.19509032368659973,
+            0.0,
+            0.9807853102684021
+          ]
+        ],
+        "2": [
+          "y",
+          29.333333333333048,
+          [
+            0.9807853102684021,
+            0.0,
+            0.19509027898311615
+          ]
+        ],
+        "3": [
+          "y",
+          29.333333333333048,
+          [
+            0.19509035348892212,
+            0.0,
+            -0.9807853102684021
+          ]
+        ]
+      },
+      "6": {
+        "0": [
+          "y",
+          29.583333333333048,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "1": [
+          "y",
+          29.583333333333048,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "2": [
+          "y",
+          29.583333333333048,
+          [
+            1.0,
+            0.0,
+            -1.3113415775478643e-07
+          ]
+        ],
+        "3": [
+          "y",
+          29.583333333333048,
+          [
+            -5.563627070159782e-08,
+            0.0,
+            -1.0
+          ]
+        ]
+      },
+      "7": {
+        "0": [
+          "y",
+          29.833333333333048,
+          [
+            -0.9807853102684021,
+            0.0,
+            0.19509033858776093
+          ]
+        ],
+        "1": [
+          "y",
+          29.833333333333048,
+          [
+            0.1950903832912445,
+            0.0,
+            0.9807853102684021
+          ]
+        ],
+        "2": [
+          "y",
+          29.833333333333048,
+          [
+            0.9807853102684021,
+            0.0,
+            -0.1950904279947281
+          ]
+        ],
+        "3": [
+          "y",
+          29.833333333333048,
+          [
+            -0.19509035348892212,
+            0.0,
+            -0.9807853102684021
+          ]
+        ]
+      }
+    },
+    "R4.EastGun": {
+      "0": {
+        "0": [
+          "y",
+          1.8666666666666667,
+          [
+            -0.9486833214759827,
+            0.0,
+            0.3162277638912201
+          ]
+        ]
+      }
+    },
+    "R4.N01": {
+      "0": {
+        "0": [
+          "y",
+          0.8166666666666668,
+          [
+            -0.7592566013336182,
+            0.0,
+            0.650791347026825
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          2.3666666666666667,
+          [
+            -0.7592566013336182,
+            0.0,
+            0.650791347026825
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          3.916666666666667,
+          [
+            -0.7592566013336182,
+            0.0,
+            0.650791347026825
+          ]
+        ]
+      },
+      "3": {
+        "0": [
+          "y",
+          5.466666666666667,
+          [
+            -0.7592566013336182,
+            0.0,
+            0.650791347026825
+          ]
+        ]
+      }
+    },
+    "R4.WestGun": {
+      "0": {
+        "0": [
+          "y",
+          1.3666666666666667,
+          [
+            0.5368754863739014,
+            0.0,
+            0.8436614871025085
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          2.916666666666667,
+          [
+            0.5368754863739014,
+            0.0,
+            0.8436614871025085
+          ]
+        ]
+      }
+    },
+    "R5.W1.3": {
+      "0": {
+        "0": [
+          "y",
+          16.883333333333667,
+          [
+            -0.7308581471443176,
+            0.0,
+            0.6825293898582458
+          ]
+        ]
+      }
+    },
+    "R5.W2.2": {
+      "0": {
+        "0": [
+          "y",
+          19.4885847428058,
+          [
+            -0.9428343772888184,
+            0.0,
+            0.3332618176937103
+          ]
+        ],
+        "1": [
+          "y",
+          19.4885847428058,
+          [
+            -0.824453592300415,
+            0.0,
+            0.565929651260376
+          ]
+        ],
+        "2": [
+          "y",
+          19.4885847428058,
+          [
+            -0.6498876214027405,
+            0.0,
+            0.7600303888320923
+          ]
+        ],
+        "3": [
+          "y",
+          19.4885847428058,
+          [
+            -0.4310328960418701,
+            0.0,
+            0.9023362398147583
+          ]
+        ],
+        "4": [
+          "y",
+          19.4885847428058,
+          [
+            -0.18280398845672607,
+            0.0,
+            0.9831494092941284
+          ]
+        ]
+      }
+    },
+    "R5.W3.1": {
+      "0": {
+        "0": [
+          "y",
+          23.060314142236408,
+          [
+            -0.44721361994743347,
+            0.0,
+            0.8944272398948669
+          ]
+        ]
+      }
+    },
+    "R5.W3.3": {
+      "0": {
+        "0": [
+          "y",
+          22.36031414223641,
+          [
+            -0.6996787190437317,
+            0.0,
+            0.7144575715065002
+          ]
+        ],
+        "1": [
+          "y",
+          22.36031414223641,
+          [
+            -0.4909225404262543,
+            0.0,
+            0.8712032437324524
+          ]
+        ],
+        "2": [
+          "y",
+          22.36031414223641,
+          [
+            -0.2487107515335083,
+            0.0,
+            0.9685778021812439
+          ]
+        ],
+        "3": [
+          "y",
+          22.36031414223641,
+          [
+            0.010450243949890137,
+            0.0,
+            0.9999454021453857
+          ]
+        ],
+        "4": [
+          "y",
+          22.36031414223641,
+          [
+            0.2688991129398346,
+            0.0,
+            0.9631683826446533
+          ]
+        ]
+      }
+    },
+    "R5.W3.6": {
+      "0": {
+        "0": [
+          "y",
+          22.36031414223641,
+          [
+            0.07450573891401291,
+            0.0,
+            0.9972205758094788
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          23.91031414223641,
+          [
+            0.07450573891401291,
+            0.0,
+            0.9972205758094788
+          ]
+        ]
+      }
+    },
+    "R6.N03-R": {
+      "0": {
+        "0": [
+          "y",
+          31.11666666666621,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "1": [
+          "n",
+          31.11666666666621,
+          [
+            -0.9238795042037964,
+            0.0,
+            0.38268348574638367
+          ]
+        ],
+        "2": [
+          "y",
+          31.11666666666621,
+          [
+            0.38268357515335083,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "3": [
+          "n",
+          31.11666666666621,
+          [
+            0.9238795042037964,
+            0.0,
+            -0.3826834559440613
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          31.36666666666621,
+          [
+            -0.5555702447891235,
+            0.0,
+            -0.8314695954322815
+          ]
+        ],
+        "1": [
+          "n",
+          31.36666666666621,
+          [
+            -0.8314695954322815,
+            0.0,
+            0.5555703043937683
+          ]
+        ],
+        "2": [
+          "y",
+          31.36666666666621,
+          [
+            0.5555703639984131,
+            0.0,
+            0.8314695954322815
+          ]
+        ],
+        "3": [
+          "n",
+          31.36666666666621,
+          [
+            0.8314695954322815,
+            0.0,
+            -0.5555702447891235
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          31.61666666666621,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "1": [
+          "n",
+          31.61666666666621,
+          [
+            -0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "2": [
+          "y",
+          31.61666666666621,
+          [
+            0.7071068286895752,
+            0.0,
+            0.7071067094802856
+          ]
+        ],
+        "3": [
+          "n",
+          31.61666666666621,
+          [
+            0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ]
+      },
+      "3": {
+        "0": [
+          "y",
+          31.86666666666621,
+          [
+            -0.8314695954322815,
+            0.0,
+            -0.5555702447891235
+          ]
+        ],
+        "1": [
+          "n",
+          31.86666666666621,
+          [
+            -0.5555702447891235,
+            0.0,
+            0.8314696550369263
+          ]
+        ],
+        "2": [
+          "y",
+          31.86666666666621,
+          [
+            0.8314696550369263,
+            0.0,
+            0.5555701851844788
+          ]
+        ],
+        "3": [
+          "n",
+          31.86666666666621,
+          [
+            0.5555702447891235,
+            0.0,
+            -0.8314695954322815
+          ]
+        ]
+      },
+      "4": {
+        "0": [
+          "y",
+          32.116666666666205,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "1": [
+          "n",
+          32.116666666666205,
+          [
+            -0.3826834261417389,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "2": [
+          "y",
+          32.116666666666205,
+          [
+            0.9238795638084412,
+            0.0,
+            0.38268333673477173
+          ]
+        ],
+        "3": [
+          "n",
+          32.116666666666205,
+          [
+            0.3826834559440613,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "5": {
+        "0": [
+          "y",
+          32.366666666666205,
+          [
+            -0.9807853102684021,
+            0.0,
+            -0.1950903683900833
+          ]
+        ],
+        "1": [
+          "n",
+          32.366666666666205,
+          [
+            -0.19509032368659973,
+            0.0,
+            0.9807853102684021
+          ]
+        ],
+        "2": [
+          "y",
+          32.366666666666205,
+          [
+            0.9807853102684021,
+            0.0,
+            0.19509027898311615
+          ]
+        ],
+        "3": [
+          "n",
+          32.366666666666205,
+          [
+            0.19509035348892212,
+            0.0,
+            -0.9807853102684021
+          ]
+        ]
+      },
+      "6": {
+        "0": [
+          "y",
+          32.616666666666205,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "1": [
+          "n",
+          32.616666666666205,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "2": [
+          "y",
+          32.616666666666205,
+          [
+            1.0,
+            0.0,
+            -1.3113415775478643e-07
+          ]
+        ],
+        "3": [
+          "n",
+          32.616666666666205,
+          [
+            -5.563627070159782e-08,
+            0.0,
+            -1.0
+          ]
+        ]
+      },
+      "7": {
+        "0": [
+          "y",
+          32.866666666666205,
+          [
+            -0.9807853102684021,
+            0.0,
+            0.19509033858776093
+          ]
+        ],
+        "1": [
+          "n",
+          32.866666666666205,
+          [
+            0.1950903832912445,
+            0.0,
+            0.9807853102684021
+          ]
+        ],
+        "2": [
+          "y",
+          32.866666666666205,
+          [
+            0.9807853102684021,
+            0.0,
+            -0.1950904279947281
+          ]
+        ],
+        "3": [
+          "n",
+          32.866666666666205,
+          [
+            -0.19509035348892212,
+            0.0,
+            -0.9807853102684021
+          ]
+        ]
+      },
+      "8": {
+        "0": [
+          "y",
+          33.116666666666205,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "1": [
+          "n",
+          33.116666666666205,
+          [
+            0.3826834261417389,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "2": [
+          "y",
+          33.116666666666205,
+          [
+            0.9238795042037964,
+            0.0,
+            -0.38268348574638367
+          ]
+        ],
+        "3": [
+          "n",
+          33.116666666666205,
+          [
+            -0.3826833963394165,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "9": {
+        "0": [
+          "y",
+          33.366666666666205,
+          [
+            -0.8314696550369263,
+            0.0,
+            0.5555701851844788
+          ]
+        ],
+        "1": [
+          "n",
+          33.366666666666205,
+          [
+            0.5555702447891235,
+            0.0,
+            0.8314696550369263
+          ]
+        ],
+        "2": [
+          "y",
+          33.366666666666205,
+          [
+            0.8314695954322815,
+            0.0,
+            -0.5555702447891235
+          ]
+        ],
+        "3": [
+          "n",
+          33.366666666666205,
+          [
+            -0.5555701851844788,
+            0.0,
+            -0.8314696550369263
+          ]
+        ]
+      }
+    },
+    "T2.N01": {
+      "0": {
+        "0": [
+          "y",
+          4.933333333333323,
+          [
+            -0.4989771842956543,
+            0.0,
+            0.8666151165962219
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          6.733333333333323,
+          [
+            -0.4989771842956543,
+            0.0,
+            0.8666151165962219
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          8.533333333333323,
+          [
+            -0.4989771842956543,
+            0.0,
+            0.8666151165962219
+          ]
+        ]
+      }
+    },
+    "T2.N03": {
+      "0": {
+        "0": [
+          "y",
+          5.833333333333323,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "y",
+          5.833333333333323,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          5.833333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "y",
+          5.833333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          5.833333333333323,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "y",
+          5.833333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          5.833333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "y",
+          5.833333333333323,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          5.833333333333323,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "y",
+          5.833333333333323,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          5.833333333333323,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "y",
+          5.833333333333323,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          5.833333333333323,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "y",
+          5.833333333333323,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          5.833333333333323,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "y",
+          5.833333333333323,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "n",
+          7.633333333333323,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          7.633333333333323,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "n",
+          7.633333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          7.633333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "n",
+          7.633333333333323,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          7.633333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "n",
+          7.633333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          7.633333333333323,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "n",
+          7.633333333333323,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          7.633333333333323,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "n",
+          7.633333333333323,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          7.633333333333323,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "n",
+          7.633333333333323,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          7.633333333333323,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "n",
+          7.633333333333323,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          7.633333333333323,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      }
+    }
+  },
+  "steps": 5940
+}

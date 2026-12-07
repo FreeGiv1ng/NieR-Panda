@@ -1,0 +1,34 @@
+[
+  {
+    "mode": "low",
+    "rate": 30,
+    "exit": 1,
+    "bytes": 32162177,
+    "lines": 21512,
+    "sha256": "bc264fd8773c27fcd711458da33dd3da7521be2b8922977bc54d662fe71f9f47",
+    "checks": 57,
+    "failures": [
+      "守护满 30 秒成功",
+      "selected route finished"
+    ],
+    "steps": 5407,
+    "display_frames": 2704,
+    "passed": false
+  },
+  {
+    "mode": "capacity",
+    "rate": 30,
+    "exit": 1,
+    "bytes": 16876921,
+    "lines": 13286,
+    "sha256": "d86e606105f2cb8d822bfd022ac3a7e97ef8bf848dc2b84c31bbf48228b250e2",
+    "checks": 38,
+    "failures": [
+      "净化 F 后近距领取容量",
+      "selected route finished"
+    ],
+    "steps": 3718,
+    "display_frames": 1860,
+    "passed": false
+  }
+]

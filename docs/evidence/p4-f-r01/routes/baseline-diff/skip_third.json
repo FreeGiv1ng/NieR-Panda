@@ -1,0 +1,441 @@
+{
+  "input": {
+    "same_bytes": 5419,
+    "old_only": 0,
+    "new_only": 66,
+    "different": 1811,
+    "fields": {
+      "0": {
+        "first_tick": 4574,
+        "occurrences": 1108
+      },
+      "1": {
+        "first_tick": 4598,
+        "occurrences": 1214
+      },
+      "3": {
+        "first_tick": 4709,
+        "occurrences": 698
+      },
+      "5": {
+        "first_tick": 5960,
+        "occurrences": 1
+      },
+      "4": {
+        "first_tick": 6625,
+        "occurrences": 2
+      }
+    }
+  },
+  "phase": {
+    "same_bytes": 41,
+    "old_only": 13,
+    "new_only": 21,
+    "different": 0,
+    "fields": {}
+  },
+  "receipt": {
+    "same_bytes": 4666,
+    "old_only": 1285,
+    "new_only": 133,
+    "different": 3125,
+    "fields": {
+      "fingerprint": {
+        "first_tick": 800,
+        "occurrences": 2
+      },
+      "sequence": {
+        "first_tick": 4655,
+        "occurrences": 3123
+      },
+      "nominal": {
+        "first_tick": 4707,
+        "occurrences": 1179
+      },
+      "overflow": {
+        "first_tick": 4707,
+        "occurrences": 1413
+      },
+      "time": {
+        "first_tick": 4707,
+        "occurrences": 88
+      },
+      "from": {
+        "first_tick": 4708,
+        "occurrences": 84
+      },
+      "actual": {
+        "first_tick": 4709,
+        "occurrences": 947
+      },
+      "balance": {
+        "first_tick": 4709,
+        "occurrences": 985
+      },
+      "combat_seconds": {
+        "first_tick": 4709,
+        "occurrences": 1172
+      },
+      "kind": {
+        "first_tick": 4709,
+        "occurrences": 139
+      },
+      "before": {
+        "first_tick": 4709,
+        "occurrences": 968
+      },
+      "rate": {
+        "first_tick": 4709,
+        "occurrences": 57
+      }
+    }
+  },
+  "recovery": {
+    "same_bytes": 33,
+    "old_only": 12,
+    "new_only": 19,
+    "different": 2,
+    "fields": {
+      "3": {
+        "first_tick": 800,
+        "occurrences": 2
+      }
+    }
+  },
+  "step": {
+    "same_bytes": 3716,
+    "old_only": 0,
+    "new_only": 66,
+    "different": 3515,
+    "fields": {
+      "gates": {
+        "first_tick": 3716,
+        "occurrences": 3515
+      },
+      "motion": {
+        "first_tick": 4575,
+        "occurrences": 2656
+      },
+      "position": {
+        "first_tick": 4575,
+        "occurrences": 2656
+      },
+      "sector_pos": {
+        "first_tick": 4575,
+        "occurrences": 2656
+      },
+      "camera": {
+        "first_tick": 4598,
+        "occurrences": 681
+      },
+      "card": {
+        "first_tick": 4598,
+        "occurrences": 964
+      },
+      "mission": {
+        "first_tick": 4598,
+        "occurrences": 2043
+      },
+      "phase": {
+        "first_tick": 4598,
+        "occurrences": 940
+      },
+      "deployment": {
+        "first_tick": 4654,
+        "occurrences": 2329
+      },
+      "energy": {
+        "first_tick": 4708,
+        "occurrences": 2521
+      },
+      "actors": {
+        "first_tick": 4709,
+        "occurrences": 2274
+      },
+      "targets": {
+        "first_tick": 4709,
+        "occurrences": 2274
+      },
+      "shots": {
+        "first_tick": 4710,
+        "occurrences": 1598
+      },
+      "world_revision": {
+        "first_tick": 5217,
+        "occurrences": 2014
+      },
+      "hp": {
+        "first_tick": 6003,
+        "occurrences": 1228
+      },
+      "time": {
+        "first_tick": 7230,
+        "occurrences": 1
+      },
+      "ui": {
+        "first_tick": 7230,
+        "occurrences": 1
+      }
+    }
+  },
+  "world": {
+    "same_bytes": 18,
+    "old_only": 3,
+    "new_only": 6,
+    "different": 0,
+    "fields": {}
+  },
+  "combat": {
+    "same_bytes": 777,
+    "old_only": 341,
+    "new_only": 825,
+    "different": 777,
+    "fields": {
+      "direction": {
+        "first_tick": 4768,
+        "occurrences": 36
+      },
+      "id": {
+        "first_tick": 4768,
+        "occurrences": 118
+      },
+      "position": {
+        "first_tick": 4768,
+        "occurrences": 777
+      },
+      "damage": {
+        "first_tick": 4865,
+        "occurrences": 32
+      },
+      "expires": {
+        "first_tick": 4865,
+        "occurrences": 35
+      },
+      "faction": {
+        "first_tick": 4865,
+        "occurrences": 32
+      },
+      "initial_overlap_or_touch": {
+        "first_tick": 4865,
+        "occurrences": 53
+      },
+      "interceptable": {
+        "first_tick": 4865,
+        "occurrences": 32
+      },
+      "kind": {
+        "first_tick": 4865,
+        "occurrences": 43
+      },
+      "part": {
+        "first_tick": 4865,
+        "occurrences": 48
+      },
+      "relative_velocity": {
+        "first_tick": 4865,
+        "occurrences": 171
+      },
+      "speed": {
+        "first_tick": 4865,
+        "occurrences": 32
+      },
+      "target": {
+        "first_tick": 4865,
+        "occurrences": 82
+      },
+      "time": {
+        "first_tick": 4865,
+        "occurrences": 76
+      },
+      "type": {
+        "first_tick": 4865,
+        "occurrences": 73
+      },
+      "witness_xz": {
+        "first_tick": 4865,
+        "occurrences": 763
+      },
+      "source_center": {
+        "first_tick": 7055,
+        "occurrences": 752
+      },
+      "hp": {
+        "first_tick": 7055,
+        "occurrences": 1
+      },
+      "sources": {
+        "first_tick": 7055,
+        "occurrences": 1
+      },
+      "amount": {
+        "first_tick": 7060,
+        "occurrences": 44
+      },
+      "shot_position": {
+        "first_tick": 7110,
+        "occurrences": 59
+      },
+      "reason": {
+        "first_tick": 7110,
+        "occurrences": 10
+      },
+      "entered": {
+        "first_tick": 7116,
+        "occurrences": 2
+      }
+    }
+  },
+  "target_geometry": {
+    "same_bytes": 20,
+    "old_only": 16,
+    "new_only": 35,
+    "different": 0,
+    "fields": {}
+  },
+  "lifecycle": {
+    "same_bytes": 25,
+    "old_only": 12,
+    "new_only": 18,
+    "different": 0,
+    "fields": {}
+  },
+  "key": {
+    "same_bytes": 12,
+    "old_only": 5,
+    "new_only": 5,
+    "different": 0,
+    "fields": {}
+  },
+  "button": {
+    "same_bytes": 2,
+    "old_only": 2,
+    "new_only": 2,
+    "different": 0,
+    "fields": {}
+  },
+  "save": {
+    "same_bytes": 0,
+    "old_only": 0,
+    "new_only": 0,
+    "different": 1,
+    "fields": {
+      "fingerprint": {
+        "first_tick": 801,
+        "occurrences": 1
+      },
+      "snapshot": {
+        "first_tick": 801,
+        "occurrences": 1
+      }
+    }
+  },
+  "r3_state": {
+    "same_bytes": 1107,
+    "old_only": 0,
+    "new_only": 0,
+    "different": 0,
+    "fields": {}
+  },
+  "process_state": {
+    "same_bytes": 0,
+    "old_only": 2,
+    "new_only": 7,
+    "different": 993,
+    "fields": {
+      "slot": {
+        "first_tick": 3601,
+        "occurrences": 993
+      },
+      "aim": {
+        "first_tick": 4600,
+        "occurrences": 23
+      },
+      "camera_sector": {
+        "first_tick": 4604,
+        "occurrences": 22
+      }
+    }
+  },
+  "progression": {
+    "same_bytes": 0,
+    "old_only": 925,
+    "new_only": 68,
+    "different": 1825,
+    "fields": {
+      "owned": {
+        "first_tick": 3601,
+        "occurrences": 1825
+      },
+      "capacity": {
+        "first_tick": 6136,
+        "occurrences": 863
+      },
+      "file_infected": {
+        "first_tick": 6136,
+        "occurrences": 863
+      },
+      "cp03": {
+        "first_tick": 6731,
+        "occurrences": 6
+      }
+    }
+  },
+  "decision": {
+    "same_bytes": 0,
+    "old_only": 1,
+    "new_only": 1,
+    "different": 1,
+    "fields": {
+      "new": {
+        "first_tick": 3668,
+        "occurrences": 1
+      },
+      "old": {
+        "first_tick": 3668,
+        "occurrences": 1
+      }
+    }
+  },
+  "deployment_event": {
+    "same_bytes": 1,
+    "old_only": 23,
+    "new_only": 77,
+    "different": 0,
+    "fields": {}
+  },
+  "wave_state": {
+    "same_bytes": 0,
+    "old_only": 0,
+    "new_only": 2049,
+    "different": 0,
+    "fields": {}
+  },
+  "guard_start": {
+    "same_bytes": 0,
+    "old_only": 1,
+    "new_only": 1,
+    "different": 0,
+    "fields": {}
+  },
+  "guard_end": {
+    "same_bytes": 0,
+    "old_only": 1,
+    "new_only": 1,
+    "different": 0,
+    "fields": {}
+  },
+  "wave_result": {
+    "same_bytes": 0,
+    "old_only": 0,
+    "new_only": 2,
+    "different": 0,
+    "fields": {}
+  },
+  "finish": {
+    "same_bytes": 0,
+    "old_only": 1,
+    "new_only": 1,
+    "different": 0,
+    "fields": {}
+  }
+}

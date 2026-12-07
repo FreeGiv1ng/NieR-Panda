@@ -28,6 +28,9 @@ var node_first := false # Switchable same-contact trial, no final design choice.
 var supply_active := false
 var roster_sealed := false
 var required := {}
+var wave_index := 0
+var wave_total := 0
+var expected: Array[String] = []
 
 
 func _init(card: String, world_grid: RefCounted, start := 0.0) -> void:
@@ -35,7 +38,7 @@ func _init(card: String, world_grid: RefCounted, start := 0.0) -> void:
 	grid = world_grid
 	for id: String in Config.FUNCTIONS:
 		var row: Array = Config.FUNCTIONS[id]
-		if row[1] == room and row[0] in ["repair", "crystal"]:
+		if row[0] in ["repair", "crystal"] and grid.function_room(id) == room:
 			reward_id = id
 			reward_center = Vector2(grid.zones[row[2]].center) if row[2] is String else Vector2(row[2])
 			break
@@ -67,7 +70,7 @@ func start_guard_clock(at: float) -> void:
 
 
 func guard_running() -> bool:
-	return room == "R5" and status == "active" and is_finite(deadline)
+	return room == "R5" and status == "active" and (wave_total > 0 or is_finite(deadline))
 
 
 func progress() -> float:
@@ -96,12 +99,24 @@ func optional_state() -> Dictionary:
 
 
 func goals_completed(targets: Dictionary, hp_after: Dictionary = {}) -> bool:
+	if wave_total > 0:
+		return wave_index == wave_total and wave_cleared(targets, hp_after)
 	if room not in ["T1", "T2", "R1", "R2", "R3", "R4", "R6"] or not roster_sealed:
 		return false
+	return _required_dead(targets, hp_after) and purification_goal_met()
+
+
+func wave_cleared(targets: Dictionary, hp_after: Dictionary = {}) -> bool:
+	# A necessary body joins required only on a real safe birth. Even with
+	# zero live bodies, every authored identity must have reached that point.
+	return not expected.is_empty() and required.has_all(expected) and _required_dead(targets, hp_after)
+
+
+func _required_dead(targets: Dictionary, hp_after: Dictionary) -> bool:
 	for key: String in required:
 		if not targets.has(key) or hp_after.get(key, targets[key].hp) > 0:
 			return false
-	return purification_goal_met()
+	return true
 
 
 func decide(at: float, group_end: float, player_hp: int, targets: Dictionary) -> bool:
@@ -111,6 +126,10 @@ func decide(at: float, group_end: float, player_hp: int, targets: Dictionary) ->
 		reason = "player_dead"
 	elif room == "R5" and integrity <= 0:
 		reason = "node_destroyed"
+	elif room == "R5" and wave_total > 0:
+		if not goals_completed(targets):
+			return false
+		reason = "guard_waves_completed"
 	elif room == "R5":
 		if deadline > group_end:
 			return false
@@ -154,11 +173,17 @@ static func clip(a: Vector3, b: Vector3, rect: Rect2) -> PackedFloat64Array:
 func export_state(at: float) -> Dictionary:
 	var ids := required.keys()
 	ids.sort()
-	return {"room":room, "status":status, "reason":reason, "terminal_at":terminal_at,
+	var state := {"room":room, "status":status, "reason":reason, "terminal_at":terminal_at,
 		"deadline_left":maxf(0.0, deadline - at) if is_finite(deadline) else -1.0,
 		"spread_left":maxf(0.0, next_spread - at) if is_finite(next_spread) else -1.0,
 		"period":spread_period, "d04":d04, "node_first":node_first,
 		"integrity":integrity, "sealed":roster_sealed, "required":ids}
+	if wave_total > 0:
+		state.wave_total = wave_total
+		state.wave_index = wave_index
+		if room == "R5":
+			state.guard_started_at = guard_started_at
+	return state
 
 
 func restore_state(data: Dictionary, at: float, actual_targets: Dictionary) -> bool:
@@ -175,6 +200,14 @@ func restore_state(data: Dictionary, at: float, actual_targets: Dictionary) -> b
 		return false
 	if data.deadline_left < -1.0 or data.spread_left < -1.0:
 		return false
+	var waves: bool = data.has("wave_total") or data.has("wave_index")
+	if waves:
+		if room not in ["R5","R5-S"] or data.status != "success" or data.deadline_left != -1.0:
+			return false
+		if not is_same(data.get("wave_total"), 3 if room == "R5" else 2) or not is_same(data.get("wave_index"), data.wave_total):
+			return false
+		if room == "R5" and (typeof(data.get("guard_started_at")) not in [TYPE_FLOAT,TYPE_INT] or not is_finite(data.guard_started_at) or data.guard_started_at < 0 or data.guard_started_at >= data.terminal_at):
+			return false
 	if data.status == "active":
 		if (room == "R5") != (data.deadline_left >= 0.0):
 			return false
@@ -200,4 +233,8 @@ func restore_state(data: Dictionary, at: float, actual_targets: Dictionary) -> b
 	d04 = data.d04
 	node_first = data.node_first
 	integrity = data.integrity
+	if waves:
+		wave_total = data.wave_total
+		wave_index = data.wave_index
+		guard_started_at = data.get("guard_started_at", 0.0)
 	return true

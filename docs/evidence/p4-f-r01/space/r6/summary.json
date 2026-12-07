@@ -1,0 +1,790 @@
+{
+  "streams": {
+    "camera.jsonl": {
+      "bytes": 4164134,
+      "steps": 4164,
+      "sha256": "7418bb12455fa41086cf499bab3e3580c9ec8c44e8cf726df74d29e208297979"
+    },
+    "visibility.jsonl": {
+      "bytes": 1098863,
+      "steps": 605,
+      "sha256": "ee1284b23534d115c65e500c1db0b7bdfb1e5fc1776388918471c27a6ebbf39a"
+    }
+  },
+  "cases": {
+    "R5/out/walk": {
+      "steps": 226,
+      "cards": [
+        [
+          "R5",
+          1
+        ],
+        [
+          "LINK-05",
+          88
+        ],
+        [
+          "R6",
+          120
+        ]
+      ],
+      "peak_pan": 15.333583239101358,
+      "peak_depth_speed": 3.000238285578405,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 1.278246976383457,
+      "max_depth_speed_step_change": 0.25027185698789367,
+      "max_static_reference_shift_px": 10.861020377260957,
+      "paid_shots": 0,
+      "max_direction_error": 0,
+      "at_activation": {
+        "tick": 136,
+        "player": [
+          0.0,
+          0.0,
+          -36.599998474121094
+        ],
+        "camera": [
+          0.0,
+          39.736454010009766,
+          -26.683528900146484
+        ],
+        "focus_z": -45.00000171435961,
+        "depth": 21.00000091428519,
+        "gates": {
+          "R4": false,
+          "R5": false,
+          "R5-S_ENTRY": false,
+          "R5_ENTRY": true,
+          "R5_SIDE": false,
+          "R6_ENTRY": true
+        }
+      },
+      "fixed_after_steps": 0,
+      "center_visible_after_steps": 0,
+      "center_outside_at_activation": [],
+      "box_visible_after_steps": 0,
+      "box_outside_at_activation": [],
+      "first_shots": {
+        "R6.N03-R": {
+          "id": 1,
+          "kind": "y",
+          "at": 2.7666666666666635,
+          "tick": 167,
+          "steps_after_activation": 31,
+          "inside": true,
+          "clear_ray": true
+        },
+        "R6.WestGun": {
+          "id": 17,
+          "kind": "y",
+          "at": 3.6166666666666636,
+          "tick": 218,
+          "steps_after_activation": 82,
+          "inside": true,
+          "clear_ray": true
+        }
+      }
+    },
+    "R5/out/dash": {
+      "steps": 198,
+      "cards": [
+        [
+          "R5",
+          1
+        ],
+        [
+          "LINK-05",
+          81
+        ],
+        [
+          "R6",
+          104
+        ]
+      ],
+      "peak_pan": 27.00030041634733,
+      "peak_depth_speed": 4.500141428490849,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 2.2501816530444785,
+      "max_depth_speed_step_change": 0.375407785481201,
+      "max_static_reference_shift_px": 18.759147735142406,
+      "paid_shots": 0,
+      "max_direction_error": 0,
+      "at_activation": {
+        "tick": 110,
+        "player": [
+          0.0,
+          0.0,
+          -36.53286361694336
+        ],
+        "camera": [
+          0.0,
+          39.73181915283203,
+          -26.595983505249023
+        ],
+        "focus_z": -44.910319887372054,
+        "depth": 20.997084915951476,
+        "gates": {
+          "R4": false,
+          "R5": false,
+          "R5-S_ENTRY": false,
+          "R5_ENTRY": true,
+          "R5_SIDE": false,
+          "R6_ENTRY": true
+        }
+      },
+      "fixed_after_steps": 3,
+      "center_visible_after_steps": 0,
+      "center_outside_at_activation": [],
+      "box_visible_after_steps": 0,
+      "box_outside_at_activation": [],
+      "first_shots": {
+        "R6.N03-R": {
+          "id": 1,
+          "kind": "y",
+          "at": 2.3333333333333317,
+          "tick": 141,
+          "steps_after_activation": 31,
+          "inside": true,
+          "clear_ray": true
+        },
+        "R6.WestGun": {
+          "id": 17,
+          "kind": "y",
+          "at": 3.183333333333332,
+          "tick": 192,
+          "steps_after_activation": 82,
+          "inside": true,
+          "clear_ray": true
+        }
+      }
+    },
+    "R5/out/stop": {
+      "steps": 327,
+      "cards": [
+        [
+          "R5",
+          1
+        ],
+        [
+          "LINK-05",
+          88
+        ],
+        [
+          "R6",
+          220
+        ]
+      ],
+      "peak_pan": 15.333574301002457,
+      "peak_depth_speed": 3.000238285578405,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 1.2782571700299172,
+      "max_depth_speed_step_change": 0.25041585690537715,
+      "max_static_reference_shift_px": 10.779493233699215,
+      "paid_shots": 0,
+      "max_direction_error": 0,
+      "at_activation": {
+        "tick": 236,
+        "player": [
+          0.0,
+          0.0,
+          -36.51499938964844
+        ],
+        "camera": [
+          0.0,
+          39.736454010009766,
+          -26.683528900146484
+        ],
+        "focus_z": -45.00000171435961,
+        "depth": 21.00000091428519,
+        "gates": {
+          "R4": false,
+          "R5": false,
+          "R5-S_ENTRY": false,
+          "R5_ENTRY": true,
+          "R5_SIDE": false,
+          "R6_ENTRY": true
+        }
+      },
+      "fixed_after_steps": 0,
+      "center_visible_after_steps": 0,
+      "center_outside_at_activation": [],
+      "box_visible_after_steps": 0,
+      "box_outside_at_activation": [],
+      "first_shots": {
+        "R6.N03-R": {
+          "id": 1,
+          "kind": "y",
+          "at": 4.433333333333325,
+          "tick": 267,
+          "steps_after_activation": 31,
+          "inside": true,
+          "clear_ray": true
+        },
+        "R6.WestGun": {
+          "id": 17,
+          "kind": "y",
+          "at": 5.283333333333324,
+          "tick": 318,
+          "steps_after_activation": 82,
+          "inside": true,
+          "clear_ray": true
+        }
+      }
+    },
+    "R5/out/reverse": {
+      "steps": 266,
+      "cards": [
+        [
+          "R5",
+          1
+        ],
+        [
+          "LINK-05",
+          88
+        ],
+        [
+          "R6",
+          160
+        ]
+      ],
+      "peak_pan": 15.333574301002457,
+      "peak_depth_speed": 3.000238285578405,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 1.6360996276863204,
+      "max_depth_speed_step_change": 0.320255816996351,
+      "max_static_reference_shift_px": 10.861020377260957,
+      "paid_shots": 0,
+      "max_direction_error": 0,
+      "at_activation": {
+        "tick": 176,
+        "player": [
+          0.0,
+          0.0,
+          -36.599998474121094
+        ],
+        "camera": [
+          0.0,
+          39.736454010009766,
+          -26.683528900146484
+        ],
+        "focus_z": -45.00000171435961,
+        "depth": 21.00000091428519,
+        "gates": {
+          "R4": false,
+          "R5": false,
+          "R5-S_ENTRY": false,
+          "R5_ENTRY": true,
+          "R5_SIDE": false,
+          "R6_ENTRY": true
+        }
+      },
+      "fixed_after_steps": 0,
+      "center_visible_after_steps": 0,
+      "center_outside_at_activation": [],
+      "box_visible_after_steps": 0,
+      "box_outside_at_activation": [],
+      "first_shots": {
+        "R6.N03-R": {
+          "id": 1,
+          "kind": "y",
+          "at": 3.433333333333328,
+          "tick": 207,
+          "steps_after_activation": 31,
+          "inside": true,
+          "clear_ray": true
+        },
+        "R6.WestGun": {
+          "id": 17,
+          "kind": "y",
+          "at": 4.283333333333328,
+          "tick": 258,
+          "steps_after_activation": 82,
+          "inside": true,
+          "clear_ray": true
+        }
+      }
+    },
+    "R5/out/aim": {
+      "steps": 226,
+      "cards": [
+        [
+          "R5",
+          1
+        ],
+        [
+          "LINK-05",
+          88
+        ],
+        [
+          "R6",
+          120
+        ]
+      ],
+      "peak_pan": 15.333583239101358,
+      "peak_depth_speed": 3.000238285578405,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 1.278246976383457,
+      "max_depth_speed_step_change": 0.25027185698789367,
+      "max_static_reference_shift_px": 10.861020377260957,
+      "paid_shots": 13,
+      "max_direction_error": 1.2013700229374393e-07,
+      "at_activation": {
+        "tick": 136,
+        "player": [
+          0.0,
+          0.0,
+          -36.599998474121094
+        ],
+        "camera": [
+          0.0,
+          39.736454010009766,
+          -26.683528900146484
+        ],
+        "focus_z": -45.00000171435961,
+        "depth": 21.00000091428519,
+        "gates": {
+          "R4": false,
+          "R5": false,
+          "R5-S_ENTRY": false,
+          "R5_ENTRY": true,
+          "R5_SIDE": false,
+          "R6_ENTRY": true
+        }
+      },
+      "fixed_after_steps": 0,
+      "center_visible_after_steps": 0,
+      "center_outside_at_activation": [],
+      "box_visible_after_steps": 0,
+      "box_outside_at_activation": [],
+      "first_shots": {
+        "R6.N03-R": {
+          "id": 14,
+          "kind": "y",
+          "at": 2.7666666666666635,
+          "tick": 167,
+          "steps_after_activation": 31,
+          "inside": true,
+          "clear_ray": true
+        },
+        "R6.WestGun": {
+          "id": 30,
+          "kind": "y",
+          "at": 3.6166666666666636,
+          "tick": 218,
+          "steps_after_activation": 82,
+          "inside": true,
+          "clear_ray": true
+        }
+      }
+    },
+    "R5/return/walk": {
+      "steps": 460,
+      "cards": [
+        [
+          "R5",
+          1
+        ],
+        [
+          "LINK-05",
+          88
+        ],
+        [
+          "R6",
+          120
+        ],
+        [
+          "LINK-05",
+          204
+        ],
+        [
+          "R5",
+          236
+        ]
+      ],
+      "peak_pan": 15.333812120937296,
+      "peak_depth_speed": 3.000238285578405,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 1.278246976383457,
+      "max_depth_speed_step_change": 0.25027185698789367,
+      "max_static_reference_shift_px": 10.861020377260957,
+      "paid_shots": 0,
+      "max_direction_error": 0
+    },
+    "R5/return/dash": {
+      "steps": 416,
+      "cards": [
+        [
+          "R5",
+          1
+        ],
+        [
+          "LINK-05",
+          88
+        ],
+        [
+          "R6",
+          120
+        ],
+        [
+          "LINK-05",
+          202
+        ],
+        [
+          "R5",
+          215
+        ]
+      ],
+      "peak_pan": 27.000300416347756,
+      "peak_depth_speed": 4.500285428408333,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 2.250551790094022,
+      "max_depth_speed_step_change": 0.37540778548098785,
+      "max_static_reference_shift_px": 18.795160859229842,
+      "paid_shots": 0,
+      "max_direction_error": 0
+    },
+    "R5/return/stop": {
+      "steps": 560,
+      "cards": [
+        [
+          "R5",
+          1
+        ],
+        [
+          "LINK-05",
+          88
+        ],
+        [
+          "R6",
+          120
+        ],
+        [
+          "LINK-05",
+          204
+        ],
+        [
+          "R5",
+          337
+        ]
+      ],
+      "peak_pan": 15.333706618118015,
+      "peak_depth_speed": 3.000238285578405,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 1.2782469763840965,
+      "max_depth_speed_step_change": 0.2504158569055903,
+      "max_static_reference_shift_px": 10.861020377260957,
+      "paid_shots": 0,
+      "max_direction_error": 0
+    },
+    "R5/return/reverse": {
+      "steps": 500,
+      "cards": [
+        [
+          "R5",
+          1
+        ],
+        [
+          "LINK-05",
+          88
+        ],
+        [
+          "R6",
+          120
+        ],
+        [
+          "LINK-05",
+          204
+        ],
+        [
+          "R5",
+          276
+        ]
+      ],
+      "peak_pan": 15.33381212093687,
+      "peak_depth_speed": 3.000238285578405,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 1.635765243031102,
+      "max_depth_speed_step_change": 0.32011181707908065,
+      "max_static_reference_shift_px": 10.861020377260957,
+      "paid_shots": 0,
+      "max_direction_error": 0
+    },
+    "R5/return/aim": {
+      "steps": 460,
+      "cards": [
+        [
+          "R5",
+          1
+        ],
+        [
+          "LINK-05",
+          88
+        ],
+        [
+          "R6",
+          120
+        ],
+        [
+          "LINK-05",
+          204
+        ],
+        [
+          "R5",
+          236
+        ]
+      ],
+      "peak_pan": 15.333812120937296,
+      "peak_depth_speed": 3.000238285578405,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 1.278246976383457,
+      "max_depth_speed_step_change": 0.25027185698789367,
+      "max_static_reference_shift_px": 10.861020377260957,
+      "paid_shots": 11,
+      "max_direction_error": 0.0
+    },
+    "undecided/dash/cancel/skip/return": {
+      "steps": 359,
+      "cards": [
+        [
+          "R5",
+          1
+        ],
+        [
+          "LINK-05",
+          66
+        ],
+        [
+          "R5",
+          140
+        ],
+        [
+          "LINK-05",
+          175
+        ],
+        [
+          "R6",
+          211
+        ],
+        [
+          "LINK-05",
+          240
+        ],
+        [
+          "R5",
+          272
+        ],
+        [
+          "LINK-05",
+          307
+        ],
+        [
+          "R6",
+          339
+        ]
+      ],
+      "peak_pan": 27.000203851626736,
+      "peak_depth_speed": 4.500141428490849,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 2.2502428319212697,
+      "max_depth_speed_step_change": 0.375407785481201,
+      "max_static_reference_shift_px": 18.89251258696364,
+      "paid_shots": 0,
+      "max_direction_error": 0,
+      "at_activation": {
+        "tick": 355,
+        "player": [
+          0.0,
+          0.0,
+          -36.5989990234375
+        ],
+        "camera": [
+          0.0,
+          39.736454010009766,
+          -26.683528900146484
+        ],
+        "focus_z": -45.00000171435961,
+        "depth": 21.00000091428519,
+        "gates": {
+          "R4": false,
+          "R5": false,
+          "R5-S_ENTRY": false,
+          "R5_ENTRY": true,
+          "R5_SIDE": false,
+          "R6_ENTRY": true
+        }
+      },
+      "fixed_after_steps": 0,
+      "center_visible_after_steps": 0,
+      "center_outside_at_activation": [],
+      "box_visible_after_steps": 0,
+      "box_outside_at_activation": [],
+      "first_shots": {}
+    },
+    "at_exit/chained_dash": {
+      "steps": 166,
+      "cards": [
+        [
+          "LINK-05",
+          1
+        ],
+        [
+          "R6",
+          15
+        ]
+      ],
+      "peak_pan": 27.000300416347756,
+      "peak_depth_speed": 4.500141428490849,
+      "outside_player": 0,
+      "max_reprojection_px": 9.1552734375e-05,
+      "max_pan_step_change": 4.5000736119267515,
+      "max_depth_speed_step_change": 0.7499515714562222,
+      "max_static_reference_shift_px": 18.978327485039514,
+      "paid_shots": 0,
+      "max_direction_error": 0,
+      "at_activation": {
+        "tick": 21,
+        "player": [
+          0.0,
+          0.0,
+          -36.61253356933594
+        ],
+        "camera": [
+          0.0,
+          35.226383209228516,
+          -12.737449645996094
+        ],
+        "focus_z": -28.975010507172932,
+        "depth": 18.162511335707812,
+        "gates": {
+          "R4": false,
+          "R5": false,
+          "R5-S_ENTRY": false,
+          "R5_ENTRY": true,
+          "R5_SIDE": false,
+          "R6_ENTRY": true
+        }
+      },
+      "fixed_after_steps": 44,
+      "center_visible_after_steps": 21,
+      "center_outside_at_activation": [
+        "R6.EastGun",
+        "R6.N03-R",
+        "R6.S-V01",
+        "R6.S-V02",
+        "R6.WestChaser",
+        "R6.WestGun"
+      ],
+      "box_visible_after_steps": 22,
+      "box_outside_at_activation": [
+        "R6.EastChaser",
+        "R6.EastGun",
+        "R6.N03-R",
+        "R6.S-V01",
+        "R6.S-V02",
+        "R6.WestChaser",
+        "R6.WestGun"
+      ],
+      "first_shots": {
+        "R6.N03-R": {
+          "id": 1,
+          "kind": "y",
+          "at": 0.85,
+          "tick": 52,
+          "steps_after_activation": 31,
+          "inside": true,
+          "clear_ray": true
+        },
+        "R6.WestGun": {
+          "id": 17,
+          "kind": "y",
+          "at": 1.7000000000000002,
+          "tick": 103,
+          "steps_after_activation": 82,
+          "inside": true,
+          "clear_ray": true
+        },
+        "R6.EastGun": {
+          "id": 26,
+          "kind": "y",
+          "at": 2.2,
+          "tick": 133,
+          "steps_after_activation": 112,
+          "inside": true,
+          "clear_ray": true
+        }
+      }
+    }
+  },
+  "checks": {
+    "R5/out/walk/field": true,
+    "R5/out/walk/motion": true,
+    "R5/out/walk/projection": true,
+    "R5/out/walk/sealed": true,
+    "R5/out/walk/first_fire_visible": true,
+    "R5/out/dash/field": true,
+    "R5/out/dash/motion": true,
+    "R5/out/dash/projection": true,
+    "R5/out/dash/sealed": true,
+    "R5/out/dash/first_fire_visible": true,
+    "R5/out/stop/field": true,
+    "R5/out/stop/motion": true,
+    "R5/out/stop/projection": true,
+    "R5/out/stop/sealed": true,
+    "R5/out/stop/first_fire_visible": true,
+    "R5/out/reverse/field": true,
+    "R5/out/reverse/motion": true,
+    "R5/out/reverse/projection": true,
+    "R5/out/reverse/sealed": true,
+    "R5/out/reverse/first_fire_visible": true,
+    "R5/out/aim/field": true,
+    "R5/out/aim/motion": true,
+    "R5/out/aim/projection": true,
+    "R5/out/aim/fired": true,
+    "R5/out/aim/sealed": true,
+    "R5/out/aim/first_fire_visible": true,
+    "R5/return/walk/field": true,
+    "R5/return/walk/motion": true,
+    "R5/return/walk/projection": true,
+    "R5/return/walk/prepare_roundtrip": true,
+    "R5/return/dash/field": true,
+    "R5/return/dash/motion": true,
+    "R5/return/dash/projection": true,
+    "R5/return/dash/prepare_roundtrip": true,
+    "R5/return/stop/field": true,
+    "R5/return/stop/motion": true,
+    "R5/return/stop/projection": true,
+    "R5/return/stop/prepare_roundtrip": true,
+    "R5/return/reverse/field": true,
+    "R5/return/reverse/motion": true,
+    "R5/return/reverse/projection": true,
+    "R5/return/reverse/prepare_roundtrip": true,
+    "R5/return/aim/field": true,
+    "R5/return/aim/motion": true,
+    "R5/return/aim/projection": true,
+    "R5/return/aim/fired": true,
+    "R5/return/aim/prepare_roundtrip": true,
+    "undecided/dash/cancel/skip/return/field": true,
+    "undecided/dash/cancel/skip/return/motion": true,
+    "undecided/dash/cancel/skip/return/projection": true,
+    "undecided/dash/cancel/skip/return/sealed": true,
+    "at_exit/chained_dash/field": true,
+    "at_exit/chained_dash/motion": true,
+    "at_exit/chained_dash/projection": true,
+    "at_exit/chained_dash/sealed": true,
+    "at_exit/chained_dash/first_fire_visible": true,
+    "fixture": true,
+    "geometry_capacity_handoff": true,
+    "ordinary_framing": true
+  }
+}

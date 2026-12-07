@@ -10,6 +10,7 @@ var zones := {} # stable ID -> immutable local definition and original offsets
 var revision := 0
 var configuration_error := ""
 var capacity_content_enabled := true
+var side_capacity := false
 var _state := {} # stable ID -> remaining offsets and anchor flag
 var _children := {}
 var _terminals := {}
@@ -50,6 +51,20 @@ func configure(rows: Array, edges: Dictionary) -> bool:
 func _changed() -> void:
 	revision += 1
 	_floor_cache.clear()
+
+
+# REST.F remains the save identity. A campaign installs the branch layout
+# before constructing its mission and views, including on a fresh-process retry.
+func set_capacity_layout(use_branch: bool) -> void:
+	side_capacity = use_branch
+	if zones.has("REST.F"):
+		zones["REST.F"].room = "R5-S" if use_branch else "REST"
+
+
+func function_room(id: String) -> String:
+	if id in Config.SHOULD:
+		return zones["REST.F"].room
+	return Config.FUNCTIONS[id][1]
 
 
 func infected(id: String) -> bool:
@@ -97,15 +112,17 @@ func pulse(room: String, center: Vector3, radius: float = T.PULSE_RADIUS) -> Dic
 	if not Config.FRAMES.has(room) or not center.is_finite() or not is_finite(radius) or radius < 0:
 		return event
 	var from: Array = Config.FRAMES[room]
+	var origin := Config.origin(room)
 	var within := (radius + Geometry.EPS) * (radius + Geometry.EPS)
 	for id: String in zones:
 		var zone: Dictionary = zones[id]
 		var to: Array = Config.FRAMES[zone.room]
-		if id == "REST.F" and not capacity_content_enabled:
+		if id == "REST.F" and (not capacity_content_enabled or (side_capacity and room_terminal("R5-S") != "success")):
 			continue
 		if from[0] != to[0] or id == "B.ROOT":
 			continue
-		var local := Vector2(center.x,center.z + float(from[1]) - float(to[1])) - Vector2(zone.center)
+		var other := Config.origin(zone.room)
+		var local := Vector2(center.x + origin.x - other.x, center.z + origin.z - other.z) - Vector2(zone.center)
 		if local.length_squared() <= within:
 			event.direct.append(id)
 			continue
@@ -263,6 +280,8 @@ func function_state(id: String) -> String:
 		"crystal":
 			if _spent.has(id):
 				return "spent"
+			if side_capacity and room_terminal("R5-S") != "success":
+				return "locked"
 			return "locked" if not capacity_content_enabled or infected("REST.F") else "ready"
 		"checkpoint":
 			return _checkpoints.get(id,"ready")

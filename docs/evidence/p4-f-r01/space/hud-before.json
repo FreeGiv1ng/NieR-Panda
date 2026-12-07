@@ -1,0 +1,47 @@
+{
+	"checks": [
+		{
+			"id": "旧二进制 CP-03",
+			"pass": true,
+			"sample": "48db19888d1d90b3e97bf9854b396d30b90dd3825b3d233e430510b22df6c643"
+		},
+		{
+			"id": "旧成功守护回访保持原始记录，正式 HUD 无倒计时",
+			"pass": false,
+			"sample": {
+				"mission": "guard_completed",
+				"tenths": 0,
+				"terminal_at": 30.0,
+				"wave": "(0, 0)"
+			}
+		},
+		{
+			"id": "正式开战 HUD 显示第一波且无计时",
+			"pass": true,
+			"sample": {
+				"tenths": -1,
+				"wave": "(1, 3)"
+			}
+		},
+		{
+			"id": "R5 同刻对照独立开关正确转交",
+			"pass": false,
+			"sample": {
+				"actual": false,
+				"requested": true
+			}
+		},
+		{
+			"id": "历史 P4-E 时钟试件仍能展示原时限",
+			"pass": true,
+			"sample": {
+				"tenths": 300,
+				"wave": "(0, 0)"
+			}
+		}
+	],
+	"failures": [
+		"旧成功守护回访保持原始记录，正式 HUD 无倒计时",
+		"R5 同刻对照独立开关正确转交"
+	]
+}

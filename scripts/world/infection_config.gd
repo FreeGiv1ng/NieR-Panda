@@ -7,6 +7,7 @@ const FRAMES := {
 	"R1":["DATA",0], "LINK-02":["DATA",-11], "R2":["DATA",-22],
 	"LINK-03":["DATA",-33], "R3":["DATA",-46], "REST":["DATA",-67],
 	"R4":["PROCESS",0], "LINK-04":["PROCESS",-11], "R5":["PROCESS",-22],
+	"R5-S":["PROCESS",-22,27],
 	"LINK-05":["PROCESS",-32], "R6":["PROCESS",-45],
 	"ACCESS":["CORE",0], "B":["CORE",-22]
 }
@@ -42,6 +43,10 @@ const FUNCTIONS := {
 }
 const SHOULD := ["F","Capacity"]
 const UPSTREAM := {"H-01":"R1","H-02":"R2","H-03":"R4"}
+
+static func origin(room: String) -> Vector3:
+	var frame: Array = FRAMES[room]
+	return Vector3(frame[2] if frame.size() > 2 else 0, 0, frame[1])
 
 static func template(size: int) -> Array[Vector2i]:
 	var result: Array[Vector2i] = []

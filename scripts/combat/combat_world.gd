@@ -384,7 +384,7 @@ func _collect_surviving_emitters(group: Array[Dictionary], at: float, group_end:
 	if mission.room == "R5":
 		if node_shots.size() >= mission.integrity or mission.deadline <= group_end:
 			return
-	elif mission.goals_completed(targets, hp_after):
+	if mission.goals_completed(targets, hp_after):
 		return
 	var emitters: Array = enemy_clock.surviving_emitters(at, hp_after)
 	var point := _player_at(at)
@@ -1235,5 +1235,8 @@ func _settle_mission(group: Array[Dictionary], at: float) -> void:
 			_exit(id, mission.terminal_at, "failure" if failed else "task_" + mission.status)
 		_emit("mission_terminal", mission.terminal_at, {"status":mission.status,
 				"room":mission.room, "reason":mission.reason, "integrity":mission.integrity})
-	elif not last_supply.is_empty():
-		_set_supply(last_supply.inside, last_supply.at)
+	else:
+		if mission.wave_index > 0 and mission.wave_index < mission.wave_total and mission.wave_cleared(targets):
+			enemy_clock.deployment.begin_next_wave(settled_at, _player_at(settled_at))
+		if not last_supply.is_empty():
+			_set_supply(last_supply.inside, last_supply.at)

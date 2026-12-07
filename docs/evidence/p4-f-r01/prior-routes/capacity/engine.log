@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL 净化 F 后近距领取容量 at ["REST", "passage", "active", (2.918553, -67.03012), 1, ""] actual=["REST", "passage", "active", (2.918553, -67.03012), 1, ""]
+FAIL selected route finished at ["REST", "passage", "active", (2.918553, -67.03012), 1, ""] actual=["REST", "passage", "active", (2.918553, -67.03012), 1, ""]
+P4B capacity steps=3718 failures=["净化 F 后近距领取容量", "selected route finished"]

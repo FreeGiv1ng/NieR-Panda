@@ -1,0 +1,31 @@
+{
+  "branch": {
+    "30": {
+      "steps": 1021,
+      "bytes": 624393,
+      "sha256": "273b621918c18e1c2757fb9a2e4e70f72339c1706f8189b49263ed7e3a77b55d",
+      "checks": 29
+    },
+    "144": {
+      "steps": 1021,
+      "bytes": 624393,
+      "sha256": "273b621918c18e1c2757fb9a2e4e70f72339c1706f8189b49263ed7e3a77b55d",
+      "checks": 29
+    }
+  },
+  "r6": {
+    "camera": {
+      "rows": 4164,
+      "same_bytes": false,
+      "differing_fields": {
+        "gates.R5-S_ENTRY": 4164,
+        "gates.R5_SIDE": 4164
+      }
+    },
+    "visibility": {
+      "rows": 605,
+      "same_bytes": true,
+      "differing_fields": {}
+    }
+  }
+}

@@ -30,8 +30,8 @@ func _process(delta: float) -> void:
 		return
 	var message: String = flow.hint()
 	if message != _last_hint or _generation != flow.session.generation:
-		# Keep the objective below the progress meter or the guard clock.
-		_objective.offset_top = 86.0 if flow.session.card in [&"R3",&"R5"] else 28.0
+		# Keep the objective below the progress or wave indicator.
+		_objective.offset_top = 86.0 if flow.session.card in [&"R3",&"R5",&"R5-S"] else 28.0
 		_last_hint = message
 		_generation = flow.session.generation
 		_hint_age = 0.0

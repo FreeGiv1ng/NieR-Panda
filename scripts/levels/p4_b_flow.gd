@@ -7,7 +7,7 @@ const TRANSFER_SECONDS := 0.45
 
 var phase := ""
 var closed_gates := {}
-var guard_expanded := true
+var guard_expanded := true # Read by the archived P4-E route sampler.
 var guard_blocking := true
 var guard_node_first := false
 var r6_expanded := true
@@ -19,6 +19,7 @@ var _next_marker_attempt := 0.0
 
 func start_campaign(seed_value: int) -> bool:
 	session.room_factory = Area.create
+	session.side_capacity = true
 	if not session.start(_spec("T1"), seed_value):
 		return false
 	_reset_phase()
@@ -108,7 +109,8 @@ func advance(delta: float) -> void:
 			_next_marker_attempt = session.logic_seconds + 1.0
 	if phase == "prepare":
 		var edge: float = session.room.clear_rows * 0.5 - 2.0
-		if position.z < edge:
+		var entered := position.x > -8.0 if card == "R5-S" else position.z < edge
+		if entered:
 			if not _start_encounter(card):
 				phase = "error"
 				last_error = "必要敌人部署失败 · " + card
@@ -127,8 +129,10 @@ func advance(delta: float) -> void:
 
 
 func _start_encounter(card: String) -> bool:
-	if card == "R5":
-		return Guard.start(session, guard_expanded, guard_node_first)
+	if card in ["R5","R5-S"]:
+		if card == "R5":
+			session.mission.node_first = guard_node_first
+		return Guard.start_waves(session)
 	return session.deploy_enemies(Cards.roster(card, r6_expanded), Cards.protections(card), Cards.sources(card), Cards.budget(card))
 
 
@@ -184,6 +188,11 @@ func _walk(card: String, p: Vector3) -> void:
 				_cross("LINK-04")
 			elif phase == "clear" and p.z < -8.5:
 				_cross("LINK-05")
+			elif phase == "clear" and p.x > 16.5:
+				_cross("R5-S")
+		"R5-S":
+			if phase in ["prepare","clear"] and p.x < -10.5:
+				_cross("R5")
 		"LINK-05":
 			if p.z > 1.5:
 				_cross("R5")
@@ -198,7 +207,7 @@ func _cross(destination: String) -> void:
 	var previous := str(session.card)
 	var from: Array = World.Config.FRAMES[previous]
 	var to: Array = World.Config.FRAMES[destination]
-	var offset := Vector3(0, 0, float(from[1]) - float(to[1]))
+	var offset := World.Config.origin(previous) - World.Config.origin(destination)
 	if previous == "R5":
 		session.room.guard_integrity = session.mission.integrity
 	if from[0] != to[0] or not session.enter_frame(_spec(destination), offset):
@@ -237,6 +246,8 @@ func _refresh_gates() -> void:
 	elif session.room.sector == "PROCESS":
 		gates.R4 = session.grid.room_terminal("R4") != "success"
 		gates.R5 = session.grid.room_terminal("R5") != "success"
+		gates.R5_SIDE = gates.R5
+		gates["R5-S_ENTRY"] = gates.R5 or (session.card == &"R5-S" and phase == "battle")
 		gates.R6_ENTRY = gates.has("R6_ENTRY") or not session.grid.access_ready("R6")
 	gates.STORY = not session.grid.access_ready("P-01")
 	if gates != closed_gates:
@@ -343,6 +354,13 @@ func hint() -> String:
 		"clear":
 			if session.card == &"R6":
 				return "防线已突破  ·  前往北侧 P-03，按 E 传输至 CORE ACCESS"
+			if session.card == &"R5":
+				return "节点守护完成  ·  北侧前往 CP-03；东侧可选容量支线"
+			if session.card == &"R5-S":
+				match session.grid.function_state("Capacity"):
+					"spent": return "容量已扩展  ·  向西原路返回 R5"
+					"ready": return "文件 F 已净化  ·  靠近晶体领取容量，或向西返回"
+				return "支线清剿完成  ·  净化文件 F 后可靠近晶体扩容，或向西返回"
 			return "%s 完成  ·  出口已开放" % session.card
 	match session.card:
 		&"T1": return "歼灭射手  ·  WASD 移动  /  鼠标瞄准  /  左键射击"
@@ -358,10 +376,11 @@ func hint() -> String:
 		&"R3": return "歼灭敌群并同时净化五区中的四区  ·  净化活动源 S 可阻止再感染"
 		&"REST":
 			if not session.grid.access_ready("P-02"):
-				return "中段休整区  ·  可净化文件 F 后靠近容量节点。前往 CP-02 按 E 记录或跳过。"
+				return "中段休整区  ·  前往 CP-02 按 E 记录或跳过"
 			return "北侧 P-02  ·  按 E 单向传输至 PROCESS SECTOR"
 		&"R4": return "歼灭复制源、保护核心、射手及已生成的追击者"
-		&"R5": return "守护数据节点 30 秒  ·  可击杀射手或拦截来弹，节点周围可额外回能"
+		&"R5": return "消灭三波敌人，保护数据节点  ·  可拦截来弹，节点周围可额外回能"
+		&"R5-S": return "可选容量支线  ·  消灭两波敌人后可净化 F 并领取容量"
 		&"LINK-05":
 			return "北侧 R6 已开放" if session.grid.access_ready("R6") else "CP-03  ·  按 E 选择修复并记录或跳过"
 		&"R6": return "突破核心防线  ·  解除保护并歼灭敌群，惯性区可净化"

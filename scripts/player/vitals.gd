@@ -14,6 +14,7 @@ var _energy := -1.0
 var _room := ""
 var _progress := -1.0
 var _tenths := -1
+var _wave := Vector2i.ZERO
 var _warning := false
 
 
@@ -24,16 +25,18 @@ func _process(_delta: float) -> void:
 	var card := str(session.card)
 	var progress := session.grid.progress(card) if card == "R3" else 0.0
 	var tenths := -1
-	if card == "R5" and is_finite(session.mission.deadline):
+	if card == "R5" and not session.side_capacity and is_finite(session.mission.deadline):
 		tenths = ceili(maxf(0.0, session.mission.deadline - session.logic_seconds) * 10)
 	var warning := card == "R3" and session.mission.status == "active" and session.grid.infected("R3.S") and session.mission.next_spread - session.logic_seconds <= session.mission.spread_warning
-	if _hp != session.combat.hp or _max_hp != session.combat.max_hp or _energy != session.resources.energy or card != _room or progress != _progress or tenths != _tenths or warning != _warning:
+	var wave := Vector2i(session.mission.wave_index, session.mission.wave_total) if session.mission.status == "active" else Vector2i.ZERO
+	if _hp != session.combat.hp or _max_hp != session.combat.max_hp or _energy != session.resources.energy or card != _room or progress != _progress or tenths != _tenths or warning != _warning or wave != _wave:
 		_hp = session.combat.hp
 		_max_hp = session.combat.max_hp
 		_energy = session.resources.energy
 		_room = card
 		_progress = progress
 		_tenths = tenths
+		_wave = wave
 		_warning = warning
 		queue_redraw()
 
@@ -58,6 +61,9 @@ func _draw() -> void:
 		draw_rect(fraction, ENERGY)
 		if _warning:
 			draw_string(ThemeDB.fallback_font, Vector2(meter.position.x, 70), "传播将至", HORIZONTAL_ALIGNMENT_CENTER, 260, 17, FRAME)
+	elif _wave.y > 0:
+		draw_string(ThemeDB.fallback_font, Vector2(size.x * 0.5 - 90, 52),
+			"波次 %d / %d" % [_wave.x, _wave.y], HORIZONTAL_ALIGNMENT_CENTER, 180, 26, FRAME)
 	elif _room == "R5" and _tenths >= 0:
 		draw_string(ThemeDB.fallback_font, Vector2(size.x * 0.5 - 90, 52),
 			"%.1f s" % (float(_tenths) / 10.0), HORIZONTAL_ALIGNMENT_CENTER, 180, 28, FRAME)

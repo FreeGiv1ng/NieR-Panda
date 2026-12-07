@@ -13,7 +13,8 @@ const P03_POINT := Vector3(0,0,-8)
 const SCAN_LINKS := [Rect2i(-1,-10,3,4), Rect2i(-1,-27,3,4)]
 const DATA_LINKS := [Rect2i(-1,-13,3,5), Rect2i(-1,-35,3,5),
 	Rect2i(-4,-12,3,3), Rect2i(-4,-34,3,3), Rect2i(-1,-60,3,4)]
-const PROCESS_LINKS := [Rect2i(-1,-13,3,5), Rect2i(-4,-12,3,3), Rect2i(-1,-34,3,4)]
+const PROCESS_LINKS := [Rect2i(-1,-13,3,5), Rect2i(-4,-12,3,3), Rect2i(-1,-34,3,4),
+	Rect2i(11,-23,6,3)]
 const SCAN_GATES := {"T1":-7, "T2_ENTRY":-10, "T2":-24, "STORY_ENTRY":-27}
 const DATA_GATES := {"R1":-9, "R2_ENTRY":-13, "R2":-31, "R3_ENTRY":-35, "R3":-57}
 const PROCESS_GATES := {"R4":-9, "R5_ENTRY":-13, "R5":-31, "R6_ENTRY":-34}
@@ -21,8 +22,8 @@ const SECTORS := {
 	"SCAN":{"rooms":["T1","T2","STORY"],"links":SCAN_LINKS,"gates":SCAN_GATES,"views":["STORY"]},
 	"DATA":{"rooms":["R1","R2","R3","REST"],"links":DATA_LINKS,"gates":DATA_GATES,
 		"views":["R1","R2","LINK-02","LINK-03","R3","REST"]},
-	"PROCESS":{"rooms":["R4","R5","R6"],"links":PROCESS_LINKS,"gates":PROCESS_GATES,
-		"views":["LINK-04","R5","LINK-05","R6"]},
+	"PROCESS":{"rooms":["R4","R5","R5-S","R6"],"links":PROCESS_LINKS,"gates":PROCESS_GATES,
+		"views":["LINK-04","R5","R5-S","LINK-05","R6"]},
 	"CORE":{"rooms":["ACCESS"],"links":[],"gates":{},"views":[]}}
 
 # At 60 physics ticks/s the last 12 limited poses cover 0.20 s. Their
@@ -33,6 +34,7 @@ const DEPTH_SPEED := 4.5 # framing depth units/s (see _place_camera)
 
 var card := ""
 var origin_z := 0
+var origin_x := 0
 var sector := ""
 var guard_integrity := 6
 var _gate_views := {}
@@ -43,6 +45,9 @@ var _portal: Entity
 var _views_root := Node3D.new()
 var _camera_base := Vector3.ZERO
 var _camera_view := Vector2.ZERO # sector focus Z, framing depth
+var _focus_x := 0.0
+var _limited_x := 0.0
+var _recent_x := PackedFloat64Array()
 var _limited_view := Vector2.ZERO
 var _recent_views := PackedVector2Array()
 var _camera_cursor := 0
@@ -69,6 +74,7 @@ func _set_frame(spec) -> void:
 	var frame: Array = Frames.FRAMES[card]
 	sector = frame[0]
 	origin_z = frame[1]
+	origin_x = int(Frames.origin(card).x)
 	var size: Vector2i = spec.clear_size()
 	clear_columns = size.x
 	clear_rows = size.y
@@ -96,8 +102,8 @@ func _ready() -> void:
 		var spec := Spec.new()
 		spec.card = StringName(id)
 		var size := spec.clear_size()
-		var center_z: int = Frames.FRAMES[id][1]
-		var first := Vector2i(-floori(size.x * 0.5), center_z - floori(size.y * 0.5))
+		var center := Frames.origin(id)
+		var first := Vector2i(int(center.x) - floori(size.x * 0.5), int(center.z) - floori(size.y * 0.5))
 		_add_floor(Rect2i(first, size), walkable)
 	for link: Rect2i in SECTORS[sector].links:
 		_add_floor(link, walkable)
@@ -124,6 +130,10 @@ func _ready() -> void:
 	_limited_view = _camera_view
 	_recent_views.resize(CAMERA_SAMPLES)
 	_recent_views.fill(_camera_view)
+	_focus_x = origin_x
+	_limited_x = _focus_x
+	_recent_x.resize(CAMERA_SAMPLES)
+	_recent_x.fill(_focus_x)
 	_place_camera()
 
 
@@ -146,11 +156,11 @@ func _add_floor(area: Rect2i, walkable: Dictionary) -> void:
 func _build_outer_decks(rooms: Array) -> void:
 	var strata := _matte(Color("#8c8d85"),0.88)
 	for id: String in rooms:
-		var z: int = Frames.FRAMES[id][1]
+		var center := Frames.origin(id)
 		var side := 11.0 if sector == "SCAN" else 14.0
-		_box($Surround,id+"Spine",Vector3(-side,-3.1,z-2),Vector3(2.2,3.1,5.8),strata)
-		_box($Surround,id+"Leaf",Vector3(-side-1.9,-3.8,z),Vector3(1.0,1.7,6.2),strata)
-		_box($Surround,id+"Slab",Vector3(side+1,-3.4,z+1),Vector3(3.9,2.4,6.4),strata)
+		_box($Surround,id+"Spine",center+Vector3(-side,-3.1,-2),Vector3(2.2,3.1,5.8),strata)
+		_box($Surround,id+"Leaf",center+Vector3(-side-1.9,-3.8,0),Vector3(1.0,1.7,6.2),strata)
+		_box($Surround,id+"Slab",center+Vector3(side+1,-3.4,1),Vector3(3.9,2.4,6.4),strata)
 
 
 func _build_edges(walkable: Dictionary) -> void:
@@ -211,22 +221,30 @@ func _build_doors() -> void:
 	var striped := ShaderMaterial.new()
 	striped.shader = GATE_SHADER
 	for id: String in rows:
-		var z: int = rows[id]
-		var doorway := Node3D.new()
-		doorway.name = id
-		doorway.position.z = z
-		$Gates.add_child(doorway)
-		for x in range(-1,2):
-			var block := MeshInstance3D.new()
-			block.mesh = _source_mesh
-			block.material_override = striped
-			block.position.x = x
-			doorway.add_child(block)
-		var mask := GridMask.new()
-		mask.bind(doorway,true)
-		_gate_views[id] = doorway
-		_gate_masks[id] = mask
-		_barrier($GateBarrier,id,Vector2(0,z),Vector2i(3,1))
+		_add_door(id,Vector2i(0,rows[id]),false,striped)
+	if sector == "PROCESS":
+		_add_door("R5_SIDE",Vector2i(11,-22),true,striped)
+		_add_door("R5-S_ENTRY",Vector2i(16,-22),true,striped)
+
+
+func _add_door(id: String, center: Vector2i, lateral: bool, material: Material) -> void:
+	var doorway := Node3D.new()
+	doorway.name = id
+	doorway.position = Vector3(center.x,0,center.y)
+	if lateral:
+		doorway.rotation.y = PI / 2.0
+	$Gates.add_child(doorway)
+	for x in range(-1,2):
+		var block := MeshInstance3D.new()
+		block.mesh = _source_mesh
+		block.material_override = material
+		block.position.x = x
+		doorway.add_child(block)
+	var mask := GridMask.new()
+	mask.bind(doorway,true)
+	_gate_views[id] = doorway
+	_gate_masks[id] = mask
+	_barrier($GateBarrier,id,center,Vector2i(1,3) if lateral else Vector2i(3,1))
 
 
 func set_gates(closed: Dictionary) -> void:
@@ -269,7 +287,7 @@ func _sample_doors(seconds: float) -> void:
 			continue
 		_gate_masks[id].set_progress(lerpf(0.57,1.0,p))
 		for i in event.clouds.size():
-			var center: Vector3 = _gate_views[id].global_position + Vector3(i-1,0.46,0)
+			var center: Vector3 = _gate_views[id].to_global(Vector3(i-1,0.46,0))
 			event.clouds[i].sample(p,center,center)
 
 
@@ -283,7 +301,7 @@ func reframe(spec, _delta: Vector3) -> void:
 
 func _place_frame() -> void:
 	for group in [$Floor,$Surround,$Walls,$Gates,$WallBarrier,$GateBarrier,_views_root]:
-		group.position.z = -origin_z
+		group.position = Vector3(-origin_x,0,-origin_z)
 
 
 func _crossing(distance: float, start: float, end: float, exit_id: String, entry_id := "") -> float:
@@ -307,6 +325,8 @@ func _camera_target() -> Vector2:
 		zoom = minf(zoom, smoothstep(28.0, 32.0, -_camera_view.x))
 		return Vector2(-17.0 * first - 15.0 * story, lerpf(13.0, 9.0, zoom))
 	if sector == "PROCESS":
+		if card == "R5-S":
+			return Vector2(-22,17)
 		var guard := _crossing(distance, 1.75, 12.75, "R4", "R5_ENTRY")
 		if card == "R6" and _closed.get("R6_ENTRY",false):
 			return Vector2(-45,21)
@@ -327,31 +347,52 @@ func _camera_target() -> Vector2:
 
 
 func _place_camera() -> void:
-	camera.position = _camera_base * ((_camera_view.y + 4.0) / 21.0) + Vector3.BACK * (_camera_view.x - origin_z)
+	camera.position = _camera_base * ((_camera_view.y + 4.0) / 21.0) + Vector3(_focus_x - origin_x,0,_camera_view.x - origin_z)
 	camera.force_update_transform()
+
+
+func _side_focus_target() -> float:
+	if card not in ["R5","R5-S"] or _closed.get("R5_SIDE",true):
+		return 0.0
+	if card == "R5-S" and _closed.get("R5-S_ENTRY",false):
+		return Frames.origin("R5-S").x
+	var p: Vector3 = get_node("Cleaner").position
+	var approach := clampf(inverse_lerp(6.0,19.0,p.x+origin_x),0,1)
+	if card == "R5":
+		approach *= 1.0 - smoothstep(1.5,5.0,absf(p.z))
+	return Frames.origin("R5-S").x * approach
 
 
 func advance_camera(delta: float) -> void:
 	if delta <= 0.0:
 		return
 	var target := _camera_target()
-	if target != _limited_view:
+	var target_x := _side_focus_target()
+	if target != _limited_view or target_x != _limited_x:
 		_limited_view.x = move_toward(_limited_view.x, target.x, PAN_SPEED * delta)
 		_limited_view.y = move_toward(_limited_view.y, target.y, DEPTH_SPEED * delta)
+		_limited_x = move_toward(_limited_x,target_x,PAN_SPEED * delta)
 		_camera_pending = CAMERA_SAMPLES
 	elif _camera_pending == 0:
 		return
 	_recent_views[_camera_cursor] = _limited_view
+	_recent_x[_camera_cursor] = _limited_x
 	_camera_cursor = (_camera_cursor + 1) % CAMERA_SAMPLES
 	_camera_pending -= 1
 	var next := _limited_view
+	var next_x := _limited_x
 	if _camera_pending > 0:
 		next = Vector2.ZERO
 		for pose in _recent_views:
 			next += pose
 		next /= CAMERA_SAMPLES
-	if next != _camera_view:
+		next_x = 0.0
+		for x in _recent_x:
+			next_x += x
+		next_x /= CAMERA_SAMPLES
+	if next != _camera_view or next_x != _focus_x:
 		_camera_view = next
+		_focus_x = next_x
 		_place_camera()
 		get_node("Cleaner")._update_aim()
 
@@ -369,12 +410,14 @@ func sync_space(grid, seconds: float) -> void:
 			continue
 		if id == "R5" and card == "R4" and grid.room_terminal("R4") != "success":
 			continue
+		if id == "R5-S" and grid.room_terminal("R5") != "success":
+			continue
 		if id in ["LINK-05","R6"] and card not in ["R5","LINK-05","R6"]:
 			continue
 		if not _views.has(id) and id != card:
 			var view := InfectionView.new()
 			view.name = id
-			view.position.z = Frames.FRAMES[id][1]
+			view.position = Frames.origin(id)
 			_views_root.add_child(view)
 			view.setup(grid,id)
 			_views[id] = view

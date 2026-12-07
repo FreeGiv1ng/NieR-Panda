@@ -1,0 +1,401 @@
+{
+  "input": {
+    "same_bytes": 4808,
+    "old_only": 1280,
+    "new_only": 0,
+    "different": 1006,
+    "fields": {
+      "0": {
+        "first_tick": 4558,
+        "occurrences": 462
+      },
+      "1": {
+        "first_tick": 4582,
+        "occurrences": 888
+      },
+      "3": {
+        "first_tick": 4693,
+        "occurrences": 374
+      },
+      "4": {
+        "first_tick": 5330,
+        "occurrences": 1
+      }
+    }
+  },
+  "phase": {
+    "same_bytes": 41,
+    "old_only": 13,
+    "new_only": 13,
+    "different": 0,
+    "fields": {}
+  },
+  "receipt": {
+    "same_bytes": 4649,
+    "old_only": 2588,
+    "new_only": 66,
+    "different": 1701,
+    "fields": {
+      "fingerprint": {
+        "first_tick": 800,
+        "occurrences": 1
+      },
+      "sequence": {
+        "first_tick": 4639,
+        "occurrences": 1700
+      },
+      "nominal": {
+        "first_tick": 4691,
+        "occurrences": 545
+      },
+      "overflow": {
+        "first_tick": 4691,
+        "occurrences": 671
+      },
+      "time": {
+        "first_tick": 4691,
+        "occurrences": 50
+      },
+      "from": {
+        "first_tick": 4692,
+        "occurrences": 47
+      },
+      "actual": {
+        "first_tick": 4693,
+        "occurrences": 336
+      },
+      "balance": {
+        "first_tick": 4693,
+        "occurrences": 318
+      },
+      "combat_seconds": {
+        "first_tick": 4693,
+        "occurrences": 537
+      },
+      "kind": {
+        "first_tick": 4693,
+        "occurrences": 77
+      },
+      "before": {
+        "first_tick": 4693,
+        "occurrences": 317
+      },
+      "rate": {
+        "first_tick": 4693,
+        "occurrences": 34
+      }
+    }
+  },
+  "recovery": {
+    "same_bytes": 34,
+    "old_only": 12,
+    "new_only": 12,
+    "different": 1,
+    "fields": {
+      "3": {
+        "first_tick": 800,
+        "occurrences": 1
+      }
+    }
+  },
+  "step": {
+    "same_bytes": 3716,
+    "old_only": 1280,
+    "new_only": 0,
+    "different": 2099,
+    "fields": {
+      "gates": {
+        "first_tick": 3716,
+        "occurrences": 2099
+      },
+      "motion": {
+        "first_tick": 4559,
+        "occurrences": 1256
+      },
+      "position": {
+        "first_tick": 4559,
+        "occurrences": 1256
+      },
+      "sector_pos": {
+        "first_tick": 4559,
+        "occurrences": 1256
+      },
+      "camera": {
+        "first_tick": 4582,
+        "occurrences": 598
+      },
+      "card": {
+        "first_tick": 4582,
+        "occurrences": 473
+      },
+      "mission": {
+        "first_tick": 4582,
+        "occurrences": 1186
+      },
+      "phase": {
+        "first_tick": 4582,
+        "occurrences": 411
+      },
+      "deployment": {
+        "first_tick": 4638,
+        "occurrences": 1177
+      },
+      "energy": {
+        "first_tick": 4692,
+        "occurrences": 1121
+      },
+      "actors": {
+        "first_tick": 4693,
+        "occurrences": 1122
+      },
+      "targets": {
+        "first_tick": 4693,
+        "occurrences": 1122
+      },
+      "shots": {
+        "first_tick": 4694,
+        "occurrences": 856
+      },
+      "world_revision": {
+        "first_tick": 5201,
+        "occurrences": 614
+      },
+      "hp": {
+        "first_tick": 5754,
+        "occurrences": 61
+      },
+      "time": {
+        "first_tick": 5814,
+        "occurrences": 1
+      },
+      "ui": {
+        "first_tick": 5814,
+        "occurrences": 1
+      }
+    }
+  },
+  "world": {
+    "same_bytes": 18,
+    "old_only": 3,
+    "new_only": 3,
+    "different": 0,
+    "fields": {}
+  },
+  "combat": {
+    "same_bytes": 766,
+    "old_only": 486,
+    "new_only": 494,
+    "different": 2,
+    "fields": {
+      "direction": {
+        "first_tick": 4752,
+        "occurrences": 2
+      },
+      "id": {
+        "first_tick": 4752,
+        "occurrences": 2
+      },
+      "position": {
+        "first_tick": 4752,
+        "occurrences": 2
+      },
+      "damage": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "expires": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "faction": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "initial_overlap_or_touch": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "interceptable": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "kind": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "part": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "relative_velocity": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "speed": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "target": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "time": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "type": {
+        "first_tick": 4849,
+        "occurrences": 1
+      },
+      "witness_xz": {
+        "first_tick": 4849,
+        "occurrences": 1
+      }
+    }
+  },
+  "target_geometry": {
+    "same_bytes": 21,
+    "old_only": 16,
+    "new_only": 23,
+    "different": 0,
+    "fields": {}
+  },
+  "lifecycle": {
+    "same_bytes": 25,
+    "old_only": 12,
+    "new_only": 12,
+    "different": 0,
+    "fields": {}
+  },
+  "key": {
+    "same_bytes": 12,
+    "old_only": 5,
+    "new_only": 5,
+    "different": 0,
+    "fields": {}
+  },
+  "button": {
+    "same_bytes": 2,
+    "old_only": 2,
+    "new_only": 2,
+    "different": 0,
+    "fields": {}
+  },
+  "save": {
+    "same_bytes": 0,
+    "old_only": 0,
+    "new_only": 0,
+    "different": 1,
+    "fields": {
+      "fingerprint": {
+        "first_tick": 801,
+        "occurrences": 1
+      },
+      "snapshot": {
+        "first_tick": 801,
+        "occurrences": 1
+      }
+    }
+  },
+  "r3_state": {
+    "same_bytes": 1107,
+    "old_only": 0,
+    "new_only": 0,
+    "different": 0,
+    "fields": {}
+  },
+  "process_state": {
+    "same_bytes": 0,
+    "old_only": 2,
+    "new_only": 7,
+    "different": 977,
+    "fields": {
+      "slot": {
+        "first_tick": 3601,
+        "occurrences": 977
+      },
+      "aim": {
+        "first_tick": 4584,
+        "occurrences": 23
+      },
+      "camera_sector": {
+        "first_tick": 4588,
+        "occurrences": 22
+      }
+    }
+  },
+  "progression": {
+    "same_bytes": 0,
+    "old_only": 1287,
+    "new_only": 2,
+    "different": 1343,
+    "fields": {
+      "owned": {
+        "first_tick": 3601,
+        "occurrences": 1343
+      },
+      "cp03": {
+        "first_tick": 5435,
+        "occurrences": 380
+      }
+    }
+  },
+  "decision": {
+    "same_bytes": 0,
+    "old_only": 1,
+    "new_only": 1,
+    "different": 1,
+    "fields": {
+      "new": {
+        "first_tick": 3668,
+        "occurrences": 1
+      },
+      "old": {
+        "first_tick": 3668,
+        "occurrences": 1
+      }
+    }
+  },
+  "deployment_event": {
+    "same_bytes": 9,
+    "old_only": 20,
+    "new_only": 43,
+    "different": 0,
+    "fields": {}
+  },
+  "wave_state": {
+    "same_bytes": 0,
+    "old_only": 0,
+    "new_only": 766,
+    "different": 0,
+    "fields": {}
+  },
+  "guard_start": {
+    "same_bytes": 0,
+    "old_only": 1,
+    "new_only": 1,
+    "different": 0,
+    "fields": {}
+  },
+  "guard_end": {
+    "same_bytes": 0,
+    "old_only": 1,
+    "new_only": 1,
+    "different": 0,
+    "fields": {}
+  },
+  "wave_result": {
+    "same_bytes": 0,
+    "old_only": 0,
+    "new_only": 1,
+    "different": 0,
+    "fields": {}
+  },
+  "finish": {
+    "same_bytes": 0,
+    "old_only": 1,
+    "new_only": 1,
+    "different": 0,
+    "fields": {}
+  }
+}

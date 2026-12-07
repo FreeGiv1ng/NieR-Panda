@@ -74,3 +74,7 @@ docs/evidence/p4-e/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-e
 docs/evidence/p4-f/**/*.json -text whitespace=cr-at-eol
 docs/evidence/p4-f/**/*.csv -text whitespace=cr-at-eol
 docs/evidence/p4-f/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+# Preserve the original Windows R01 measurements and replay results.
+docs/evidence/p4-f-r01/**/*.json -text whitespace=cr-at-eol
+docs/evidence/p4-f-r01/**/*.csv -text whitespace=cr-at-eol
+docs/evidence/p4-f-r01/**/*.log -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

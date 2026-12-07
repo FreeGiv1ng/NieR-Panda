@@ -1,0 +1,2054 @@
+{
+  "checks": [
+    {
+      "case": "A01",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "check": "eight separate keys",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "check": "N01 packaged model and body",
+      "observed": "res://assets/models/p2_c/block_black.tscn",
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "check": "N02 packaged model and body",
+      "observed": "res://assets/models/p2_c/cylinder.tscn",
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "check": "N03 packaged model and body",
+      "observed": "res://assets/models/p2_c/cylinder.tscn",
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "check": "N03-R packaged model and body",
+      "observed": "res://assets/models/p2_c/cylinder.tscn",
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "check": "N04 packaged model and body",
+      "observed": "res://assets/models/p2_c/block_black.tscn",
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "check": "N04-S packaged model and body",
+      "observed": "res://assets/models/p2_c/block_shield.tscn",
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "check": "S-V01 packaged model and body",
+      "observed": "res://assets/models/p2_c/sphere.tscn",
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "check": "S-V02 packaged model and body",
+      "observed": "res://assets/models/p2_c/sphere.tscn",
+      "passed": true
+    },
+    {
+      "case": "A01",
+      "check": "duplicate refused before overwrite",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A02 N01",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A02 N01",
+      "check": "first salvo cardinality",
+      "observed": 1,
+      "passed": true
+    },
+    {
+      "case": "A02 N01",
+      "check": "first ray 0",
+      "observed": "(0.6, 0.0, 0.8)",
+      "passed": true
+    },
+    {
+      "case": "A02 N01",
+      "check": "second volley count and period",
+      "observed": 2,
+      "passed": true
+    },
+    {
+      "case": "A02 N01",
+      "check": "next shot locks new player position",
+      "observed": "(-0.8, 0.0, -0.6)",
+      "passed": true
+    },
+    {
+      "case": "A02 N02",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A02 N02",
+      "check": "first salvo cardinality",
+      "observed": 5,
+      "passed": true
+    },
+    {
+      "case": "A02 N02",
+      "check": "first ray 0",
+      "observed": "(0.119615, 0.0, 0.99282)",
+      "passed": true
+    },
+    {
+      "case": "A02 N02",
+      "check": "first ray 1",
+      "observed": "(0.3725, 0.0, 0.928032)",
+      "passed": true
+    },
+    {
+      "case": "A02 N02",
+      "check": "first ray 2",
+      "observed": "(0.6, 0.0, 0.8)",
+      "passed": true
+    },
+    {
+      "case": "A02 N02",
+      "check": "first ray 3",
+      "observed": "(0.786611, 0.0, 0.617449)",
+      "passed": true
+    },
+    {
+      "case": "A02 N02",
+      "check": "first ray 4",
+      "observed": "(0.919615, 0.0, 0.39282)",
+      "passed": true
+    },
+    {
+      "case": "A02 N02",
+      "check": "second volley count and period",
+      "observed": 10,
+      "passed": true
+    },
+    {
+      "case": "A02 N02",
+      "check": "next shot locks new player position",
+      "observed": "(-0.8, 0.0, -0.6)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first salvo cardinality",
+      "observed": 16,
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 0",
+      "observed": "(0.0, 0.0, -1.0)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 1",
+      "observed": "(-0.382683, 0.0, -0.92388)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 2",
+      "observed": "(-0.707107, 0.0, -0.707107)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 3",
+      "observed": "(-0.92388, 0.0, -0.382683)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 4",
+      "observed": "(-1.0, 0.0, 0.0)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 5",
+      "observed": "(-0.92388, 0.0, 0.382683)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 6",
+      "observed": "(-0.707107, 0.0, 0.707107)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 7",
+      "observed": "(-0.382683, 0.0, 0.92388)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 8",
+      "observed": "(0.0, 0.0, 1.0)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 9",
+      "observed": "(0.382683, 0.0, 0.92388)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 10",
+      "observed": "(0.707107, 0.0, 0.707107)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 11",
+      "observed": "(0.92388, 0.0, 0.382684)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 12",
+      "observed": "(1.0, 0.0, -0.0)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 13",
+      "observed": "(0.923879, 0.0, -0.382684)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 14",
+      "observed": "(0.707107, 0.0, -0.707107)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "first ray 15",
+      "observed": "(0.382683, 0.0, -0.92388)",
+      "passed": true
+    },
+    {
+      "case": "A02 N03",
+      "check": "second volley count and period",
+      "observed": 32,
+      "passed": true
+    },
+    {
+      "case": "A02 synchronized groups and stagger",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A02 synchronized groups and stagger",
+      "check": "staggered group relative to synchronized pair",
+      "observed": {
+        "a": [
+          0.05,
+          0.55
+        ],
+        "b": [
+          0.05,
+          0.55
+        ],
+        "c": [
+          0.3
+        ]
+      },
+      "passed": true
+    },
+    {
+      "case": "A02 sample moving player inside tick",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A02 sample moving player inside tick",
+      "check": "shot aims into swept segment",
+      "observed": {
+        "direction": "(0.002133, 0.0, 0.999998)",
+        "expected": "(0.002133, 0.0, 0.999998)",
+        "from": "(0.0, 0.0, 3.0)",
+        "to": "(0.013333, 0.0, 3.0)"
+      },
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "two rings",
+      "observed": 8,
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "fixed flight attribute 0",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "fixed flight attribute 1",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "fixed flight attribute 2",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "fixed flight attribute 3",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "fixed flight attribute 4",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "fixed flight attribute 5",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "fixed flight attribute 6",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "fixed flight attribute 7",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "attribute matrix",
+      "observed": [
+        "yyyy",
+        "yyyy"
+      ],
+      "passed": true
+    },
+    {
+      "case": "A03 Y",
+      "check": "adjacent ring phase",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "two rings",
+      "observed": 8,
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "fixed flight attribute 0",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "fixed flight attribute 1",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "fixed flight attribute 2",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "fixed flight attribute 3",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "fixed flight attribute 4",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "fixed flight attribute 5",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "fixed flight attribute 6",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "fixed flight attribute 7",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "attribute matrix",
+      "observed": [
+        "nnnn",
+        "nnnn"
+      ],
+      "passed": true
+    },
+    {
+      "case": "A03 N",
+      "check": "adjacent ring phase",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "two rings",
+      "observed": 8,
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "fixed flight attribute 0",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "fixed flight attribute 1",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "fixed flight attribute 2",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "fixed flight attribute 3",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "fixed flight attribute 4",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "fixed flight attribute 5",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "fixed flight attribute 6",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "fixed flight attribute 7",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "attribute matrix",
+      "observed": [
+        "ynyn",
+        "ynyn"
+      ],
+      "passed": true
+    },
+    {
+      "case": "A03 YNYN",
+      "check": "adjacent ring phase",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "two rings",
+      "observed": 8,
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "fixed flight attribute 0",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "fixed flight attribute 1",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "fixed flight attribute 2",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "fixed flight attribute 3",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "fixed flight attribute 4",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "fixed flight attribute 5",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "fixed flight attribute 6",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "fixed flight attribute 7",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "attribute matrix",
+      "observed": [
+        "yynn",
+        "yynn"
+      ],
+      "passed": true
+    },
+    {
+      "case": "A03 YYNN",
+      "check": "adjacent ring phase",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "two rings",
+      "observed": 8,
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "fixed flight attribute 0",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "fixed flight attribute 1",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "fixed flight attribute 2",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "fixed flight attribute 3",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "fixed flight attribute 4",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "fixed flight attribute 5",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "fixed flight attribute 6",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "fixed flight attribute 7",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "attribute matrix",
+      "observed": [
+        "yyyy",
+        "nnnn"
+      ],
+      "passed": true
+    },
+    {
+      "case": "A03 round",
+      "check": "adjacent ring phase",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "two rings",
+      "observed": 8,
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "fixed flight attribute 0",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "fixed flight attribute 1",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "fixed flight attribute 2",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "fixed flight attribute 3",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "fixed flight attribute 4",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "fixed flight attribute 5",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "fixed flight attribute 6",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "fixed flight attribute 7",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "attribute matrix",
+      "observed": [
+        "ynyn",
+        "nyny"
+      ],
+      "passed": true
+    },
+    {
+      "case": "A03 combined",
+      "check": "adjacent ring phase",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 intercept and graze",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 intercept and graze",
+      "check": "white cancels actor's Y",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 graze exit",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A03 graze exit",
+      "check": "actual N earned one graze after leaving",
+      "observed": [
+        {
+          "entered": 0.41511226040600224,
+          "id": 1,
+          "kind": "n",
+          "position": "(0.0, 0.58, 4.174439)",
+          "reward": 5.0,
+          "time": 0.8848877634358561,
+          "type": "graze_reward"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "twelve active salvos",
+      "observed": 48,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 0 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 1 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 2 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 3 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 4 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 5 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 6 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 7 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 8 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 9 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 10 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 11 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 12 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 13 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 14 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 15 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 16 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 17 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 18 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 19 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 20 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 21 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 22 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 23 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 24 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 25 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 26 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 27 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 28 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 29 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 30 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 31 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 32 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 33 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 34 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 35 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 36 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 37 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 38 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 39 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 40 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 41 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 42 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 43 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 44 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 45 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 46 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "ray 47 timing/direction",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "residual shots during rest",
+      "observed": {
+        "at": 3.566666666666659,
+        "remaining": 30
+      },
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 13",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 15",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 17",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 19",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 21",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 23",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 25",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 26",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 27",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 28",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 29",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 30",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 31",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 32",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 33",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 34",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 35",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 36",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 37",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 38",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 39",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 40",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 41",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 42",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 43",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 44",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 45",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 46",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 47",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "straight residual 48",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04",
+      "check": "first salvo after rest",
+      "observed": 52,
+      "passed": true
+    },
+    {
+      "case": "A04 schedule representability",
+      "check": "reject non-progressing or overflowing cycle",
+      "observed": {
+        "active_time": 1e-100,
+        "rest_time": 0.0
+      },
+      "passed": true
+    },
+    {
+      "case": "A04 schedule representability",
+      "check": "reject non-progressing or overflowing cycle",
+      "observed": {
+        "active_time": 1e+308,
+        "rest_time": 1e+308
+      },
+      "passed": true
+    },
+    {
+      "case": "A04 schedule representability",
+      "check": "small supported cycle",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04 absolute deadline resolution",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A04 absolute deadline resolution",
+      "check": "last representable firing ends schedule instead of redispatching",
+      "observed": 1,
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "check": "pursuer reached player",
+      "observed": "(0.0, 0.0, 1.0)",
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "check": "persistent overlap damages again after immunity",
+      "observed": [
+        {
+          "amount": 1,
+          "hp": 4,
+          "sources": [
+            {
+              "damage": 1,
+              "shot": 0,
+              "target": "subject"
+            }
+          ],
+          "time": 0.3833332866430254,
+          "type": "damage"
+        },
+        {
+          "amount": 1,
+          "hp": 3,
+          "sources": [
+            {
+              "damage": 1,
+              "shot": 0,
+              "target": "subject"
+            }
+          ],
+          "time": 1.3833332866430255,
+          "type": "damage"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "check": "no enemy shots",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "check": "ordinary movement exits overlap",
+      "observed": "(1.975, 0.0, 1.0)",
+      "passed": true
+    },
+    {
+      "case": "A05",
+      "check": "dash crosses pursuer",
+      "observed": "(-1.625533, 0.0, 1.0)",
+      "passed": true
+    },
+    {
+      "case": "A05 wall",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A05 wall",
+      "check": "wall clearance with player closer to wall",
+      "observed": "(9.74, 0.0, 0.0)",
+      "passed": true
+    },
+    {
+      "case": "A06 front",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 front",
+      "check": "earliest actual mesh and hp",
+      "observed": [
+        {
+          "amount": 0,
+          "born_inside": false,
+          "hp": 12,
+          "id": 1,
+          "initial_overlap_or_touch": false,
+          "part": "white",
+          "parts": [
+            "white"
+          ],
+          "position": "(0.0, 0.58, -0.64125)",
+          "protected": false,
+          "relative_velocity_by_part": {
+            "white": "(0.0, 0.0, 16.0)"
+          },
+          "root_relative_velocity": "(0.0, 0.0, 16.0)",
+          "target": "subject",
+          "target_angular_velocity": "(0.0, 0.0, 0.0)",
+          "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "time": 0.08492186754194127,
+          "type": "target_hit",
+          "witness_xyz_by_part": {
+            "white": "(0.0, 0.47, -0.381252)"
+          },
+          "witness_xz_by_part": {
+            "white": "(0.0, -0.381252)"
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A06 rear",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 rear",
+      "check": "earliest actual mesh and hp",
+      "observed": [
+        {
+          "amount": 1,
+          "born_inside": false,
+          "hp": 11,
+          "id": 1,
+          "initial_overlap_or_touch": false,
+          "part": "black",
+          "parts": [
+            "black"
+          ],
+          "position": "(0.0, 0.58, 0.885)",
+          "protected": false,
+          "relative_velocity_by_part": {
+            "black": "(0.0, 0.0, -16.0)"
+          },
+          "root_relative_velocity": "(0.0, 0.0, -16.0)",
+          "target": "subject",
+          "target_angular_velocity": "(0.0, 0.0, 0.0)",
+          "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "time": 0.06968749670311788,
+          "type": "target_hit",
+          "witness_xyz_by_part": {
+            "black": "(0.0, 0.64, 0.625)"
+          },
+          "witness_xz_by_part": {
+            "black": "(0.0, 0.625)"
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A06 side black",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 side black",
+      "check": "earliest actual mesh and hp",
+      "observed": [
+        {
+          "amount": 1,
+          "born_inside": false,
+          "hp": 11,
+          "id": 1,
+          "initial_overlap_or_touch": false,
+          "part": "black",
+          "parts": [
+            "black"
+          ],
+          "position": "(-0.67, 0.58, 0.35)",
+          "protected": false,
+          "relative_velocity_by_part": {
+            "black": "(16.0, 0.0, 0.0)"
+          },
+          "root_relative_velocity": "(16.0, 0.0, 0.0)",
+          "target": "subject",
+          "target_angular_velocity": "(0.0, 0.0, 0.0)",
+          "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "time": 0.08312499772757279,
+          "type": "target_hit",
+          "witness_xyz_by_part": {
+            "black": "(-0.41, 0.64, 0.35)"
+          },
+          "witness_xz_by_part": {
+            "black": "(-0.41, 0.35)"
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A06 side white low",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 side white low",
+      "check": "earliest actual mesh and hp",
+      "observed": [
+        {
+          "amount": 0,
+          "born_inside": false,
+          "hp": 12,
+          "id": 1,
+          "initial_overlap_or_touch": false,
+          "part": "white",
+          "parts": [
+            "white"
+          ],
+          "position": "(-0.53675, 0.58, -0.34)",
+          "protected": false,
+          "relative_velocity_by_part": {
+            "white": "(16.0, 0.0, 0.0)"
+          },
+          "root_relative_velocity": "(16.0, 0.0, 0.0)",
+          "target": "subject",
+          "target_angular_velocity": "(0.0, 0.0, 0.0)",
+          "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "time": 0.09145311380634583,
+          "type": "target_hit",
+          "witness_xyz_by_part": {
+            "white": "(-0.276752, 0.536002, -0.273997)"
+          },
+          "witness_xz_by_part": {
+            "white": "(-0.276752, -0.273997)"
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A06 same seam",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 same seam",
+      "check": "earliest actual mesh and hp",
+      "observed": [
+        {
+          "amount": 0,
+          "born_inside": false,
+          "hp": 12,
+          "id": 1,
+          "initial_overlap_or_touch": false,
+          "part": "white",
+          "parts": [
+            "black",
+            "white"
+          ],
+          "position": "(-0.67, 0.58, -0.105)",
+          "protected": false,
+          "relative_velocity_by_part": {
+            "black": "(16.0, 0.0, 0.0)",
+            "white": "(16.0, 0.0, 0.0)"
+          },
+          "root_relative_velocity": "(16.0, 0.0, 0.0)",
+          "target": "subject",
+          "target_angular_velocity": "(0.0, 0.0, 0.0)",
+          "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "time": 0.08312499772757279,
+          "type": "target_hit",
+          "witness_xyz_by_part": {
+            "black": "(-0.41, 0.554999, -0.105)",
+            "white": "(-0.41, 0.554999, -0.105)"
+          },
+          "witness_xz_by_part": {
+            "black": "(-0.41, -0.105)",
+            "white": "(-0.41, -0.105)"
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A06 same seam",
+      "check": "both parts reported",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 born black",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 born black",
+      "check": "earliest actual mesh and hp",
+      "observed": [
+        {
+          "amount": 1,
+          "born_inside": true,
+          "hp": 11,
+          "id": 1,
+          "initial_overlap_or_touch": true,
+          "part": "black",
+          "parts": [
+            "black"
+          ],
+          "position": "(0.0, 0.58, 0.35)",
+          "protected": false,
+          "relative_velocity_by_part": {
+            "black": "(16.0, 0.0, 0.0)"
+          },
+          "root_relative_velocity": "(16.0, 0.0, 0.0)",
+          "target": "subject",
+          "target_angular_velocity": "(0.0, 0.0, 0.0)",
+          "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "time": 0.0,
+          "type": "target_hit",
+          "witness_xyz_by_part": {
+            "black": "(-0.101096, 0.64, 0.35)"
+          },
+          "witness_xz_by_part": {
+            "black": "(-0.101096, 0.35)"
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A06 born white",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 born white",
+      "check": "earliest actual mesh and hp",
+      "observed": [
+        {
+          "amount": 0,
+          "born_inside": false,
+          "hp": 12,
+          "id": 1,
+          "initial_overlap_or_touch": true,
+          "part": "white",
+          "parts": [
+            "white"
+          ],
+          "position": "(0.0, 0.58, -0.34)",
+          "protected": false,
+          "relative_velocity_by_part": {
+            "white": "(16.0, 0.0, 0.0)"
+          },
+          "root_relative_velocity": "(16.0, 0.0, 0.0)",
+          "target": "subject",
+          "target_angular_velocity": "(0.0, 0.0, 0.0)",
+          "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "time": 0.0,
+          "type": "target_hit",
+          "witness_xyz_by_part": {
+            "white": "(0.236161, 0.504321, -0.325479)"
+          },
+          "witness_xz_by_part": {
+            "white": "(0.236161, -0.325479)"
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A06 born both",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 born both",
+      "check": "earliest actual mesh and hp",
+      "observed": [
+        {
+          "amount": 0,
+          "born_inside": true,
+          "hp": 12,
+          "id": 1,
+          "initial_overlap_or_touch": true,
+          "part": "white",
+          "parts": [
+            "black",
+            "white"
+          ],
+          "position": "(0.0, 0.58, -0.105)",
+          "protected": false,
+          "relative_velocity_by_part": {
+            "black": "(16.0, 0.0, 0.0)",
+            "white": "(16.0, 0.0, 0.0)"
+          },
+          "root_relative_velocity": "(16.0, 0.0, 0.0)",
+          "target": "subject",
+          "target_angular_velocity": "(0.0, 0.0, 0.0)",
+          "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, 0.0)]",
+          "time": 0.0,
+          "type": "target_hit",
+          "witness_xyz_by_part": {
+            "black": "(-0.226093, 0.496463, -0.105)",
+            "white": "(-0.226093, 0.496463, -0.105)"
+          },
+          "witness_xz_by_part": {
+            "black": "(-0.226093, -0.105)",
+            "white": "(-0.226093, -0.105)"
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A06 born both",
+      "check": "both parts reported",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 outside silhouette",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 outside silhouette",
+      "check": "earliest actual mesh and hp",
+      "observed": [],
+      "passed": true
+    },
+    {
+      "case": "A06 moving shield",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A06 moving shield",
+      "check": "active pursuit exposes black to rear shot",
+      "observed": [
+        {
+          "amount": 1,
+          "born_inside": false,
+          "hp": 11,
+          "id": 1,
+          "initial_overlap_or_touch": false,
+          "part": "black",
+          "parts": [
+            "black"
+          ],
+          "position": "(0.0, 0.58, 1.002206)",
+          "protected": false,
+          "relative_velocity_by_part": {
+            "black": "(-0.852717, 0.0, -17.83117)"
+          },
+          "root_relative_velocity": "(-1.838478, 0.0, -17.83848)",
+          "target": "subject",
+          "target_angular_velocity": "(0.0, -1.570796, 0.0)",
+          "target_pose": "[X: (0.995206, 0.0, 0.097802), Y: (0.0, 1.0, 0.0), Z: (-0.097802, 0.0, 0.995206), O: (0.114651, 0.0, 0.114651)]",
+          "time": 0.062362146377563474,
+          "type": "target_hit",
+          "witness_xyz_by_part": {
+            "black": "(0.11, 0.58, 0.742206)"
+          },
+          "witness_xz_by_part": {
+            "black": "(0.11, 0.742206)"
+          }
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "A06 moving shield",
+      "check": "moving while turning at reference speed",
+      "observed": "[X: (0.951057, 0.0, 0.309017), Y: (0.0, 1.0, 0.0), Z: (-0.309017, 0.0, 0.951057), O: (0.367695, 0.0, 0.367695)]",
+      "passed": true
+    },
+    {
+      "case": "A11 N01 0",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N01 0",
+      "check": "attribute and intent",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N01 0",
+      "check": "aim independent",
+      "observed": "(0.0, 0.0, 1.0)",
+      "passed": true
+    },
+    {
+      "case": "A11 N01 0",
+      "check": "real node damage by qualification and trajectory",
+      "observed": {
+        "hits": 1,
+        "integrity": 5
+      },
+      "passed": true
+    },
+    {
+      "case": "A11 N01 1",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N01 1",
+      "check": "attribute and intent",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N01 1",
+      "check": "aim independent",
+      "observed": "(1.0, 0.0, 0.0)",
+      "passed": true
+    },
+    {
+      "case": "A11 N01 1",
+      "check": "real node damage by qualification and trajectory",
+      "observed": {
+        "hits": 0,
+        "integrity": 6
+      },
+      "passed": true
+    },
+    {
+      "case": "A11 N01 2",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N01 2",
+      "check": "attribute and intent",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N01 2",
+      "check": "aim independent",
+      "observed": "(0.0, 0.0, 1.0)",
+      "passed": true
+    },
+    {
+      "case": "A11 N01 2",
+      "check": "real node damage by qualification and trajectory",
+      "observed": {
+        "hits": 0,
+        "integrity": 6
+      },
+      "passed": true
+    },
+    {
+      "case": "A11 N01 3",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N01 3",
+      "check": "attribute and intent",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N01 3",
+      "check": "aim independent",
+      "observed": "(1.0, 0.0, 0.0)",
+      "passed": true
+    },
+    {
+      "case": "A11 N01 3",
+      "check": "real node damage by qualification and trajectory",
+      "observed": {
+        "hits": 0,
+        "integrity": 6
+      },
+      "passed": true
+    },
+    {
+      "case": "A11 N02 0",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N02 0",
+      "check": "attribute and intent",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N02 0",
+      "check": "aim independent",
+      "observed": "(0.0, 0.0, 1.0)",
+      "passed": true
+    },
+    {
+      "case": "A11 N02 0",
+      "check": "real node damage by qualification and trajectory",
+      "observed": {
+        "hits": 5,
+        "integrity": 1
+      },
+      "passed": true
+    },
+    {
+      "case": "A11 N02 1",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N02 1",
+      "check": "attribute and intent",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N02 1",
+      "check": "aim independent",
+      "observed": "(1.0, 0.0, 0.0)",
+      "passed": true
+    },
+    {
+      "case": "A11 N02 1",
+      "check": "real node damage by qualification and trajectory",
+      "observed": {
+        "hits": 0,
+        "integrity": 6
+      },
+      "passed": true
+    },
+    {
+      "case": "A11 N02 2",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N02 2",
+      "check": "attribute and intent",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N02 2",
+      "check": "aim independent",
+      "observed": "(0.0, 0.0, 1.0)",
+      "passed": true
+    },
+    {
+      "case": "A11 N02 2",
+      "check": "real node damage by qualification and trajectory",
+      "observed": {
+        "hits": 0,
+        "integrity": 6
+      },
+      "passed": true
+    },
+    {
+      "case": "A11 N02 3",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N02 3",
+      "check": "attribute and intent",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A11 N02 3",
+      "check": "aim independent",
+      "observed": "(1.0, 0.0, 0.0)",
+      "passed": true
+    },
+    {
+      "case": "A11 N02 3",
+      "check": "real node damage by qualification and trajectory",
+      "observed": {
+        "hits": 0,
+        "integrity": 6
+      },
+      "passed": true
+    },
+    {
+      "case": "A10 protection feedback",
+      "check": "deploy",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A10 protection feedback",
+      "check": "actual link, mesh shell and white protected parts",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A10 protection feedback",
+      "check": "local contact fragments",
+      "observed": "(0.0, 0.58, 0.55)",
+      "passed": true
+    },
+    {
+      "case": "A10 protection feedback",
+      "check": "core killed during hit flash restores original body and stops relation",
+      "observed": null,
+      "passed": true
+    },
+    {
+      "case": "A10 protection feedback",
+      "check": "lethal hit drives original model retirement and fragments",
+      "observed": null,
+      "passed": true
+    }
+  ],
+  "engine": "4.7.2-stable (official)",
+  "failed": 0
+}

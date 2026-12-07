@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+SCRIPT ERROR: Invalid access to property or key 'guard_expanded' on a base object of type 'RefCounted (p4_b_flow.gd)'.
+   at: guard_sample (res://tools/p4_e/route.gd:11)
+   GDScript backtrace (most recent call first):
+       [0] guard_sample (res://tools/p4_e/route.gd:11)
+       [1] approach_guard (res://tools/p4_f_r01/route.gd:41)
+       [2] tick (res://tools/p4_b/route.gd:161)
+SCRIPT ERROR: Invalid access to property or key 'guard_expanded' on a base object of type 'RefCounted (p4_b_flow.gd)'.
+   at: guard_sample (res://tools/p4_e/route.gd:11)
+   GDScript backtrace (most recent call first):
+       [0] guard_sample (res://tools/p4_e/route.gd:11)
+       [1] combat_event (res://tools/p4_e/route.gd:19)
+       [2] _emit (res://scripts/combat/combat_world.gd:193)
+       [3] _settle_mission (res://scripts/combat/combat_world.gd:1236)
+       [4] _settle (res://scripts/combat/combat_world.gd:856)
+       [5] step (res://scripts/combat/combat_world.gd:240)
+       [6] _physics_process (res://scripts/core/game_session.gd:307)
+P4B capacity steps=7588 failures=[]
