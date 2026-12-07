@@ -1,5 +1,7 @@
 # P4-B · 从 SCAN ACCESS 到 DATA SECTOR 第二出口
 
+**最终状态。** 用户六项主体试玩与五项镜头复验均已接受，ChatGPT 已通过两次固定提交独立复审，P4-B 最终验收与归档完成。下文保留工程交付时的记录。[P4-B 最终验收归档](ARCHIVE.md)
+
 **工程交付完成，用户集中试玩与 ChatGPT 固定版本独立复审待执行。** 2026-12-07，Windows x64 Godot 4.7.2 Stable。F5 从 T1 进入正式战役，经两间教学房、剧情、CP-01 和单向传输，完成 R1、R2 后可进入 LINK-03 并使用 H-02。走廊末端标明 R3 接口，任务与存档保持当局状态。P4-C 待另行授权。[集中试玩步骤](PLAYTEST.md) · [工程入口](../../../scenes/game/campaign.tscn) · [路线图](../../ROADMAP.md)
 
 父基线为 P4-A-Final `834f366333763b7b1360700b967b682318741bba`，其唯一父提交为通过工程验收的 R02 `41ab4118af5e80c837e0f5906f5ff92fb73fff41`。上批用户六组试玩及 ChatGPT 复审结果归属于 R02。[P4-A 验收归档](../p4-a/ARCHIVE.md)
