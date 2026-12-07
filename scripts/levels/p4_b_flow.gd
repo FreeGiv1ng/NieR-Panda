@@ -1,0 +1,260 @@
+extends "res://scripts/recovery/run_recovery.gd"
+
+const Area := preload("res://scripts/levels/p4_b_space.gd")
+const Cards := preload("res://scripts/levels/p4_b_cards.gd")
+const TRANSFER_SECONDS := 0.45
+
+var phase := ""
+var closed_gates := {}
+var _sealed_entries := {}
+var _transfer_age := 0.0
+var _tutorial_recorded := false
+var _next_marker_attempt := 0.0
+
+
+func start_campaign(seed_value: int) -> bool:
+	session.room_factory = Area.create
+	if not session.start(_spec("T1"), seed_value):
+		return false
+	_reset_phase()
+	return true
+
+
+func new_game(confirmed: bool, skip_tutorial := false) -> bool:
+	if not super.new_game(confirmed, skip_tutorial):
+		return false
+	_reset_phase()
+	return true
+
+
+func retry() -> bool:
+	if session.card not in [&"T1", &"T2"] or failure_reason().is_empty():
+		var record := slot_info()
+		if record.state != "checkpoint" or record.snapshot.checkpoint != "CP-01":
+			return _reject("当前阶段没有可恢复的 CP-01")
+	if not super.retry():
+		return false
+	_reset_phase()
+	return true
+
+
+func _reset_phase() -> void:
+	session.suspend_controls(false)
+	_transfer_age = 0.0
+	_sealed_entries.clear()
+	closed_gates.clear()
+	_tutorial_recorded = false
+	_next_marker_attempt = 0.0
+	# A T2 retry resumes inside the combat boundary. At CP-01 the saved
+	# world's T2 terminal distinguishes a played route from a skipped one;
+	# either route can have the independent tutorial-complete profile marker.
+	var played_t2 := session.grid.room_terminal("T2") == "success"
+	if session.card == &"T2" or played_t2:
+		_sealed_entries.T2_ENTRY = true
+	if session.card == &"STORY":
+		if not played_t2:
+			_sealed_entries.STORY_ENTRY = true
+		_enter_story()
+	else:
+		phase = "prepare"
+	_refresh_gates()
+	session.room.sync_space(session.grid, session.logic_seconds)
+
+
+func _enter_story() -> void:
+	if session.grid.story_complete():
+		phase = "passage"
+	else:
+		phase = "story"
+		session.suspend_controls(true)
+		_event("support_offline", {"room":"STORY"})
+
+
+func _event(kind: StringName, detail: Dictionary) -> void:
+	resolved.emit(kind, session.generation, session.logic_seconds, detail)
+
+
+func advance(delta: float) -> void:
+	if not session.active() or not modal.is_empty() or not failure_reason().is_empty():
+		return
+	if phase in ["extract", "reconstruct"]:
+		_advance_transfer(delta)
+		return
+	if phase == "story":
+		return
+	var card := str(session.card)
+	var position: Vector3 = session.room.get_node("Cleaner").position
+	if phase == "battle" and session.mission.status == "success":
+		_capture_terminal()
+		phase = "clear"
+	if card == "T2" and session.mission.status == "success" and not _tutorial_recorded:
+		if session.logic_seconds >= _next_marker_attempt:
+			_tutorial_recorded = mark_tutorial_completed()
+			_next_marker_attempt = session.logic_seconds + 1.0
+	if phase == "prepare":
+		var edge := 4.5 if card in ["T1","T2"] else 6.5
+		if position.z < edge:
+			if not session.deploy_enemies(Cards.roster(card), {}, {}, 0):
+				phase = "error"
+				last_error = "必要敌人部署失败 · " + card
+				session.suspend_controls(true)
+				push_error(last_error)
+				return
+			phase = "battle"
+			if card in ["T2", "R2"]:
+				_sealed_entries[card + "_ENTRY"] = true
+			_event("battle_started", {"room":card})
+	_refresh_gates()
+	_walk(card, position)
+	session.room.sync_space(session.grid, session.logic_seconds)
+
+
+func _walk(card: String, p: Vector3) -> void:
+	match card:
+		"T1":
+			if phase == "clear" and p.z < -10.5:
+				_cross("T2")
+		"T2":
+			if phase == "prepare" and p.z > 6.5:
+				_cross("T1")
+			elif phase == "clear" and p.z < -10.5 and _tutorial_recorded:
+				_cross("STORY")
+		"STORY":
+			if not _sealed_entries.has("STORY_ENTRY") and p.z > 4.5:
+				_cross("T2")
+		"R1":
+			if phase == "clear" and p.z < -8.5:
+				_cross("LINK-02")
+		"LINK-02":
+			if p.z > 2.5:
+				_cross("R1")
+			elif p.z < -2.5:
+				_cross("R2")
+		"R2":
+			if phase == "prepare" and p.z > 8.5:
+				_cross("LINK-02")
+			elif phase == "clear" and p.z < -8.5:
+				_cross("LINK-03")
+		"LINK-03":
+			if p.z > 2.5:
+				_cross("R2")
+			elif p.z <= -1.5 and phase != "boundary":
+				phase = "boundary"
+				_event("delivery_boundary", {"room":card})
+
+
+func _cross(destination: String) -> void:
+	var previous := str(session.card)
+	var from: Array = World.Config.FRAMES[previous]
+	var to: Array = World.Config.FRAMES[destination]
+	var offset := Vector3(0, 0, float(from[1]) - float(to[1]))
+	if from[0] != to[0] or not session.enter_frame(_spec(destination), offset):
+		return
+	if session.mission.status == "success":
+		if _missions.has(destination):
+			session.mission.restore_state(_missions[destination], session.logic_seconds, {})
+		phase = "clear"
+	elif destination == "STORY":
+		_enter_story()
+	elif destination.begins_with("LINK-"):
+		phase = "passage"
+	else:
+		phase = "prepare"
+		if destination == "T2":
+			_teaching_entry = session.grid.snapshot()
+	_refresh_gates()
+	_event("frame_entered", {"from":previous, "to":destination, "offset":offset})
+
+
+func _refresh_gates() -> void:
+	var gates := _sealed_entries.duplicate()
+	for id in ["T1", "T2", "R1", "R2"]:
+		gates[id] = session.grid.room_terminal(id) != "success"
+	gates.STORY = not session.grid.access_ready("P-01")
+	if gates != closed_gates:
+		closed_gates = gates
+		session.room.set_gates(gates)
+		session.combat.set_room_walls(session.room)
+
+
+func interact() -> bool:
+	if not modal.is_empty() or session.card != &"STORY":
+		return false
+	if phase == "story":
+		if not acknowledge_story():
+			return false
+		phase = "passage"
+		session.suspend_controls(false)
+		_event("independent_execution", {"room":"STORY"})
+		return true
+	if phase == "passage" and session.grid.access_ready("P-01"):
+		var p: Vector3 = session.room.get_node("Cleaner").position
+		if p.distance_to(Area.PORTAL_POINT) <= 1.1:
+			phase = "extract"
+			_transfer_age = 0.0
+			session.suspend_controls(true)
+			_event("transfer_departure", {"portal":"P-01"})
+			return true
+	return false
+
+
+func transfer_progress() -> float:
+	return clampf(_transfer_age / TRANSFER_SECONDS, 0.0, 1.0)
+
+
+func _advance_transfer(delta: float) -> void:
+	_transfer_age += delta
+	if _transfer_age + 1e-12 < TRANSFER_SECONDS:
+		return
+	if phase == "extract":
+		if not super.transition("R1"):
+			phase = "passage"
+			session.suspend_controls(false)
+			_event("transfer_failed", {"portal":"P-01", "reason":last_error})
+			return
+		phase = "reconstruct"
+		_transfer_age = 0.0
+		_sealed_entries.clear()
+		closed_gates.clear()
+		_refresh_gates()
+		session.room.sync_space(session.grid, session.logic_seconds)
+		session.suspend_controls(true)
+		_event("transfer_arrival", {"portal":"P-01", "room":"R1"})
+	else:
+		phase = "prepare"
+		session.suspend_controls(false)
+		_event("control_restored", {"room":"R1"})
+
+
+func pause() -> bool:
+	return false if phase in ["extract", "reconstruct"] else super.pause()
+
+
+func cancel() -> void:
+	super.cancel()
+	if phase == "story":
+		session.suspend_controls(true)
+
+
+func hint() -> String:
+	match phase:
+		"story":
+			return "中央支持异常 · 通信失败\nCLEANER 将转入紧急独立执行。按 E 接管控制。"
+		"extract": return "P-01  ·  正在抽离"
+		"reconstruct": return "DATA SECTOR  ·  正在重组"
+		"boundary": return "LINK-03  ·  P4-B 交付边界"
+		"error": return last_error
+		"clear": return "%s 完成  ·  出口已开放" % session.card
+	match session.card:
+		&"T1": return "歼灭射手  ·  WASD 移动  /  鼠标瞄准  /  左键射击"
+		&"T2": return "歼灭敌群  ·  暖橙 Y 可抵消，深紫 N 须避开。空格闪避，右键净化，安全擦过敌弹可回能。"
+		&"STORY":
+			if not session.grid.access_ready("P-01"):
+				return "到中央 CP-01 确认修复并记录。失败后回到最近检查点，此后的进度将回滚。"
+			if session.room.get_node("Cleaner").position.distance_to(Area.PORTAL_POINT) <= 1.1:
+				return "P-01  ·  按 E 单向传输至 DATA SECTOR"
+			return "正式查杀已启动  ·  前往北侧 P-01 传输台"
+		&"R1": return "歼灭敌群并净化文件 A、B、C"
+		&"R2": return "歼灭追击者  ·  避开白锥，攻击黑色部位。地面净化可选。"
+		&"LINK-02", &"LINK-03": return "侧舱净化后，受伤时靠近可修复 1 HP"
+	return ""

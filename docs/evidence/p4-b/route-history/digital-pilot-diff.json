@@ -1,0 +1,74 @@
+[
+  {
+    "case": "main-30",
+    "compared_rows": 7515,
+    "changed_rows": 250,
+    "phases": {
+      "LINK-02/passage": 167,
+      "R2/prepare": 2,
+      "R1/clear": 1,
+      "LINK-03/passage": 79,
+      "LINK-03/boundary": 1
+    },
+    "aim_axes": {
+      "x": 250,
+      "z": 246
+    },
+    "max_component_delta": 1.9923765063285828,
+    "all_other_recorded_fields_equal": true
+  },
+  {
+    "case": "main-144",
+    "compared_rows": 7515,
+    "changed_rows": 250,
+    "phases": {
+      "LINK-02/passage": 167,
+      "R2/prepare": 2,
+      "R1/clear": 1,
+      "LINK-03/passage": 79,
+      "LINK-03/boundary": 1
+    },
+    "aim_axes": {
+      "x": 250,
+      "z": 246
+    },
+    "max_component_delta": 1.9923765063285828,
+    "all_other_recorded_fields_equal": true
+  },
+  {
+    "case": "readback-30",
+    "compared_rows": 14,
+    "changed_rows": 0,
+    "phases": {},
+    "aim_axes": {},
+    "max_component_delta": 0.0,
+    "all_other_recorded_fields_equal": true
+  },
+  {
+    "case": "readback-144",
+    "compared_rows": 14,
+    "changed_rows": 0,
+    "phases": {},
+    "aim_axes": {},
+    "max_component_delta": 0.0,
+    "all_other_recorded_fields_equal": true
+  },
+  {
+    "case": "branches-60",
+    "compared_rows": 23357,
+    "changed_rows": 602,
+    "phases": {
+      "LINK-02/passage": 439,
+      "R2/prepare": 5,
+      "R1/clear": 2,
+      "LINK-03/passage": 154,
+      "LINK-03/boundary": 2
+    },
+    "aim_axes": {
+      "x": 601,
+      "z": 595
+    },
+    "max_component_delta": 1.9993996620178223,
+    "all_other_recorded_fields_equal": true
+  }
+]

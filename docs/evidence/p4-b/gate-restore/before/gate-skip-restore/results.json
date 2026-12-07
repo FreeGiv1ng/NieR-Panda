@@ -1,0 +1,143 @@
+{
+  "checks": [
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -30.5
+        ],
+        5,
+        ""
+      ],
+      "case": "gate-skip-restore",
+      "check": "new process restores CP-01, story and teaching",
+      "passed": true
+    },
+    {
+      "actual": {
+        "restored": {
+          "STORY_ENTRY": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          },
+          "T1": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          },
+          "T2": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          },
+          "T2_ENTRY": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          }
+        },
+        "saved": {
+          "STORY_ENTRY": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          },
+          "T1": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          },
+          "T2": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          },
+          "T2_ENTRY": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          }
+        }
+      },
+      "case": "gate-skip-restore",
+      "check": "saved and restored logical, movement and visual gates match",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -27.930999755859375
+        ],
+        5,
+        ""
+      ],
+      "case": "gate-skip-restore",
+      "check": "skipped teaching remains unreachable beyond STORY entrance",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -27.930999755859375
+        ],
+        5,
+        ""
+      ],
+      "case": "gate-skip-restore",
+      "check": "process completed",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "observations": [
+    {
+      "gates": {
+        "STORY_ENTRY": {
+          "blocks": true,
+          "closed": true,
+          "visible": true
+        },
+        "T1": {
+          "blocks": true,
+          "closed": true,
+          "visible": true
+        },
+        "T2": {
+          "blocks": true,
+          "closed": true,
+          "visible": true
+        },
+        "T2_ENTRY": {
+          "blocks": false,
+          "closed": false,
+          "visible": false
+        }
+      },
+      "snapshot": "efbf4f297c7af56ad8d4a87a24493e622927b48646f0f91953e8249093870bbd",
+      "terminals": {}
+    }
+  ],
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      0,
+      "STORY/passage"
+    ]
+  ],
+  "steps": 230
+}

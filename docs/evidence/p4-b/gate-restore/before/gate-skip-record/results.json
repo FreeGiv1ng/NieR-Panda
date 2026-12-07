@@ -1,0 +1,160 @@
+{
+  "checks": [
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -29.0
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "story acknowledged explicitly",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -35.084442138671875
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "portal denied before CP-01",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.029998779296875
+        ],
+        5,
+        "checkpoint"
+      ],
+      "case": "story / checkpoint",
+      "check": "CP window pauses controls",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.029998779296875
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "CP cancel preserves empty slot",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.029998779296875
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "CP-01 committed once at 5 HP and full energy",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -27.930999755859375
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "skipped teaching remains unreachable beyond STORY entrance",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -27.930999755859375
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "process completed",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "observations": [
+    {
+      "gates": {
+        "STORY_ENTRY": {
+          "blocks": true,
+          "closed": true,
+          "visible": true
+        },
+        "T1": {
+          "blocks": true,
+          "closed": true,
+          "visible": true
+        },
+        "T2": {
+          "blocks": true,
+          "closed": true,
+          "visible": true
+        },
+        "T2_ENTRY": {
+          "blocks": false,
+          "closed": false,
+          "visible": false
+        }
+      },
+      "snapshot": "efbf4f297c7af56ad8d4a87a24493e622927b48646f0f91953e8249093870bbd",
+      "terminals": {}
+    }
+  ],
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      0,
+      "STORY/story"
+    ],
+    [
+      1,
+      "STORY/passage"
+    ]
+  ],
+  "steps": 327
+}

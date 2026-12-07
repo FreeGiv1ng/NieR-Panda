@@ -365,6 +365,16 @@ func logical_muzzle(height: float) -> Vector3:
 	return muzzle
 
 
+func reframe(offset: Vector3) -> void:
+	position += offset
+	aim_point += offset
+	for segment in motion_path:
+		segment.from += offset
+		segment.to += offset
+	if _effect != null:
+		_effect.reframe(offset)
+
+
 func _set_pointer(point: Vector2, inside: bool) -> void:
 	# Window stretch has already mapped events into viewport pixels, including
 	# positions outside the 16:9 rectangle. Camera3D uses those same pixels.

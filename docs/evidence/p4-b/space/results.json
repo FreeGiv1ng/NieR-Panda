@@ -1,0 +1,2211 @@
+{
+  "checks": [
+    {
+      "case": "空间 T1",
+      "check": "由实际碰撞表面量得净尺寸",
+      "ok": true,
+      "sample": [
+        15.0,
+        13.0
+      ]
+    },
+    {
+      "case": "空间 T1",
+      "check": "固定透视角度及视场",
+      "ok": true,
+      "sample": [
+        -67.99999237060547,
+        34.5
+      ]
+    },
+    {
+      "case": "空间 T1",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "T1.N01"
+      ]
+    },
+    {
+      "case": "空间 T1",
+      "check": "T1.N01 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(0.0, 0.0, -3.0)"
+      ]
+    },
+    {
+      "case": "空间 T2",
+      "check": "由实际碰撞表面量得净尺寸",
+      "ok": true,
+      "sample": [
+        15.0,
+        13.0
+      ]
+    },
+    {
+      "case": "空间 T2",
+      "check": "固定透视角度及视场",
+      "ok": true,
+      "sample": [
+        -67.99999237060547,
+        34.5
+      ]
+    },
+    {
+      "case": "空间 T2",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "T2.N03",
+        "T2.N01"
+      ]
+    },
+    {
+      "case": "空间 T2",
+      "check": "T2.N03 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(-2.0, 0.0, -2.0)"
+      ]
+    },
+    {
+      "case": "空间 T2",
+      "check": "T2.N01 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(4.0, 0.0, -3.0)"
+      ]
+    },
+    {
+      "case": "空间 STORY",
+      "check": "由实际碰撞表面量得净尺寸",
+      "ok": true,
+      "sample": [
+        11.0,
+        9.0
+      ]
+    },
+    {
+      "case": "空间 STORY",
+      "check": "固定透视角度及视场",
+      "ok": true,
+      "sample": [
+        -67.99999237060547,
+        34.5
+      ]
+    },
+    {
+      "case": "空间 R1",
+      "check": "由实际碰撞表面量得净尺寸",
+      "ok": true,
+      "sample": [
+        21.0,
+        17.0
+      ]
+    },
+    {
+      "case": "空间 R1",
+      "check": "固定透视角度及视场",
+      "ok": true,
+      "sample": [
+        -67.99999237060547,
+        34.5
+      ]
+    },
+    {
+      "case": "空间 R1",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R1.N02",
+        "R1.Left",
+        "R1.Right"
+      ]
+    },
+    {
+      "case": "空间 R1",
+      "check": "R1.N02 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(0.0, 0.0, -1.0)"
+      ]
+    },
+    {
+      "case": "空间 R1",
+      "check": "R1.Left 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-7.0, 0.0, -5.0)"
+      ]
+    },
+    {
+      "case": "空间 R1",
+      "check": "R1.Right 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(7.0, 0.0, -5.0)"
+      ]
+    },
+    {
+      "case": "空间 R2",
+      "check": "由实际碰撞表面量得净尺寸",
+      "ok": true,
+      "sample": [
+        21.0,
+        17.0
+      ]
+    },
+    {
+      "case": "空间 R2",
+      "check": "固定透视角度及视场",
+      "ok": true,
+      "sample": [
+        -67.99999237060547,
+        34.5
+      ]
+    },
+    {
+      "case": "空间 R2",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R2.N04",
+        "R2.N04-S",
+        "R2.Flank"
+      ]
+    },
+    {
+      "case": "空间 R2",
+      "check": "R2.N04 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-4.0, 0.0, -4.0)"
+      ]
+    },
+    {
+      "case": "空间 R2",
+      "check": "R2.N04-S 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(6.0, 0.0, -6.0)"
+      ]
+    },
+    {
+      "case": "空间 R2",
+      "check": "R2.Flank 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(7.0, 0.0, -2.0)"
+      ]
+    },
+    {
+      "case": "走廊 T1",
+      "check": "三格主廊与侧舱实测横断面",
+      "ok": true,
+      "sample": [
+        "(-1.5, 0.7, -8.0)",
+        "(1.5, 0.7, -8.0)"
+      ]
+    },
+    {
+      "case": "走廊 T2",
+      "check": "三格主廊与侧舱实测横断面",
+      "ok": true,
+      "sample": [
+        "(-1.5, 0.7, -8.0)",
+        "(1.5, 0.7, -8.0)"
+      ]
+    },
+    {
+      "case": "走廊 LINK-02",
+      "check": "三格主廊与侧舱实测横断面",
+      "ok": true,
+      "sample": [
+        "(-4.5, 0.7, 0.0)",
+        "(1.5, 0.7, 0.0)"
+      ]
+    },
+    {
+      "case": "走廊 LINK-02",
+      "check": "侧舱纵深实测三格",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "走廊 LINK-02",
+      "check": "CLEANER 可连续走入侧舱",
+      "ok": true,
+      "sample": "(-2.6, 0.0, 0.0)"
+    },
+    {
+      "case": "走廊 LINK-03",
+      "check": "三格主廊与侧舱实测横断面",
+      "ok": true,
+      "sample": [
+        "(-4.5, 0.7, 0.0)",
+        "(1.5, 0.7, 0.0)"
+      ]
+    },
+    {
+      "case": "走廊 LINK-03",
+      "check": "侧舱纵深实测三格",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "走廊 LINK-03",
+      "check": "CLEANER 可连续走入侧舱",
+      "ok": true,
+      "sample": "(-2.6, 0.0, 0.0)"
+    },
+    {
+      "case": "走廊 LINK-03",
+      "check": "P4-B 末端位于区域 Z=-35.5",
+      "ok": true,
+      "sample": "(0.0, 0.7, -2.5)"
+    },
+    {
+      "case": "T1 封锁与解除",
+      "check": "付费闪避不能穿过封锁门槛",
+      "ok": true,
+      "sample": "(0.0, 0.0, -6.069)"
+    },
+    {
+      "case": "T1 封锁与解除",
+      "check": "门解锁即解除物理阻挡，冻结分解效果从三块门开始",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "T1 封锁与解除",
+      "check": "0.30 秒后残片回收",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "T1 封锁与解除",
+      "check": "解锁后同一物理空间连续越过两端门槛",
+      "ok": true,
+      "sample": "(0.0, 0.0, -11.419)"
+    },
+    {
+      "case": "T1 封锁与解除",
+      "check": "坐标重设前后相机在区域坐标中连续",
+      "ok": true,
+      "sample": [
+        "(0.0, 27.02079, -4.544799)",
+        "(0.0, 27.02079, 12.4552)"
+      ]
+    },
+    {
+      "case": "T1 封锁与解除",
+      "check": "同一窗口坐标在移动相机与换帧后仍投向同一地面点",
+      "ok": true,
+      "sample": [
+        "(0.0, 0.0, -15.46191)",
+        "(0.0, 0.0, 1.538093)"
+      ]
+    },
+    {
+      "case": "R2 地面与闪避",
+      "check": "伤害格直接生效",
+      "ok": true,
+      "sample": 4
+    },
+    {
+      "case": "R2 地面与闪避",
+      "check": "同刻付费闪避免伤",
+      "ok": true,
+      "sample": [
+        5,
+        80.13333333333334
+      ]
+    },
+    {
+      "case": "R2 地面与闪避",
+      "check": "实际惯性地面改变普通加速度",
+      "ok": true,
+      "sample": [
+        0.45,
+        "(0.36, 0.0, 0.0)"
+      ]
+    },
+    {
+      "case": "R2 地面与闪避",
+      "check": "惯性地面保留闪避速度",
+      "ok": true,
+      "sample": "(20.00001, 0.0, 0.0)"
+    },
+    {
+      "case": "R2 部位及伤害",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R2.N04",
+        "R2.N04-S",
+        "R2.Flank"
+      ]
+    },
+    {
+      "case": "R2 部位及伤害",
+      "check": "R2.N04 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-4.0, 0.0, -4.0)"
+      ]
+    },
+    {
+      "case": "R2 部位及伤害",
+      "check": "R2.N04-S 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(6.0, 0.0, -6.0)"
+      ]
+    },
+    {
+      "case": "R2 部位及伤害",
+      "check": "R2.Flank 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(7.0, 0.0, -2.0)"
+      ]
+    },
+    {
+      "case": "R2 部位及伤害",
+      "check": "实际命中白锥仍有 1 HP",
+      "ok": true,
+      "sample": 1
+    },
+    {
+      "case": "R2 部位及伤害",
+      "check": "一次有效黑体受击并完成零净化歼灭",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "R1 最后一锚与致死同刻",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R1.N02",
+        "R1.Left",
+        "R1.Right"
+      ]
+    },
+    {
+      "case": "R1 最后一锚与致死同刻",
+      "check": "R1.N02 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(0.0, 0.0, -1.0)"
+      ]
+    },
+    {
+      "case": "R1 最后一锚与致死同刻",
+      "check": "R1.Left 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-7.0, 0.0, -5.0)"
+      ]
+    },
+    {
+      "case": "R1 最后一锚与致死同刻",
+      "check": "R1.Right 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(7.0, 0.0, -5.0)"
+      ]
+    },
+    {
+      "case": "R1 最后一锚与致死同刻",
+      "check": "歼灭并递归净化 B/C 后只缺 A",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "R1 最后一锚与致死同刻",
+      "check": "真实净化满足最后锚点与同刻命中优先失败",
+      "ok": true,
+      "sample": [
+        2.916666666666661,
+        {
+          "d04": "A",
+          "deadline_left": -1.0,
+          "integrity": 6,
+          "node_first": false,
+          "period": 8.0,
+          "reason": "player_dead",
+          "required": [
+            "R1.Left",
+            "R1.N02",
+            "R1.Right"
+          ],
+          "room": "R1",
+          "sealed": true,
+          "spread_left": -1.0,
+          "status": "failure",
+          "terminal_at": 2.916666666666661
+        },
+        0
+      ]
+    },
+    {
+      "case": "H-01 净化、边界与满血",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R1.N02",
+        "R1.Left",
+        "R1.Right"
+      ]
+    },
+    {
+      "case": "H-01 净化、边界与满血",
+      "check": "R1.N02 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        3,
+        "(0.0, 0.0, -1.0)"
+      ]
+    },
+    {
+      "case": "H-01 净化、边界与满血",
+      "check": "R1.Left 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-7.0, 0.0, -5.0)"
+      ]
+    },
+    {
+      "case": "H-01 净化、边界与满血",
+      "check": "R1.Right 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(7.0, 0.0, -5.0)"
+      ]
+    },
+    {
+      "case": "H-01 净化、边界与满血",
+      "check": "5 格走廊的修复舱可从上游提前净化",
+      "ok": true,
+      "sample": [
+        "conditional",
+        "(-3.0, 0.0, -7.8)"
+      ]
+    },
+    {
+      "case": "H-01 净化、边界与满血",
+      "check": "实际完成上游任务后才可领取",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "H-01 净化、边界与满血",
+      "check": "1.1 处满血保留奖励",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "H-01 净化、边界与满血",
+      "check": "1.101 处不消耗",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "H-01 净化、边界与满血",
+      "check": "1.1 边界自动 +1 且停留不重复",
+      "ok": true,
+      "sample": [
+        4,
+        "spent"
+      ]
+    },
+    {
+      "case": "H-02 净化、边界与满血",
+      "check": "安全部署且全部必要目标登记",
+      "ok": true,
+      "sample": [
+        "R2.N04",
+        "R2.N04-S",
+        "R2.Flank"
+      ]
+    },
+    {
+      "case": "H-02 净化、边界与满血",
+      "check": "R2.N04 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(-4.0, 0.0, -4.0)"
+      ]
+    },
+    {
+      "case": "H-02 净化、边界与满血",
+      "check": "R2.N04-S 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(6.0, 0.0, -6.0)"
+      ]
+    },
+    {
+      "case": "H-02 净化、边界与满血",
+      "check": "R2.Flank 配置生命及实际点位",
+      "ok": true,
+      "sample": [
+        1,
+        "(7.0, 0.0, -2.0)"
+      ]
+    },
+    {
+      "case": "H-02 净化、边界与满血",
+      "check": "5 格走廊的修复舱可从上游提前净化",
+      "ok": true,
+      "sample": [
+        "conditional",
+        "(-3.0, 0.0, -7.8)"
+      ]
+    },
+    {
+      "case": "H-02 净化、边界与满血",
+      "check": "实际完成上游任务后才可领取",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "H-02 净化、边界与满血",
+      "check": "1.1 处满血保留奖励",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "H-02 净化、边界与满血",
+      "check": "1.101 处不消耗",
+      "ok": true,
+      "sample": null
+    },
+    {
+      "case": "H-02 净化、边界与满血",
+      "check": "1.1 边界自动 +1 且停留不重复",
+      "ok": true,
+      "sample": [
+        4,
+        "spent"
+      ]
+    }
+  ],
+  "engine": "4.7.2-stable (official)",
+  "events": [
+    {
+      "card": "R2",
+      "case": "R2 地面与闪避",
+      "event": {
+        "amount": 1,
+        "id": 0,
+        "initial_overlap_or_touch": true,
+        "part": "player_hurt",
+        "position": "(-4.0, 0.0, 0.0)",
+        "relative_velocity": "(0.0, 0.0, 0.0)",
+        "source_center": "(-4.0, 0.0, 0.0)",
+        "target": "R2.A/(0, 0)",
+        "time": 0.0,
+        "type": "contact",
+        "witness_xz": "(-4.0, 0.0)"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 地面与闪避",
+      "event": {
+        "amount": 1,
+        "hp": 4,
+        "sources": [
+          {
+            "damage": 1,
+            "shot": 0,
+            "target": "R2.A/(0, 0)"
+          }
+        ],
+        "time": 0.0,
+        "type": "damage"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 地面与闪避",
+      "event": {
+        "amount": 1,
+        "id": 0,
+        "initial_overlap_or_touch": true,
+        "part": "player_hurt",
+        "position": "(-4.0, 0.0, 0.0)",
+        "relative_velocity": "(-19.99999, 0.0, 0.0)",
+        "source_center": "(-4.0, 0.0, 0.0)",
+        "target": "R2.A/(0, 0)",
+        "time": 0.0,
+        "type": "contact",
+        "witness_xz": "(-4.0, 0.0)"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 地面与闪避",
+      "event": {
+        "amount": 1,
+        "id": 0,
+        "initial_overlap_or_touch": true,
+        "part": "player_hurt",
+        "position": "(-4.0, 0.0, 0.0)",
+        "relative_velocity": "(-19.99999, 0.0, 0.0)",
+        "source_center": "(-4.0, 0.0, 0.0)",
+        "target": "R2.A/(0, 0)",
+        "time": 0.0,
+        "type": "immune",
+        "witness_xz": "(-4.0, 0.0)"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "damage": 1,
+        "direction": "(0.0, 0.0, 1.0)",
+        "expires": 1.6,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(6.0, 0.58, -7.15)",
+        "speed": 16.0,
+        "time": 0.0,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "amount": 0,
+        "born_inside": false,
+        "hp": 1,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "white",
+        "parts": [
+          "white"
+        ],
+        "position": "(6.0, 0.58, -6.562156)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "white": "(1.914299, 0.0, 13.82979)"
+        },
+        "root_relative_velocity": "(1.310062, 0.0, 13.75418)",
+        "target": "R2.N04-S",
+        "target_angular_velocity": "(0.0, 1.570796, 0.0)",
+        "target_pose": "[X: (0.998335, 0.0, -0.057679), Y: (0.0, 1.0, 0.0), Z: (0.057679, 0.0, 0.998335), O: (5.951868, 0.0, -5.917488)]",
+        "time": 0.036740287144978845,
+        "type": "target_hit",
+        "witness_xyz_by_part": {
+          "white": "(6.0, 0.47, -6.302157)"
+        },
+        "witness_xz_by_part": {
+          "white": "(6.0, -6.302157)"
+        }
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "id": 1,
+        "kind": "player",
+        "position": "(6.0, 0.58, -6.562156)",
+        "reason": "white",
+        "time": 0.036740287144978845,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "damage": 1,
+        "direction": "(0.287348, 0.0, 0.957826)",
+        "expires": 1.6833333333333333,
+        "faction": "player",
+        "id": 2,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-4.215511, 0.58, -4.718369)",
+        "speed": 16.0,
+        "time": 0.08333333333333333,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 2,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(-4.148316, 0.58, -4.494385)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(3.735527, 0.0, 12.45174)"
+        },
+        "root_relative_velocity": "(3.735527, 0.0, 12.45174)",
+        "target": "R2.N04",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (-0.957826, 0.0, 0.287348), Y: (0.0, 1.0, 0.0), Z: (-0.287348, 0.0, -0.957826), O: (-3.915564, 0.0, -3.718546)]",
+        "time": 0.09794873475441418,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(-4.073606, -4.24535)"
+        }
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "id": 2,
+        "kind": "player",
+        "position": "(-4.148316, 0.58, -4.494385)",
+        "reason": "black",
+        "time": 0.09794873475441418,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "target": "R2.N04",
+        "time": 0.09794873475441418,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "damage": 1,
+        "direction": "(-0.284015, 0.0, -0.95882)",
+        "expires": 1.7833333333333334,
+        "faction": "player",
+        "id": 3,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(6.043837, 0.58, -4.629447)",
+        "speed": 16.0,
+        "time": 0.18333333333333332,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 3,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(6.014707, 0.58, -4.727787)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(-4.220694, 0.0, -17.45503)"
+        },
+        "root_relative_velocity": "(-3.234183, 0.0, -17.58693)",
+        "target": "R2.N04-S",
+        "target_angular_velocity": "(0.0, 1.570795, 0.0)",
+        "target_pose": "[X: (0.955911, 0.0, -0.293655), Y: (0.0, 1.0, 0.0), Z: (0.293655, 0.0, 0.955911), O: (5.751424, 0.0, -5.573871)]",
+        "time": 0.18974359830220539,
+        "type": "target_hit",
+        "witness_xyz_by_part": {
+          "black": "(5.835393, 0.58, -4.945838)"
+        },
+        "witness_xz_by_part": {
+          "black": "(5.835393, -4.945838)"
+        }
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "id": 3,
+        "kind": "player",
+        "position": "(6.014707, 0.58, -4.727787)",
+        "reason": "black",
+        "time": 0.18974359830220539,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "target": "R2.N04-S",
+        "time": 0.18974359830220539,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "damage": 1,
+        "direction": "(-0.707107, 0.0, 0.707107)",
+        "expires": 1.8833333333333333,
+        "faction": "player",
+        "id": 4,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(7.106062, 0.58, -2.106066)",
+        "speed": 16.0,
+        "time": 0.2833333333333333,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 4,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(6.940708, 0.58, -1.940712)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(-9.192371, 0.0, 9.192391)"
+        },
+        "root_relative_velocity": "(-9.192371, 0.0, 9.192391)",
+        "target": "R2.Flank",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (-0.707107, 0.0, -0.707107), Y: (0.0, 1.0, 0.0), Z: (0.707107, 0.0, -0.707107), O: (6.367951, 0.0, -1.367956)]",
+        "time": 0.29794871038351256,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(6.75686, -1.756864)"
+        }
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "id": 4,
+        "kind": "player",
+        "position": "(6.940708, 0.58, -1.940712)",
+        "reason": "black",
+        "time": 0.29794871038351256,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "target": "R2.Flank",
+        "time": 0.29794871038351256,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "R2 部位及伤害",
+      "event": {
+        "integrity": 6,
+        "reason": "goals_completed",
+        "room": "R2",
+        "status": "success",
+        "time": 0.29794871038351256,
+        "type": "mission_terminal"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "change": {
+          "changed": [
+            "R1.B",
+            "R1.C"
+          ],
+          "direct": [
+            "R1.B"
+          ],
+          "removed": {
+            "R1.B": [
+              "(0, -1)",
+              "(-1, 0)",
+              "(0, 0)",
+              "(1, 0)",
+              "(0, 1)"
+            ],
+            "R1.C": [
+              "(0, -1)",
+              "(-1, 0)",
+              "(0, 0)",
+              "(1, 0)",
+              "(0, 1)"
+            ]
+          },
+          "visited": [
+            "R1.B",
+            "R1.C"
+          ]
+        },
+        "id": -1,
+        "time": 0.0,
+        "type": "infection_pulse"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "center": "(2.0, 0.0, -3.0)",
+        "cleared_ids": [],
+        "radius": 4.5,
+        "time": 0.0,
+        "type": "pulse"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "damage": 1,
+        "direction": "(0.0, 0.0, -1.0)",
+        "expires": 1.6166666666666667,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, 0.0)",
+        "speed": 16.0,
+        "time": 0.016666666666666666,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 2,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(0.0, 0.58, -0.24)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(0.0, 0.0, -16.0)"
+        },
+        "root_relative_velocity": "(0.0, 0.0, -16.0)",
+        "target": "R1.N02",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, -1.0)]",
+        "time": 0.03166666648040216,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(0.0, -0.5)"
+        }
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "id": 1,
+        "kind": "player",
+        "position": "(0.0, 0.58, -0.24)",
+        "reason": "black",
+        "time": 0.03166666648040216,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "damage": 1,
+        "direction": "(0.0, 0.0, -1.0)",
+        "expires": 1.7166666666666668,
+        "faction": "player",
+        "id": 2,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, 0.0)",
+        "speed": 16.0,
+        "time": 0.11666666666666665,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 1,
+        "id": 2,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(0.0, 0.58, -0.24)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(0.0, 0.0, -16.0)"
+        },
+        "root_relative_velocity": "(0.0, 0.0, -16.0)",
+        "target": "R1.N02",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, -1.0)]",
+        "time": 0.13166666648040215,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(0.0, -0.5)"
+        }
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "id": 2,
+        "kind": "player",
+        "position": "(0.0, 0.58, -0.24)",
+        "reason": "black",
+        "time": 0.13166666648040215,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "damage": 1,
+        "direction": "(0.0, 0.0, -1.0)",
+        "expires": 1.8166666666666667,
+        "faction": "player",
+        "id": 3,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, 0.0)",
+        "speed": 16.0,
+        "time": 0.21666666666666665,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 3,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(0.0, 0.58, -0.24)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(0.0, 0.0, -16.0)"
+        },
+        "root_relative_velocity": "(0.0, 0.0, -16.0)",
+        "target": "R1.N02",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, -1.0)]",
+        "time": 0.23166666648040213,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(0.0, -0.5)"
+        }
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "id": 3,
+        "kind": "player",
+        "position": "(0.0, 0.58, -0.24)",
+        "reason": "black",
+        "time": 0.23166666648040213,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "target": "R1.N02",
+        "time": 0.23166666648040213,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "damage": 1,
+        "direction": "(0.976187, 0.0, 0.21693)",
+        "expires": 1.9166666666666667,
+        "faction": "player",
+        "id": 4,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-7.976187, 0.58, -5.21693)",
+        "speed": 16.0,
+        "time": 0.31666666666666665,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 4,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(-7.790711, 0.58, -5.175714)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(15.61899, 0.0, 3.470888)"
+        },
+        "root_relative_velocity": "(15.61899, 0.0, 3.470888)",
+        "target": "R1.Left",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (-0.216931, 0.0, 0.976187), Y: (0.0, 1.0, 0.0), Z: (-0.976187, 0.0, -0.216931), O: (-7.0, 0.0, -5.0)]",
+        "time": 0.3285416847110567,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(-7.536903, -5.119312)"
+        }
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "id": 4,
+        "kind": "player",
+        "position": "(-7.790711, 0.58, -5.175714)",
+        "reason": "black",
+        "time": 0.3285416847110567,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "target": "R1.Left",
+        "time": 0.3285416847110567,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "damage": 1,
+        "direction": "(-0.928477, 0.0, 0.371391)",
+        "expires": 2.0166666666666666,
+        "faction": "player",
+        "id": 5,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(7.928477, 0.58, -5.371391)",
+        "speed": 16.0,
+        "time": 0.41666666666666663,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 5,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(7.752066, 0.58, -5.300827)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(-14.85563, 0.0, 5.94225)"
+        },
+        "root_relative_velocity": "(-14.85563, 0.0, 5.94225)",
+        "target": "R1.Right",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (-0.371391, 0.0, -0.928477), Y: (0.0, 1.0, 0.0), Z: (0.928477, 0.0, -0.371391), O: (7.0, 0.0, -5.0)]",
+        "time": 0.42854167490886635,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(7.510662, -5.204265)"
+        }
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "id": 5,
+        "kind": "player",
+        "position": "(7.752066, 0.58, -5.300827)",
+        "reason": "black",
+        "time": 0.42854167490886635,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "target": "R1.Right",
+        "time": 0.42854167490886635,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "damage": 5,
+        "direction": "(0.0, 0.0, 1.0)",
+        "expires": 7.7166666666666615,
+        "faction": "enemy",
+        "id": 6,
+        "interceptable": false,
+        "kind": "n",
+        "position": "(-3.54, 0.58, -3.0)",
+        "speed": 0.0,
+        "time": 2.916666666666661,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "id": 6,
+        "kind": "n",
+        "position": "(-3.54, 0.58, -3.0)",
+        "time": 2.916666666666661,
+        "type": "graze_enter"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "change": {
+          "changed": [
+            "R1.A"
+          ],
+          "direct": [
+            "R1.A",
+            "R1.C"
+          ],
+          "removed": {
+            "R1.A": [
+              "(0, -1)",
+              "(-1, 0)",
+              "(0, 0)",
+              "(1, 0)",
+              "(0, 1)"
+            ]
+          },
+          "visited": [
+            "R1.A",
+            "R1.C"
+          ]
+        },
+        "id": -2,
+        "time": 2.916666666666661,
+        "type": "infection_pulse"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "center": "(-3.54, 0.0, -3.0)",
+        "cleared_ids": [],
+        "radius": 4.5,
+        "time": 2.916666666666661,
+        "type": "pulse"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "amount": 5,
+        "id": 6,
+        "initial_overlap_or_touch": true,
+        "part": "player_hurt",
+        "position": "(-3.54, 0.0, -3.0)",
+        "relative_velocity": "(0.0, 0.0, 0.0)",
+        "shot_position": "(-3.54, 0.58, -3.0)",
+        "source_center": "(-3.54, 0.58, -3.0)",
+        "target": "",
+        "time": 2.916666666666661,
+        "type": "contact",
+        "witness_xz": "(-3.54, -3.0)"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "amount": 5,
+        "hp": 0,
+        "sources": [
+          {
+            "damage": 5,
+            "shot": 6,
+            "target": ""
+          }
+        ],
+        "time": 2.916666666666661,
+        "type": "damage"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "entered": 2.916666666666661,
+        "id": 6,
+        "kind": "n",
+        "reason": "player_hit",
+        "time": 2.916666666666661,
+        "type": "graze_rejected"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "id": 6,
+        "kind": "n",
+        "position": "(-3.54, 0.58, -3.0)",
+        "reason": "player_hit",
+        "time": 2.916666666666661,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "hp": 0,
+        "time": 2.916666666666661,
+        "type": "death"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "R1 最后一锚与致死同刻",
+      "event": {
+        "integrity": 6,
+        "reason": "player_dead",
+        "room": "R1",
+        "status": "failure",
+        "time": 2.916666666666661,
+        "type": "mission_terminal"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "change": {
+          "changed": [
+            "R1.C",
+            "LINK-02.H-01"
+          ],
+          "direct": [
+            "LINK-02.H-01"
+          ],
+          "removed": {
+            "LINK-02.H-01": [],
+            "R1.C": [
+              "(0, -1)"
+            ]
+          },
+          "visited": [
+            "LINK-02.H-01"
+          ]
+        },
+        "id": -1,
+        "time": 0.0,
+        "type": "infection_pulse"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "center": "(-3.0, 0.0, -7.8)",
+        "cleared_ids": [],
+        "radius": 4.5,
+        "time": 0.0,
+        "type": "pulse"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "damage": 1,
+        "direction": "(0.0, 0.0, -1.0)",
+        "expires": 1.6166666666666667,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, 0.0)",
+        "speed": 16.0,
+        "time": 0.016666666666666666,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 2,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(0.0, 0.58, -0.24)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(0.0, 0.0, -16.0)"
+        },
+        "root_relative_velocity": "(0.0, 0.0, -16.0)",
+        "target": "R1.N02",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, -1.0)]",
+        "time": 0.03166666648040216,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(0.0, -0.5)"
+        }
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "id": 1,
+        "kind": "player",
+        "position": "(0.0, 0.58, -0.24)",
+        "reason": "black",
+        "time": 0.03166666648040216,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "damage": 1,
+        "direction": "(0.0, 0.0, -1.0)",
+        "expires": 1.7166666666666668,
+        "faction": "player",
+        "id": 2,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, 0.0)",
+        "speed": 16.0,
+        "time": 0.11666666666666665,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 1,
+        "id": 2,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(0.0, 0.58, -0.24)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(0.0, 0.0, -16.0)"
+        },
+        "root_relative_velocity": "(0.0, 0.0, -16.0)",
+        "target": "R1.N02",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, -1.0)]",
+        "time": 0.13166666648040215,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(0.0, -0.5)"
+        }
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "id": 2,
+        "kind": "player",
+        "position": "(0.0, 0.58, -0.24)",
+        "reason": "black",
+        "time": 0.13166666648040215,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "damage": 1,
+        "direction": "(0.0, 0.0, -1.0)",
+        "expires": 1.8166666666666667,
+        "faction": "player",
+        "id": 3,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(0.0, 0.58, 0.0)",
+        "speed": 16.0,
+        "time": 0.21666666666666665,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 3,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(0.0, 0.58, -0.24)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(0.0, 0.0, -16.0)"
+        },
+        "root_relative_velocity": "(0.0, 0.0, -16.0)",
+        "target": "R1.N02",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (1.0, 0.0, 0.0), Y: (0.0, 1.0, 0.0), Z: (0.0, 0.0, 1.0), O: (0.0, 0.0, -1.0)]",
+        "time": 0.23166666648040213,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(0.0, -0.5)"
+        }
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "id": 3,
+        "kind": "player",
+        "position": "(0.0, 0.58, -0.24)",
+        "reason": "black",
+        "time": 0.23166666648040213,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "target": "R1.N02",
+        "time": 0.23166666648040213,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "damage": 1,
+        "direction": "(0.819232, 0.0, -0.573462)",
+        "expires": 1.9166666666666667,
+        "faction": "player",
+        "id": 4,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-7.819232, 0.58, -4.426538)",
+        "speed": 16.0,
+        "time": 0.31666666666666665,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 4,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(-7.663578, 0.58, -4.535495)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(13.10771, 0.0, -9.175399)"
+        },
+        "root_relative_velocity": "(13.10771, 0.0, -9.175399)",
+        "target": "R1.Left",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (0.573462, 0.0, 0.819232), Y: (0.0, 1.0, 0.0), Z: (-0.819232, 0.0, 0.573462), O: (-7.0, 0.0, -5.0)]",
+        "time": 0.32854168021740787,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(-7.450577, -4.684596)"
+        }
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "id": 4,
+        "kind": "player",
+        "position": "(-7.663578, 0.58, -4.535495)",
+        "reason": "black",
+        "time": 0.32854168021740787,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "target": "R1.Left",
+        "time": 0.32854168021740787,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "damage": 1,
+        "direction": "(-0.962964, 0.0, -0.26963)",
+        "expires": 2.0166666666666666,
+        "faction": "player",
+        "id": 5,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(7.962964, 0.58, -4.73037)",
+        "speed": 16.0,
+        "time": 0.41666666666666663,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 5,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(7.780001, 0.58, -4.7816)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(-15.40742, 0.0, -4.31408)"
+        },
+        "root_relative_velocity": "(-15.40742, 0.0, -4.31408)",
+        "target": "R1.Right",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (0.26963, 0.0, -0.962964), Y: (0.0, 1.0, 0.0), Z: (0.962964, 0.0, 0.26963), O: (7.0, 0.0, -5.0)]",
+        "time": 0.42854167858760694,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(7.52963, -4.851704)"
+        }
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "id": 5,
+        "kind": "player",
+        "position": "(7.780001, 0.58, -4.7816)",
+        "reason": "black",
+        "time": 0.42854167858760694,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "target": "R1.Right",
+        "time": 0.42854167858760694,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "change": {
+          "changed": [
+            "R1.A",
+            "R1.C"
+          ],
+          "direct": [
+            "R1.A",
+            "R1.C"
+          ],
+          "removed": {
+            "R1.A": [
+              "(0, -1)",
+              "(-1, 0)",
+              "(0, 0)",
+              "(1, 0)",
+              "(0, 1)"
+            ],
+            "R1.C": [
+              "(-1, 0)",
+              "(0, 0)",
+              "(1, 0)",
+              "(0, 1)"
+            ]
+          },
+          "visited": [
+            "R1.A",
+            "R1.C"
+          ]
+        },
+        "id": -2,
+        "time": 2.5166666666666626,
+        "type": "infection_pulse"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "center": "(-3.823111, 0.0, -0.556615)",
+        "cleared_ids": [],
+        "radius": 4.5,
+        "time": 2.5166666666666626,
+        "type": "pulse"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "change": {
+          "changed": [
+            "R1.B"
+          ],
+          "direct": [
+            "R1.B"
+          ],
+          "removed": {
+            "R1.B": [
+              "(0, -1)",
+              "(-1, 0)",
+              "(0, 0)",
+              "(1, 0)",
+              "(0, 1)"
+            ]
+          },
+          "visited": [
+            "R1.B",
+            "R1.C"
+          ]
+        },
+        "id": -3,
+        "time": 5.033333333333321,
+        "type": "infection_pulse"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "center": "(3.443399, 0.0, -2.568931)",
+        "cleared_ids": [],
+        "radius": 4.5,
+        "time": 5.033333333333321,
+        "type": "pulse"
+      }
+    },
+    {
+      "card": "R1",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "integrity": 6,
+        "reason": "goals_completed",
+        "room": "R1",
+        "status": "success",
+        "time": 5.033333333333321,
+        "type": "mission_terminal"
+      }
+    },
+    {
+      "card": "LINK-02",
+      "case": "H-01 净化、边界与满血",
+      "event": {
+        "before": 3,
+        "function_id": "H-01",
+        "hp": 4,
+        "max_hp": 5,
+        "time": 0.0,
+        "type": "function_claimed"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "change": {
+          "changed": [
+            "LINK-03.H-02"
+          ],
+          "direct": [
+            "LINK-03.H-02"
+          ],
+          "removed": {
+            "LINK-03.H-02": []
+          },
+          "visited": [
+            "LINK-03.H-02"
+          ]
+        },
+        "id": -1,
+        "time": 0.0,
+        "type": "infection_pulse"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "center": "(-3.0, 0.0, -7.8)",
+        "cleared_ids": [],
+        "radius": 4.5,
+        "time": 0.0,
+        "type": "pulse"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "damage": 1,
+        "direction": "(0.254493, 0.0, -0.967075)",
+        "expires": 1.6166666666666667,
+        "faction": "player",
+        "id": 1,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(-4.241769, 0.58, -3.081279)",
+        "speed": 16.0,
+        "time": 0.016666666666666666,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 1,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(-4.182257, 0.58, -3.307426)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(3.308415, 0.0, -12.57197)"
+        },
+        "root_relative_velocity": "(3.308415, 0.0, -12.57197)",
+        "target": "R2.N04",
+        "target_angular_velocity": "(0.0, 0.0, 0.0)",
+        "target_pose": "[X: (0.967074, 0.0, 0.254493), Y: (0.0, 1.0, 0.0), Z: (-0.254493, 0.0, 0.967074), O: (-3.976117, 0.0, -4.090756)]",
+        "time": 0.03128203623982552,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(-4.116088, -3.558865)"
+        }
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "id": 1,
+        "kind": "player",
+        "position": "(-4.182257, 0.58, -3.307426)",
+        "reason": "black",
+        "time": 0.03128203623982552,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "target": "R2.N04",
+        "time": 0.03128203623982552,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "damage": 1,
+        "direction": "(-0.182236, 0.0, -0.983255)",
+        "expires": 1.7166666666666668,
+        "faction": "player",
+        "id": 2,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(5.884792, 0.58, -5.076232)",
+        "speed": 16.0,
+        "time": 0.11666666666666665,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 2,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(5.862709, 0.58, -5.195384)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(-1.359572, 0.0, -15.18461)"
+        },
+        "root_relative_velocity": "(-0.366254, 0.0, -15.22219)",
+        "target": "R2.N04-S",
+        "target_angular_velocity": "(0.0, 1.570796, 0.0)",
+        "target_pose": "[X: (0.981017, 0.0, -0.19392), Y: (0.0, 1.0, 0.0), Z: (0.19392, 0.0, 0.981017), O: (5.683247, 0.0, -6.063349)]",
+        "time": 0.12424044609069823,
+        "type": "target_hit",
+        "witness_xyz_by_part": {
+          "black": "(5.70717, 0.58, -5.430983)"
+        },
+        "witness_xz_by_part": {
+          "black": "(5.70717, -5.430983)"
+        }
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "id": 2,
+        "kind": "player",
+        "position": "(5.862709, 0.58, -5.195384)",
+        "reason": "black",
+        "time": 0.12424044609069823,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "target": "R2.N04-S",
+        "time": 0.12424044609069823,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "damage": 1,
+        "direction": "(-0.865031, 0.0, -0.501718)",
+        "expires": 1.8166666666666667,
+        "faction": "player",
+        "id": 3,
+        "interceptable": false,
+        "kind": "player",
+        "position": "(7.302762, 0.58, -1.824399)",
+        "speed": 16.0,
+        "time": 0.21666666666666665,
+        "type": "shot"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "amount": 1,
+        "born_inside": false,
+        "hp": 0,
+        "id": 3,
+        "initial_overlap_or_touch": false,
+        "part": "black",
+        "parts": [
+          "black"
+        ],
+        "position": "(7.100478, 0.58, -1.941724)",
+        "protected": false,
+        "relative_velocity_by_part": {
+          "black": "(-11.24541, 0.0, -6.522331)"
+        },
+        "root_relative_velocity": "(-11.24541, 0.0, -6.522334)",
+        "target": "R2.Flank",
+        "target_angular_velocity": "(0.0, 0.000007, 0.0)",
+        "target_pose": "[X: (0.501718, 0.0, -0.865031), Y: (0.0, 1.0, 0.0), Z: (0.865031, 0.0, 0.501718), O: (6.399802, 0.0, -2.348115)]",
+        "time": 0.23128203780929849,
+        "type": "target_hit",
+        "witness_xz_by_part": {
+          "black": "(6.87557, -2.07217)"
+        }
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "id": 3,
+        "kind": "player",
+        "position": "(7.100478, 0.58, -1.941724)",
+        "reason": "black",
+        "time": 0.23128203780929849,
+        "type": "exit"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "target": "R2.Flank",
+        "time": 0.23128203780929849,
+        "type": "target_death"
+      }
+    },
+    {
+      "card": "R2",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "integrity": 6,
+        "reason": "goals_completed",
+        "room": "R2",
+        "status": "success",
+        "time": 0.23128203780929849,
+        "type": "mission_terminal"
+      }
+    },
+    {
+      "card": "LINK-03",
+      "case": "H-02 净化、边界与满血",
+      "event": {
+        "before": 3,
+        "function_id": "H-02",
+        "hp": 4,
+        "max_hp": 5,
+        "time": 0.0,
+        "type": "function_claimed"
+      }
+    }
+  ],
+  "failures": []
+}

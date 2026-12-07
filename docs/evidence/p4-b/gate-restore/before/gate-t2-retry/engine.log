@@ -1,0 +1,4 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL T2 retry preserves closed southern gate on first restored state at ["T2", "prepare", "active", (0.0, -13.0), 5, ""] actual={ "before": { "T1": { "closed": false, "blocks": false, "visible": false }, "T2_ENTRY": { "closed": true, "blocks": true, "visible": true }, "T2": { "closed": true, "blocks": true, "visible": true }, "STORY_ENTRY": { "closed": false, "blocks": false, "visible": false } }, "after": { "T1": { "closed": false, "blocks": false, "visible": false }, "T2_ENTRY": { "closed": false, "blocks": false, "visible": false }, "T2": { "closed": true, "blocks": true, "visible": true }, "STORY_ENTRY": { "closed": false, "blocks": false, "visible": false } } }
+P4B_PROFILE gate-t2-retry 5 checks ["T2 retry preserves closed southern gate on first restored state"]

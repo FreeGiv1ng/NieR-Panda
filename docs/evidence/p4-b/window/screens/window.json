@@ -1,0 +1,55 @@
+{
+  "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cap": 60,
+  "display": "Windows",
+  "driver": "vulkan",
+  "engine": "4.7.2-stable (official)",
+  "msaa": 2,
+  "physics_hz": 60,
+  "releases": [
+    {
+      "account_closed": true,
+      "card": "STORY",
+      "combat_released": true,
+      "deployment_released": true,
+      "generation": 1,
+      "orphans": 0,
+      "room_released": true
+    }
+  ],
+  "renderer": "forward_plus",
+  "screenshots": {
+    "LINK-02-bay": 0,
+    "LINK-02-passage": 0,
+    "LINK-03-bay": 0,
+    "LINK-03-boundary": 0,
+    "LINK-03-passage": 0,
+    "R1-battle": 0,
+    "R1-clear": 0,
+    "R1-fire": 0,
+    "R1-prepare": 0,
+    "R2-battle": 0,
+    "R2-clear": 0,
+    "R2-prepare": 0,
+    "STORY-passage": 0,
+    "T1-battle": 0,
+    "T1-clear": 0,
+    "T2-battle": 0,
+    "T2-clear": 0,
+    "T2-prepare": 0,
+    "T2-ring-n": 0,
+    "T2-ring-y": 0,
+    "checkpoint": 0,
+    "extract": 0,
+    "reconstruct": 0
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "texture": [
+    1920,
+    1080
+  ],
+  "vsync": 1
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "case": "main-30",
+    "rows": 7515,
+    "changed_steps": 0,
+    "phases": {},
+    "gates": {},
+    "other_fields_identical": true
+  },
+  {
+    "case": "main-144",
+    "rows": 7515,
+    "changed_steps": 0,
+    "phases": {},
+    "gates": {},
+    "other_fields_identical": true
+  },
+  {
+    "case": "readback-30",
+    "rows": 14,
+    "changed_steps": 0,
+    "phases": {},
+    "gates": {},
+    "other_fields_identical": true
+  },
+  {
+    "case": "readback-144",
+    "rows": 14,
+    "changed_steps": 0,
+    "phases": {},
+    "gates": {},
+    "other_fields_identical": true
+  },
+  {
+    "case": "branches-60",
+    "rows": 23357,
+    "changed_steps": 198,
+    "phases": {
+      "STORY/passage": 120,
+      "STORY/extract": 78
+    },
+    "gates": {
+      "[('T2_ENTRY', None, True), ('STORY_ENTRY', True, None)]": 198
+    },
+    "other_fields_identical": true
+  },
+  {
+    "case": "direct-files",
+    "rows": 7822,
+    "changed_steps": 0,
+    "phases": {},
+    "gates": {},
+    "other_fields_identical": true
+  }
+]

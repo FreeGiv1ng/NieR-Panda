@@ -1,0 +1,374 @@
+[
+  {
+    "path": "combat-144/results.json",
+    "archive": "runs/combat-144/results.json",
+    "raw_bytes": 17503,
+    "raw_sha256": "af7c7fbb7c3e503e6fbef30b76855c09eccf83cfced131738c49e64c252d56c9",
+    "checks": 124,
+    "passed": 124,
+    "failures": [],
+    "steps": 528
+  },
+  {
+    "path": "combat-30/results.json",
+    "archive": "runs/combat-30/results.json",
+    "raw_bytes": 17502,
+    "raw_sha256": "48e71b515a7f0b4d11537fd3876dd3647a3b1530e7b1e1c249c56a272bd80b98",
+    "checks": 124,
+    "passed": 124,
+    "failures": [],
+    "steps": 528
+  },
+  {
+    "path": "cp01/confirm/results.json",
+    "archive": "runs/cp01/confirm/results.json",
+    "raw_bytes": 4498,
+    "raw_sha256": "cc340f7aecf408eff609277cd6fc81b69da21750a3e15dd79150baf8b74f4311",
+    "checks": 10,
+    "passed": 10,
+    "failures": [],
+    "steps": 28
+  },
+  {
+    "path": "cp01/confirm/trace.jsonl.gz",
+    "archive": "runs/cp01/confirm/trace.jsonl.gz",
+    "raw_bytes": 22801,
+    "raw_sha256": "2f88ecb77131ccf1f0290156b0d2af6aa953e4a4f65c790ba84058ba2cedc466"
+  },
+  {
+    "path": "cp01/processes.json",
+    "archive": "runs/cp01/processes.json",
+    "raw_bytes": 521,
+    "raw_sha256": "a4b3f0f826af6ab34c0288c6afbb81c46378fff10a0776c4c870fb4178f1895b"
+  },
+  {
+    "path": "cp01/restart-confirm/results.json",
+    "archive": "runs/cp01/restart-confirm/results.json",
+    "raw_bytes": 1146,
+    "raw_sha256": "f9d81ff721231264220278954297408d4ccf7ecde117fcb995e65c0c68473bb5",
+    "checks": 2,
+    "passed": 2,
+    "failures": [],
+    "steps": 0
+  },
+  {
+    "path": "cp01/restart-confirm/trace.jsonl.gz",
+    "archive": "runs/cp01/restart-confirm/trace.jsonl.gz",
+    "raw_bytes": 0,
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "cp03/cancel/results.json",
+    "archive": "runs/cp03/cancel/results.json",
+    "raw_bytes": 5898,
+    "raw_sha256": "04daa1ef1b70f3bebf2cab00e101afab540ce438ccb04fba6329bad18520b9d5",
+    "checks": 42,
+    "passed": 42,
+    "failures": [],
+    "steps": 2767
+  },
+  {
+    "path": "cp03/confirm/results.json",
+    "archive": "runs/cp03/confirm/results.json",
+    "raw_bytes": 8927,
+    "raw_sha256": "967d4e726b3b69bd8d6b6755bf54e4c97a0e171960cf8858b3ac435b252bff8b",
+    "checks": 50,
+    "passed": 50,
+    "failures": [],
+    "steps": 2767
+  },
+  {
+    "path": "cp03/processes.json",
+    "archive": "runs/cp03/processes.json",
+    "raw_bytes": 1551,
+    "raw_sha256": "3b53be0ee4af756a669d43c9ab01f38025457f0490913b721a9eb724494c6339"
+  },
+  {
+    "path": "cp03/restart-cancel/results.json",
+    "archive": "runs/cp03/restart-cancel/results.json",
+    "raw_bytes": 935,
+    "raw_sha256": "70a580010362bd2f614c7638bdf56621cdc2507fbacddd5706d95f2424e7dbd9",
+    "checks": 2,
+    "passed": 2,
+    "failures": [],
+    "steps": 0
+  },
+  {
+    "path": "cp03/restart-confirm/results.json",
+    "archive": "runs/cp03/restart-confirm/results.json",
+    "raw_bytes": 940,
+    "raw_sha256": "3f9b4e6adf6f783b672912f6c8f59e7e6c8fa658464107bbab56aa3b0c81e01d",
+    "checks": 2,
+    "passed": 2,
+    "failures": [],
+    "steps": 0
+  },
+  {
+    "path": "cp03/restart-skip/results.json",
+    "archive": "runs/cp03/restart-skip/results.json",
+    "raw_bytes": 931,
+    "raw_sha256": "bcca7bf8d967205e2f9d701b47b4d601517e800556015768c3b6a7ac0cb7b12d",
+    "checks": 2,
+    "passed": 2,
+    "failures": [],
+    "steps": 0
+  },
+  {
+    "path": "cp03/skip/results.json",
+    "archive": "runs/cp03/skip/results.json",
+    "raw_bytes": 6090,
+    "raw_sha256": "291db70518d7b47321d8d3109232a4e8b4f1b7d463113a5ed8d0b8cf690ae1c4",
+    "checks": 43,
+    "passed": 43,
+    "failures": [],
+    "steps": 2767
+  },
+  {
+    "path": "d/144/results.json",
+    "archive": "runs/d/144/results.json",
+    "raw_bytes": 15943,
+    "raw_sha256": "8b6be8f3375cc97d1abdc4eb9ee374f6542e901652b6e850da2110767f6f28e1",
+    "checks": 69,
+    "passed": 69,
+    "failures": [],
+    "steps": 502
+  },
+  {
+    "path": "d/30/results.json",
+    "archive": "runs/d/30/results.json",
+    "raw_bytes": 15942,
+    "raw_sha256": "30a2e3fa3e2c9d1285b1a3276e785fc301eb614def82730e64f8f11a6443ca2d",
+    "checks": 69,
+    "passed": 69,
+    "failures": [],
+    "steps": 502
+  },
+  {
+    "path": "d/comparison.json",
+    "archive": "runs/d/comparison.json",
+    "raw_bytes": 619,
+    "raw_sha256": "a31446ce7bd8573e3a2f1b9784cecabd188655acef53b8e585bf4a1fa3220e28"
+  },
+  {
+    "path": "dash-144/results.json",
+    "archive": "runs/dash-144/results.json",
+    "raw_bytes": 44323,
+    "raw_sha256": "f59a57b07e65b37f7f9c12f72198f57720772453258cf33283eff57ddc2e14a9",
+    "checks": 153,
+    "passed": 153,
+    "failures": [],
+    "steps": null,
+    "scenarios": 26
+  },
+  {
+    "path": "dash-30/results.json",
+    "archive": "runs/dash-30/results.json",
+    "raw_bytes": 44323,
+    "raw_sha256": "f59a57b07e65b37f7f9c12f72198f57720772453258cf33283eff57ddc2e14a9",
+    "checks": 153,
+    "passed": 153,
+    "failures": [],
+    "steps": null,
+    "scenarios": 26
+  },
+  {
+    "path": "e/144/results.json",
+    "archive": "runs/e/144/results.json",
+    "raw_bytes": 25499,
+    "raw_sha256": "373e9c1dc0c6804861036092d37a86c6bd208a2f06346f67f6d3d0e2c0be1d4b",
+    "checks": 278,
+    "passed": 278,
+    "failures": [],
+    "steps": 13823
+  },
+  {
+    "path": "e/30/results.json",
+    "archive": "runs/e/30/results.json",
+    "raw_bytes": 25498,
+    "raw_sha256": "44fff35483c8d5c1bf8d49eeeb30ee687b4a1869008b8a4cbc48648cc3ee8a51",
+    "checks": 278,
+    "passed": 278,
+    "failures": [],
+    "steps": 13823
+  },
+  {
+    "path": "e/comparison.json",
+    "archive": "runs/e/comparison.json",
+    "raw_bytes": 618,
+    "raw_sha256": "bff4b53408b8804864127af0d9c347b73190113d66c5558acc2fceb4afcc3745"
+  },
+  {
+    "path": "exits.json",
+    "archive": "runs/exits.json",
+    "raw_bytes": 1536,
+    "raw_sha256": "5538938634e95b5c74f0957b3f68220e5cddb39a1a4ab6f38c2092ce722202a8"
+  },
+  {
+    "path": "f-chain/144/results.json",
+    "archive": "runs/f-chain/144/results.json",
+    "raw_bytes": 12178,
+    "raw_sha256": "755535d0a5c69b3e0cd3c5457796a945cb5c86f398645327165d9214736ac2ad",
+    "checks": 139,
+    "passed": 139,
+    "failures": [],
+    "steps": 4713
+  },
+  {
+    "path": "f-chain/30/results.json",
+    "archive": "runs/f-chain/30/results.json",
+    "raw_bytes": 12177,
+    "raw_sha256": "a3dbceb3457afe7525a5a26b18fafc4447c917f8629e9e9669101e58f2be7edd",
+    "checks": 139,
+    "passed": 139,
+    "failures": [],
+    "steps": 4713
+  },
+  {
+    "path": "f-chain/comparison.json",
+    "archive": "runs/f-chain/comparison.json",
+    "raw_bytes": 511,
+    "raw_sha256": "192de653b74b1a8a15c51846b86cb2d194695c480f1545b9013803a41e74e474"
+  },
+  {
+    "path": "f-dash-independent/144/results.json",
+    "archive": "runs/f-dash-independent/144/results.json",
+    "raw_bytes": 3492,
+    "raw_sha256": "d102b013b994dc84be1043230c3271e64a8ea7e077eb5969143903fe0ac1a7fc",
+    "checks": 36,
+    "passed": 36,
+    "failures": [],
+    "steps": 2624
+  },
+  {
+    "path": "f-dash-independent/30/results.json",
+    "archive": "runs/f-dash-independent/30/results.json",
+    "raw_bytes": 3492,
+    "raw_sha256": "f9f5a52b763372cf63dd8fb78b3873d8ada8796465e2fd4b1c513cb5b77afdcb",
+    "checks": 36,
+    "passed": 36,
+    "failures": [],
+    "steps": 2624
+  },
+  {
+    "path": "f-dash-independent/comparison.json",
+    "archive": "runs/f-dash-independent/comparison.json",
+    "raw_bytes": 508,
+    "raw_sha256": "61e45cc466a47897522949e515c1cb2bd0bec80944eaac327dc34007747f438d"
+  },
+  {
+    "path": "f-edges/144/results.json",
+    "archive": "runs/f-edges/144/results.json",
+    "raw_bytes": 6346,
+    "raw_sha256": "aa3d659f8cddf4117e47de8faa0ad3881b1cdaa7395727566db1f95ffbd486f9",
+    "checks": 95,
+    "passed": 95,
+    "failures": [],
+    "steps": 6355
+  },
+  {
+    "path": "f-edges/30/results.json",
+    "archive": "runs/f-edges/30/results.json",
+    "raw_bytes": 6345,
+    "raw_sha256": "c454f8e77f3f813ce0ebd57f2f47f92669e0322825059910a6683d391b94e89d",
+    "checks": 95,
+    "passed": 95,
+    "failures": [],
+    "steps": 6355
+  },
+  {
+    "path": "f-edges/comparison.json",
+    "archive": "runs/f-edges/comparison.json",
+    "raw_bytes": 509,
+    "raw_sha256": "a741da64ea0682ab94503ccce660eb8dbf1f07885f949204ea4ad1139fdf6138"
+  },
+  {
+    "path": "finite/cases.json",
+    "archive": "runs/finite/cases.json",
+    "raw_bytes": 4204,
+    "raw_sha256": "c67f18e3f55388029e431a80107db841c4218d74d3e4f459e2db1a5802fdcab2"
+  },
+  {
+    "path": "finite/comparison.json",
+    "archive": "runs/finite/comparison.json",
+    "raw_bytes": 18797,
+    "raw_sha256": "099ab39ca4f87d7f8ddbaac3a74887ad4ee786721e1d711cd360052ca6d77edf"
+  },
+  {
+    "path": "finite/settlements.json",
+    "archive": "runs/finite/settlements.json",
+    "raw_bytes": 31059,
+    "raw_sha256": "146aecf144f0534dedd4723ec8d3b0cac697e0357583d6665561af0d4be4273e"
+  },
+  {
+    "path": "g-chain/144/results.json",
+    "archive": "runs/g-chain/144/results.json",
+    "raw_bytes": 4860,
+    "raw_sha256": "c0f7fd37e6be79efd5d7ba5c6b5b3251b88d8249f2850a4652fd47647b23c89a",
+    "checks": 55,
+    "passed": 55,
+    "failures": [],
+    "steps": 3208
+  },
+  {
+    "path": "g-chain/30/results.json",
+    "archive": "runs/g-chain/30/results.json",
+    "raw_bytes": 4860,
+    "raw_sha256": "39bffc6bad4f16b7e115bb0311e8dd534eee033e8042291feba585c9dc5f5427",
+    "checks": 55,
+    "passed": 55,
+    "failures": [],
+    "steps": 3208
+  },
+  {
+    "path": "g-chain/comparison.json",
+    "archive": "runs/g-chain/comparison.json",
+    "raw_bytes": 508,
+    "raw_sha256": "fc0dc28a16d672158f7706a9634c16f69be45225aa9f08410fc67e4bdf1c8d16"
+  },
+  {
+    "path": "motion-144/results.json",
+    "archive": "runs/motion-144/results.json",
+    "raw_bytes": 59715,
+    "raw_sha256": "7c3d5094b15ea3432138302ed920af59b763b8cb217b4ee8accf12fe3507fe9e",
+    "checks": 197,
+    "passed": 197,
+    "failures": [],
+    "steps": 2747
+  },
+  {
+    "path": "motion-30/results.json",
+    "archive": "runs/motion-30/results.json",
+    "raw_bytes": 59715,
+    "raw_sha256": "37656746465dd39d1ee94cf52c88281199ffe6ecce5e52ce7dca6d30ca2c06d3",
+    "checks": 197,
+    "passed": 197,
+    "failures": [],
+    "steps": 2747
+  },
+  {
+    "path": "p4-dual/144/results.json",
+    "archive": "runs/p4-dual/144/results.json",
+    "raw_bytes": 5030,
+    "raw_sha256": "99b95a8c8753d0139a652ad2bbde18da28052d422b0ae59bbdb44e2605963cf6",
+    "checks": 40,
+    "passed": 40,
+    "failures": [],
+    "steps": 3793
+  },
+  {
+    "path": "p4-dual/30/results.json",
+    "archive": "runs/p4-dual/30/results.json",
+    "raw_bytes": 5030,
+    "raw_sha256": "4fd4802ea36b9a1c520243a7432d151162eeb2ac10b0bb2e93fd715c6f1a3e33",
+    "checks": 40,
+    "passed": 40,
+    "failures": [],
+    "steps": 3793
+  },
+  {
+    "path": "p4-dual/comparison.json",
+    "archive": "runs/p4-dual/comparison.json",
+    "raw_bytes": 508,
+    "raw_sha256": "cd0ea439b892b31deb2b202e6b488e40405add0fda92508ce8b16867d82adaf5"
+  }
+]

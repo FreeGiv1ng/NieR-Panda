@@ -1,0 +1,97 @@
+{
+  "checks": [
+    {
+      "actual": [
+        "T1",
+        "prepare",
+        "active",
+        [
+          0.0,
+          4.0
+        ],
+        5,
+        ""
+      ],
+      "case": "restart",
+      "check": "restart after unfinished T2 opens T1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "battle",
+        "active",
+        [
+          0.0,
+          -12.613332748413086
+        ],
+        4,
+        ""
+      ],
+      "case": "restart",
+      "check": "wounded teaching advance retains actual HP",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "clear",
+        "success",
+        [
+          0.0,
+          -13.053333282470703
+        ],
+        4,
+        ""
+      ],
+      "case": "restart",
+      "check": "marker written at genuine T2 success before leaving the room",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "clear",
+        "success",
+        [
+          0.0,
+          -13.053333282470703
+        ],
+        4,
+        ""
+      ],
+      "case": "restart",
+      "check": "process completed",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "observations": [],
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      1,
+      "T1/battle"
+    ],
+    [
+      156,
+      "T1/clear"
+    ],
+    [
+      277,
+      "T2/prepare"
+    ],
+    [
+      293,
+      "T2/battle"
+    ],
+    [
+      369,
+      "T2/clear"
+    ]
+  ],
+  "steps": 371
+}

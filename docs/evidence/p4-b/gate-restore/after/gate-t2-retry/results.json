@@ -1,0 +1,152 @@
+{
+  "checks": [
+    {
+      "actual": [
+        "T2",
+        "battle",
+        "failure",
+        [
+          0.0,
+          -13.053333282470703
+        ],
+        0,
+        "failure"
+      ],
+      "case": "gate-t2-retry",
+      "check": "T2 actual lethal contact",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "prepare",
+        "active",
+        [
+          0.0,
+          -13.0
+        ],
+        5,
+        ""
+      ],
+      "case": "gate-t2-retry",
+      "check": "T2 retry restores live state",
+      "passed": true
+    },
+    {
+      "actual": {
+        "after": {
+          "STORY_ENTRY": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          },
+          "T1": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          },
+          "T2": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          },
+          "T2_ENTRY": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          }
+        },
+        "before": {
+          "STORY_ENTRY": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          },
+          "T1": {
+            "blocks": false,
+            "closed": false,
+            "visible": false
+          },
+          "T2": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          },
+          "T2_ENTRY": {
+            "blocks": true,
+            "closed": true,
+            "visible": true
+          }
+        }
+      },
+      "case": "gate-t2-retry",
+      "check": "T2 retry preserves closed southern gate on first restored state",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "battle",
+        "active",
+        [
+          0.0,
+          -10.930999755859375
+        ],
+        5,
+        ""
+      ],
+      "case": "gate-t2-retry",
+      "check": "immediate retreat after retry cannot enter T1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "battle",
+        "active",
+        [
+          0.0,
+          -10.930999755859375
+        ],
+        5,
+        ""
+      ],
+      "case": "gate-t2-retry",
+      "check": "process completed",
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "observations": [],
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      1,
+      "T1/battle"
+    ],
+    [
+      23,
+      "T1/clear"
+    ],
+    [
+      144,
+      "T2/prepare"
+    ],
+    [
+      160,
+      "T2/battle"
+    ],
+    [
+      710,
+      "T2/prepare"
+    ],
+    [
+      711,
+      "T2/battle"
+    ]
+  ],
+  "steps": 766
+}

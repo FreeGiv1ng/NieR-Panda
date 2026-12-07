@@ -1,0 +1,23 @@
+{
+  "runs": [
+    {
+      "mode": "branches",
+      "rate": 60,
+      "exit": 1,
+      "folder": "branches-60",
+      "errors": 1,
+      "rows": 10008,
+      "size": 14033950,
+      "sha256": "3908939ec12be25ecdc76a913738ceb8c06a08992e2119ba3ea8efc68a416605",
+      "checks": 25,
+      "failures": [
+        "combat resolved via live controls",
+        "selected route finished"
+      ],
+      "steps": 2944,
+      "frames": 2945
+    }
+  ],
+  "dual_rate_bytes_identical": null,
+  "passed": false
+}

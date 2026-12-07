@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL combat resolved via live controls at ["R1", "battle", "failure", (5.352618, -3.170159), 0, "failure"] actual=["R1", "battle", "failure", (5.352618, -3.170159), 0, "failure"]
+FAIL selected route finished at ["R1", "battle", "failure", (5.352618, -3.170159), 0, "failure"] actual=["R1", "battle", "failure", (5.352618, -3.170159), 0, "failure"]
+P4B branches steps=2944 failures=["combat resolved via live controls", "selected route finished"]
+ERROR: Parameter "f" is null.
+   at: store_buffer (drivers/windows/file_access_windows.cpp:385)
+   GDScript backtrace (most recent call first):
+       [0] note (res://tools/p4_b/route.gd:55)
+       [1] <anonymous lambda> (res://tools/p4_b/route.gd:410)
+       [2] _publish (res://scripts/core/game_session.gd:383)
+       [3] _release (res://scripts/core/game_session.gd:204)
+       [4] stop (res://scripts/core/game_session.gd:91)
+       [5] _exit_tree (res://scripts/core/game_session.gd:231)
+       [6] run (res://tools/p4_b/route.gd:431)
+       [7] play (res://tools/p4_b/route.gd:372)
+       [8] r1 (res://tools/p4_b/route.gd:312)
+       [9] resolve_enemies (res://tools/p4_b/route.gd:206)
+       [10] tick (res://tools/p4_b/route.gd:159)

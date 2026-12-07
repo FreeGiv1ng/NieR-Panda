@@ -61,6 +61,25 @@ func set_room_walls(room: Node3D) -> void:
 	walls = G.wall_shapes(room)
 
 
+# Only safe passage or a completed encounter may change spatial frame.
+# In-flight player shots and their outstanding right-edge wall contacts stay
+# on their original timeline and keep their identities.
+func enter_frame(next_mission: Mission, offset: Vector3) -> void:
+	targets.clear()
+	_reward_near_until = -INF
+	mission = next_mission
+	for shot: Dictionary in shots.values():
+		shot.origin += offset
+		shot.pos += offset
+		shot.view.position = shot.pos
+	for event in _queue:
+		if event.has("center"):
+			event.center += offset
+		if event.has("polygon"):
+			var polygon: PackedVector2Array = event.polygon
+			event.polygon = Transform2D(0.0, Vector2(offset.x, offset.z)) * polygon
+
+
 func spawn_paid_player(origin: Vector3, direction: Vector3, born: float, permit: Callable) -> int:
 	if failed or not _valid_origin(origin, direction, born) or not permit.is_valid() or not permit.call():
 		return 0

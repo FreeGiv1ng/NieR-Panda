@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/world/world_room.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/levels/p4_b_space.gd" id="2"]
+
+[node name="Sector" instance=ExtResource("1")]
+script = ExtResource("2")

@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL saved and restored logical, movement and visual gates match at ["STORY", "passage", "active", (0.0, -30.5), 5, ""] actual={ "saved": { "STORY_ENTRY": { "blocks": false, "closed": false, "visible": false }, "T1": { "blocks": false, "closed": false, "visible": false }, "T2": { "blocks": false, "closed": false, "visible": false }, "T2_ENTRY": { "blocks": true, "closed": true, "visible": true } }, "restored": { "T1": { "closed": false, "blocks": false, "visible": false }, "T2_ENTRY": { "closed": false, "blocks": false, "visible": false }, "T2": { "closed": false, "blocks": false, "visible": false }, "STORY_ENTRY": { "closed": true, "blocks": true, "visible": true } } }
+FAIL can return from STORY to finished T2 but its southern door still blocks T1 at ["STORY", "passage", "active", (0.0, -27.931), 5, ""] actual=["STORY", "passage", "active", (0.0, -27.931), 5, ""]
+P4B_PROFILE gate-restore 4 checks ["saved and restored logical, movement and visual gates match", "can return from STORY to finished T2 but its southern door still blocks T1"]

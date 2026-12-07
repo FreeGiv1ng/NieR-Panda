@@ -1,0 +1,74 @@
+{
+  "checks": [
+    {
+      "actual": null,
+      "case": "start",
+      "check": "60 Hz physics",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -30.5
+        ],
+        5,
+        ""
+      ],
+      "case": "start",
+      "check": "new process restores CP-01, story and teaching",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -30.5
+        ],
+        5,
+        ""
+      ],
+      "case": "start",
+      "check": "selected route finished",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          1,
+          true,
+          true
+        ]
+      ],
+      "case": "start",
+      "check": "old room released and resource account closed",
+      "passed": true
+    }
+  ],
+  "combat": {},
+  "display_frames": 1,
+  "failures": [],
+  "hits": {},
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      0,
+      "STORY/prepare"
+    ],
+    [
+      0,
+      "STORY/passage"
+    ]
+  ],
+  "rounds": {},
+  "steps": 0
+}

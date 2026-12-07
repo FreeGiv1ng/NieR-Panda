@@ -296,7 +296,7 @@ func new_game(confirmed: bool, skip_tutorial := false) -> bool:
 	var spec := _spec("STORY" if skip_tutorial and tutorial_completed() else "T1")
 	if not session.is_inside_tree():
 		return false
-	var prepared := Session.WorldRoom.create(spec)
+	var prepared := session.prepare_room(spec)
 	if prepared == null:
 		return _reject("新房间资源无法初始化")
 	if not _write_marker("started.flag",START_MARKER):

@@ -6,6 +6,7 @@ const CombatWorld := preload("res://scripts/combat/combat_world.gd")
 const CombatTuning := preload("res://scripts/combat/tuning.gd")
 const SharedEnergy := preload("res://scripts/combat/shared_energy.gd")
 const Cleaner := preload("res://scripts/player/cleaner.gd")
+const PulseView := preload("res://scripts/player/pulse_view.gd")
 const InfectionWorld := preload("res://scripts/world/infection_world.gd")
 const InfectionView := preload("res://scripts/world/infection_view.gd")
 const RoomMission := preload("res://scripts/combat/room_mission.gd")
@@ -36,6 +37,7 @@ var card: StringName:
 		return _spec.card if _spec != null else &""
 
 var _spec: RoomSpec
+var room_factory: Callable
 var _room: Node3D
 var _seed := 0
 var _generation := 0
@@ -67,6 +69,10 @@ func _ready() -> void:
 
 func active() -> bool:
 	return _room != null
+
+
+func prepare_room(spec: RoomSpec) -> Node3D:
+	return room_factory.call(spec) if room_factory.is_valid() else WorldRoom.create(spec)
 
 
 func start(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null) -> bool:
@@ -110,7 +116,7 @@ func replace_room(spec: RoomSpec, seed_value: int, world_state: InfectionWorld,
 	# Prepare the replacement before giving up the last working room. _begin has
 	# no fallible load after this point and publishes only fully initialized state.
 	if prepared == null:
-		prepared = WorldRoom.create(spec)
+		prepared = prepare_room(spec)
 	if prepared == null:
 		return false
 	_transitioning = true
@@ -131,7 +137,7 @@ func suspend_controls(value: bool) -> void:
 func _begin(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null,
 		prepared: Node3D = null, hp := CombatTuning.BASE_HP, maximum := CombatTuning.BASE_HP,
 		initial_energy := CombatTuning.ENERGY_MAX, spawn := Vector3.INF) -> bool:
-	var candidate := prepared if prepared != null else WorldRoom.create(spec)
+	var candidate := prepared if prepared != null else prepare_room(spec)
 	if candidate == null:
 		return false
 	_spec = spec
@@ -165,6 +171,31 @@ func _begin(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null,
 	set_physics_process(true)
 	_publish(&"room_ready")
 	_publish(&"session_ready")
+	return true
+
+
+# Walk between adjacent frames without replacing the body, account, projectiles,
+# input or clock. A deployed encounter can only be unloaded after success.
+func enter_frame(spec: RoomSpec, offset: Vector3) -> bool:
+	if not active() or _transitioning or suspended or not _room.has_method("reframe"):
+		return false
+	if combat.failed or mission.status == "failure" or (deployment != null and mission.status != "success"):
+		return false
+	if deployment != null:
+		combat.enemy_clock = null
+		deployment.close(_logic_seconds)
+		deployment = null
+	_spec = spec
+	_room.reframe(spec, offset)
+	_player.reframe(offset)
+	mission = RoomMission.new(str(spec.card), grid, _logic_seconds)
+	combat.enter_frame(mission, offset)
+	combat.set_room_walls(_room)
+	infection_view.setup(grid, str(spec.card))
+	for effect in _room.get_children():
+		if effect is PulseView:
+			effect.position += offset
+	_publish(&"frame_entered")
 	return true
 
 

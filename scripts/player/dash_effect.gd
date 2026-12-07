@@ -65,6 +65,11 @@ func finish() -> void:
 	_history.clear()
 
 
+func reframe(offset: Vector3) -> void:
+	for sample_point in _history:
+		sample_point.point += offset
+
+
 # Same two-layer faceted data core as the P2-D CLEANER presentation.
 func build_core() -> Node3D:
 	var core := Node3D.new()

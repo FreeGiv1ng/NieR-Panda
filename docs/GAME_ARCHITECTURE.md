@@ -1,8 +1,19 @@
 # 正式场景、会话与玩家控制
 
-Godot 4.7.2 的 F5 从根 `main.tscn` 进入 R1。CLEANER 从 M 房局部坐标 (−1, 0, 6) 出发，初始参考前向为 −Z。WASD 控制移动，鼠标控制即时瞄准。R1 的 +Z 侧为完整白墙，−Z 侧三格红斜纹门禁接向下游，目前关闭。[房卡](LEVEL_DESIGN.md) · [P3-A 架构验收](evidence/p3-a/README.md) · [P3-B 实现与复现](evidence/p3-b/README.md)
+Godot 4.7.2 的 F5 进入正式 P4-B 流程。首次游戏从 T1 (0,0,4) 出发，WASD 移动，鼠标即时瞄准，−Z 为推进方向。根 `main.tscn` 保留 P3 的 R1 单房入口，历史专项继续使用当时的配置。[正式入口](../scenes/game/campaign.tscn) · [P3-A 架构验收](evidence/p3-a/README.md) · [P3-B 实现与复现](evidence/p3-b/README.md)
 
-## 创建、所有权与退出
+## P4-B 区域与会话
+
+| 部件 | 正式运行职责 |
+| --- | --- |
+| Campaign 与 CampaignUI | 接入正式生命能量 HUD、准备及任务提示、系统异常剧情、CP-01 确认及传输。采用独立的正式槽位 `user://campaign/checkpoint`，复用 P3 的单槽协议、独立教学标记与确认窗口。 |
+| P4-B 房卡与 GameSession | 越过准备区内缘后，用房卡覆盖值调用现有部署系统，建立并封闭实际必要名单。战斗和成功判定仍由 CombatWorld、RoomMission 与 InfectionWorld 结算。 |
+| 同区连续移动 | 单个区域一次建立全部地板、门、独立墙块和功能实体。墙格合并出的物理盒同时供 CLEANER 和弹丸使用。步行越过门槛时，按各房中心差平移局部坐标；保留同一 CLEANER、能量账户、物理时钟、操作与飞行中的弹丸。固定房内机位经走廊平滑衔接。回返窗口及成功门禁来自实际房间状态。 |
+| 跨区与恢复 | CP-01 成功后接近 P-01 并按 E，依次抽离、实际载入 DATA、重组、恢复控制。检查点恢复从有效快照重建会话，将未保存的感染、领取、战斗和门禁状态回滚，清理旧代输入、账户与对象。 |
+
+[区域编排](../scripts/levels/p4_b_flow.gd) · [空间及相机](../scripts/levels/p4_b_space.gd) · [房卡配置](../scripts/levels/p4_b_cards.gd) · [本批实测](evidence/p4-b/README.md)
+
+## P3 基础场景的创建、所有权与退出
 
 | 入口 | 职责 |
 | --- | --- |

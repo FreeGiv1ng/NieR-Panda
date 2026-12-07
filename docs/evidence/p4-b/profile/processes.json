@@ -1,0 +1,30 @@
+[
+  {
+    "process": "unfinished",
+    "exit": 0,
+    "checks": 4,
+    "failures": [],
+    "passed": true
+  },
+  {
+    "process": "restart",
+    "exit": 0,
+    "checks": 4,
+    "failures": [],
+    "passed": true
+  },
+  {
+    "process": "skip-cp",
+    "exit": 0,
+    "checks": 5,
+    "failures": [],
+    "passed": true
+  },
+  {
+    "process": "restore-bays",
+    "exit": 0,
+    "checks": 24,
+    "failures": [],
+    "passed": true
+  }
+]

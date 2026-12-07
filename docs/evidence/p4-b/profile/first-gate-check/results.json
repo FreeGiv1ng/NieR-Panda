@@ -1,0 +1,95 @@
+{
+  "checks": [
+    {
+      "actual": [
+        "T1",
+        "prepare",
+        "active",
+        [
+          0.0,
+          4.0
+        ],
+        5,
+        ""
+      ],
+      "case": "unfinished",
+      "check": "profile starts in T1",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "battle",
+        "active",
+        [
+          0.0,
+          -10.930999755859375
+        ],
+        5,
+        ""
+      ],
+      "case": "unfinished",
+      "check": "T2 closed southern gate blocks an actual dash",
+      "passed": false
+    },
+    {
+      "actual": [
+        "T2",
+        "battle",
+        "active",
+        [
+          0.0,
+          -10.930999755859375
+        ],
+        5,
+        ""
+      ],
+      "case": "unfinished",
+      "check": "quit an unfinished teaching run in T2",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "battle",
+        "active",
+        [
+          0.0,
+          -10.930999755859375
+        ],
+        5,
+        ""
+      ],
+      "case": "unfinished",
+      "check": "process completed",
+      "passed": true
+    }
+  ],
+  "failures": [
+    "T2 closed southern gate blocks an actual dash"
+  ],
+  "observations": [],
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      1,
+      "T1/battle"
+    ],
+    [
+      23,
+      "T1/clear"
+    ],
+    [
+      144,
+      "T2/prepare"
+    ],
+    [
+      160,
+      "T2/battle"
+    ]
+  ],
+  "steps": 203
+}
