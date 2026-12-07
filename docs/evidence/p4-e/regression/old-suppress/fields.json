@@ -1,0 +1,54 @@
+{
+  "step/gates/R5": {
+    "first_tick": 4139,
+    "count": 1000
+  },
+  "input/1/1": {
+    "first_tick": 4807,
+    "count": 331
+  },
+  "process_state/aim/2": {
+    "first_tick": 4807,
+    "count": 243
+  },
+  "process_state/camera_sector/0": {
+    "first_tick": 4807,
+    "count": 332
+  },
+  "step/camera/0/2": {
+    "first_tick": 4807,
+    "count": 332
+  },
+  "step/motion/2/0": {
+    "first_tick": 4807,
+    "count": 243
+  },
+  "step/motion/2/2": {
+    "first_tick": 4807,
+    "count": 242
+  },
+  "process_state/pointer_valid": {
+    "first_tick": 5072,
+    "count": 9
+  },
+  "-recovery": {
+    "first_tick": 5135,
+    "count": 1
+  },
+  "-phase": {
+    "first_tick": 5136,
+    "count": 1
+  },
+  "step/phase": {
+    "first_tick": 5136,
+    "count": 3
+  },
+  "finish/1/1": {
+    "first_tick": 5138,
+    "count": 1
+  },
+  "finish/2": {
+    "first_tick": 5138,
+    "count": 1
+  }
+}

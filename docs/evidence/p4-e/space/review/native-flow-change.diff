@@ -1,0 +1,8 @@
+--- native-window/scripts/levels/p4_b_flow.gd
++++ release/scripts/levels/p4_b_flow.gd
+@@ -222,2 +222,3 @@
+-	if destination == "R5" and phase == "clear":
+-		session.infection_view.set_guard_blocking(guard_blocking)
++	if destination == "R5":
++		if phase == "clear":
++			session.infection_view.set_guard_blocking(guard_blocking)

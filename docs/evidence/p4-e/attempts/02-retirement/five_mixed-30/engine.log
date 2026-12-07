@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL 成功即撤销供能、后续预约及威胁 at ["R5", "clear", "success", (-1.775756, -17.3752), 4, ""] actual=["R5", "clear", "success", (-1.775756, -17.3752), 4, ""]
+FAIL selected route finished at ["R5", "clear", "success", (-1.775756, -17.3752), 4, ""] actual=["R5", "clear", "success", (-1.775756, -17.3752), 4, ""]
+P4B five_mixed steps=6917 failures=["成功即撤销供能、后续预约及威胁", "selected route finished"]

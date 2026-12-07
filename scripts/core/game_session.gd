@@ -329,7 +329,7 @@ func _physics_process(delta: float) -> void:
 
 func _sync_view(at: float) -> void:
 	var start_usec := Time.get_ticks_usec()
-	infection_view.sync(at, mission.integrity, mission.status, _player.position, mission.supply_active)
+	infection_view.sync(at, mission.integrity, mission.status, _player.position, mission.supply_active, mission.guard_running())
 	last_view_usec = Time.get_ticks_usec() - start_usec
 
 

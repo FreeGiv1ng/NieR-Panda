@@ -1,0 +1,28 @@
+{
+  "route": "five_intercept",
+  "script": "res://tools/p4_e/route.gd",
+  "source_sha256": "3e9d03005286d98e3007af899ed0c8089a33bcf46be8c6b0f76ebe442e162ceb",
+  "instrumented_sha256": "6ddf1a3fd104b509177735b7db95bb2610d2170dc69d28da032664dc85c809b8",
+  "exit": 0,
+  "failures": [],
+  "logic_journal_sha256": "3de8b8a7fadd6f12adce61789e281eedd5d8dc01a640fef3ff0a20d4f238c8c1",
+  "matches_reference_bytes": true,
+  "rooms": {
+    "R4": {
+      "emitters": 14,
+      "projection": 0,
+      "component": 0,
+      "pool": 0,
+      "subset": 0,
+      "max_dispatch_group": 2
+    },
+    "R5": {
+      "emitters": 78,
+      "projection": 0,
+      "component": 0,
+      "pool": 0,
+      "subset": 0,
+      "max_dispatch_group": 3
+    }
+  }
+}

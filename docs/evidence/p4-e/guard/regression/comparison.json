@@ -1,0 +1,190 @@
+[
+  {
+    "suite": "actors",
+    "run": {
+      "script": "res://tools/p4_a/actor_checks.gd",
+      "rate": 60,
+      "mode": null,
+      "exit": 0
+    },
+    "assertions": 279,
+    "raw_files": [
+      {
+        "history_path": "docs/evidence/p4-c/regression/actors/checks.json",
+        "bytes": 46200,
+        "sha256": "57d549a5388f731a82fad2fdb3e9696ef473dbe7ab49d1dd24ab56ee9a7bf0b7",
+        "exact_bytes": true
+      },
+      {
+        "history_path": "docs/evidence/p4-c/regression/actors/engine.log",
+        "bytes": 99,
+        "sha256": "e381f8858e055f723300a34f8da079de26366e48debd403f7841e50d1cdc1cbe",
+        "exact_bytes": true
+      },
+      {
+        "history_path": "docs/evidence/p4-c/regression/actors/events.jsonl.gz",
+        "bytes": 304452,
+        "sha256": "45dff0d5c375d42043b99e4b7b26a4a81e8b1228e48cccc6439cb8d0e2a1189e",
+        "exact_bytes": true
+      }
+    ]
+  },
+  {
+    "suite": "boundaries",
+    "run": {
+      "script": "res://tools/p4_a/boundaries.gd",
+      "rate": 60,
+      "mode": null,
+      "exit": 0
+    },
+    "assertions": 101,
+    "raw_files": [
+      {
+        "history_path": "docs/evidence/p4-c/regression/boundaries/checks.json",
+        "bytes": 52392,
+        "sha256": "94f738f2f01d09757acd38ecbf7243791ed13aafa05488d4113e6f6d044405c3",
+        "exact_bytes": true
+      },
+      {
+        "history_path": "docs/evidence/p4-c/regression/boundaries/engine.log",
+        "bytes": 103,
+        "sha256": "9bc3fc95141c0d76669857cca5c72cc1b13554a7984d7b9264fd25a91bea7d61",
+        "exact_bytes": true
+      }
+    ]
+  },
+  {
+    "suite": "deployment",
+    "run": {
+      "script": "res://tools/p4_a/deployment_checks.gd",
+      "rate": 60,
+      "mode": null,
+      "exit": 0
+    },
+    "assertions": 106,
+    "raw_files": [
+      {
+        "history_path": "docs/evidence/p4-c/regression/deployment/deployment-events.jsonl.gz",
+        "bytes": 60620,
+        "sha256": "42aa9b062cd90736e34a2d193ac2d9cf7b3c08caf00164fd1d46adfe02191867",
+        "exact_bytes": true
+      },
+      {
+        "history_path": "docs/evidence/p4-c/regression/deployment/deployment-results.json",
+        "bytes": 16086,
+        "sha256": "1c4e83f668f065dfc6aac4ab0d7d199cabd13e1d9474ecc59aa36cd560da63d4",
+        "exact_bytes": true
+      },
+      {
+        "history_path": "docs/evidence/p4-c/regression/deployment/engine.log",
+        "bytes": 113,
+        "sha256": "f040702ac0ffd52c615d4094e6a4f0c9b9e538a0e5a84db13cac69096e859b4c",
+        "exact_bytes": true
+      }
+    ]
+  },
+  {
+    "suite": "r01",
+    "run": {
+      "script": "res://tools/p4_a/r01_boundaries.gd",
+      "rate": 60,
+      "mode": null,
+      "exit": 0
+    },
+    "assertions": 196,
+    "raw_files": [
+      {
+        "history_path": "docs/evidence/p4-c/regression/r01/checks.json.gz",
+        "bytes": 159568,
+        "sha256": "9e7429ced2489f03ff1b58bdbfa128666fc632889439a7c0fbbda991732d73df",
+        "exact_bytes": true
+      },
+      {
+        "history_path": "docs/evidence/p4-c/regression/r01/engine.log",
+        "bytes": 105,
+        "sha256": "16b6dc66b84d30f12de0b300cd604d69783a9af2d12675319934f4f0c0d8b77a",
+        "exact_bytes": true
+      }
+    ]
+  },
+  {
+    "suite": "r02",
+    "run": {
+      "script": "res://tools/p4_a/r02_boundaries.gd",
+      "rate": 60,
+      "mode": null,
+      "exit": 0
+    },
+    "assertions": 314,
+    "raw_files": [
+      {
+        "history_path": "docs/evidence/p4-c/regression/r02/checks.json.gz",
+        "bytes": 1046532,
+        "sha256": "b0c663d13b6b08750fcf03464e733cd8718072150130ccd8a36909b544e4cfc1",
+        "exact_bytes": true
+      },
+      {
+        "history_path": "docs/evidence/p4-c/regression/r02/engine.log",
+        "bytes": 106,
+        "sha256": "0cd44ff3da55d40768a1310c4ab507e8144eaa30c2be9d4f78fd41d48a04a859",
+        "exact_bytes": true
+      }
+    ]
+  },
+  {
+    "stage": "before",
+    "suite": "P3-E",
+    "fps": 30,
+    "exit": 0,
+    "assertions": 278,
+    "steps": 13823,
+    "trace_bytes": 13744703,
+    "trace_lines": 13830,
+    "trace_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+    "history_path": "docs/evidence/p3-e/trials/public-final/dual-rate/30/trace.jsonl.gz",
+    "exact_bytes": true,
+    "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\nP3E_TRIALS checks=278 steps=13823 failures=0\n"
+  },
+  {
+    "stage": "before",
+    "suite": "P3-E",
+    "fps": 144,
+    "exit": 0,
+    "assertions": 278,
+    "steps": 13823,
+    "trace_bytes": 13744703,
+    "trace_lines": 13830,
+    "trace_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+    "history_path": "docs/evidence/p3-e/trials/public-final/dual-rate/144/trace.jsonl.gz",
+    "exact_bytes": true,
+    "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\nP3E_TRIALS checks=278 steps=13823 failures=0\n"
+  },
+  {
+    "stage": "after",
+    "suite": "P3-E",
+    "fps": 30,
+    "exit": 0,
+    "assertions": 278,
+    "steps": 13823,
+    "trace_bytes": 13744703,
+    "trace_lines": 13830,
+    "trace_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+    "history_path": "docs/evidence/p3-e/trials/public-final/dual-rate/30/trace.jsonl.gz",
+    "exact_bytes": true,
+    "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\nP3E_TRIALS checks=278 steps=13823 failures=0\n"
+  },
+  {
+    "stage": "after",
+    "suite": "P3-E",
+    "fps": 144,
+    "exit": 0,
+    "assertions": 278,
+    "steps": 13823,
+    "trace_bytes": 13744703,
+    "trace_lines": 13830,
+    "trace_sha256": "7f0bad99e4018c66a8caa21914f867c2873488fe1c2d0e571c57edd18f292b62",
+    "history_path": "docs/evidence/p3-e/trials/public-final/dual-rate/144/trace.jsonl.gz",
+    "exact_bytes": true,
+    "log": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\nP3E_TRIALS checks=278 steps=13823 failures=0\n"
+  }
+]

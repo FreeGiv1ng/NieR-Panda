@@ -1,0 +1,31 @@
+{
+  "r5_battle_physics_samples": 1801,
+  "native_route_assertions": 82,
+  "observations": {
+    "enemy_shots": {
+      "p95": 10,
+      "p99": 12,
+      "max": 12
+    },
+    "white_shots": {
+      "p95": 3,
+      "p99": 4,
+      "max": 5
+    },
+    "collision_checks": {
+      "p95": 16,
+      "p99": 20,
+      "max": 26
+    },
+    "combat_us": {
+      "p95": 495,
+      "p99": 724,
+      "max": 8216
+    },
+    "enemy_view_us": {
+      "p95": 63,
+      "p99": 88,
+      "max": 171
+    }
+  }
+}

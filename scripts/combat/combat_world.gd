@@ -277,7 +277,7 @@ func _collect_shots(batch: Array, player_path: Array, new_volley := false) -> vo
 			allies.append(s)
 			_target_contacts(s, begin, end)
 		else:
-			if mission != null and mission.room == "R5" and mission.status == "active" and s.node_damage_allowed:
+			if mission != null and mission.guard_running() and s.node_damage_allowed:
 				var entry := G.circle_entry(p - Mission.GUARD_CENTER, d, Mission.GUARD_RADIUS + T.ENEMY_RADIUS)
 				if entry >= 0.0:
 					_schedule("node_hit", lerpf(begin, end, entry), {"id":s.id})
@@ -1155,7 +1155,7 @@ func _mission_candidates(start: float, dt: float, path: Array) -> void:
 		var finish: float = start + seg.t1 * dt
 		if finish <= begin:
 			continue
-		if mission.room == "R5":
+		if mission.guard_running():
 			_supply_candidates(seg.from, seg.to, begin, finish)
 		for cell: Dictionary in mission.damage_cells:
 			var center := Vector2(cell.center)

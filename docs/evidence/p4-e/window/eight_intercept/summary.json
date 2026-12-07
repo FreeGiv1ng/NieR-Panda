@@ -1,0 +1,77 @@
+{
+  "all": {
+    "samples": 6960,
+    "p50_ms": 16.666,
+    "p95_ms": 17.007,
+    "p99_ms": 17.561,
+    "p100_ms": 149.513,
+    "over_16_67_ms": 3410,
+    "over_25_ms": 9,
+    "longest": {
+      "route_tick": "855",
+      "card": "R1",
+      "phase": "reconstruct",
+      "interval_us": "149513"
+    }
+  },
+  "R1/reconstruct": {
+    "samples": 20,
+    "p50_ms": 16.639,
+    "p95_ms": 16.933,
+    "p99_ms": 149.513,
+    "p100_ms": 149.513,
+    "over_16_67_ms": 8,
+    "over_25_ms": 1,
+    "longest": {
+      "route_tick": "855",
+      "card": "R1",
+      "phase": "reconstruct",
+      "interval_us": "149513"
+    }
+  },
+  "R4/reconstruct": {
+    "samples": 27,
+    "p50_ms": 16.689,
+    "p95_ms": 17.22,
+    "p99_ms": 44.407,
+    "p100_ms": 44.407,
+    "over_16_67_ms": 14,
+    "over_25_ms": 1,
+    "longest": {
+      "route_tick": "4139",
+      "card": "R4",
+      "phase": "reconstruct",
+      "interval_us": "44407"
+    }
+  },
+  "R4/battle": {
+    "samples": 367,
+    "p50_ms": 16.678,
+    "p95_ms": 17.124,
+    "p99_ms": 17.378,
+    "p100_ms": 98.842,
+    "over_16_67_ms": 185,
+    "over_25_ms": 1,
+    "longest": {
+      "route_tick": "4167",
+      "card": "R4",
+      "phase": "battle",
+      "interval_us": "98842"
+    }
+  },
+  "R5/battle": {
+    "samples": 1801,
+    "p50_ms": 16.668,
+    "p95_ms": 17.085,
+    "p99_ms": 17.345,
+    "p100_ms": 45.409,
+    "over_16_67_ms": 888,
+    "over_25_ms": 2,
+    "longest": {
+      "route_tick": "5117",
+      "card": "R5",
+      "phase": "battle",
+      "interval_us": "45409"
+    }
+  }
+}

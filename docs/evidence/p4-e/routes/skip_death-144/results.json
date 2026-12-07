@@ -1,0 +1,2804 @@
+{
+  "checks": [
+    {
+      "actual": null,
+      "case": "start",
+      "check": "60 Hz physics",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "teaching",
+      "check": "first shot can finish T1 before enemy fire",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T2",
+        "prepare",
+        "active",
+        [
+          0.0,
+          -11.237866401672363
+        ],
+        5,
+        ""
+      ],
+      "case": "teaching",
+      "check": "T2 preparation preserves T1 life",
+      "passed": true
+    },
+    {
+      "actual": [
+        "T1",
+        "clear",
+        "success",
+        [
+          0.0,
+          -5.832868576049805
+        ],
+        5,
+        ""
+      ],
+      "case": "teaching",
+      "check": "return to cleared T1",
+      "passed": true
+    },
+    {
+      "actual": {
+        "T1.N01/1": 1,
+        "T2.N01/1": 1,
+        "T2.N03/1": 3
+      },
+      "case": "teaching",
+      "check": "T2 roster HP paid by three and one real hits",
+      "passed": true
+    },
+    {
+      "actual": {
+        "T1.N01/1": 1,
+        "T2.N01/1": 1,
+        "T2.N03/1": 3
+      },
+      "case": "teaching",
+      "check": "T2 ended by actual hits",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "story",
+        "active",
+        [
+          0.0,
+          -27.52786636352539
+        ],
+        3,
+        ""
+      ],
+      "case": "teaching",
+      "check": "separate teaching marker and required story",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -27.52786636352539
+        ],
+        3,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "story acknowledged explicitly",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -34.98731231689453
+        ],
+        3,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "portal denied before CP-01",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.057865142822266
+        ],
+        3,
+        "checkpoint"
+      ],
+      "case": "story / checkpoint",
+      "check": "CP window pauses controls",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.057865142822266
+        ],
+        3,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "CP cancel preserves empty slot",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -32.057865142822266
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "CP-01 committed once at 5 HP and full energy",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "story / checkpoint",
+      "check": "transfer keeps the committed slot identity",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        5,
+        ""
+      ],
+      "case": "story / checkpoint",
+      "check": "P-01 established R1 and three enemies",
+      "passed": true
+    },
+    {
+      "actual": 15,
+      "case": "R1 enemies first",
+      "check": "three intact I-05",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "enemy deaths alone insufficient",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "battle",
+        "active",
+        [
+          -2.9482290744781494,
+          -7.640492916107178
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "H-01 cleaned across closed gate without award",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "independent A only",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "B recursively cleans distant C",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "clear",
+        "success",
+        [
+          5.416865825653076,
+          -2.9616312980651855
+        ],
+        5,
+        ""
+      ],
+      "case": "R1 enemies first",
+      "check": "R1 objective complete",
+      "passed": true
+    },
+    {
+      "actual": [
+        5,
+        5,
+        "ready"
+      ],
+      "case": "R1 enemies first",
+      "check": "H-01 conditional pickup",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R1 enemies first",
+      "check": "H-01 repeated visit has no extra heal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R2",
+        "prepare",
+        "active",
+        [
+          0.03481775522232056,
+          -14.088968276977539
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "R2 preparation permits R1 return window",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R1",
+        "clear",
+        "success",
+        [
+          0.03481775522232056,
+          -7.933969497680664
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "R1 revisited without roster reactivation",
+      "passed": true
+    },
+    {
+      "actual": 50,
+      "case": "R2 zero",
+      "check": "R2 I-29 + I-21",
+      "passed": true
+    },
+    {
+      "actual": 0,
+      "case": "R2 zero",
+      "check": "R2 optional cleansing zero",
+      "passed": true
+    },
+    {
+      "actual": [
+        5,
+        5,
+        "ready"
+      ],
+      "case": "R2 zero",
+      "check": "H-02 conditional pickup",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R2 zero",
+      "check": "H-02 repeated visit has no extra heal",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LINK-03",
+        "passage",
+        "active",
+        [
+          0.08389925956726074,
+          -34.75030517578125
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "H-02 passage leads to R3",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "prepare",
+        "active",
+        [
+          0.042199358344078064,
+          -36.086666107177734
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "walk into L preparation before deployment",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R2",
+        "clear",
+        "success",
+        [
+          0.042199358344078064,
+          -30.181669235229492
+        ],
+        5,
+        ""
+      ],
+      "case": "R2 zero",
+      "check": "return on foot from R3 preparation to peaceful R2",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "R3",
+          "battle",
+          "active",
+          [
+            0.042199358344078064,
+            -37.586666107177734
+          ],
+          5,
+          ""
+        ],
+        {
+          "R3.N01": true,
+          "R3.N03": true,
+          "R3.N03-R": true,
+          "R3.N04": true
+        },
+        8,
+        35.583333333333044,
+        27.583333333333048
+      ],
+      "case": "R2 zero",
+      "check": "R3 has four necessary actors, eight HP and first full source cycle",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "battle",
+        "active",
+        [
+          0.042199358344078064,
+          -38.02666473388672
+        ],
+        1,
+        ""
+      ],
+      "case": "R3 / REST",
+      "check": "R3 真实受击降至 1 HP",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "clear",
+        "success",
+        [
+          6.266289234161377,
+          -43.33430480957031
+        ],
+        1,
+        ""
+      ],
+      "case": "R3 / REST",
+      "check": "R3 正式四敌全灭且净化达标",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.03417818620800972,
+          -61.878387451171875
+        ],
+        1,
+        ""
+      ],
+      "case": "R3 / REST",
+      "check": "进入 REST 安全区",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "clear",
+        "success",
+        [
+          0.03417818620800972,
+          -58.098388671875
+        ],
+        1,
+        ""
+      ],
+      "case": "REST / CP-02",
+      "check": "回返 R3 保持成功并停止威胁与传播",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          2.9362637996673584,
+          -66.99959564208984
+        ],
+        1,
+        ""
+      ],
+      "case": "REST / CP-02",
+      "check": "预留文件及容量无实际奖励",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          -0.05936598777770996,
+          -71.04878234863281
+        ],
+        1,
+        ""
+      ],
+      "case": "REST / CP-02",
+      "check": "路过检查点及直接操作 P-02 不开门",
+      "passed": true
+    },
+    {
+      "actual": "当前生命 1 / 5     修复后 3 / 5\n最近有效检查点    CP-01  ·  已存 5 HP\n确认后以本次记录覆盖单槽中的有效进度。\n跳过将放弃此次 2 HP 修复。再试将返回 CP-01（STORY），\n从该点至今的房间、感染和物品进度将回滚。",
+      "case": "REST / CP-02",
+      "check": "CP-02 主动打开，列出 CP-01、当前和预计生命",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          -0.009415064007043839,
+          -69.07838439941406
+        ],
+        1,
+        ""
+      ],
+      "case": "REST / CP-02",
+      "check": "取消保留档和选择",
+      "passed": true
+    },
+    {
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "case": "REST / CP-02",
+      "check": "明确跳过保持旧代次、档、生命与余额",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "passage",
+        "active",
+        [
+          -0.009415064007043839,
+          -69.07838439941406
+        ],
+        1,
+        ""
+      ],
+      "case": "REST / CP-02",
+      "check": "选择后不可重复领取且 P-02 就绪",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R3",
+        "clear",
+        "success",
+        [
+          -0.009415064007043839,
+          -58.10338592529297
+        ],
+        1,
+        ""
+      ],
+      "case": "REST / CP-02",
+      "check": "回返 R3 保持成功并停止威胁与传播",
+      "passed": true
+    },
+    {
+      "actual": [
+        "REST",
+        "extract",
+        "active",
+        [
+          -0.009415064007043839,
+          -70.88338470458984
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "P-02 抽离时锁定输入",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "reconstruct",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "真实重组建立 PROCESS 并交接原余额",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "reconstruct",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "单向替换释放 DATA 与旧账户",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "七名必要敌人部署并封闭名单",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          -5.0,
+          0.0,
+          -2.0
+        ],
+        5,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.S-V01",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          5.0,
+          0.0,
+          -4.0
+        ],
+        5,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.S-V02",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          6.0,
+          0.0,
+          0.0
+        ],
+        1,
+        "R4.S-V02"
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.N01",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          -8.0,
+          0.0,
+          -5.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.WestGun",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          8.0,
+          0.0,
+          3.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.EastGun",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          -8.0,
+          0.0,
+          2.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.WestChaser",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          8.0,
+          0.0,
+          -5.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "初始血量与唯一保护归属 R4.EastChaser",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "battle",
+        "active",
+        [
+          -1.0,
+          6.0
+        ],
+        1,
+        ""
+      ],
+      "case": "P-02",
+      "check": "未领 F 的实际入战生命",
+      "passed": true
+    },
+    {
+      "actual": {
+        "actors": [
+          "R4.S-V01",
+          "R4.S-V02",
+          "R4.N01",
+          "R4.WestGun",
+          "R4.EastGun",
+          "R4.WestChaser",
+          "R4.EastChaser",
+          "@copy/R4.S-V01/1"
+        ],
+        "generation": 3,
+        "pending": {},
+        "room_budget": 2,
+        "room_count": 1,
+        "sources": {
+          "R4.S-V01": {
+            "children": [
+              "@copy/R4.S-V01/1"
+            ],
+            "created": 1,
+            "live": 2,
+            "next": -1.0,
+            "total": 2
+          }
+        }
+      },
+      "case": "七敌 R4 shield",
+      "check": "按战术实际生成子代，源死后无预约",
+      "passed": true
+    },
+    {
+      "actual": [
+        "@copy/R4.S-V01/1"
+      ],
+      "case": "七敌 R4 shield",
+      "check": "存活必要子代仍闭锁门",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "R4",
+          "clear",
+          "success",
+          [
+            -1.0,
+            6.0
+          ],
+          1,
+          ""
+        ],
+        {
+          "@copy/R4.S-V01/1": true,
+          "R4.EastChaser": true,
+          "R4.EastGun": true,
+          "R4.N01": true,
+          "R4.S-V01": true,
+          "R4.S-V02": true,
+          "R4.WestChaser": true,
+          "R4.WestGun": true
+        }
+      ],
+      "case": "七敌 R4 shield",
+      "check": "七名初始及全部实际子代死亡才开门",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R4",
+        "clear",
+        "success",
+        [
+          -1.0,
+          6.0
+        ],
+        1,
+        ""
+      ],
+      "case": "七敌 R4 shield",
+      "check": "终态后无后续生成",
+      "passed": true
+    },
+    {
+      "actual": [
+        "LINK-04",
+        "passage",
+        "active",
+        [
+          -0.1037898063659668,
+          -10.95117473602295
+        ],
+        2,
+        ""
+      ],
+      "case": "七敌 R4 shield",
+      "check": "R4 成功后 H-03 结算真实缺血",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R5",
+        "prepare",
+        "active",
+        [
+          0.06470504403114319,
+          -14.254861831665039
+        ],
+        2,
+        ""
+      ],
+      "case": "七敌 R4 shield",
+      "check": "步入 R5 准备区保留回返",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R5",
+        "battle",
+        "active",
+        [
+          -1.7757561206817627,
+          -15.560197830200195
+        ],
+        2,
+        ""
+      ],
+      "case": "七敌 R4 shield",
+      "check": "跨越激活边界启动新的完整守护",
+      "passed": true
+    },
+    {
+      "actual": [
+        "R5",
+        "battle",
+        "failure",
+        [
+          -1.7757561206817627,
+          -17.375198364257813
+        ],
+        0,
+        "failure"
+      ],
+      "case": "R5 player_failure",
+      "check": "指定失败来自真实接触 player_dead",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "R5",
+          "battle",
+          "failure",
+          [
+            -1.7757561206817627,
+            -17.375198364257813
+          ],
+          0,
+          "failure"
+        ],
+        "CP-01"
+      ],
+      "case": "R5 player_failure",
+      "check": "真实失败窗口指向当前有效档",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "STORY",
+          "passage",
+          "active",
+          [
+            0.0,
+            -30.5
+          ],
+          5,
+          ""
+        ],
+        "afa75c5f1eb45d9e92f10d4fa20ca541b1d03090f63ac68e32a587745af19d26",
+        1
+      ],
+      "case": "R5 player_failure",
+      "check": "恢复实际快照、旧威胁退出",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -30.5
+        ],
+        5,
+        ""
+      ],
+      "case": "R5 player_failure",
+      "check": "跳过后 CP-01 实际回滚上游与节点",
+      "passed": true
+    },
+    {
+      "actual": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -30.5
+        ],
+        5,
+        ""
+      ],
+      "case": "R5 player_failure",
+      "check": "selected route finished",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          1,
+          true,
+          true
+        ],
+        [
+          2,
+          true,
+          true
+        ],
+        [
+          3,
+          true,
+          true
+        ]
+      ],
+      "case": "R5 player_failure",
+      "check": "old room released and resource account closed",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R5 player_failure",
+      "check": "real accepted input dash",
+      "passed": true
+    },
+    {
+      "actual": 8,
+      "case": "R5 player_failure",
+      "check": "real accepted input pulse",
+      "passed": true
+    },
+    {
+      "actual": 121,
+      "case": "R5 player_failure",
+      "check": "real accepted input shot",
+      "passed": true
+    },
+    {
+      "actual": {
+        "0": {
+          "0": [
+            "y",
+            5.833333333333323,
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "1": [
+            "y",
+            5.833333333333323,
+            [
+              -0.3826834559440613,
+              0.0,
+              -0.9238795042037964
+            ]
+          ],
+          "2": [
+            "y",
+            5.833333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              -0.7071068286895752
+            ]
+          ],
+          "3": [
+            "y",
+            5.833333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              -0.3826834559440613
+            ]
+          ],
+          "4": [
+            "y",
+            5.833333333333323,
+            [
+              -1.0,
+              0.0,
+              4.371138828673793e-08
+            ]
+          ],
+          "5": [
+            "y",
+            5.833333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              0.3826833963394165
+            ]
+          ],
+          "6": [
+            "y",
+            5.833333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "7": [
+            "y",
+            5.833333333333323,
+            [
+              -0.38268348574638367,
+              0.0,
+              0.9238795042037964
+            ]
+          ],
+          "8": [
+            "y",
+            5.833333333333323,
+            [
+              8.742277657347586e-08,
+              0.0,
+              1.0
+            ]
+          ],
+          "9": [
+            "y",
+            5.833333333333323,
+            [
+              0.3826834559440613,
+              0.0,
+              0.9238795638084412
+            ]
+          ],
+          "10": [
+            "y",
+            5.833333333333323,
+            [
+              0.7071067094802856,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "11": [
+            "y",
+            5.833333333333323,
+            [
+              0.9238795042037964,
+              0.0,
+              0.38268357515335083
+            ]
+          ],
+          "12": [
+            "y",
+            5.833333333333323,
+            [
+              1.0,
+              0.0,
+              -1.1924880638503055e-08
+            ]
+          ],
+          "13": [
+            "y",
+            5.833333333333323,
+            [
+              0.9238794445991516,
+              0.0,
+              -0.3826836049556732
+            ]
+          ],
+          "14": [
+            "y",
+            5.833333333333323,
+            [
+              0.70710688829422,
+              0.0,
+              -0.7071066498756409
+            ]
+          ],
+          "15": [
+            "y",
+            5.833333333333323,
+            [
+              0.3826834261417389,
+              0.0,
+              -0.9238795638084412
+            ]
+          ]
+        },
+        "1": {
+          "0": [
+            "n",
+            7.633333333333323,
+            [
+              0.0,
+              0.0,
+              -1.0
+            ]
+          ],
+          "1": [
+            "n",
+            7.633333333333323,
+            [
+              -0.3826834559440613,
+              0.0,
+              -0.9238795042037964
+            ]
+          ],
+          "2": [
+            "n",
+            7.633333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              -0.7071068286895752
+            ]
+          ],
+          "3": [
+            "n",
+            7.633333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              -0.3826834559440613
+            ]
+          ],
+          "4": [
+            "n",
+            7.633333333333323,
+            [
+              -1.0,
+              0.0,
+              4.371138828673793e-08
+            ]
+          ],
+          "5": [
+            "n",
+            7.633333333333323,
+            [
+              -0.9238795638084412,
+              0.0,
+              0.3826833963394165
+            ]
+          ],
+          "6": [
+            "n",
+            7.633333333333323,
+            [
+              -0.7071068286895752,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "7": [
+            "n",
+            7.633333333333323,
+            [
+              -0.38268348574638367,
+              0.0,
+              0.9238795042037964
+            ]
+          ],
+          "8": [
+            "n",
+            7.633333333333323,
+            [
+              8.742277657347586e-08,
+              0.0,
+              1.0
+            ]
+          ],
+          "9": [
+            "n",
+            7.633333333333323,
+            [
+              0.3826834559440613,
+              0.0,
+              0.9238795638084412
+            ]
+          ],
+          "10": [
+            "n",
+            7.633333333333323,
+            [
+              0.7071067094802856,
+              0.0,
+              0.7071068286895752
+            ]
+          ],
+          "11": [
+            "n",
+            7.633333333333323,
+            [
+              0.9238795042037964,
+              0.0,
+              0.38268357515335083
+            ]
+          ],
+          "12": [
+            "n",
+            7.633333333333323,
+            [
+              1.0,
+              0.0,
+              -1.1924880638503055e-08
+            ]
+          ],
+          "13": [
+            "n",
+            7.633333333333323,
+            [
+              0.9238794445991516,
+              0.0,
+              -0.3826836049556732
+            ]
+          ],
+          "14": [
+            "n",
+            7.633333333333323,
+            [
+              0.70710688829422,
+              0.0,
+              -0.7071066498756409
+            ]
+          ],
+          "15": [
+            "n",
+            7.633333333333323,
+            [
+              0.3826834261417389,
+              0.0,
+              -0.9238795638084412
+            ]
+          ]
+        }
+      },
+      "case": "R5 player_failure",
+      "check": "two homogeneous alternating N03 rings",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "R5 player_failure",
+      "check": "T2 N01 actual Y delayed against ring",
+      "passed": true
+    },
+    {
+      "actual": {
+        "@copy/R4.S-V01/1/1": 1,
+        "R1.Left/1": 1,
+        "R1.N02/1": 3,
+        "R1.Right/1": 1,
+        "R2.Flank/1": 1,
+        "R2.N04-S/0": 7,
+        "R2.N04-S/1": 1,
+        "R2.N04/1": 1,
+        "R3.N01/1": 1,
+        "R3.N03-R/1": 3,
+        "R3.N03/1": 3,
+        "R3.N04/1": 1,
+        "R4.EastChaser/1": 1,
+        "R4.EastGun/1": 1,
+        "R4.N01/1": 1,
+        "R4.S-V01/1": 5,
+        "R4.S-V02/1": 5,
+        "R4.WestChaser/1": 1,
+        "R4.WestGun/1": 1,
+        "R5.A1/1": 1,
+        "R5.A2/1": 1,
+        "R5.B1/1": 1,
+        "T1.N01/1": 1,
+        "T2.N01/1": 1,
+        "T2.N03/1": 3
+      },
+      "case": "R5 player_failure",
+      "check": "real white cone interception and black body damage",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R5 player_failure",
+      "check": "T1.N01 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "case": "R5 player_failure",
+      "check": "T2.N03 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R5 player_failure",
+      "check": "T2.N01 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 3,
+      "case": "R5 player_failure",
+      "check": "R1.N02 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R5 player_failure",
+      "check": "R1.Left effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R5 player_failure",
+      "check": "R1.Right effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R5 player_failure",
+      "check": "R2.N04 effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R5 player_failure",
+      "check": "R2.Flank effective hit count",
+      "passed": true
+    },
+    {
+      "actual": 1,
+      "case": "R5 player_failure",
+      "check": "R2.N04-S effective hit count",
+      "passed": true
+    }
+  ],
+  "combat": {
+    "LINK-03/infection_pulse/": 1,
+    "LINK-03/pulse/": 1,
+    "LINK-04/function_claimed/": 1,
+    "LINK-04/infection_pulse/": 1,
+    "LINK-04/pulse/": 1,
+    "R1/cancel/": 2,
+    "R1/contact/": 10,
+    "R1/exit/player": 17,
+    "R1/exit/y": 2,
+    "R1/infection_pulse/": 3,
+    "R1/mission_terminal/": 1,
+    "R1/pulse/": 3,
+    "R1/shot/player": 17,
+    "R1/shot/y": 2,
+    "R1/target_death/": 3,
+    "R1/target_hit/": 5,
+    "R2/contact/": 3,
+    "R2/exit/player": 13,
+    "R2/mission_terminal/": 1,
+    "R2/shot/player": 13,
+    "R2/target_death/": 3,
+    "R2/target_hit/": 10,
+    "R3/cancel/": 15,
+    "R3/contact/": 66,
+    "R3/damage/": 4,
+    "R3/exit/n": 16,
+    "R3/exit/player": 33,
+    "R3/exit/y": 55,
+    "R3/graze_enter/y": 5,
+    "R3/graze_rejected/y": 5,
+    "R3/infection_pulse/": 2,
+    "R3/mission_terminal/": 1,
+    "R3/pulse/": 2,
+    "R3/reinfection/": 1,
+    "R3/shot/n": 16,
+    "R3/shot/player": 33,
+    "R3/shot/y": 55,
+    "R3/target_death/": 4,
+    "R3/target_hit/": 8,
+    "R4/cancel/": 5,
+    "R4/contact/": 11,
+    "R4/exit/player": 36,
+    "R4/exit/y": 5,
+    "R4/mission_terminal/": 1,
+    "R4/shot/player": 36,
+    "R4/shot/y": 5,
+    "R4/target_death/": 8,
+    "R4/target_hit/": 16,
+    "R5/contact/": 108,
+    "R5/damage/": 2,
+    "R5/death/": 1,
+    "R5/exit/player": 11,
+    "R5/immune/": 97,
+    "R5/mission_terminal/": 1,
+    "R5/shot/player": 11,
+    "R5/supply/": 2,
+    "R5/target_death/": 3,
+    "R5/target_hit/": 3,
+    "REST/infection_pulse/": 1,
+    "REST/pulse/": 1,
+    "T1/exit/player": 3,
+    "T1/mission_terminal/": 1,
+    "T1/shot/player": 3,
+    "T1/target_death/": 1,
+    "T1/target_hit/": 1,
+    "T2/cancel/": 1,
+    "T2/contact/": 64,
+    "T2/damage/": 2,
+    "T2/exit/n": 16,
+    "T2/exit/player": 8,
+    "T2/exit/y": 19,
+    "T2/graze_enter/n": 1,
+    "T2/graze_enter/y": 3,
+    "T2/graze_rejected/n": 1,
+    "T2/graze_rejected/y": 3,
+    "T2/immune/": 32,
+    "T2/mission_terminal/": 1,
+    "T2/shot/n": 16,
+    "T2/shot/player": 8,
+    "T2/shot/y": 19,
+    "T2/target_death/": 2,
+    "T2/target_hit/": 4
+  },
+  "display_frames": 14415,
+  "failures": [],
+  "hits": {
+    "@copy/R4.S-V01/1/1": 1,
+    "R1.Left/1": 1,
+    "R1.N02/1": 3,
+    "R1.Right/1": 1,
+    "R2.Flank/1": 1,
+    "R2.N04-S/0": 7,
+    "R2.N04-S/1": 1,
+    "R2.N04/1": 1,
+    "R3.N01/1": 1,
+    "R3.N03-R/1": 3,
+    "R3.N03/1": 3,
+    "R3.N04/1": 1,
+    "R4.EastChaser/1": 1,
+    "R4.EastGun/1": 1,
+    "R4.N01/1": 1,
+    "R4.S-V01/1": 5,
+    "R4.S-V02/1": 5,
+    "R4.WestChaser/1": 1,
+    "R4.WestGun/1": 1,
+    "R5.A1/1": 1,
+    "R5.A2/1": 1,
+    "R5.B1/1": 1,
+    "T1.N01/1": 1,
+    "T2.N01/1": 1,
+    "T2.N03/1": 3
+  },
+  "phases": [
+    [
+      0,
+      "T1/prepare"
+    ],
+    [
+      1,
+      "T1/battle"
+    ],
+    [
+      23,
+      "T1/clear"
+    ],
+    [
+      128,
+      "T2/prepare"
+    ],
+    [
+      157,
+      "T1/clear"
+    ],
+    [
+      250,
+      "T2/prepare"
+    ],
+    [
+      266,
+      "T2/battle"
+    ],
+    [
+      572,
+      "T2/clear"
+    ],
+    [
+      694,
+      "STORY/story"
+    ],
+    [
+      695,
+      "STORY/passage"
+    ],
+    [
+      829,
+      "STORY/extract"
+    ],
+    [
+      854,
+      "R1/extract"
+    ],
+    [
+      855,
+      "R1/reconstruct"
+    ],
+    [
+      882,
+      "R1/prepare"
+    ],
+    [
+      883,
+      "R1/battle"
+    ],
+    [
+      1472,
+      "R1/clear"
+    ],
+    [
+      1566,
+      "LINK-02/passage"
+    ],
+    [
+      1779,
+      "R2/prepare"
+    ],
+    [
+      1806,
+      "LINK-02/passage"
+    ],
+    [
+      1846,
+      "R1/clear"
+    ],
+    [
+      1873,
+      "LINK-02/passage"
+    ],
+    [
+      1913,
+      "R2/prepare"
+    ],
+    [
+      1929,
+      "R2/battle"
+    ],
+    [
+      2050,
+      "R2/clear"
+    ],
+    [
+      2149,
+      "LINK-03/passage"
+    ],
+    [
+      2391,
+      "R3/prepare"
+    ],
+    [
+      2418,
+      "LINK-03/passage"
+    ],
+    [
+      2458,
+      "R2/clear"
+    ],
+    [
+      2481,
+      "LINK-03/passage"
+    ],
+    [
+      2521,
+      "R3/prepare"
+    ],
+    [
+      2537,
+      "R3/battle"
+    ],
+    [
+      3431,
+      "R3/clear"
+    ],
+    [
+      3601,
+      "REST/passage"
+    ],
+    [
+      3641,
+      "R3/clear"
+    ],
+    [
+      3697,
+      "REST/passage"
+    ],
+    [
+      3973,
+      "R3/clear"
+    ],
+    [
+      4029,
+      "REST/passage"
+    ],
+    [
+      4113,
+      "REST/extract"
+    ],
+    [
+      4138,
+      "R4/extract"
+    ],
+    [
+      4139,
+      "R4/reconstruct"
+    ],
+    [
+      4166,
+      "R4/prepare"
+    ],
+    [
+      4167,
+      "R4/battle"
+    ],
+    [
+      4521,
+      "R4/clear"
+    ],
+    [
+      4845,
+      "LINK-04/passage"
+    ],
+    [
+      4975,
+      "R5/prepare"
+    ],
+    [
+      5005,
+      "LINK-04/passage"
+    ],
+    [
+      5033,
+      "R5/prepare"
+    ],
+    [
+      5100,
+      "R5/battle"
+    ],
+    [
+      6006,
+      "STORY/battle"
+    ],
+    [
+      6006,
+      "STORY/passage"
+    ]
+  ],
+  "rounds": {
+    "R1.Left": {
+      "0": {
+        "0": [
+          "y",
+          1.3166666666666667,
+          [
+            0.47885215282440186,
+            0.0,
+            0.8778955936431885
+          ]
+        ]
+      }
+    },
+    "R1.Right": {
+      "0": {
+        "0": [
+          "y",
+          1.8166666666666667,
+          [
+            -0.5881717205047607,
+            0.0,
+            0.8087361454963684
+          ]
+        ]
+      }
+    },
+    "R3.N01": {
+      "0": {
+        "0": [
+          "y",
+          28.68333333333305,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          30.23333333333305,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          31.78333333333305,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "3": {
+        "0": [
+          "y",
+          33.33333333333305,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "4": {
+        "0": [
+          "y",
+          34.88333333333305,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "5": {
+        "0": [
+          "y",
+          36.433333333333046,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      },
+      "6": {
+        "0": [
+          "y",
+          37.98333333333304,
+          [
+            -0.31384944915771484,
+            0.0,
+            0.9494727849960327
+          ]
+        ]
+      }
+    },
+    "R3.N03": {
+      "0": {
+        "0": [
+          "y",
+          28.983333333333047,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          28.983333333333047,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          28.983333333333047,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          28.983333333333047,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          28.983333333333047,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          28.983333333333047,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          28.983333333333047,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          28.983333333333047,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          28.983333333333047,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          28.983333333333047,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          28.983333333333047,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          28.983333333333047,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          28.983333333333047,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          28.983333333333047,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          28.983333333333047,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          28.983333333333047,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          30.783333333333047,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          30.783333333333047,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          30.783333333333047,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          30.783333333333047,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          30.783333333333047,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          30.783333333333047,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          30.783333333333047,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          30.783333333333047,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          30.783333333333047,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          30.783333333333047,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          30.783333333333047,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          30.783333333333047,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          30.783333333333047,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          30.783333333333047,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          30.783333333333047,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          30.783333333333047,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      }
+    },
+    "R3.N03-R": {
+      "0": {
+        "0": [
+          "y",
+          28.083333333333048,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "1": [
+          "y",
+          28.083333333333048,
+          [
+            -0.9238795042037964,
+            0.0,
+            0.38268348574638367
+          ]
+        ],
+        "2": [
+          "y",
+          28.083333333333048,
+          [
+            0.38268357515335083,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "3": [
+          "y",
+          28.083333333333048,
+          [
+            0.9238795042037964,
+            0.0,
+            -0.3826834559440613
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          28.333333333333048,
+          [
+            -0.5555702447891235,
+            0.0,
+            -0.8314695954322815
+          ]
+        ],
+        "1": [
+          "y",
+          28.333333333333048,
+          [
+            -0.8314695954322815,
+            0.0,
+            0.5555703043937683
+          ]
+        ],
+        "2": [
+          "y",
+          28.333333333333048,
+          [
+            0.5555703639984131,
+            0.0,
+            0.8314695954322815
+          ]
+        ],
+        "3": [
+          "y",
+          28.333333333333048,
+          [
+            0.8314695954322815,
+            0.0,
+            -0.5555702447891235
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          28.583333333333048,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "1": [
+          "y",
+          28.583333333333048,
+          [
+            -0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "2": [
+          "y",
+          28.583333333333048,
+          [
+            0.7071068286895752,
+            0.0,
+            0.7071067094802856
+          ]
+        ],
+        "3": [
+          "y",
+          28.583333333333048,
+          [
+            0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ]
+      },
+      "3": {
+        "0": [
+          "y",
+          28.833333333333048,
+          [
+            -0.8314695954322815,
+            0.0,
+            -0.5555702447891235
+          ]
+        ],
+        "1": [
+          "y",
+          28.833333333333048,
+          [
+            -0.5555702447891235,
+            0.0,
+            0.8314696550369263
+          ]
+        ],
+        "2": [
+          "y",
+          28.833333333333048,
+          [
+            0.8314696550369263,
+            0.0,
+            0.5555701851844788
+          ]
+        ],
+        "3": [
+          "y",
+          28.833333333333048,
+          [
+            0.5555702447891235,
+            0.0,
+            -0.8314695954322815
+          ]
+        ]
+      },
+      "4": {
+        "0": [
+          "y",
+          29.083333333333048,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "1": [
+          "y",
+          29.083333333333048,
+          [
+            -0.3826834261417389,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "2": [
+          "y",
+          29.083333333333048,
+          [
+            0.9238795638084412,
+            0.0,
+            0.38268333673477173
+          ]
+        ],
+        "3": [
+          "y",
+          29.083333333333048,
+          [
+            0.3826834559440613,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "5": {
+        "0": [
+          "y",
+          29.333333333333048,
+          [
+            -0.9807853102684021,
+            0.0,
+            -0.1950903683900833
+          ]
+        ],
+        "1": [
+          "y",
+          29.333333333333048,
+          [
+            -0.19509032368659973,
+            0.0,
+            0.9807853102684021
+          ]
+        ],
+        "2": [
+          "y",
+          29.333333333333048,
+          [
+            0.9807853102684021,
+            0.0,
+            0.19509027898311615
+          ]
+        ],
+        "3": [
+          "y",
+          29.333333333333048,
+          [
+            0.19509035348892212,
+            0.0,
+            -0.9807853102684021
+          ]
+        ]
+      },
+      "6": {
+        "0": [
+          "y",
+          29.583333333333048,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "1": [
+          "y",
+          29.583333333333048,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "2": [
+          "y",
+          29.583333333333048,
+          [
+            1.0,
+            0.0,
+            -1.3113415775478643e-07
+          ]
+        ],
+        "3": [
+          "y",
+          29.583333333333048,
+          [
+            -5.563627070159782e-08,
+            0.0,
+            -1.0
+          ]
+        ]
+      },
+      "7": {
+        "0": [
+          "y",
+          29.833333333333048,
+          [
+            -0.9807853102684021,
+            0.0,
+            0.19509033858776093
+          ]
+        ],
+        "1": [
+          "y",
+          29.833333333333048,
+          [
+            0.1950903832912445,
+            0.0,
+            0.9807853102684021
+          ]
+        ],
+        "2": [
+          "y",
+          29.833333333333048,
+          [
+            0.9807853102684021,
+            0.0,
+            -0.1950904279947281
+          ]
+        ],
+        "3": [
+          "y",
+          29.833333333333048,
+          [
+            -0.19509035348892212,
+            0.0,
+            -0.9807853102684021
+          ]
+        ]
+      }
+    },
+    "R4.EastGun": {
+      "0": {
+        "0": [
+          "y",
+          1.8666666666666667,
+          [
+            -0.9486833214759827,
+            0.0,
+            0.3162277638912201
+          ]
+        ]
+      }
+    },
+    "R4.N01": {
+      "0": {
+        "0": [
+          "y",
+          0.8166666666666668,
+          [
+            -0.7592566013336182,
+            0.0,
+            0.650791347026825
+          ]
+        ]
+      }
+    },
+    "R4.WestGun": {
+      "0": {
+        "0": [
+          "y",
+          1.3666666666666667,
+          [
+            0.5368754863739014,
+            0.0,
+            0.8436614871025085
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          2.916666666666667,
+          [
+            0.5368754863739014,
+            0.0,
+            0.8436614871025085
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          4.466666666666667,
+          [
+            0.5368754863739014,
+            0.0,
+            0.8436614871025085
+          ]
+        ]
+      }
+    },
+    "T2.N01": {
+      "0": {
+        "0": [
+          "y",
+          4.933333333333323,
+          [
+            -0.4989771842956543,
+            0.0,
+            0.8666151165962219
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "y",
+          6.733333333333323,
+          [
+            -0.4989771842956543,
+            0.0,
+            0.8666151165962219
+          ]
+        ]
+      },
+      "2": {
+        "0": [
+          "y",
+          8.533333333333323,
+          [
+            -0.4989771842956543,
+            0.0,
+            0.8666151165962219
+          ]
+        ]
+      }
+    },
+    "T2.N03": {
+      "0": {
+        "0": [
+          "y",
+          5.833333333333323,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "y",
+          5.833333333333323,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "y",
+          5.833333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "y",
+          5.833333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "y",
+          5.833333333333323,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "y",
+          5.833333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "y",
+          5.833333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "y",
+          5.833333333333323,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "y",
+          5.833333333333323,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "y",
+          5.833333333333323,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "y",
+          5.833333333333323,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "y",
+          5.833333333333323,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "y",
+          5.833333333333323,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "y",
+          5.833333333333323,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "y",
+          5.833333333333323,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "y",
+          5.833333333333323,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      },
+      "1": {
+        "0": [
+          "n",
+          7.633333333333323,
+          [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        ],
+        "1": [
+          "n",
+          7.633333333333323,
+          [
+            -0.3826834559440613,
+            0.0,
+            -0.9238795042037964
+          ]
+        ],
+        "2": [
+          "n",
+          7.633333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            -0.7071068286895752
+          ]
+        ],
+        "3": [
+          "n",
+          7.633333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            -0.3826834559440613
+          ]
+        ],
+        "4": [
+          "n",
+          7.633333333333323,
+          [
+            -1.0,
+            0.0,
+            4.371138828673793e-08
+          ]
+        ],
+        "5": [
+          "n",
+          7.633333333333323,
+          [
+            -0.9238795638084412,
+            0.0,
+            0.3826833963394165
+          ]
+        ],
+        "6": [
+          "n",
+          7.633333333333323,
+          [
+            -0.7071068286895752,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "7": [
+          "n",
+          7.633333333333323,
+          [
+            -0.38268348574638367,
+            0.0,
+            0.9238795042037964
+          ]
+        ],
+        "8": [
+          "n",
+          7.633333333333323,
+          [
+            8.742277657347586e-08,
+            0.0,
+            1.0
+          ]
+        ],
+        "9": [
+          "n",
+          7.633333333333323,
+          [
+            0.3826834559440613,
+            0.0,
+            0.9238795638084412
+          ]
+        ],
+        "10": [
+          "n",
+          7.633333333333323,
+          [
+            0.7071067094802856,
+            0.0,
+            0.7071068286895752
+          ]
+        ],
+        "11": [
+          "n",
+          7.633333333333323,
+          [
+            0.9238795042037964,
+            0.0,
+            0.38268357515335083
+          ]
+        ],
+        "12": [
+          "n",
+          7.633333333333323,
+          [
+            1.0,
+            0.0,
+            -1.1924880638503055e-08
+          ]
+        ],
+        "13": [
+          "n",
+          7.633333333333323,
+          [
+            0.9238794445991516,
+            0.0,
+            -0.3826836049556732
+          ]
+        ],
+        "14": [
+          "n",
+          7.633333333333323,
+          [
+            0.70710688829422,
+            0.0,
+            -0.7071066498756409
+          ]
+        ],
+        "15": [
+          "n",
+          7.633333333333323,
+          [
+            0.3826834261417389,
+            0.0,
+            -0.9238795638084412
+          ]
+        ]
+      }
+    }
+  },
+  "steps": 6006
+}

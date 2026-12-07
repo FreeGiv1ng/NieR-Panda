@@ -60,6 +60,10 @@ func seal_roster() -> void:
 	roster_sealed = true
 
 
+func guard_running() -> bool:
+	return room == "R5" and status == "active" and is_finite(deadline)
+
+
 func progress() -> float:
 	return 100.0 * grid.progress(room)
 

@@ -1,0 +1,1500 @@
+{
+  "eight_intercept-30": [
+    {
+      "generation": 3,
+      "start": 15.833333333333698,
+      "terminal": 45.8333333333337,
+      "duration": 30.0,
+      "status": "success",
+      "reason": "guard_completed",
+      "hp_start": 4,
+      "hp_end": 4,
+      "integrity": 6,
+      "node_hits": [],
+      "energy_start": 100.0,
+      "energy_at_terminal": 100.0,
+      "energy_at_terminal_step_end": 100.0,
+      "ledger": {
+        "natural": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 272.43333333333175,
+          "actual": 64.53333333332967,
+          "overflow": 207.90000000000205
+        },
+        "supply": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 1949.999999999976,
+          "actual": 431.46666666666556,
+          "overflow": 1518.5333333333076
+        },
+        "shot": {
+          "accepted": 109,
+          "refused": 0,
+          "nominal_accepted": 436.0,
+          "actual": -436.0,
+          "overflow": 0.0
+        },
+        "pulse": {
+          "accepted": 2,
+          "refused": 0,
+          "nominal_accepted": 60.0,
+          "actual": -60.0,
+          "overflow": 0.0
+        }
+      },
+      "supply_seconds": 29.999999999999996,
+      "waves": {
+        "A": {
+          "deployed": {
+            "R5.A1": 0.9000000000000021,
+            "R5.A2": 0.9000000000000021
+          },
+          "cancelled": {}
+        },
+        "B": {
+          "deployed": {
+            "R5.B1": 10.899999999999999,
+            "R5.B2": 10.899999999999999,
+            "R5.B3": 10.899999999999999
+          },
+          "cancelled": {}
+        },
+        "C": {
+          "deployed": {
+            "R5.C1": 22.9,
+            "R5.C2": 22.9,
+            "R5.C3": 22.9
+          },
+          "cancelled": {}
+        }
+      },
+      "enemy_projectile_exits": {
+        "cancel": 56,
+        "pulse": 4,
+        "wall": 6,
+        "task_success": 12
+      },
+      "peak_per_physics_step": {
+        "enemies": 6,
+        "enemy_shots": 12,
+        "white_shots": 5,
+        "combined_shots": 15
+      },
+      "final_wave_actor_windows": {
+        "R5.C1": [
+          22.9,
+          30.0
+        ],
+        "R5.C2": [
+          22.9,
+          23.56155625633815
+        ],
+        "R5.C3": [
+          22.9,
+          30.0
+        ]
+      },
+      "final_wave_emissions": {
+        "R5.C1": {
+          "shot_count": 25,
+          "volley_times_s": [
+            23.699999999999996,
+            25.249999999999993,
+            26.79999999999999,
+            28.349999999999987,
+            29.899999999999984
+          ]
+        },
+        "R5.C3": {
+          "shot_count": 4,
+          "volley_times_s": [
+            24.199999999999996,
+            25.749999999999993,
+            27.29999999999999,
+            28.849999999999987
+          ]
+        }
+      },
+      "actors_alive_at_terminal": [
+        "R5.A1",
+        "R5.A2",
+        "R5.B1",
+        "R5.C1",
+        "R5.C3"
+      ],
+      "gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ]
+      ],
+      "gap_total_s": 0.9000000000000021,
+      "gap_longest_s": 0.9000000000000021,
+      "trailing_gap_s": 0.0,
+      "engaged_gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ]
+      ],
+      "engaged_gap_total_s": 0.9000000000000021,
+      "engaged_gap_longest_s": 0.9000000000000021,
+      "engaged_trailing_gap_s": 0.0,
+      "actor_only_trailing_gap_s": 0.0,
+      "final_wave_live_seconds": 7.100000000000001,
+      "final_wave_first_activation_s": 22.9,
+      "guard_start": {
+        "at": 15.833333333333698,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "",
+        "start": 15.833333333333698,
+        "status": "active",
+        "tactic": "intercept"
+      },
+      "guard_end": {
+        "at": 45.8333333333337,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "guard_completed",
+        "start": 15.833333333333698,
+        "status": "success",
+        "tactic": "intercept"
+      }
+    }
+  ],
+  "eight_kill-30": [
+    {
+      "generation": 3,
+      "start": 15.833333333333698,
+      "terminal": 45.8333333333337,
+      "duration": 30.0,
+      "status": "success",
+      "reason": "guard_completed",
+      "hp_start": 4,
+      "hp_end": 4,
+      "integrity": 6,
+      "node_hits": [],
+      "energy_start": 100.0,
+      "energy_at_terminal": 100.0,
+      "energy_at_terminal_step_end": 100.0,
+      "ledger": {
+        "natural": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 557.5666666666918,
+          "actual": 16.533333333332394,
+          "overflow": 541.0333333333588
+        },
+        "supply": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 1949.999999999976,
+          "actual": 107.4666666666676,
+          "overflow": 1842.5333333333087
+        },
+        "shot": {
+          "accepted": 31,
+          "refused": 0,
+          "nominal_accepted": 124.0,
+          "actual": -124.0,
+          "overflow": 0.0
+        }
+      },
+      "supply_seconds": 29.999999999999996,
+      "waves": {
+        "A": {
+          "deployed": {
+            "R5.A1": 0.9000000000000021,
+            "R5.A2": 0.9000000000000021
+          },
+          "cancelled": {}
+        },
+        "B": {
+          "deployed": {
+            "R5.B1": 10.899999999999999,
+            "R5.B2": 10.899999999999999,
+            "R5.B3": 10.899999999999999
+          },
+          "cancelled": {}
+        },
+        "C": {
+          "deployed": {
+            "R5.C1": 22.9,
+            "R5.C2": 22.9,
+            "R5.C3": 22.9
+          },
+          "cancelled": {}
+        }
+      },
+      "enemy_projectile_exits": {
+        "cancel": 1,
+        "wall": 4
+      },
+      "peak_per_physics_step": {
+        "enemies": 3,
+        "enemy_shots": 5,
+        "white_shots": 5,
+        "combined_shots": 10
+      },
+      "final_wave_actor_windows": {
+        "R5.C1": [
+          22.9,
+          25.15166686503771
+        ],
+        "R5.C2": [
+          22.9,
+          23.842257976413308
+        ],
+        "R5.C3": [
+          22.9,
+          23.409964562447357
+        ]
+      },
+      "final_wave_emissions": {
+        "R5.C1": {
+          "shot_count": 5,
+          "volley_times_s": [
+            23.699999999999996
+          ]
+        },
+        "R5.C3": {
+          "shot_count": 0,
+          "volley_times_s": []
+        }
+      },
+      "actors_alive_at_terminal": [],
+      "gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ],
+        [
+          2.1795909700211737,
+          10.899999999999999
+        ],
+        [
+          12.300024112260779,
+          22.9
+        ],
+        [
+          27.978706071478264,
+          30.0
+        ]
+      ],
+      "gap_total_s": 22.241678846239783,
+      "gap_longest_s": 10.59997588773922,
+      "trailing_gap_s": 2.021293928521736,
+      "engaged_gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ],
+        [
+          2.1795909700211737,
+          10.899999999999999
+        ],
+        [
+          12.300024112260779,
+          22.9
+        ],
+        [
+          25.15166686503771,
+          30.0
+        ]
+      ],
+      "engaged_gap_total_s": 25.068718052680335,
+      "engaged_gap_longest_s": 10.59997588773922,
+      "engaged_trailing_gap_s": 4.848333134962289,
+      "actor_only_trailing_gap_s": 4.848333134962289,
+      "final_wave_live_seconds": 2.2516668650377127,
+      "final_wave_first_activation_s": 22.9,
+      "guard_start": {
+        "at": 15.833333333333698,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "",
+        "start": 15.833333333333698,
+        "status": "active",
+        "tactic": "kill"
+      },
+      "guard_end": {
+        "at": 45.8333333333337,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "guard_completed",
+        "start": 15.833333333333698,
+        "status": "success",
+        "tactic": "kill"
+      }
+    }
+  ],
+  "eight_mixed-30": [
+    {
+      "generation": 3,
+      "start": 15.833333333333698,
+      "terminal": 45.8333333333337,
+      "duration": 30.0,
+      "status": "success",
+      "reason": "guard_completed",
+      "hp_start": 4,
+      "hp_end": 4,
+      "integrity": 6,
+      "node_hits": [],
+      "energy_start": 100.0,
+      "energy_at_terminal": 100.0,
+      "energy_at_terminal_step_end": 100.0,
+      "ledger": {
+        "natural": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 319.56666666665564,
+          "actual": 38.93333333333112,
+          "overflow": 280.63333333332434
+        },
+        "supply": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 1949.999999999976,
+          "actual": 259.06666666666683,
+          "overflow": 1690.9333333333082
+        },
+        "shot": {
+          "accepted": 67,
+          "refused": 0,
+          "nominal_accepted": 268.0,
+          "actual": -268.0,
+          "overflow": 0.0
+        },
+        "pulse": {
+          "accepted": 1,
+          "refused": 0,
+          "nominal_accepted": 30.0,
+          "actual": -30.0,
+          "overflow": 0.0
+        }
+      },
+      "supply_seconds": 29.999999999999996,
+      "waves": {
+        "A": {
+          "deployed": {
+            "R5.A1": 0.9000000000000021,
+            "R5.A2": 0.9000000000000021
+          },
+          "cancelled": {}
+        },
+        "B": {
+          "deployed": {
+            "R5.B1": 10.899999999999999,
+            "R5.B2": 10.899999999999999,
+            "R5.B3": 10.899999999999999
+          },
+          "cancelled": {}
+        },
+        "C": {
+          "deployed": {
+            "R5.C1": 22.9,
+            "R5.C2": 22.9,
+            "R5.C3": 22.9
+          },
+          "cancelled": {}
+        }
+      },
+      "enemy_projectile_exits": {
+        "cancel": 23,
+        "pulse": 1,
+        "wall": 3,
+        "task_success": 1
+      },
+      "peak_per_physics_step": {
+        "enemies": 4,
+        "enemy_shots": 6,
+        "white_shots": 6,
+        "combined_shots": 12
+      },
+      "final_wave_actor_windows": {
+        "R5.C1": [
+          22.9,
+          24.818333531704397
+        ],
+        "R5.C2": [
+          22.9,
+          23.42120533588637
+        ],
+        "R5.C3": [
+          22.9,
+          30.0
+        ]
+      },
+      "final_wave_emissions": {
+        "R5.C1": {
+          "shot_count": 5,
+          "volley_times_s": [
+            23.699999999999996
+          ]
+        },
+        "R5.C3": {
+          "shot_count": 4,
+          "volley_times_s": [
+            24.199999999999996,
+            25.749999999999993,
+            27.29999999999999,
+            28.849999999999987
+          ]
+        }
+      },
+      "actors_alive_at_terminal": [
+        "R5.A1",
+        "R5.C3"
+      ],
+      "gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ]
+      ],
+      "gap_total_s": 0.9000000000000021,
+      "gap_longest_s": 0.9000000000000021,
+      "trailing_gap_s": 0.0,
+      "engaged_gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ]
+      ],
+      "engaged_gap_total_s": 0.9000000000000021,
+      "engaged_gap_longest_s": 0.9000000000000021,
+      "engaged_trailing_gap_s": 0.0,
+      "actor_only_trailing_gap_s": 0.0,
+      "final_wave_live_seconds": 7.100000000000001,
+      "final_wave_first_activation_s": 22.9,
+      "guard_start": {
+        "at": 15.833333333333698,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "",
+        "start": 15.833333333333698,
+        "status": "active",
+        "tactic": "mixed"
+      },
+      "guard_end": {
+        "at": 45.8333333333337,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "guard_completed",
+        "start": 15.833333333333698,
+        "status": "success",
+        "tactic": "mixed"
+      }
+    }
+  ],
+  "five_intercept-30": [
+    {
+      "generation": 3,
+      "start": 15.833333333333698,
+      "terminal": 45.8333333333337,
+      "duration": 30.0,
+      "status": "success",
+      "reason": "guard_completed",
+      "hp_start": 4,
+      "hp_end": 4,
+      "integrity": 6,
+      "node_hits": [],
+      "energy_start": 100.0,
+      "energy_at_terminal": 100.0,
+      "energy_at_terminal_step_end": 100.0,
+      "ledger": {
+        "natural": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 302.76666666666006,
+          "actual": 40.53333333333103,
+          "overflow": 262.233333333329
+        },
+        "supply": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 1949.999999999976,
+          "actual": 263.46666666666675,
+          "overflow": 1686.5333333333074
+        },
+        "shot": {
+          "accepted": 76,
+          "refused": 0,
+          "nominal_accepted": 304.0,
+          "actual": -304.0,
+          "overflow": 0.0
+        }
+      },
+      "supply_seconds": 29.999999999999996,
+      "waves": {
+        "A": {
+          "deployed": {
+            "R5.A1": 0.9000000000000021
+          },
+          "cancelled": {}
+        },
+        "B": {
+          "deployed": {
+            "R5.B1": 10.899999999999999,
+            "R5.B2": 10.899999999999999
+          },
+          "cancelled": {}
+        },
+        "C": {
+          "deployed": {
+            "R5.C1": 22.9,
+            "R5.C2": 22.9
+          },
+          "cancelled": {}
+        }
+      },
+      "enemy_projectile_exits": {
+        "cancel": 40,
+        "wall": 6,
+        "task_success": 10
+      },
+      "peak_per_physics_step": {
+        "enemies": 4,
+        "enemy_shots": 11,
+        "white_shots": 4,
+        "combined_shots": 13
+      },
+      "final_wave_actor_windows": {
+        "R5.C1": [
+          22.9,
+          30.0
+        ],
+        "R5.C2": [
+          22.9,
+          23.56155625633815
+        ]
+      },
+      "final_wave_emissions": {
+        "R5.C1": {
+          "shot_count": 25,
+          "volley_times_s": [
+            23.699999999999996,
+            25.249999999999993,
+            26.79999999999999,
+            28.349999999999987,
+            29.899999999999984
+          ]
+        }
+      },
+      "actors_alive_at_terminal": [
+        "R5.A1",
+        "R5.B1",
+        "R5.C1"
+      ],
+      "gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ]
+      ],
+      "gap_total_s": 0.9000000000000021,
+      "gap_longest_s": 0.9000000000000021,
+      "trailing_gap_s": 0.0,
+      "engaged_gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ]
+      ],
+      "engaged_gap_total_s": 0.9000000000000021,
+      "engaged_gap_longest_s": 0.9000000000000021,
+      "engaged_trailing_gap_s": 0.0,
+      "actor_only_trailing_gap_s": 0.0,
+      "final_wave_live_seconds": 7.100000000000001,
+      "final_wave_first_activation_s": 22.9,
+      "guard_start": {
+        "at": 15.833333333333698,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": false,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "",
+        "start": 15.833333333333698,
+        "status": "active",
+        "tactic": "intercept"
+      },
+      "guard_end": {
+        "at": 45.8333333333337,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": false,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "guard_completed",
+        "start": 15.833333333333698,
+        "status": "success",
+        "tactic": "intercept"
+      }
+    }
+  ],
+  "five_kill-30": [
+    {
+      "generation": 3,
+      "start": 15.833333333333698,
+      "terminal": 45.8333333333337,
+      "duration": 30.0,
+      "status": "success",
+      "reason": "guard_completed",
+      "hp_start": 4,
+      "hp_end": 4,
+      "integrity": 6,
+      "node_hits": [],
+      "energy_start": 100.0,
+      "energy_at_terminal": 100.0,
+      "energy_at_terminal_step_end": 100.0,
+      "ledger": {
+        "natural": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 578.5666666666925,
+          "actual": 11.733333333332666,
+          "overflow": 566.8333333333594
+        },
+        "supply": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 1949.999999999976,
+          "actual": 76.26666666666733,
+          "overflow": 1873.7333333333088
+        },
+        "shot": {
+          "accepted": 22,
+          "refused": 0,
+          "nominal_accepted": 88.0,
+          "actual": -88.0,
+          "overflow": 0.0
+        }
+      },
+      "supply_seconds": 29.999999999999996,
+      "waves": {
+        "A": {
+          "deployed": {
+            "R5.A1": 0.9000000000000021
+          },
+          "cancelled": {}
+        },
+        "B": {
+          "deployed": {
+            "R5.B1": 10.899999999999999,
+            "R5.B2": 10.899999999999999
+          },
+          "cancelled": {}
+        },
+        "C": {
+          "deployed": {
+            "R5.C1": 22.9,
+            "R5.C2": 22.9
+          },
+          "cancelled": {}
+        }
+      },
+      "enemy_projectile_exits": {
+        "cancel": 1,
+        "wall": 4
+      },
+      "peak_per_physics_step": {
+        "enemies": 2,
+        "enemy_shots": 5,
+        "white_shots": 6,
+        "combined_shots": 11
+      },
+      "final_wave_actor_windows": {
+        "R5.C1": [
+          22.9,
+          24.818333531704397
+        ],
+        "R5.C2": [
+          22.9,
+          23.42120533588637
+        ]
+      },
+      "final_wave_emissions": {
+        "R5.C1": {
+          "shot_count": 5,
+          "volley_times_s": [
+            23.699999999999996
+          ]
+        }
+      },
+      "actors_alive_at_terminal": [],
+      "gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ],
+        [
+          1.5077400337911548,
+          10.899999999999999
+        ],
+        [
+          11.814489351052721,
+          22.9
+        ],
+        [
+          27.978706071478264,
+          30.0
+        ]
+      ],
+      "gap_total_s": 23.39906454367786,
+      "gap_longest_s": 11.085510648947277,
+      "trailing_gap_s": 2.021293928521736,
+      "engaged_gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ],
+        [
+          1.5077400337911548,
+          10.899999999999999
+        ],
+        [
+          11.814489351052721,
+          22.9
+        ],
+        [
+          24.818333531704397,
+          30.0
+        ]
+      ],
+      "engaged_gap_total_s": 26.559437083451726,
+      "engaged_gap_longest_s": 11.085510648947277,
+      "engaged_trailing_gap_s": 5.181666468295603,
+      "actor_only_trailing_gap_s": 5.181666468295603,
+      "final_wave_live_seconds": 1.9183335317043984,
+      "final_wave_first_activation_s": 22.9,
+      "guard_start": {
+        "at": 15.833333333333698,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": false,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "",
+        "start": 15.833333333333698,
+        "status": "active",
+        "tactic": "kill"
+      },
+      "guard_end": {
+        "at": 45.8333333333337,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": false,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "guard_completed",
+        "start": 15.833333333333698,
+        "status": "success",
+        "tactic": "kill"
+      }
+    }
+  ],
+  "five_mixed-30": [
+    {
+      "generation": 3,
+      "start": 15.833333333333698,
+      "terminal": 45.8333333333337,
+      "duration": 30.0,
+      "status": "success",
+      "reason": "guard_completed",
+      "hp_start": 4,
+      "hp_end": 4,
+      "integrity": 6,
+      "node_hits": [],
+      "energy_start": 100.0,
+      "energy_at_terminal": 100.0,
+      "energy_at_terminal_step_end": 100.0,
+      "ledger": {
+        "natural": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 355.2666666666771,
+          "actual": 31.599999999998204,
+          "overflow": 323.66666666667834
+        },
+        "supply": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 1949.999999999976,
+          "actual": 210.40000000000055,
+          "overflow": 1739.599999999975
+        },
+        "shot": {
+          "accepted": 53,
+          "refused": 0,
+          "nominal_accepted": 212.0,
+          "actual": -212.0,
+          "overflow": 0.0
+        },
+        "pulse": {
+          "accepted": 1,
+          "refused": 0,
+          "nominal_accepted": 30.0,
+          "actual": -30.0,
+          "overflow": 0.0
+        }
+      },
+      "supply_seconds": 29.999999999999996,
+      "waves": {
+        "A": {
+          "deployed": {
+            "R5.A1": 0.9000000000000021
+          },
+          "cancelled": {}
+        },
+        "B": {
+          "deployed": {
+            "R5.B1": 10.899999999999999,
+            "R5.B2": 10.899999999999999
+          },
+          "cancelled": {}
+        },
+        "C": {
+          "deployed": {
+            "R5.C1": 22.9,
+            "R5.C2": 22.9
+          },
+          "cancelled": {}
+        }
+      },
+      "enemy_projectile_exits": {
+        "cancel": 19,
+        "pulse": 1,
+        "wall": 3,
+        "task_success": 1
+      },
+      "peak_per_physics_step": {
+        "enemies": 3,
+        "enemy_shots": 6,
+        "white_shots": 6,
+        "combined_shots": 12
+      },
+      "final_wave_actor_windows": {
+        "R5.C1": [
+          22.9,
+          24.818333531704397
+        ],
+        "R5.C2": [
+          22.9,
+          23.42120533588637
+        ]
+      },
+      "final_wave_emissions": {
+        "R5.C1": {
+          "shot_count": 5,
+          "volley_times_s": [
+            23.699999999999996
+          ]
+        }
+      },
+      "actors_alive_at_terminal": [
+        "R5.A1"
+      ],
+      "gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ]
+      ],
+      "gap_total_s": 0.9000000000000021,
+      "gap_longest_s": 0.9000000000000021,
+      "trailing_gap_s": 0.0,
+      "engaged_gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ]
+      ],
+      "engaged_gap_total_s": 0.9000000000000021,
+      "engaged_gap_longest_s": 0.9000000000000021,
+      "engaged_trailing_gap_s": 0.0,
+      "actor_only_trailing_gap_s": 0.0,
+      "final_wave_live_seconds": 1.9183335317043984,
+      "final_wave_first_activation_s": 22.9,
+      "guard_start": {
+        "at": 15.833333333333698,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": false,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "",
+        "start": 15.833333333333698,
+        "status": "active",
+        "tactic": "mixed"
+      },
+      "guard_end": {
+        "at": 45.8333333333337,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": false,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "guard_completed",
+        "start": 15.833333333333698,
+        "status": "success",
+        "tactic": "mixed"
+      }
+    }
+  ],
+  "node_retry-30": [
+    {
+      "generation": 3,
+      "start": 15.833333333333698,
+      "terminal": 23.098899278587506,
+      "duration": 7.265565945253808,
+      "status": "failure",
+      "reason": "node_destroyed",
+      "hp_start": 4,
+      "hp_end": 4,
+      "integrity": 0,
+      "node_hits": [
+        [
+          3.4615000438690053,
+          45,
+          5
+        ],
+        [
+          4.165565945253984,
+          46,
+          4
+        ],
+        [
+          5.011500043868917,
+          47,
+          3
+        ],
+        [
+          5.715565945253896,
+          48,
+          2
+        ],
+        [
+          6.561500043868829,
+          49,
+          1
+        ],
+        [
+          7.265565945253808,
+          50,
+          0
+        ]
+      ],
+      "energy_start": 100.0,
+      "energy_at_terminal": 100.0,
+      "energy_at_terminal_step_end": 100.0,
+      "ledger": {
+        "natural": {
+          "accepted": 436,
+          "refused": 0,
+          "nominal_accepted": 159.84245079558372,
+          "actual": 0.0,
+          "overflow": 159.84245079558372
+        },
+        "supply": {
+          "accepted": 436,
+          "refused": 0,
+          "nominal_accepted": 472.2617864414929,
+          "actual": 0.0,
+          "overflow": 472.2617864414929
+        }
+      },
+      "supply_seconds": 7.265565945253806,
+      "waves": {
+        "A": {
+          "deployed": {
+            "R5.A1": 0.9000000000000021,
+            "R5.A2": 0.9000000000000021
+          },
+          "cancelled": {}
+        },
+        "B": {
+          "deployed": {},
+          "cancelled": {
+            "R5.B1": [
+              7.265565945253808,
+              "mission_failure"
+            ],
+            "R5.B2": [
+              7.265565945253808,
+              "mission_failure"
+            ],
+            "R5.B3": [
+              7.265565945253808,
+              "mission_failure"
+            ]
+          }
+        },
+        "C": {
+          "deployed": {},
+          "cancelled": {
+            "R5.C1": [
+              7.265565945253808,
+              "mission_failure"
+            ],
+            "R5.C3": [
+              7.265565945253808,
+              "mission_failure"
+            ],
+            "R5.C2": [
+              7.265565945253808,
+              "mission_failure"
+            ]
+          }
+        }
+      },
+      "enemy_projectile_exits": {
+        "node_hit": 6,
+        "task_failure": 2
+      },
+      "peak_per_physics_step": {
+        "enemies": 2,
+        "enemy_shots": 3,
+        "white_shots": 0,
+        "combined_shots": 3
+      },
+      "final_wave_actor_windows": {},
+      "final_wave_emissions": {},
+      "actors_alive_at_terminal": [
+        "R5.A1",
+        "R5.A2"
+      ],
+      "gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ]
+      ],
+      "gap_total_s": 0.9000000000000021,
+      "gap_longest_s": 0.9000000000000021,
+      "trailing_gap_s": 0.0,
+      "engaged_gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ]
+      ],
+      "engaged_gap_total_s": 0.9000000000000021,
+      "engaged_gap_longest_s": 0.9000000000000021,
+      "engaged_trailing_gap_s": 0.0,
+      "actor_only_trailing_gap_s": 0.0,
+      "final_wave_live_seconds": 0.0,
+      "final_wave_first_activation_s": null,
+      "guard_start": {
+        "at": 15.833333333333698,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "",
+        "start": 15.833333333333698,
+        "status": "active",
+        "tactic": "node_failure"
+      },
+      "guard_end": {
+        "at": 23.098899278587506,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 3,
+        "hp": 4,
+        "integrity": 0,
+        "node_first": false,
+        "reason": "node_destroyed",
+        "start": 15.833333333333698,
+        "status": "failure",
+        "tactic": "node_failure"
+      }
+    },
+    {
+      "generation": 5,
+      "start": 15.833333333333698,
+      "terminal": 45.8333333333337,
+      "duration": 30.0,
+      "status": "success",
+      "reason": "guard_completed",
+      "hp_start": 4,
+      "hp_end": 4,
+      "integrity": 6,
+      "node_hits": [],
+      "energy_start": 100.0,
+      "energy_at_terminal": 100.0,
+      "energy_at_terminal_step_end": 100.0,
+      "ledger": {
+        "natural": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 557.5666666666918,
+          "actual": 16.533333333332394,
+          "overflow": 541.0333333333588
+        },
+        "supply": {
+          "accepted": 1801,
+          "refused": 0,
+          "nominal_accepted": 1949.999999999976,
+          "actual": 107.4666666666676,
+          "overflow": 1842.5333333333087
+        },
+        "shot": {
+          "accepted": 31,
+          "refused": 0,
+          "nominal_accepted": 124.0,
+          "actual": -124.0,
+          "overflow": 0.0
+        }
+      },
+      "supply_seconds": 29.999999999999996,
+      "waves": {
+        "A": {
+          "deployed": {
+            "R5.A1": 0.9000000000000021,
+            "R5.A2": 0.9000000000000021
+          },
+          "cancelled": {}
+        },
+        "B": {
+          "deployed": {
+            "R5.B1": 10.899999999999999,
+            "R5.B2": 10.899999999999999,
+            "R5.B3": 10.899999999999999
+          },
+          "cancelled": {}
+        },
+        "C": {
+          "deployed": {
+            "R5.C1": 22.9,
+            "R5.C2": 22.9,
+            "R5.C3": 22.9
+          },
+          "cancelled": {}
+        }
+      },
+      "enemy_projectile_exits": {
+        "cancel": 1,
+        "wall": 4
+      },
+      "peak_per_physics_step": {
+        "enemies": 3,
+        "enemy_shots": 5,
+        "white_shots": 5,
+        "combined_shots": 10
+      },
+      "final_wave_actor_windows": {
+        "R5.C1": [
+          22.9,
+          25.15166686503771
+        ],
+        "R5.C2": [
+          22.9,
+          23.842257976413308
+        ],
+        "R5.C3": [
+          22.9,
+          23.409964562447357
+        ]
+      },
+      "final_wave_emissions": {
+        "R5.C1": {
+          "shot_count": 5,
+          "volley_times_s": [
+            23.699999999999996
+          ]
+        },
+        "R5.C3": {
+          "shot_count": 0,
+          "volley_times_s": []
+        }
+      },
+      "actors_alive_at_terminal": [],
+      "gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ],
+        [
+          2.1795909700211737,
+          10.899999999999999
+        ],
+        [
+          12.300024112260779,
+          22.9
+        ],
+        [
+          27.978706071478264,
+          30.0
+        ]
+      ],
+      "gap_total_s": 22.241678846239783,
+      "gap_longest_s": 10.59997588773922,
+      "trailing_gap_s": 2.021293928521736,
+      "engaged_gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ],
+        [
+          2.1795909700211737,
+          10.899999999999999
+        ],
+        [
+          12.300024112260779,
+          22.9
+        ],
+        [
+          25.15166686503771,
+          30.0
+        ]
+      ],
+      "engaged_gap_total_s": 25.068718052680335,
+      "engaged_gap_longest_s": 10.59997588773922,
+      "engaged_trailing_gap_s": 4.848333134962289,
+      "actor_only_trailing_gap_s": 4.848333134962289,
+      "final_wave_live_seconds": 2.2516668650377127,
+      "final_wave_first_activation_s": 22.9,
+      "guard_start": {
+        "at": 15.833333333333698,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 5,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "",
+        "start": 15.833333333333698,
+        "status": "active",
+        "tactic": "kill"
+      },
+      "guard_end": {
+        "at": 45.8333333333337,
+        "blocking": true,
+        "deadline": 45.8333333333337,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 5,
+        "hp": 4,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "guard_completed",
+        "start": 15.833333333333698,
+        "status": "success",
+        "tactic": "kill"
+      }
+    }
+  ],
+  "skip_death-30": [
+    {
+      "generation": 3,
+      "start": 15.566666666667018,
+      "terminal": 30.65787710774532,
+      "duration": 15.091210441078303,
+      "status": "failure",
+      "reason": "player_dead",
+      "hp_start": 2,
+      "hp_end": 0,
+      "integrity": 6,
+      "node_hits": [],
+      "energy_start": 100.0,
+      "energy_at_terminal": 100.0,
+      "energy_at_terminal_step_end": 100.0,
+      "ledger": {
+        "natural": {
+          "accepted": 906,
+          "refused": 0,
+          "nominal_accepted": 285.57329637039294,
+          "actual": 5.866666666666333,
+          "overflow": 279.70662970372615
+        },
+        "supply": {
+          "accepted": 906,
+          "refused": 0,
+          "nominal_accepted": 980.9286786700784,
+          "actual": 38.13333333333367,
+          "overflow": 942.7953453367452
+        },
+        "shot": {
+          "accepted": 11,
+          "refused": 0,
+          "nominal_accepted": 44.0,
+          "actual": -44.0,
+          "overflow": 0.0
+        }
+      },
+      "supply_seconds": 15.091210441078301,
+      "waves": {
+        "A": {
+          "deployed": {
+            "R5.A1": 0.9000000000000021,
+            "R5.A2": 0.9000000000000021
+          },
+          "cancelled": {}
+        },
+        "B": {
+          "deployed": {
+            "R5.B1": 10.899999999999999,
+            "R5.B2": 10.899999999999999,
+            "R5.B3": 10.899999999999999
+          },
+          "cancelled": {}
+        },
+        "C": {
+          "deployed": {},
+          "cancelled": {
+            "R5.C1": [
+              15.091210441078303,
+              "mission_failure"
+            ],
+            "R5.C3": [
+              15.091210441078303,
+              "mission_failure"
+            ],
+            "R5.C2": [
+              15.091210441078303,
+              "mission_failure"
+            ]
+          }
+        }
+      },
+      "enemy_projectile_exits": {},
+      "peak_per_physics_step": {
+        "enemies": 3,
+        "enemy_shots": 0,
+        "white_shots": 5,
+        "combined_shots": 5
+      },
+      "final_wave_actor_windows": {},
+      "final_wave_emissions": {},
+      "actors_alive_at_terminal": [
+        "R5.B2",
+        "R5.B3"
+      ],
+      "gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ],
+        [
+          2.179590970021202,
+          10.899999999999999
+        ]
+      ],
+      "gap_total_s": 9.620409029978799,
+      "gap_longest_s": 8.720409029978796,
+      "trailing_gap_s": 0.0,
+      "engaged_gap_intervals_s": [
+        [
+          0.0,
+          0.9000000000000021
+        ],
+        [
+          2.179590970021202,
+          10.899999999999999
+        ]
+      ],
+      "engaged_gap_total_s": 9.620409029978799,
+      "engaged_gap_longest_s": 8.720409029978796,
+      "engaged_trailing_gap_s": 0.0,
+      "actor_only_trailing_gap_s": 0.0,
+      "final_wave_live_seconds": 0.0,
+      "final_wave_first_activation_s": null,
+      "guard_start": {
+        "at": 15.566666666667018,
+        "blocking": true,
+        "deadline": 45.56666666666702,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 3,
+        "hp": 2,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "",
+        "start": 15.566666666667018,
+        "status": "active",
+        "tactic": "player_failure"
+      },
+      "guard_end": {
+        "at": 30.65787710774532,
+        "blocking": true,
+        "deadline": 45.56666666666702,
+        "energy": 100.0,
+        "expanded": true,
+        "generation": 3,
+        "hp": 0,
+        "integrity": 6,
+        "node_first": false,
+        "reason": "player_dead",
+        "start": 15.566666666667018,
+        "status": "failure",
+        "tactic": "player_failure"
+      }
+    }
+  ]
+}

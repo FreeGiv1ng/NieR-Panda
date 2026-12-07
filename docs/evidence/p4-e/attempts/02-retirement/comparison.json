@@ -1,0 +1,131 @@
+{
+  "runs": [
+    {
+      "mode": "five_kill",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 30873956,
+      "lines": 26179,
+      "sha256": "c3194c3482944a87a4281352744aec4fde3fb7489e604bad5656e9b4539fe235",
+      "checks": 66,
+      "failures": [
+        "成功即撤销供能、后续预约及威胁",
+        "selected route finished"
+      ],
+      "steps": 6917,
+      "display_frames": 3459,
+      "passed": false
+    },
+    {
+      "mode": "eight_kill",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 33478946,
+      "lines": 26227,
+      "sha256": "084203cd0138e0b1939804948c58006d48c286701d945bc45150e0fb5d3d2347",
+      "checks": 66,
+      "failures": [
+        "成功即撤销供能、后续预约及威胁",
+        "selected route finished"
+      ],
+      "steps": 6917,
+      "display_frames": 3459,
+      "passed": false
+    },
+    {
+      "mode": "five_intercept",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 32456010,
+      "lines": 26497,
+      "sha256": "35a64d9874eed7318469ddbd903111ea1e2b9263db3faa7dc68ec41a2c841398",
+      "checks": 66,
+      "failures": [
+        "成功即撤销供能、后续预约及威胁",
+        "selected route finished"
+      ],
+      "steps": 6917,
+      "display_frames": 3459,
+      "passed": false
+    },
+    {
+      "mode": "eight_intercept",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 35716241,
+      "lines": 26690,
+      "sha256": "e01e2eac480a1eb96f6a373e27b028f71081b4cf81995de4ea565fa2d91718a6",
+      "checks": 66,
+      "failures": [
+        "成功即撤销供能、后续预约及威胁",
+        "selected route finished"
+      ],
+      "steps": 6917,
+      "display_frames": 3459,
+      "passed": false
+    },
+    {
+      "mode": "five_mixed",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 31493911,
+      "lines": 26343,
+      "sha256": "64e35457f75c5e4c5b2f0005c304f2fd3dbd890f03838c24b46b7b1f12dfa477",
+      "checks": 66,
+      "failures": [
+        "成功即撤销供能、后续预约及威胁",
+        "selected route finished"
+      ],
+      "steps": 6917,
+      "display_frames": 3459,
+      "passed": false
+    },
+    {
+      "mode": "eight_mixed",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 34176970,
+      "lines": 26418,
+      "sha256": "3c30f890566bf856d6278b012b963701e5ef0b030acd47378f29a2a8d9e69a43",
+      "checks": 66,
+      "failures": [
+        "成功即撤销供能、后续预约及威胁",
+        "selected route finished"
+      ],
+      "steps": 6917,
+      "display_frames": 3459,
+      "passed": false
+    },
+    {
+      "mode": "node_retry",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 40757268,
+      "lines": 32179,
+      "sha256": "7c74ee51021fabf7ea00ad6f173ad626ce9516dfd4ba94d579d9aba3e99c96b6",
+      "checks": 88,
+      "failures": [
+        "成功即撤销供能、后续预约及威胁",
+        "selected route finished"
+      ],
+      "steps": 8377,
+      "display_frames": 4189,
+      "passed": false
+    },
+    {
+      "mode": "skip_death",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 27305089,
+      "lines": 22680,
+      "sha256": "ec434025cd75fdb7fd252a783e84803a30f17ab2547b812da8671ad8e7f59b2c",
+      "checks": 83,
+      "failures": [],
+      "steps": 6006,
+      "display_frames": 3004,
+      "passed": true
+    }
+  ],
+  "exact_bytes_equal": {},
+  "passed": false
+}

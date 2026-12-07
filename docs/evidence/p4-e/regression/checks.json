@@ -1,0 +1,176 @@
+[
+  {
+    "name": "r02",
+    "script": "res://tools/p4_a/r02_boundaries.gd",
+    "rate": 60,
+    "mode": null,
+    "exit": 0,
+    "files": {
+      "checks.json": {
+        "bytes": 1046532,
+        "sha256": "b0c663d13b6b08750fcf03464e733cd8718072150130ccd8a36909b544e4cfc1",
+        "baseline": "docs/evidence/p4-c/regression/r02/checks.json.gz",
+        "equal": true
+      }
+    },
+    "checks": 314,
+    "passed": 314,
+    "failures": []
+  },
+  {
+    "name": "r4-contacts",
+    "script": "res://tools/p4_d_balance/combat.gd",
+    "rate": 60,
+    "mode": null,
+    "exit": 0,
+    "files": {
+      "results.json": {
+        "bytes": 3966,
+        "sha256": "e3625679de22fd0b0a9f78497a62bc83eb29e9e7a14fe13102ac639327be1cab",
+        "baseline": "docs/evidence/p4-d-balance/combat/results.json",
+        "equal": true
+      },
+      "events.jsonl": {
+        "bytes": 157772,
+        "sha256": "9fd5a76a759572a99ff6afeaeb840c77d8902bfd382b519b3bd7613fce4f0db6",
+        "baseline": "docs/evidence/p4-d-balance/combat/events.jsonl.gz",
+        "equal": true
+      }
+    },
+    "checks": 27,
+    "passed": 27,
+    "failures": []
+  },
+  {
+    "name": "p3-f-30",
+    "script": "res://tools/p3_f/chain_checks.gd",
+    "rate": 30,
+    "mode": null,
+    "exit": 0,
+    "files": {
+      "results.json": {
+        "bytes": 12177,
+        "sha256": "a3dbceb3457afe7525a5a26b18fafc4447c917f8629e9e9669101e58f2be7edd",
+        "baseline": "docs/evidence/p4-c/regression/p3-f-30/results.json",
+        "equal": true
+      },
+      "trace.jsonl": {
+        "bytes": 4417587,
+        "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+        "baseline": "docs/evidence/p4-c/regression/p3-f-30/trace.jsonl.gz",
+        "equal": true
+      }
+    },
+    "checks": 139,
+    "passed": 139,
+    "failures": []
+  },
+  {
+    "name": "p3-f-144",
+    "script": "res://tools/p3_f/chain_checks.gd",
+    "rate": 144,
+    "mode": null,
+    "exit": 0,
+    "files": {
+      "results.json": {
+        "bytes": 12178,
+        "sha256": "755535d0a5c69b3e0cd3c5457796a945cb5c86f398645327165d9214736ac2ad",
+        "baseline": "docs/evidence/p4-c/regression/p3-f-144/results.json",
+        "equal": true
+      },
+      "trace.jsonl": {
+        "bytes": 4417587,
+        "sha256": "ccfc4e7ef00470195f70aa150825fb7cab244543535f5abdbce775f409b56197",
+        "baseline": "docs/evidence/p4-c/regression/p3-f-144/trace.jsonl.gz",
+        "equal": true
+      }
+    },
+    "checks": 139,
+    "passed": 139,
+    "failures": []
+  },
+  {
+    "name": "old-suppress",
+    "script": "res://tools/p4_d_balance/route.gd",
+    "rate": 30,
+    "mode": "suppress",
+    "exit": 1,
+    "files": {
+      "results.json": {
+        "bytes": 42333,
+        "sha256": "d18ce9830942b1c0d5fe65cf2afda232e1eda847f46f1de28bc1b04af018938f",
+        "baseline": "docs/evidence/p4-d-balance/routes/suppress-30/results.json",
+        "equal": false,
+        "archive": "results.json"
+      },
+      "trace.jsonl": {
+        "bytes": 23133871,
+        "sha256": "0873caf8e2ead31a4bbbcc1b7083ab4f94aa960effa55075aed907ec5b4ccc11",
+        "baseline": "docs/evidence/p4-d-balance/routes/suppress-30/trace.jsonl.gz",
+        "equal": false,
+        "archive": "trace.jsonl.gz"
+      }
+    },
+    "checks": 63,
+    "passed": 61,
+    "failures": [
+      {
+        "actual": [
+          "LINK-04",
+          "passage",
+          "active",
+          [
+            0.06470504403114319,
+            -12.802484512329102
+          ],
+          4,
+          ""
+        ],
+        "case": "H-03 / R5 approach",
+        "check": "抵达未来 R5 净边界且无额外任务或存档",
+        "passed": false
+      },
+      {
+        "actual": [
+          "LINK-04",
+          "passage",
+          "active",
+          [
+            0.06470504403114319,
+            -12.802484512329102
+          ],
+          4,
+          ""
+        ],
+        "case": "H-03 / R5 approach",
+        "check": "selected route finished",
+        "passed": false
+      }
+    ]
+  },
+  {
+    "name": "old-skip_failure",
+    "script": "res://tools/p4_d_balance/route.gd",
+    "rate": 30,
+    "mode": "skip_failure",
+    "exit": 0,
+    "files": {
+      "results.json": {
+        "bytes": 48170,
+        "sha256": "fcca73a17deaec6cb3ef6ed0ac54f5a8a1c40baa893975576406434fc129db76",
+        "baseline": "docs/evidence/p4-d-balance/routes/skip_failure-30/results.json",
+        "equal": true
+      },
+      "trace.jsonl": {
+        "bytes": 18537114,
+        "sha256": "7cff58eeabadca62dce51607631beadc28f38c44f25e6eddfde2f9f80de2efc3",
+        "baseline": "docs/evidence/p4-d-balance/routes/skip_failure-30/trace.jsonl.gz",
+        "equal": false,
+        "archive": "trace.jsonl.gz"
+      }
+    },
+    "checks": 75,
+    "passed": 75,
+    "failures": []
+  }
+]

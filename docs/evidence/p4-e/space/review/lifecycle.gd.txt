@@ -1,0 +1,47 @@
+extends "res://tools/p4_e/space.gd"
+
+func census(blocking: bool) -> void:
+	var nodes := s.room.find_children("Function_R5","Node3D",true,false)
+	var active := nodes.filter(func(n):return n.is_visible_in_tree())
+	var blockers := s.room.find_children("GuardianMovementBlocker","StaticBody3D",true,false)
+	var expected := 1 if blocking and s.card==&"R5" else 0
+	check(active.size()==1 and blockers.size()==expected,
+		"当前区域只呈现一个节点且按所选方案阻挡",
+		{"card":s.card,"frame":s.physics_step,"blocking":blocking,"models":nodes.size(),
+		 "visible":active.size(),"solid":blockers.size(),"phase":flow.phase})
+
+func run() -> void:
+	folder = OS.get_cmdline_user_args()[0]
+	root.size = Vector2i(1920,1080)
+	root.content_scale_size = root.size
+	s = Session.new()
+	s.capacity_content_enabled = false
+	root.add_child(s)
+	hud = Vitals.new()
+	root.add_child(hud)
+	steps = FileAccess.open(folder.path_join("lifecycle-steps.jsonl"),FileAccess.WRITE)
+	for blocking in [false,true]:
+		label = "反复步行换房 A/B"
+		var world := World.new()
+		world.set_terminal("R4","success")
+		await open_frame("LINK-04",Vector3(0,0,-2.25),world,"passage",blocking)
+		for i in 3:
+			census(blocking)
+			await walk_to(Vector2.UP,"R5","prepare")
+			census(blocking)
+			var solid: WeakRef = weakref(s.infection_view.blocker) if blocking else null
+			var draw: WeakRef = weakref(s.infection_view.functions["R5"])
+			await walk_to(Vector2.DOWN,"LINK-04","passage")
+			check(draw.get_ref()==null and (solid==null or solid.get_ref()==null),
+				"离开 R5 同步释放当前房实体与碰撞体", [blocking,i])
+		census(blocking)
+		await walk_to(Vector2.UP,"R5","battle")
+		census(blocking)
+		check(s.deployment!=null and s.mission.guard_running(),"重复准备区之后只启动本次守护")
+	hud.free()
+	s.free()
+	steps.close()
+	var file := FileAccess.open(folder.path_join("lifecycle.json"),FileAccess.WRITE)
+	file.store_line(JSON.stringify(results,"",true,true))
+	print("guard lifecycle ", results.checks.size(), " ",results.failures)
+	quit(int(not results.failures.is_empty()))

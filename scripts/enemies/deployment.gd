@@ -24,6 +24,8 @@ var _session
 var _installed := false
 var _closed := false
 var _wave_keys := {}
+var _wave_total_limit := -1
+var _wave_live_limit := -1
 var _markers := {}
 
 
@@ -191,6 +193,28 @@ func _activate(row: Dictionary, point: Vector3, at: float) -> bool:
 	return true
 
 
+## An authored finite wave consumes its identity even on expiry. A warning
+## holds one live slot until it is lost, cancelled, or becomes an actual actor.
+func limit_waves(total: int, live: int) -> bool:
+	if not _active() or not _installed or not _wave_keys.is_empty() or total < 0 or live < 0 or live > total:
+		return false
+	_wave_total_limit = total
+	_wave_live_limit = live
+	return true
+
+
+func _wave_slot_free(exclude: String) -> bool:
+	if _wave_live_limit < 0:
+		return true
+	var used := 0
+	for id: String in _wave_keys:
+		if actors.has(id) and _session.combat.targets[id].hp > 0:
+			used += 1
+		elif id != exclude and pending.has(id) and pending[id].state == "warning":
+			used += 1
+	return used < _wave_live_limit
+
+
 ## Bounded single-use wave identity. Copies additionally hold one budget slot.
 func request_wave(row: Dictionary, points: Array, at: float, warning := 1.15, wait_limit := 2.5) -> bool:
 	if not _installed or not _active() or not _valid_row(row) or not _valid_points(points):
@@ -199,6 +223,8 @@ func request_wave(row: Dictionary, points: Array, at: float, warning := 1.15, wa
 		return false
 	var last_start := at + wait_limit
 	if not is_finite(last_start + warning) or last_start + warning <= last_start:
+		return false
+	if _wave_total_limit >= 0 and _wave_keys.size() >= _wave_total_limit:
 		return false
 	if _wave_keys.has(row.key) or _session.combat.targets.has(row.key) or pending.size() >= MAX_PENDING:
 		return false
@@ -258,7 +284,7 @@ func advance(at: float, player: Vector3) -> void:
 		if req.due > at:
 			continue
 		if req.state == "warning":
-			if safe_point(req.point,req.radius,player,key,{},at):
+			if (req.source != "" or _wave_slot_free(key)) and safe_point(req.point,req.radius,player,key,{},at):
 				_remove_marker(key)
 				pending.erase(key)
 				if _activate(req.row,req.point,at):
@@ -279,6 +305,8 @@ func advance(at: float, player: Vector3) -> void:
 			continue
 		var chosen := false
 		for p: Vector3 in req.points:
+			if req.source == "" and not _wave_slot_free(key):
+				break
 			if safe_point(p,req.radius,player,key,{},at):
 				req.point = p
 				req.state = "warning"

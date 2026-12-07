@@ -23,7 +23,7 @@ func _process(_delta: float) -> void:
 		return
 	var card := str(session.card)
 	var progress := session.grid.progress(card) if card == "R3" else 0.0
-	var tenths := 0
+	var tenths := -1
 	if card == "R5" and is_finite(session.mission.deadline):
 		tenths = ceili(maxf(0.0, session.mission.deadline - session.logic_seconds) * 10)
 	var warning := card == "R3" and session.mission.status == "active" and session.grid.infected("R3.S") and session.mission.next_spread - session.logic_seconds <= session.mission.spread_warning
@@ -58,6 +58,6 @@ func _draw() -> void:
 		draw_rect(fraction, ENERGY)
 		if _warning:
 			draw_string(ThemeDB.fallback_font, Vector2(meter.position.x, 70), "传播将至", HORIZONTAL_ALIGNMENT_CENTER, 260, 17, FRAME)
-	elif _room == "R5":
+	elif _room == "R5" and _tenths >= 0:
 		draw_string(ThemeDB.fallback_font, Vector2(size.x * 0.5 - 90, 52),
 			"%.1f s" % (float(_tenths) / 10.0), HORIZONTAL_ALIGNMENT_CENTER, 180, 28, FRAME)

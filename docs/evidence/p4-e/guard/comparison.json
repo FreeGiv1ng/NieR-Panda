@@ -1,0 +1,32 @@
+{
+  "runs": [
+    {
+      "mode": "guard",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 28462641,
+      "lines": 25085,
+      "sha256": "ce2e3696dc3e3f7467b076771367df50d1641682c624edd0684a7f25b0334c5e",
+      "checks": 179,
+      "failures": [],
+      "steps": 25045,
+      "display_frames": 12552,
+      "passed": true
+    },
+    {
+      "mode": "guard",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 28462641,
+      "lines": 25085,
+      "sha256": "ce2e3696dc3e3f7467b076771367df50d1641682c624edd0684a7f25b0334c5e",
+      "checks": 179,
+      "failures": [],
+      "steps": 25045,
+      "display_frames": 60248,
+      "passed": true
+    }
+  ],
+  "pair_bytes_equal": true,
+  "passed": true
+}

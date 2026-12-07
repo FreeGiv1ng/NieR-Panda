@@ -1,0 +1,54 @@
+{
+  "runs": [
+    {
+      "mode": "five_kill",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "eight_kill",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "five_intercept",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "eight_intercept",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "five_mixed",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "eight_mixed",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "node_retry",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    },
+    {
+      "mode": "skip_death",
+      "rate": 30,
+      "exit": 1,
+      "passed": false
+    }
+  ],
+  "exact_bytes_equal": {},
+  "passed": false
+}

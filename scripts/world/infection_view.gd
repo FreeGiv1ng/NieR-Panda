@@ -86,7 +86,7 @@ func set_guard_blocking(enabled: bool) -> void:
 
 
 func sync(seconds: float, integrity: int = 6, guardian_status: String = "",
-		player_position: Vector3 = Vector3.ZERO, supplied: bool = false) -> void:
+		player_position: Vector3 = Vector3.ZERO, supplied: bool = false, guard_running := true) -> void:
 	for id in regions:
 		var region: Region = regions[id]
 		if grid.revision != _seen_revision:
@@ -115,7 +115,7 @@ func sync(seconds: float, integrity: int = 6, guardian_status: String = "",
 			_state_times[id] = seconds
 		obj.sample(seconds-float(_state_times[id]))
 	if is_instance_valid(_supply):
-		_supply.set_supply(grid.room_terminal(room) == "active",player_position,seconds)
+		_supply.set_supply(guard_running and grid.room_terminal(room) == "active",player_position,seconds)
 		_supply.receiving = supplied and _supply.active
 		_supply.receiver.visible = _supply.receiving
 	_seen_revision = grid.revision

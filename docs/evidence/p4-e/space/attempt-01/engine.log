@@ -1,0 +1,7 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+SCRIPT ERROR: Invalid access to property or key 'segments' on a base object of type 'previously freed'.
+   at: geometry_guard (res://tools/p4_e/space.gd:98)
+   GDScript backtrace (most recent call first):
+       [0] geometry_guard (res://tools/p4_e/space.gd:98)
+P4-E space 22 checks ["LINK-05 接续边界: 未来 R6 边界实际北墙", "LINK-05 接续边界: 四格主廊西缘", "LINK-05 接续边界: 四格主廊东缘"]

@@ -1,0 +1,215 @@
+{
+  "reference": "inputs.json",
+  "public_inputs": 608,
+  "frozen_assets": 56,
+  "copies": {
+    "p4e-release": {
+      "identical_sha256": 606,
+      "line_endings_only": [],
+      "other_differences": [
+        [
+          "tools/p4_e/analyze_routes.py",
+          "6a69d3029bc6e84e3cc0b903cba8afa64cae9af0497a7d0d834501efdb7c9a9a",
+          "e5236ae0a200e422f6889613bc96808a8bcd7044f6fa8757a5587bcfdc20dbb3"
+        ],
+        [
+          "tools/p4_e/guard_checks.gd",
+          "004b91892117ffe26f83b1873545f36a9282a834a7d2883aa1695003e3e89f5a",
+          "e2623b0b658a83983f005bd9b143c13b4b8eaea705d77d46138bca265b90105d"
+        ]
+      ],
+      "absent": []
+    },
+    "p4e-guard-work": {
+      "identical_sha256": 573,
+      "line_endings_only": [
+        [
+          "scripts/combat/parts.gd",
+          "b64573830bbde8c1ad53a8546de68b2aaa0b0bfaab6c28ff197eadbee4288581"
+        ],
+        [
+          "scripts/enemies/enemy_actor.gd",
+          "60f8d0b8a1df7842f2a6c6c8496ef473399853fd7cac6d5140ca76bbf7280b83"
+        ],
+        [
+          "scripts/enemies/enemy_catalog.gd",
+          "bfaa25a97b40034b8a0d0c4512c6fe23c463e8bf2114104df66c06de336ffc0e"
+        ],
+        [
+          "scripts/enemies/enemy_view.gd",
+          "a5b7890e96987f7d077357caf91c33c7f573f2179df5feae9e42f356940230d5"
+        ],
+        [
+          "scripts/levels/p4_e_guard.gd",
+          "287727d9c72e8909c367db5e0358a247b9fe952c6f5ef0e6a1c122b2812f3def"
+        ],
+        [
+          "scripts/ui/recovery_ui.gd",
+          "c4aef7d7069da2132f03a7bd7ed7dbf56db84c7ff7011be7b6edb2ab64a68c9e"
+        ],
+        [
+          "scripts/world/infection_config.gd",
+          "88584ce575c448e07f284126d273bd51b5a90690d21ffd0a36a376d9a425ea9c"
+        ],
+        [
+          "scripts/world/infection_view.gd",
+          "d297b519842d3bf8422fc26fbe1e6816f8b89356022df63221a3ebb1d77d59db"
+        ],
+        [
+          "scripts/world/infection_world.gd",
+          "0da88c1a1357ebef0c53a1396a34ea81e6b334d850d7dcd012646fd1fe3771b6"
+        ],
+        [
+          "tools/p4_e/run_guard.py",
+          "907b611cbbe01b41c3c8342d96a3894a582d97dd2b8dfdb74c5657b0cc0b7ee0"
+        ]
+      ],
+      "other_differences": [
+        [
+          "scenes/game/campaign.gd",
+          "f67d6acead64104264468b6cd68d1b8f1ad16e0ed1050b0c91292affac850aa6",
+          "147fbb2b89d41af1bb250d3b0c167bed93c9878c7f1ecbc9bfc68b76691650ba"
+        ],
+        [
+          "scripts/levels/p4_b_flow.gd",
+          "88a75b2a8030b6bb429e626edd2301e04666c47ed8c8d5f6791a2ab556f57d98",
+          "1abc25292721626f2ccf8578f8adb3da6805ebb7e584973a07cdfc98c465b45c"
+        ],
+        [
+          "tools/p4_d/route.gd",
+          "79f7bf1ab8fce5eee377dd4077eb3f2fae9a9f64b2993ebb93a1b07afe306cbd",
+          "bcebea46e9765770d98ea0c7703836a7e78ab2557c7831df5a84977893279bbc"
+        ],
+        [
+          "tools/p4_d/run_routes.py",
+          "1031755fbe6af47ae8309b191bf96659e4f2e3d2906f79ffb49a05ebc490173f",
+          "6f24b668ab5cb5319e078b21f4ca88f9a62a5725a9281abf6274a5370705e0b1"
+        ],
+        [
+          "tools/p4_e/analyze_routes.py",
+          "6a69d3029bc6e84e3cc0b903cba8afa64cae9af0497a7d0d834501efdb7c9a9a",
+          "e5236ae0a200e422f6889613bc96808a8bcd7044f6fa8757a5587bcfdc20dbb3"
+        ],
+        [
+          "tools/p4_e/regress.py",
+          "a72d99afd55aed7b27167eee6c3dc73683db2b1c451095395559d8575433258b",
+          "c85d08ddd45c322e78f56cd9eb978b29802a4f8d8009be49e746f516a3979a96"
+        ]
+      ],
+      "absent": [
+        "tools/p4_d_balance/combat.gd",
+        "tools/p4_d_balance/combat.gd.uid",
+        "tools/p4_d_balance/measure_search.py",
+        "tools/p4_d_balance/native.py",
+        "tools/p4_d_balance/prepare.py",
+        "tools/p4_d_balance/route.gd",
+        "tools/p4_d_balance/route.gd.uid",
+        "tools/p4_d_balance/run_routes.py",
+        "tools/p4_d_balance/window_report.py",
+        "tools/p4_e/guard_window.gd",
+        "tools/p4_e/guard_window.gd.uid",
+        "tools/p4_e/prepare.py",
+        "tools/p4_e/route.gd",
+        "tools/p4_e/route.gd.uid",
+        "tools/p4_e/run_routes.py",
+        "tools/p4_e/space.gd",
+        "tools/p4_e/space.gd.uid",
+        "tools/p4_e/window_sampler.gd",
+        "tools/p4_e/window_sampler.gd.uid"
+      ]
+    },
+    "p4e-space": {
+      "identical_sha256": 584,
+      "line_endings_only": [
+        [
+          "scripts/levels/p4_e_guard.gd",
+          "287727d9c72e8909c367db5e0358a247b9fe952c6f5ef0e6a1c122b2812f3def"
+        ],
+        [
+          "scripts/world/infection_view.gd",
+          "d297b519842d3bf8422fc26fbe1e6816f8b89356022df63221a3ebb1d77d59db"
+        ]
+      ],
+      "other_differences": [
+        [
+          "tools/p4_d/route.gd",
+          "79f7bf1ab8fce5eee377dd4077eb3f2fae9a9f64b2993ebb93a1b07afe306cbd",
+          "bcebea46e9765770d98ea0c7703836a7e78ab2557c7831df5a84977893279bbc"
+        ],
+        [
+          "tools/p4_d/run_routes.py",
+          "1031755fbe6af47ae8309b191bf96659e4f2e3d2906f79ffb49a05ebc490173f",
+          "6f24b668ab5cb5319e078b21f4ca88f9a62a5725a9281abf6274a5370705e0b1"
+        ]
+      ],
+      "absent": [
+        "tools/p4_d_balance/combat.gd",
+        "tools/p4_d_balance/combat.gd.uid",
+        "tools/p4_d_balance/measure_search.py",
+        "tools/p4_d_balance/native.py",
+        "tools/p4_d_balance/prepare.py",
+        "tools/p4_d_balance/route.gd",
+        "tools/p4_d_balance/route.gd.uid",
+        "tools/p4_d_balance/run_routes.py",
+        "tools/p4_d_balance/window_report.py",
+        "tools/p4_e/analyze_routes.py",
+        "tools/p4_e/guard_checks.gd",
+        "tools/p4_e/guard_checks.gd.uid",
+        "tools/p4_e/prepare.py",
+        "tools/p4_e/regress.py",
+        "tools/p4_e/route.gd",
+        "tools/p4_e/route.gd.uid",
+        "tools/p4_e/run_guard.py",
+        "tools/p4_e/run_routes.py",
+        "tools/p4_e/window_sampler.gd",
+        "tools/p4_e/window_sampler.gd.uid"
+      ]
+    },
+    "p4e-clean": {
+      "identical_sha256": 608,
+      "line_endings_only": [],
+      "other_differences": [],
+      "absent": []
+    }
+  },
+  "clean_runtime_reruns": [
+    {
+      "clean_repeat": "campaign-recheck/node_retry-30/trace.jsonl.gz",
+      "archived_original": "routes/node_retry-30/trace.jsonl.gz",
+      "bytes": 41780208,
+      "sha256": "311e5577916fa6c0fadd5c6f9d427100fa532bb5d5b4329f6622a80495777dfd",
+      "byte_equal": true
+    },
+    {
+      "clean_repeat": "guard-recheck/30/trace.jsonl.gz",
+      "archived_original": "guard/30/trace.jsonl.gz",
+      "bytes": 28462641,
+      "sha256": "ce2e3696dc3e3f7467b076771367df50d1641682c624edd0684a7f25b0334c5e",
+      "byte_equal": true
+    },
+    {
+      "clean_repeat": "guard-recheck/144/trace.jsonl.gz",
+      "archived_original": "guard/144/trace.jsonl.gz",
+      "bytes": 28462641,
+      "sha256": "ce2e3696dc3e3f7467b076771367df50d1641682c624edd0684a7f25b0334c5e",
+      "byte_equal": true
+    }
+  ],
+  "clean_native_repeat": [
+    {
+      "file": "space/visibility.json",
+      "sha256": "1dd075dfbb3bd359da62d50c88105dd15c430fac3728a28fbdc351a881eee2fd",
+      "byte_equal": true
+    },
+    {
+      "file": "space/guard-A.png",
+      "sha256": "8d8b5a71e42610feb91a2ebd529aa67f105898f879bc5f2606b45a400dc161b6",
+      "byte_equal": true
+    },
+    {
+      "file": "space/guard-B.png",
+      "sha256": "67caee7fa433b3a41f668039a73322fa8855e48db9b48fdaa3b694ba40ee7336",
+      "byte_equal": true
+    }
+  ]
+}
