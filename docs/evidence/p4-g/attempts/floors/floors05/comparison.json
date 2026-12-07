@@ -1,0 +1,67 @@
+{
+  "runs": [
+    {
+      "mode": "floors",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 49998369,
+      "lines": 29291,
+      "sha256": "38c45c00217b35f1626f057a1213bfff45e5bb4de1cf460d40253a12132a902d",
+      "checks": 14,
+      "failures": [],
+      "steps": 6248,
+      "display_frames": 3125,
+      "passed": true
+    },
+    {
+      "mode": "floors",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 49998369,
+      "lines": 29291,
+      "sha256": "38c45c00217b35f1626f057a1213bfff45e5bb4de1cf460d40253a12132a902d",
+      "checks": 14,
+      "failures": [],
+      "steps": 6248,
+      "display_frames": 14996,
+      "passed": true
+    },
+    {
+      "mode": "floors-local",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 42649344,
+      "lines": 25500,
+      "sha256": "775e70e6801b05b60ca861ba8eab4afade3579383398add3e9bbd75147756498",
+      "checks": 13,
+      "failures": [
+        "真实连续击败、残留 N04 无胜利前置、跨阶段保留主动净化范围",
+        "selected route finished"
+      ],
+      "steps": 5454,
+      "display_frames": 2728,
+      "passed": false
+    },
+    {
+      "mode": "floors-local",
+      "rate": 144,
+      "exit": 1,
+      "bytes": 42649344,
+      "lines": 25500,
+      "sha256": "775e70e6801b05b60ca861ba8eab4afade3579383398add3e9bbd75147756498",
+      "checks": 13,
+      "failures": [
+        "真实连续击败、残留 N04 无胜利前置、跨阶段保留主动净化范围",
+        "selected route finished"
+      ],
+      "steps": 5454,
+      "display_frames": 13090,
+      "passed": false
+    }
+  ],
+  "exact_bytes_equal": {
+    "floors-local": true,
+    "floors": true
+  },
+  "passed": false
+}

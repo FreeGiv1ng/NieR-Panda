@@ -1,0 +1,1284 @@
+{
+  "before": {
+    "sha256": "66c699e8fd30018755be7d13da5245236766204f7247d488f43cb37e92e7588d",
+    "events": [
+      [
+        109,
+        [
+          "core_activation",
+          2,
+          1.8333333333333317
+        ]
+      ],
+      [
+        131,
+        [
+          "battle_started",
+          2,
+          1.8333333333333317
+        ]
+      ],
+      [
+        6677,
+        [
+          "victory_locked",
+          2,
+          110.92286244613281
+        ]
+      ]
+    ],
+    "samples": [
+      {
+        "data": {
+          "actors": {},
+          "camera": [
+            [
+              0.0,
+              40.13068389892578,
+              -1.3341617584228516
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.3746066391468048,
+              -0.9271838665008545
+            ],
+            [
+              0.0,
+              0.9271838665008545,
+              0.3746066391468048
+            ]
+          ],
+          "card": "ACCESS",
+          "deployment": {},
+          "energy": [
+            75.73333333333318,
+            false,
+            1.5166666666666662,
+            1.600000000000001,
+            3.3000000000000007,
+            true
+          ],
+          "gates": {
+            "ACCESS_EXIT": false,
+            "R1": false,
+            "R2": false,
+            "STORY": false,
+            "T1": false,
+            "T2": false,
+            "T2_ENTRY": true
+          },
+          "generation": 2,
+          "hp": [
+            5,
+            5,
+            "-inf",
+            false,
+            -1.0
+          ],
+          "mission": {
+            "d04": "A",
+            "deadline_left": -1.0,
+            "integrity": 6,
+            "node_first": false,
+            "period": 8.0,
+            "reason": "",
+            "required": [],
+            "room": "ACCESS",
+            "sealed": false,
+            "spread_left": -1.0,
+            "status": "active",
+            "terminal_at": -1.0
+          },
+          "modal": "",
+          "motion": [
+            [
+              0.0,
+              0.0,
+              -7.499999523162842
+            ],
+            [
+              {
+                "from": [
+                  0.0,
+                  0.0,
+                  -9.225000381469727
+                ],
+                "t0": 0.0,
+                "t1": 1.0,
+                "to": [
+                  0.0,
+                  0.0,
+                  -9.350000381469727
+                ]
+              }
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            -1.0,
+            1.0
+          ],
+          "p01": true,
+          "phase": "boundary",
+          "position": [
+            0.0,
+            0.0,
+            -9.350000381469727
+          ],
+          "repair": [
+            "ready",
+            "ready"
+          ],
+          "sector_pos": [
+            0.0,
+            -9.350000381469727
+          ],
+          "shots": [],
+          "step": 91,
+          "targets": {},
+          "time": 1.5166666666666662,
+          "ui": "",
+          "world_revision": 2
+        },
+        "kind": "step",
+        "tick": 91
+      },
+      {
+        "data": {
+          "actors": {},
+          "camera": [
+            [
+              0.0,
+              40.395591735839844,
+              -1.5355815887451172
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.3746066391468048,
+              -0.9271838665008545
+            ],
+            [
+              0.0,
+              0.9271838665008545,
+              0.3746066391468048
+            ]
+          ],
+          "card": "ACCESS",
+          "deployment": {},
+          "energy": [
+            75.8666666666665,
+            false,
+            1.5333333333333328,
+            1.600000000000001,
+            3.3000000000000007,
+            true
+          ],
+          "gates": {
+            "ACCESS_EXIT": false,
+            "R1": false,
+            "R2": false,
+            "STORY": false,
+            "T1": false,
+            "T2": false,
+            "T2_ENTRY": true
+          },
+          "generation": 2,
+          "hp": [
+            5,
+            5,
+            "-inf",
+            false,
+            -1.0
+          ],
+          "mission": {
+            "d04": "A",
+            "deadline_left": -1.0,
+            "integrity": 6,
+            "node_first": false,
+            "period": 8.0,
+            "reason": "",
+            "required": [],
+            "room": "ACCESS",
+            "sealed": false,
+            "spread_left": -1.0,
+            "status": "active",
+            "terminal_at": -1.0
+          },
+          "modal": "",
+          "motion": [
+            [
+              0.0,
+              0.0,
+              -7.499999523162842
+            ],
+            [
+              {
+                "from": [
+                  0.0,
+                  0.0,
+                  -9.350000381469727
+                ],
+                "t0": 0.0,
+                "t1": 1.0,
+                "to": [
+                  0.0,
+                  0.0,
+                  -9.475000381469727
+                ]
+              }
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            -1.0,
+            1.0
+          ],
+          "p01": true,
+          "phase": "boundary",
+          "position": [
+            0.0,
+            0.0,
+            -9.475000381469727
+          ],
+          "repair": [
+            "ready",
+            "ready"
+          ],
+          "sector_pos": [
+            0.0,
+            -9.475000381469727
+          ],
+          "shots": [],
+          "step": 92,
+          "targets": {},
+          "time": 1.5333333333333328,
+          "ui": "",
+          "world_revision": 2
+        },
+        "kind": "step",
+        "tick": 92
+      },
+      {
+        "data": {
+          "actors": {},
+          "camera": [
+            [
+              0.0,
+              40.660499572753906,
+              20.284564971923828
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.3746066391468048,
+              -0.9271838665008545
+            ],
+            [
+              0.0,
+              0.9271838665008545,
+              0.3746066391468048
+            ]
+          ],
+          "card": "B",
+          "deployment": {},
+          "energy": [
+            75.99999999999983,
+            false,
+            1.5499999999999994,
+            1.600000000000001,
+            3.3000000000000007,
+            true
+          ],
+          "gates": {
+            "ACCESS_EXIT": false,
+            "R1": false,
+            "R2": false,
+            "STORY": false,
+            "T1": false,
+            "T2": false,
+            "T2_ENTRY": true
+          },
+          "generation": 2,
+          "hp": [
+            5,
+            5,
+            "-inf",
+            false,
+            -1.0
+          ],
+          "mission": {
+            "d04": "A",
+            "deadline_left": -1.0,
+            "integrity": 6,
+            "node_first": false,
+            "period": 8.0,
+            "reason": "",
+            "required": [],
+            "room": "B",
+            "sealed": false,
+            "spread_left": -1.0,
+            "status": "active",
+            "terminal_at": -1.0
+          },
+          "modal": "",
+          "motion": [
+            [
+              0.0,
+              0.0,
+              -7.499999523162842
+            ],
+            [
+              {
+                "from": [
+                  0.0,
+                  0.0,
+                  12.524999618530273
+                ],
+                "t0": 0.0,
+                "t1": 1.0,
+                "to": [
+                  0.0,
+                  0.0,
+                  12.399999618530273
+                ]
+              }
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            -1.0,
+            1.0
+          ],
+          "p01": true,
+          "phase": "prepare",
+          "position": [
+            0.0,
+            0.0,
+            12.067999839782715
+          ],
+          "repair": [
+            "ready",
+            "ready"
+          ],
+          "sector_pos": [
+            0.0,
+            -9.932000160217285
+          ],
+          "shots": [],
+          "step": 93,
+          "targets": {},
+          "time": 1.5499999999999994,
+          "ui": "",
+          "world_revision": 2
+        },
+        "kind": "step",
+        "tick": 93
+      },
+      {
+        "data": {
+          "actors": {},
+          "camera": [
+            [
+              0.0,
+              40.925411224365234,
+              20.131675720214844
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.3746066391468048,
+              -0.9271838665008545
+            ],
+            [
+              0.0,
+              0.9271838665008545,
+              0.3746066391468048
+            ]
+          ],
+          "card": "B",
+          "deployment": {},
+          "energy": [
+            76.13333333333316,
+            false,
+            1.566666666666666,
+            1.600000000000001,
+            3.3000000000000007,
+            true
+          ],
+          "gates": {
+            "ACCESS_EXIT": false,
+            "R1": false,
+            "R2": false,
+            "STORY": false,
+            "T1": false,
+            "T2": false,
+            "T2_ENTRY": true
+          },
+          "generation": 2,
+          "hp": [
+            5,
+            5,
+            "-inf",
+            false,
+            -1.0
+          ],
+          "mission": {
+            "d04": "A",
+            "deadline_left": -1.0,
+            "integrity": 6,
+            "node_first": false,
+            "period": 8.0,
+            "reason": "",
+            "required": [],
+            "room": "B",
+            "sealed": false,
+            "spread_left": -1.0,
+            "status": "active",
+            "terminal_at": -1.0
+          },
+          "modal": "",
+          "motion": [
+            [
+              0.0,
+              0.0,
+              -7.499999523162842
+            ],
+            [
+              {
+                "from": [
+                  0.0,
+                  0.0,
+                  12.067999839782715
+                ],
+                "t0": 0.0,
+                "t1": 1.0,
+                "to": [
+                  0.0,
+                  0.0,
+                  11.942999839782715
+                ]
+              }
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            -1.0,
+            1.0
+          ],
+          "p01": true,
+          "phase": "prepare",
+          "position": [
+            0.0,
+            0.0,
+            11.942999839782715
+          ],
+          "repair": [
+            "ready",
+            "ready"
+          ],
+          "sector_pos": [
+            0.0,
+            -10.057000160217285
+          ],
+          "shots": [],
+          "step": 94,
+          "targets": {},
+          "time": 1.566666666666666,
+          "ui": "",
+          "world_revision": 2
+        },
+        "kind": "step",
+        "tick": 94
+      },
+      {
+        "data": {
+          "actors": {},
+          "camera": [
+            [
+              0.0,
+              41.1903190612793,
+              20.00574493408203
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.3746066391468048,
+              -0.9271838665008545
+            ],
+            [
+              0.0,
+              0.9271838665008545,
+              0.3746066391468048
+            ]
+          ],
+          "card": "B",
+          "deployment": {},
+          "energy": [
+            76.26666666666648,
+            false,
+            1.5833333333333326,
+            1.600000000000001,
+            3.3000000000000007,
+            true
+          ],
+          "gates": {
+            "ACCESS_EXIT": false,
+            "R1": false,
+            "R2": false,
+            "STORY": false,
+            "T1": false,
+            "T2": false,
+            "T2_ENTRY": true
+          },
+          "generation": 2,
+          "hp": [
+            5,
+            5,
+            "-inf",
+            false,
+            -1.0
+          ],
+          "mission": {
+            "d04": "A",
+            "deadline_left": -1.0,
+            "integrity": 6,
+            "node_first": false,
+            "period": 8.0,
+            "reason": "",
+            "required": [],
+            "room": "B",
+            "sealed": false,
+            "spread_left": -1.0,
+            "status": "active",
+            "terminal_at": -1.0
+          },
+          "modal": "",
+          "motion": [
+            [
+              0.0,
+              0.0,
+              -7.499999523162842
+            ],
+            [
+              {
+                "from": [
+                  0.0,
+                  0.0,
+                  11.942999839782715
+                ],
+                "t0": 0.0,
+                "t1": 1.0,
+                "to": [
+                  0.0,
+                  0.0,
+                  11.817999839782715
+                ]
+              }
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            -1.0,
+            1.0
+          ],
+          "p01": true,
+          "phase": "prepare",
+          "position": [
+            0.0,
+            0.0,
+            11.817999839782715
+          ],
+          "repair": [
+            "ready",
+            "ready"
+          ],
+          "sector_pos": [
+            0.0,
+            -10.182000160217285
+          ],
+          "shots": [],
+          "step": 95,
+          "targets": {},
+          "time": 1.5833333333333326,
+          "ui": "",
+          "world_revision": 2
+        },
+        "kind": "step",
+        "tick": 95
+      }
+    ]
+  },
+  "after": {
+    "sha256": "e53444b0e1e0e0c70e31041bbceb8a0ab484745d14bd37bb8bf88c9ab4185181",
+    "events": [
+      [
+        112,
+        [
+          "core_activation",
+          2,
+          1.8833333333333315
+        ]
+      ],
+      [
+        134,
+        [
+          "battle_started",
+          2,
+          1.8833333333333315
+        ]
+      ],
+      [
+        6564,
+        [
+          "victory_locked",
+          2,
+          109.03528369879514
+        ]
+      ]
+    ],
+    "samples": [
+      {
+        "data": {
+          "actors": {},
+          "camera": [
+            [
+              0.0,
+              40.13068389892578,
+              -1.3341617584228516
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.3746066391468048,
+              -0.9271838665008545
+            ],
+            [
+              0.0,
+              0.9271838665008545,
+              0.3746066391468048
+            ]
+          ],
+          "card": "ACCESS",
+          "deployment": {},
+          "energy": [
+            75.73333333333318,
+            false,
+            1.5166666666666662,
+            1.600000000000001,
+            3.3000000000000007,
+            true
+          ],
+          "gates": {
+            "ACCESS_EXIT": false,
+            "R1": false,
+            "R2": false,
+            "STORY": false,
+            "T1": false,
+            "T2": false,
+            "T2_ENTRY": true
+          },
+          "generation": 2,
+          "hp": [
+            5,
+            5,
+            "-inf",
+            false,
+            -1.0
+          ],
+          "mission": {
+            "d04": "A",
+            "deadline_left": -1.0,
+            "integrity": 6,
+            "node_first": false,
+            "period": 8.0,
+            "reason": "",
+            "required": [],
+            "room": "ACCESS",
+            "sealed": false,
+            "spread_left": -1.0,
+            "status": "active",
+            "terminal_at": -1.0
+          },
+          "modal": "",
+          "motion": [
+            [
+              0.0,
+              0.0,
+              -7.499999523162842
+            ],
+            [
+              {
+                "from": [
+                  0.0,
+                  0.0,
+                  -9.225000381469727
+                ],
+                "t0": 0.0,
+                "t1": 1.0,
+                "to": [
+                  0.0,
+                  0.0,
+                  -9.350000381469727
+                ]
+              }
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            -1.0,
+            1.0
+          ],
+          "p01": true,
+          "phase": "boundary",
+          "position": [
+            0.0,
+            0.0,
+            -9.350000381469727
+          ],
+          "repair": [
+            "ready",
+            "ready"
+          ],
+          "sector_pos": [
+            0.0,
+            -9.350000381469727
+          ],
+          "shots": [],
+          "step": 91,
+          "targets": {},
+          "time": 1.5166666666666662,
+          "ui": "",
+          "world_revision": 2
+        },
+        "kind": "step",
+        "tick": 91
+      },
+      {
+        "data": {
+          "actors": {},
+          "camera": [
+            [
+              0.0,
+              40.395591735839844,
+              -1.5355815887451172
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.3746066391468048,
+              -0.9271838665008545
+            ],
+            [
+              0.0,
+              0.9271838665008545,
+              0.3746066391468048
+            ]
+          ],
+          "card": "ACCESS",
+          "deployment": {},
+          "energy": [
+            75.8666666666665,
+            false,
+            1.5333333333333328,
+            1.600000000000001,
+            3.3000000000000007,
+            true
+          ],
+          "gates": {
+            "ACCESS_EXIT": false,
+            "R1": false,
+            "R2": false,
+            "STORY": false,
+            "T1": false,
+            "T2": false,
+            "T2_ENTRY": true
+          },
+          "generation": 2,
+          "hp": [
+            5,
+            5,
+            "-inf",
+            false,
+            -1.0
+          ],
+          "mission": {
+            "d04": "A",
+            "deadline_left": -1.0,
+            "integrity": 6,
+            "node_first": false,
+            "period": 8.0,
+            "reason": "",
+            "required": [],
+            "room": "ACCESS",
+            "sealed": false,
+            "spread_left": -1.0,
+            "status": "active",
+            "terminal_at": -1.0
+          },
+          "modal": "",
+          "motion": [
+            [
+              0.0,
+              0.0,
+              -7.499999523162842
+            ],
+            [
+              {
+                "from": [
+                  0.0,
+                  0.0,
+                  -9.350000381469727
+                ],
+                "t0": 0.0,
+                "t1": 1.0,
+                "to": [
+                  0.0,
+                  0.0,
+                  -9.475000381469727
+                ]
+              }
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            -1.0,
+            1.0
+          ],
+          "p01": true,
+          "phase": "boundary",
+          "position": [
+            0.0,
+            0.0,
+            -9.475000381469727
+          ],
+          "repair": [
+            "ready",
+            "ready"
+          ],
+          "sector_pos": [
+            0.0,
+            -9.475000381469727
+          ],
+          "shots": [],
+          "step": 92,
+          "targets": {},
+          "time": 1.5333333333333328,
+          "ui": "",
+          "world_revision": 2
+        },
+        "kind": "step",
+        "tick": 92
+      },
+      {
+        "data": {
+          "actors": {},
+          "camera": [
+            [
+              0.0,
+              40.660499572753906,
+              20.284564971923828
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.3746066391468048,
+              -0.9271838665008545
+            ],
+            [
+              0.0,
+              0.9271838665008545,
+              0.3746066391468048
+            ]
+          ],
+          "card": "B",
+          "deployment": {},
+          "energy": [
+            75.99999999999983,
+            false,
+            1.5499999999999994,
+            1.600000000000001,
+            3.3000000000000007,
+            true
+          ],
+          "gates": {
+            "ACCESS_EXIT": false,
+            "R1": false,
+            "R2": false,
+            "STORY": false,
+            "T1": false,
+            "T2": false,
+            "T2_ENTRY": true
+          },
+          "generation": 2,
+          "hp": [
+            5,
+            5,
+            "-inf",
+            false,
+            -1.0
+          ],
+          "mission": {
+            "d04": "A",
+            "deadline_left": -1.0,
+            "integrity": 6,
+            "node_first": false,
+            "period": 8.0,
+            "reason": "",
+            "required": [],
+            "room": "B",
+            "sealed": false,
+            "spread_left": -1.0,
+            "status": "active",
+            "terminal_at": -1.0
+          },
+          "modal": "",
+          "motion": [
+            [
+              0.0,
+              0.0,
+              -7.499999523162842
+            ],
+            [
+              {
+                "from": [
+                  0.0,
+                  0.0,
+                  12.524999618530273
+                ],
+                "t0": 0.0,
+                "t1": 1.0,
+                "to": [
+                  0.0,
+                  0.0,
+                  12.399999618530273
+                ]
+              }
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ],
+            -1.0,
+            1.0
+          ],
+          "p01": true,
+          "phase": "prepare",
+          "position": [
+            0.0,
+            0.0,
+            12.399999618530273
+          ],
+          "repair": [
+            "ready",
+            "ready"
+          ],
+          "sector_pos": [
+            0.0,
+            -9.600000381469727
+          ],
+          "shots": [],
+          "step": 93,
+          "targets": {},
+          "time": 1.5499999999999994,
+          "ui": "",
+          "world_revision": 2
+        },
+        "kind": "step",
+        "tick": 93
+      },
+      {
+        "data": {
+          "actors": {},
+          "camera": [
+            [
+              0.0,
+              40.925411224365234,
+              20.131675720214844
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.3746066391468048,
+              -0.9271838665008545
+            ],
+            [
+              0.0,
+              0.9271838665008545,
+              0.3746066391468048
+            ]
+          ],
+          "card": "B",
+          "deployment": {},
+          "energy": [
+            76.13333333333316,
+            false,
+            1.566666666666666,
+            1.600000000000001,
+            3.3000000000000007,
+            true
+          ],
+          "gates": {
+            "ACCESS_EXIT": false,
+            "R1": false,
+            "R2": false,
+            "STORY": false,
+            "T1": false,
+            "T2": false,
+            "T2_ENTRY": true
+          },
+          "generation": 2,
+          "hp": [
+            5,
+            5,
+            "-inf",
+            false,
+            -1.0
+          ],
+          "mission": {
+            "d04": "A",
+            "deadline_left": -1.0,
+            "integrity": 6,
+            "node_first": false,
+            "period": 8.0,
+            "reason": "",
+            "required": [],
+            "room": "B",
+            "sealed": false,
+            "spread_left": -1.0,
+            "status": "active",
+            "terminal_at": -1.0
+          },
+          "modal": "",
+          "motion": [
+            [
+              0.0,
+              0.0,
+              -7.499999523162842
+            ],
+            [
+              {
+                "from": [
+                  0.0,
+                  0.0,
+                  12.399999618530273
+                ],
+                "t0": 0.0,
+                "t1": 1.0,
+                "to": [
+                  0.0,
+                  0.0,
+                  12.274999618530273
+                ]
+              }
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            -1.0,
+            1.0
+          ],
+          "p01": true,
+          "phase": "prepare",
+          "position": [
+            0.0,
+            0.0,
+            12.274999618530273
+          ],
+          "repair": [
+            "ready",
+            "ready"
+          ],
+          "sector_pos": [
+            0.0,
+            -9.725000381469727
+          ],
+          "shots": [],
+          "step": 94,
+          "targets": {},
+          "time": 1.566666666666666,
+          "ui": "",
+          "world_revision": 2
+        },
+        "kind": "step",
+        "tick": 94
+      },
+      {
+        "data": {
+          "actors": {},
+          "camera": [
+            [
+              0.0,
+              41.1903190612793,
+              20.00574493408203
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.3746066391468048,
+              -0.9271838665008545
+            ],
+            [
+              0.0,
+              0.9271838665008545,
+              0.3746066391468048
+            ]
+          ],
+          "card": "B",
+          "deployment": {},
+          "energy": [
+            76.26666666666648,
+            false,
+            1.5833333333333326,
+            1.600000000000001,
+            3.3000000000000007,
+            true
+          ],
+          "gates": {
+            "ACCESS_EXIT": false,
+            "R1": false,
+            "R2": false,
+            "STORY": false,
+            "T1": false,
+            "T2": false,
+            "T2_ENTRY": true
+          },
+          "generation": 2,
+          "hp": [
+            5,
+            5,
+            "-inf",
+            false,
+            -1.0
+          ],
+          "mission": {
+            "d04": "A",
+            "deadline_left": -1.0,
+            "integrity": 6,
+            "node_first": false,
+            "period": 8.0,
+            "reason": "",
+            "required": [],
+            "room": "B",
+            "sealed": false,
+            "spread_left": -1.0,
+            "status": "active",
+            "terminal_at": -1.0
+          },
+          "modal": "",
+          "motion": [
+            [
+              0.0,
+              0.0,
+              -7.499999523162842
+            ],
+            [
+              {
+                "from": [
+                  0.0,
+                  0.0,
+                  12.274999618530273
+                ],
+                "t0": 0.0,
+                "t1": 1.0,
+                "to": [
+                  0.0,
+                  0.0,
+                  12.149999618530273
+                ]
+              }
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            -1.0,
+            1.0
+          ],
+          "p01": true,
+          "phase": "prepare",
+          "position": [
+            0.0,
+            0.0,
+            12.149999618530273
+          ],
+          "repair": [
+            "ready",
+            "ready"
+          ],
+          "sector_pos": [
+            0.0,
+            -9.850000381469727
+          ],
+          "shots": [],
+          "step": 95,
+          "targets": {},
+          "time": 1.5833333333333326,
+          "ui": "",
+          "world_revision": 2
+        },
+        "kind": "step",
+        "tick": 95
+      }
+    ]
+  }
+}

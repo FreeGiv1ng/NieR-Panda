@@ -19,11 +19,20 @@ static func spawn(room: Node3D, radius := RECOMMENDED_RADIUS, location := REFERE
 	var spawn_point := legal_position(player.position,location,radius,player.get("movement_radius"),extent)
 	if not spawn_point.is_finite():
 		return null
+	var body := create(radius)
+	body.position = location
+	room.add_child(body)
+	player.position = spawn_point
+	return body
+
+
+# Joined sectors place the body once, before the player walks into its room.
+# Only a standalone arena deployment needs to repair an initial overlap.
+static func create(radius: float) -> StaticBody3D:
 	var body := StaticBody3D.new()
 	body.name = "CoreBody"
 	body.collision_layer = 1
 	body.collision_mask = 0
-	body.position = location
 	var visual: Node3D = VISUAL.instantiate()
 	body.add_child(visual)
 	var shape := CylinderShape3D.new()
@@ -34,8 +43,6 @@ static func spawn(room: Node3D, radius := RECOMMENDED_RADIUS, location := REFERE
 	collider.shape = shape
 	collider.position.y = shape.height * 0.5
 	body.add_child(collider)
-	room.add_child(body)
-	player.position = spawn_point
 	return body
 
 

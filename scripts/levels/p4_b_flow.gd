@@ -15,6 +15,8 @@ var _sealed_entries := {}
 var _transfer_age := 0.0
 var _tutorial_recorded := false
 var _next_marker_attempt := 0.0
+var _boss_intro_left := 0.0
+var _boss_repeat := false
 
 
 func start_campaign(seed_value: int) -> bool:
@@ -36,7 +38,7 @@ func new_game(confirmed: bool, skip_tutorial := false) -> bool:
 func retry() -> bool:
 	if session.card not in [&"T1", &"T2"] or failure_reason().is_empty():
 		var record := slot_info()
-		if record.state != "checkpoint" or record.snapshot.checkpoint not in ["CP-01", "CP-02", "CP-03"]:
+		if record.state != "checkpoint" or not Schema.POINTS.has(record.snapshot.checkpoint):
 			return _reject("当前阶段没有可恢复的检查点")
 	if not super.retry():
 		return false
@@ -51,6 +53,8 @@ func _reset_phase() -> void:
 	closed_gates.clear()
 	_tutorial_recorded = false
 	_next_marker_attempt = 0.0
+	_boss_repeat = session.card == &"ACCESS" and _owned_checkpoint == "CP-BOSS"
+	_boss_intro_left = 0.0
 	# A T2 retry resumes inside the combat boundary. At CP-01 the saved
 	# world's T2 terminal distinguishes a played route from a skipped one;
 	# either route can have the independent tutorial-complete profile marker.
@@ -69,6 +73,8 @@ func _reset_phase() -> void:
 		_sealed_entries.R5_ENTRY = true
 		session.room.guard_integrity = _missions.R5.integrity
 		phase = "passage"
+	elif session.card == &"ACCESS":
+		phase = "boundary"
 	else:
 		phase = "prepare"
 	_refresh_gates()
@@ -89,7 +95,7 @@ func _event(kind: StringName, detail: Dictionary) -> void:
 
 
 func advance(delta: float) -> void:
-	if not session.active() or not modal.is_empty() or not failure_reason().is_empty():
+	if not session.active() or victory_locked or not modal.is_empty() or not failure_reason().is_empty():
 		return
 	if phase in ["extract", "reconstruct"]:
 		_advance_transfer(delta)
@@ -100,6 +106,24 @@ func advance(delta: float) -> void:
 		return
 	var card := str(session.card)
 	var position: Vector3 = session.room.get_node("Cleaner").position
+	if phase == "boss_intro":
+		_boss_intro_left -= delta
+		session.room.advance_camera(delta)
+		if _boss_intro_left <= 0.0 and session.room.boss_camera_settled():
+			session.suspend_controls(false)
+			if session.start_boss():
+				phase = "battle"
+				_event("battle_started", {"room":"B"})
+			else:
+				phase = "error"
+				last_error = "核心战斗无法初始化"
+				session.suspend_controls(true)
+		return
+	if card == "B" and session.boss != null and session.boss.victory_earned():
+		accept_victory(session.generation,session.boss.victory_earned)
+		if victory_locked:
+			phase = "victory"
+		return
 	if phase == "battle" and session.mission.status == "success":
 		_capture_terminal()
 		phase = "clear"
@@ -108,6 +132,17 @@ func advance(delta: float) -> void:
 			_tutorial_recorded = mark_tutorial_completed()
 			_next_marker_attempt = session.logic_seconds + 1.0
 	if phase == "prepare":
+		if card == "B":
+			if position.z <= 10.0:
+				_sealed_entries.B_ENTRY = true
+				_boss_intro_left = 0.35 if _boss_repeat else 2.0
+				phase = "boss_intro"
+				session.suspend_controls(true)
+				_event("core_activation", {"repeat":_boss_repeat,"intro_seconds":_boss_intro_left})
+			_refresh_gates()
+			_walk(card, position)
+			session.room.sync_space(session.grid,session.logic_seconds)
+			return
 		var edge: float = session.room.clear_rows * 0.5 - 2.0
 		var entered := position.x > -8.0 if card == "R5-S" else position.z < edge
 		if entered:
@@ -201,6 +236,12 @@ func _walk(card: String, p: Vector3) -> void:
 		"R6":
 			if phase == "prepare" and p.z > 10.5:
 				_cross("LINK-05")
+		"ACCESS":
+			if p.z < -9.5 and session.grid.access_ready("B"):
+				_cross("B")
+		"B":
+			if phase == "prepare" and p.z > 12.5:
+				_cross("ACCESS")
 
 
 func _cross(destination: String) -> void:
@@ -218,6 +259,8 @@ func _cross(destination: String) -> void:
 		phase = "clear"
 	elif destination == "STORY":
 		_enter_story()
+	elif destination == "ACCESS":
+		phase = "boundary"
 	elif destination == "REST" or destination.begins_with("LINK-"):
 		phase = "passage"
 	else:
@@ -249,17 +292,13 @@ func _refresh_gates() -> void:
 		gates.R5_SIDE = gates.R5
 		gates["R5-S_ENTRY"] = gates.R5 or (session.card == &"R5-S" and phase == "battle")
 		gates.R6_ENTRY = gates.has("R6_ENTRY") or not session.grid.access_ready("R6")
+	elif session.room.sector == "CORE":
+		gates.ACCESS_EXIT = not session.grid.access_ready("B")
 	gates.STORY = not session.grid.access_ready("P-01")
 	if gates != closed_gates:
 		closed_gates = gates
 		session.room.set_gates(gates)
 		session.combat.set_room_walls(session.room)
-
-
-func can_checkpoint() -> String:
-	if session.card == &"ACCESS":
-		return ""
-	return super.can_checkpoint()
 
 
 func interact() -> bool:
@@ -316,7 +355,6 @@ func _advance_transfer(delta: float) -> void:
 			return
 		if portal == "P-03":
 			session._next_shot = shot_delay
-			session.infection_view.hide() # The CP-BOSS interaction belongs to the next batch.
 		phase = "reconstruct"
 		_transfer_age = 0.0
 		_sealed_entries.clear()
@@ -330,11 +368,11 @@ func _advance_transfer(delta: float) -> void:
 		session.suspend_controls(false)
 		_event("control_restored", {"room":str(session.card)})
 		if phase == "boundary":
-			_event("delivery_boundary", {"room":str(session.card)})
+			_event("core_access_ready", {"room":"ACCESS"})
 
 
 func pause() -> bool:
-	return false if phase in ["extract", "reconstruct"] else super.pause()
+	return false if phase in ["extract", "reconstruct", "boss_intro"] else super.pause()
 
 
 func cancel() -> void:
@@ -349,7 +387,10 @@ func hint() -> String:
 			return "中央支持异常 · 通信失败\nCLEANER 将转入紧急独立执行。按 E 接管控制。"
 		"extract": return _outgoing_portal() + "  ·  正在抽离"
 		"reconstruct": return session.room.sector + " SECTOR  ·  正在重组"
-		"boundary": return "CORE ACCESS  ·  已抵达安全区"
+		"boundary":
+			return "CP-BOSS 已记录  ·  向北进入核心战场" if session.grid.access_ready("B") else "CORE ACCESS  ·  靠近中央 CP-BOSS，按 E 修复并记录"
+		"boss_intro": return "PANDA CORE  ·  核心激活中"
+		"victory": return "最终感染根已解除"
 		"error": return last_error
 		"clear":
 			if session.card == &"R6":
@@ -384,5 +425,6 @@ func hint() -> String:
 		&"LINK-05":
 			return "北侧 R6 已开放" if session.grid.access_ready("R6") else "CP-03  ·  按 E 选择修复并记录或跳过"
 		&"R6": return "突破核心防线  ·  解除保护并歼灭敌群，惯性区可净化"
+		&"B": return "PANDA CORE  ·  攻击黑色球核，白网期间先摧毁保护核心"
 		&"LINK-02", &"LINK-03", &"LINK-04": return "侧舱净化后，受伤时靠近可修复 1 HP"
 	return ""

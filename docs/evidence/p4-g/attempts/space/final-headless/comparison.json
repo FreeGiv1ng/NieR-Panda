@@ -1,0 +1,24 @@
+{
+  "runs": [
+    {
+      "mode": "30",
+      "exit": 0,
+      "checks": 40,
+      "failures": [],
+      "rows": 3208,
+      "bytes": 1384933,
+      "sha256": "2ecb6253298647cea3121e70c81112249a4e53703c72a1831debfd6c0877e98d"
+    },
+    {
+      "mode": "144",
+      "exit": 0,
+      "checks": 40,
+      "failures": [],
+      "rows": 3208,
+      "bytes": 1384933,
+      "sha256": "2ecb6253298647cea3121e70c81112249a4e53703c72a1831debfd6c0877e98d"
+    }
+  ],
+  "exact_bytes_equal": true,
+  "passed": true
+}

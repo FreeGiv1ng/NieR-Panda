@@ -1,0 +1,6 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+SCRIPT ERROR: Parse Error: Not all code paths return a value.
+   at: GDScript::reload (res://tools/p4_g/floors.gd:71)
+ERROR: Failed to load script "res://tools/p4_g/floors.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)

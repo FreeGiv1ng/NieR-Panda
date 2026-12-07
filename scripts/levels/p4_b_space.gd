@@ -6,6 +6,8 @@ const InfectionView := preload("res://scripts/world/infection_view.gd")
 const Entity := preload("res://assets/functions/entity.gd")
 const GridMask := preload("res://assets/effects/p2_d/grid_mask.gd")
 const Fragments := preload("res://assets/effects/p2_d/fragments.gd")
+const CoreBody := preload("res://scripts/world/core_body.gd")
+const BossView := preload("res://scripts/world/boss_view.gd")
 const PORTAL_POINT := Vector3(0,0,-3)
 const P03_POINT := Vector3(0,0,-8)
 
@@ -24,13 +26,17 @@ const SECTORS := {
 		"views":["R1","R2","LINK-02","LINK-03","R3","REST"]},
 	"PROCESS":{"rooms":["R4","R5","R5-S","R6"],"links":PROCESS_LINKS,"gates":PROCESS_GATES,
 		"views":["LINK-04","R5","R5-S","LINK-05","R6"]},
-	"CORE":{"rooms":["ACCESS"],"links":[],"gates":{},"views":[]}}
+	"CORE":{"rooms":["ACCESS","B"],"links":[Rect2i(-1,-9,3,4)],
+		"gates":{"ACCESS_EXIT":-6,"B_ENTRY":-9},"views":["ACCESS","B"]}}
 
 # At 60 physics ticks/s the last 12 limited poses cover 0.20 s. Their
 # mean rounds both ends of a pan and converges exactly after a stop.
 const CAMERA_SAMPLES := 12
 const PAN_SPEED := 27.0 # sector cells/s
 const DEPTH_SPEED := 4.5 # framing depth units/s (see _place_camera)
+# The 13x11 approach opens onto the full XL framing. Finish this larger
+# depth change within the short repeat activation, with the same 12-pose filter.
+const CORE_DEPTH_SPEED := 10.0
 
 var card := ""
 var origin_z := 0
@@ -57,10 +63,12 @@ var _field_material: Material
 var _source_mesh: Mesh
 var _deck: StandardMaterial3D
 var _closed := {}
+var _boss_view: BossView
+var core_radius := CoreBody.RECOMMENDED_RADIUS
 
 
 static func create(spec) -> Node3D:
-	if spec == null or not Frames.FRAMES.has(str(spec.card)) or spec.card == &"B":
+	if spec == null or not Frames.FRAMES.has(str(spec.card)):
 		return null
 	var packed: PackedScene = load("res://scenes/world/p4_b_space.tscn")
 	var room = packed.instantiate()
@@ -125,7 +133,7 @@ func _ready() -> void:
 	_place_frame()
 	var depth := 21.0 if card in ["R3","R6"] else (13.0 if sector == "SCAN" or card == "REST" else 17.0)
 	if sector == "CORE":
-		depth = 11.0
+		depth = 25.0 if card == "B" else 11.0
 	_camera_view = Vector2(origin_z, 9.0 if card == "STORY" else depth)
 	_limited_view = _camera_view
 	_recent_views.resize(CAMERA_SAMPLES)
@@ -302,6 +310,8 @@ func reframe(spec, _delta: Vector3) -> void:
 func _place_frame() -> void:
 	for group in [$Floor,$Surround,$Walls,$Gates,$WallBarrier,$GateBarrier,_views_root]:
 		group.position = Vector3(-origin_x,0,-origin_z)
+	if is_instance_valid(_boss_view):
+		get_node("CoreBody").position = CoreBody.REFERENCE_CENTER + Frames.origin("B") - Frames.origin(card)
 
 
 func _crossing(distance: float, start: float, end: float, exit_id: String, entry_id := "") -> float:
@@ -334,7 +344,8 @@ func _camera_target() -> Vector2:
 		var zoom := _crossing(distance, 23.5, 33.5, "R5")
 		return Vector2(-22.0 * guard - 23.0 * r6, lerpf(17.0,21.0,zoom))
 	if sector == "CORE":
-		return Vector2(0,11)
+		var blend := 1.0 if card == "B" else _crossing(distance,1.0,9.5,"ACCESS_EXIT")
+		return Vector2(-22.0 * blend,lerpf(11.0,25.0,blend))
 	var r2 := _crossing(distance, 1.75, 12.75, "R1", "R2_ENTRY")
 	var last_link := _crossing(distance, 24.0, 33.0, "R2", "R3_ENTRY")
 	var r3 := _crossing(distance, 26.0, 35.5, "R2", "R3_ENTRY")
@@ -349,6 +360,21 @@ func _camera_target() -> Vector2:
 func _place_camera() -> void:
 	camera.position = _camera_base * ((_camera_view.y + 4.0) / 21.0) + Vector3(_focus_x - origin_x,0,_camera_view.x - origin_z)
 	camera.force_update_transform()
+
+
+func boss_camera_settled() -> bool:
+	return card == "B" and _camera_view == Vector2(-22,25) and _camera_pending == 0
+
+
+func sync_boss(session) -> void:
+	if not is_instance_valid(_boss_view):
+		var body := CoreBody.create(core_radius)
+		body.position = CoreBody.REFERENCE_CENTER + Frames.origin("B") - Frames.origin(card)
+		add_child(body)
+		_boss_view = BossView.new()
+		add_child(_boss_view)
+		_boss_view.setup(body.get_node("PandaCore"))
+	_boss_view.sample(session)
 
 
 func _side_focus_target() -> float:
@@ -370,7 +396,8 @@ func advance_camera(delta: float) -> void:
 	var target_x := _side_focus_target()
 	if target != _limited_view or target_x != _limited_x:
 		_limited_view.x = move_toward(_limited_view.x, target.x, PAN_SPEED * delta)
-		_limited_view.y = move_toward(_limited_view.y, target.y, DEPTH_SPEED * delta)
+		var depth_speed := CORE_DEPTH_SPEED if sector == "CORE" else DEPTH_SPEED
+		_limited_view.y = move_toward(_limited_view.y, target.y, depth_speed * delta)
 		_limited_x = move_toward(_limited_x,target_x,PAN_SPEED * delta)
 		_camera_pending = CAMERA_SAMPLES
 	elif _camera_pending == 0:

@@ -1,0 +1,41 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+{"assertion":"valid first checkpoint","pass":true}
+{"assertion":"reject config={  }","pass":true}
+{"assertion":"reject config=17","pass":true}
+{"assertion":"reject version=1.0","pass":true}
+{"assertion":"reject version=2","pass":true}
+{"assertion":"reject checkpoint=CP-04","pass":true}
+{"assertion":"reject checkpoint={  }","pass":true}
+{"assertion":"reject hp=-1","pass":true}
+{"assertion":"reject hp=0","pass":true}
+{"assertion":"reject hp=1.5","pass":true}
+{"assertion":"reject hp=6","pass":true}
+{"assertion":"reject max_hp=4","pass":true}
+{"assertion":"reject max_hp=7","pass":true}
+{"assertion":"reject max_hp=6","pass":true}
+{"assertion":"reject energy=0.1","pass":true}
+{"assertion":"reject energy=nan","pass":true}
+{"assertion":"reject energy=inf","pass":true}
+{"assertion":"reject room=ACCESS","pass":true}
+{"assertion":"reject room=false","pass":true}
+{"assertion":"reject spawn=(inf, inf, inf)","pass":true}
+{"assertion":"reject spawn=(0.0, 0.0, 0.0)","pass":true}
+{"assertion":"reject missions=[]","pass":true}
+{"assertion":"reject completed=true","pass":true}
+{"assertion":"reject completed=0","pass":true}
+{"assertion":"reject seed=3.4","pass":true}
+{"assertion":"reject illegal reward H-01","pass":true}
+{"assertion":"reject illegal reward Capacity","pass":true}
+{"assertion":"reject future gate CP-02","pass":true}
+{"assertion":"reject future gate CP-BOSS","pass":true}
+{"assertion":"reject unrecognized zone field","pass":true}
+{"assertion":"reject future R6 even with matching mission","pass":true}
+{"assertion":"reject successful R1 with infected files","pass":true}
+{"assertion":"reject only A clean in successful R1","pass":true}
+{"assertion":"accept successful R1 all files and R3 exactly 80%","pass":true}
+{"assertion":"reject successful R3 with only 60%","pass":true}
+{"assertion":"accept further cleansing of successful R3 to 100%","pass":true}
+{"assertion":"accept surviving 1-integrity guardian","pass":true}
+{"assertion":"reject successful guardian with zero integrity","pass":true}
+SCHEMA checks=38 failures=0

@@ -48,8 +48,7 @@ func setup(controller: RefCounted) -> void:
 func _process(_delta: float) -> void:
 	if flow == null or not flow.session.active():
 		return
-	if flow.victory_locked and page not in ["complete", "new_confirm"]:
-		_completion_page()
+	if present_victory():
 		return
 	if page.is_empty():
 		if present_failure():
@@ -58,6 +57,13 @@ func _process(_delta: float) -> void:
 		_hint.text = "" if id.is_empty() else "E   " + id + "   检查点"
 	else:
 		_hint.text = ""
+
+func present_victory() -> bool:
+	if not flow.victory_locked or page in ["complete", "new_confirm"]:
+		return false
+	_completion_page()
+	return true
+
 
 func present_failure() -> bool:
 	if not page.is_empty() or flow.session.generation == _failure_generation:

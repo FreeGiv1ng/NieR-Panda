@@ -1,0 +1,23 @@
+{
+  "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "clips": [],
+  "driver": "vulkan",
+  "engine": "4.7.2-stable (official)",
+  "final": {
+    "account_open": false,
+    "pending": 0,
+    "saved": true,
+    "shots": 0,
+    "won": true
+  },
+  "images": {},
+  "limit_fps": 60,
+  "msaa": 2,
+  "physics_hz": 60,
+  "renderer": "forward_plus",
+  "size": [
+    1920,
+    1080
+  ],
+  "vsync": 1
+}

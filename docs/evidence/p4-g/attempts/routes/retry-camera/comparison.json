@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "mode": "resume",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 54343214,
+      "lines": 33057,
+      "sha256": "0127e2a7ed3c4d148e8819e94a8a5ed2d5999f1c7b4ec18b546e98f76c14fc0c",
+      "checks": 17,
+      "failures": [],
+      "steps": 6688,
+      "display_frames": 3345,
+      "passed": true
+    }
+  ],
+  "exact_bytes_equal": {},
+  "passed": true
+}

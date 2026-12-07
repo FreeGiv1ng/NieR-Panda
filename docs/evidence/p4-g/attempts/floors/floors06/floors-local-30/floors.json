@@ -1,0 +1,177 @@
+{
+  "actions": {
+    "B01": 18,
+    "B02": 7,
+    "B03": 10,
+    "B04a": 4,
+    "B04b": 4
+  },
+  "damage": [
+    {
+      "amount": 1,
+      "hp": 4,
+      "sources": [
+        {
+          "damage": 1,
+          "shot": 0,
+          "target": "B.A/(2, 2)"
+        }
+      ],
+      "time": 2.7830046107478568,
+      "type": "damage"
+    },
+    {
+      "amount": 1,
+      "hp": 3,
+      "sources": [
+        {
+          "damage": 1,
+          "shot": 0,
+          "target": "B.G1"
+        }
+      ],
+      "time": 36.91927722133177,
+      "type": "damage"
+    },
+    {
+      "amount": 1,
+      "hp": 2,
+      "sources": [
+        {
+          "damage": 1,
+          "shot": 0,
+          "target": "B.G1"
+        }
+      ],
+      "time": 38.71472687543073,
+      "type": "damage"
+    },
+    {
+      "amount": 1,
+      "hp": 1,
+      "sources": [
+        {
+          "damage": 1,
+          "shot": 381,
+          "target": ""
+        }
+      ],
+      "time": 69.59005227642234,
+      "type": "damage"
+    },
+    {
+      "amount": 1,
+      "hp": 0,
+      "sources": [
+        {
+          "damage": 1,
+          "shot": 0,
+          "target": "B.G1"
+        },
+        {
+          "damage": 1,
+          "shot": 0,
+          "target": "B.G2"
+        }
+      ],
+      "time": 70.59005227642234,
+      "type": "damage"
+    }
+  ],
+  "encounters": {
+    "inertia": [
+      307,
+      [
+        2.7017149925231934,
+        0.0,
+        3.051600694656372
+      ],
+      0.45
+    ]
+  },
+  "end": [
+    "B",
+    "battle",
+    "failure",
+    [
+      7.6050004959106445,
+      -18.905818939208984
+    ],
+    0,
+    "failure"
+  ],
+  "maps": [
+    [
+      135,
+      "map",
+      [
+        true,
+        true,
+        29,
+        29
+      ],
+      [
+        0.0,
+        0.0,
+        9.899999618530273
+      ],
+      1,
+      5,
+      82.63333333333301
+    ],
+    [
+      231,
+      "map",
+      [
+        false,
+        true,
+        0,
+        29
+      ],
+      [
+        -5.955349922180176,
+        0.0,
+        2.915382146835327
+      ],
+      1,
+      4,
+      70.13333333333333
+    ]
+  ],
+  "minimum_energy": 0.1666666666459662,
+  "nearest_rear": "inf",
+  "observed_phases": [
+    1,
+    2,
+    3
+  ],
+  "preserve_east": true,
+  "pulse_receipts": [
+    [
+      230,
+      -30.0,
+      70.0
+    ]
+  ],
+  "pulses": [
+    {
+      "center": [
+        -5.928511619567871,
+        0.0,
+        2.879965305328369
+      ],
+      "cleared_ids": [
+        1
+      ],
+      "radius": 4.5,
+      "time": 3.4666666666666592,
+      "type": "pulse"
+    }
+  ],
+  "rear_projectiles": 0,
+  "result": false,
+  "surviving_phase3": [
+    "B.G1",
+    "B.G2"
+  ]
+}

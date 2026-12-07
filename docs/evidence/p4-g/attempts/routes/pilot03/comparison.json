@@ -1,0 +1,77 @@
+{
+  "runs": [
+    {
+      "mode": "low",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 41758067,
+      "lines": 28212,
+      "sha256": "6f589e72b2577630a2a00786e9248376ff694ee536487d2b7c68a29d7780f8d8",
+      "checks": 82,
+      "failures": [
+        "首战或重试均在实体门关闭后安全激活",
+        "selected route finished"
+      ],
+      "steps": 6744,
+      "display_frames": 3373,
+      "passed": false,
+      "cp_boss_sha256": "87c3f0281f327cb681eaa6a3dd395aae84d89b8a8d7cb977662ee400a94da57c"
+    },
+    {
+      "mode": "low",
+      "rate": 144,
+      "exit": 1,
+      "bytes": 41758067,
+      "lines": 28212,
+      "sha256": "6f589e72b2577630a2a00786e9248376ff694ee536487d2b7c68a29d7780f8d8",
+      "checks": 82,
+      "failures": [
+        "首战或重试均在实体门关闭后安全激活",
+        "selected route finished"
+      ],
+      "steps": 6744,
+      "display_frames": 16186,
+      "passed": false,
+      "cp_boss_sha256": "87c3f0281f327cb681eaa6a3dd395aae84d89b8a8d7cb977662ee400a94da57c"
+    },
+    {
+      "mode": "capacity",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 43488511,
+      "lines": 31836,
+      "sha256": "21dfc0c03a0f4f0ca6120da9fab5afe9e05088959edb46be9b7cda891e5f3234",
+      "checks": 84,
+      "failures": [
+        "首战或重试均在实体门关闭后安全激活",
+        "selected route finished"
+      ],
+      "steps": 7742,
+      "display_frames": 3872,
+      "passed": false,
+      "cp_boss_sha256": "5f9fbbf0b88c8ff1d8d55d42e3593daffc3af4aad881963fa57112317158af81"
+    },
+    {
+      "mode": "capacity",
+      "rate": 144,
+      "exit": 1,
+      "bytes": 43488511,
+      "lines": 31836,
+      "sha256": "21dfc0c03a0f4f0ca6120da9fab5afe9e05088959edb46be9b7cda891e5f3234",
+      "checks": 84,
+      "failures": [
+        "首战或重试均在实体门关闭后安全激活",
+        "selected route finished"
+      ],
+      "steps": 7742,
+      "display_frames": 18582,
+      "passed": false,
+      "cp_boss_sha256": "5f9fbbf0b88c8ff1d8d55d42e3593daffc3af4aad881963fa57112317158af81"
+    }
+  ],
+  "exact_bytes_equal": {
+    "low": true,
+    "capacity": true
+  },
+  "passed": false
+}

@@ -259,22 +259,28 @@ func _wave_slot_free(exclude: String) -> bool:
 
 
 ## Bounded single-use wave identity. Copies additionally hold one budget slot.
-func request_wave(row: Dictionary, points: Array, at: float, warning := 1.15, wait_limit := 2.5) -> bool:
+func request_wave(row: Dictionary, points: Array, at: float, warning := 1.15, wait_limit := 2.5, requested_at := NAN) -> bool:
 	if not _sequence.is_empty():
 		return false
 	if not _installed or not _active() or not _valid_row(row) or not _valid_points(points):
 		return false
-	if not _positive(warning) or warning <= T.TIME_EPS or not _positive(wait_limit,true) or not is_finite(at) or at < _session.logic_seconds:
+	var necessary_boss_source: bool = wait_limit == INF and _session.mission.room == "B" and row.key == "B.protector" and row.kind == "S-V02"
+	var earliest: float = _session.logic_seconds - T.TIME_EPS if necessary_boss_source else _session.logic_seconds
+	if is_nan(requested_at):
+		requested_at = _session.logic_seconds
+	if not is_finite(requested_at) or requested_at < _session.logic_seconds - T.TIME_EPS or requested_at > at + T.TIME_EPS:
+		return false
+	if not _positive(warning) or warning <= T.TIME_EPS or (not necessary_boss_source and not _positive(wait_limit,true)) or not is_finite(at) or at < earliest:
 		return false
 	var last_start := at + wait_limit
-	if not is_finite(last_start + warning) or last_start + warning <= last_start:
+	if not necessary_boss_source and (not is_finite(last_start + warning) or last_start + warning <= last_start):
 		return false
 	if _wave_total_limit >= 0 and _wave_keys.size() >= _wave_total_limit:
 		return false
 	if _wave_keys.has(row.key) or _session.combat.targets.has(row.key) or pending.size() >= MAX_PENDING:
 		return false
 	_wave_keys[row.key] = true
-	_reserve(row,points,"",at,warning,last_start,_session.logic_seconds)
+	_reserve(row,points,"",at,warning,last_start,requested_at)
 	return true
 
 

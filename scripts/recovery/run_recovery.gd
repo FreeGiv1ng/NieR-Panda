@@ -392,7 +392,7 @@ func _write_marker(name: String, value: String) -> bool:
 
 
 # Called by the generation's victory adjudicator after its final tie group.
-# P3 supplies only an isolated adjudicator. P4-G owns the production caller.
+# The production B encounter owns its adjudicator for this generation.
 func accept_victory(generation: int, authority: Callable) -> bool:
 	if victory_locked or _writing or not session.active() or session.card != &"B" or generation != session.generation:
 		return false
@@ -407,7 +407,9 @@ func accept_victory(generation: int, authority: Callable) -> bool:
 	session.suspend_controls(true)
 	session.combat.clear_combat("victory",session.logic_seconds)
 	session.resources.close(session.logic_seconds)
-	session.grid.release_root_after_victory()
+	resolved.emit(&"victory_locked",session.generation,session.logic_seconds,{"room":"B"})
+	var cleared := session.grid.release_root_after_victory()
+	resolved.emit(&"final_root_released",session.generation,session.logic_seconds,cleared)
 	_completion_payload = _snapshot("CP-BOSS",session.combat.hp,session.resources.energy,session.grid.snapshot(),true)
 	return retry_completion()
 

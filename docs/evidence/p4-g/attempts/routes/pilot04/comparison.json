@@ -1,0 +1,34 @@
+{
+  "runs": [
+    {
+      "mode": "retries",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 104669870,
+      "lines": 70422,
+      "sha256": "997770a9edb9b9143b867da0b2404f707cdf58a6323343b7e1d8864e15323fa6",
+      "checks": 20,
+      "failures": [],
+      "steps": 14393,
+      "display_frames": 7197,
+      "passed": true
+    },
+    {
+      "mode": "retries",
+      "rate": 144,
+      "exit": 0,
+      "bytes": 104669910,
+      "lines": 70422,
+      "sha256": "05c50d6df418f5bbbf7b8b35ff35ec4939f844f22e30e260c85b4a3ee787f5ed",
+      "checks": 20,
+      "failures": [],
+      "steps": 14393,
+      "display_frames": 34544,
+      "passed": true
+    }
+  ],
+  "exact_bytes_equal": {
+    "retries": false
+  },
+  "passed": false
+}

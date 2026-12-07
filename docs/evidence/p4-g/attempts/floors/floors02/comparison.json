@@ -1,0 +1,22 @@
+{
+  "runs": [
+    {
+      "mode": "floors",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 28745413,
+      "lines": 20128,
+      "sha256": "9157cb8f21b5d5c85d03972c6f723dc2ae614cf690890c3e9a4ff8d1bd0fe627",
+      "checks": 14,
+      "failures": [
+        "真实连续击败、残留 N04 无胜利前置、两区持续清净",
+        "selected route finished"
+      ],
+      "steps": 4178,
+      "display_frames": 2090,
+      "passed": false
+    }
+  ],
+  "exact_bytes_equal": {},
+  "passed": false
+}

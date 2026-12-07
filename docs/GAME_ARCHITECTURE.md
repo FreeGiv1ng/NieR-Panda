@@ -177,3 +177,9 @@ PROCESS 的 R4、R5 与相邻通道共用区域空间。R5 准备期可以原路
 原 P4-F v1 定时版在守护激活时记录本代绝对开战时刻，在第 30 秒按绝对逻辑时刻发出终态。RunRecovery 保存一份原始终态用于当局回返，只在构建版本一快照的副本中转换为守护历时；已载入的版本一快照可直接复用。原有完整度、资源、房间、时长等语义检查继续生效。两个主动可选点先验证并发布候选，再提交当前生命、资源回执和门禁。P-03 单向替换 PROCESS，关闭旧账户，在 CORE ACCESS 重组完成后恢复控制。[存储证据](evidence/p4-f/storage/README.md) · [完整工程](evidence/p4-f/README.md)
 
 正式 F5 使用 v2 检查点，记录 R5 开战及最终波清场的绝对时刻、实际完整度和波次，支线完成与扩容分别落档。继续旧档先按 v1 的时长及世界规则验证，再在下一次确认时写 v2。[P4-F-R01](evidence/p4-f-r01/README.md)
+
+### P4-G · 同一战斗时钟、胜利授权与存储
+
+PandaCore 向 GameSession 提供下个绝对动作时刻、逐发计划与实际射击。CombatWorld 仍统一计算运动、Y 抵消、净化、保护与同刻终态。阶段切换在一组真实接触结清后推进；必要 S-V02 用 Deployment 的有序候选、安全重查与完整预警。B 房的 RoomMission 以 III 归零、玩家存活作终态依据，允许非必要 N04 存活。CoreBody 的移动实体、CombatWorld 的受击截面、挂点与真实投影各自独立，BossView 直接消费实际保护者与已锁三线，HUD 读取同一血池。[战斗时钟](../scripts/combat/panda_core.gd) · [逐组验证](evidence/p4-g/combat/README.md)
+
+胜利时截断当步路径与资源时钟。正式 Flow 将本代战斗权威提交给 RunRecovery，锁定威胁后释放 B.ROOT 并尝试同槽完成记录。磁盘拒绝时维持当局胜利，可在原窗口单独重试发布。继续沿用 v1/v2 校验与旧扩容权益。P5 可分别订阅 victory_locked、final_root_released 与 completion_recorded 三个实际结果。[阶段与回滚](evidence/p4-g/routes/README.md) · [终局事务](evidence/p4-g/completion/README.md)

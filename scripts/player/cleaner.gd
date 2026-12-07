@@ -339,6 +339,10 @@ func _record_segment(t0: float, t1: float, from: Vector3) -> void:
 
 
 func stop_at_defeat(fraction: float) -> void:
+	stop_at_combat_end(fraction)
+
+
+func stop_at_combat_end(fraction: float) -> void:
 	for i in motion_path.size():
 		var segment := motion_path[i]
 		if fraction <= segment.t1:

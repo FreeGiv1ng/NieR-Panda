@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL 首战或重试均在实体门关闭后安全激活 at ["B", "boss_intro", "active", (-0.048619, -12.057), 5, ""] actual=["B", "boss_intro", "active", (-0.048619, -12.057), 5, ""]
+FAIL selected route finished at ["B", "boss_intro", "active", (-0.048619, -12.057), 5, ""] actual=["B", "boss_intro", "active", (-0.048619, -12.057), 5, ""]
+P4B low steps=6744 failures=["首战或重试均在实体门关闭后安全激活", "selected route finished"]

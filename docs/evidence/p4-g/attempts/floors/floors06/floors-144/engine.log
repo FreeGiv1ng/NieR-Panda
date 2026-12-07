@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL 真实连续击败、残留 N04 无胜利前置、跨阶段保留主动净化范围 at ["B", "victory", "success", (9.812167, -18.88063), 4, "complete"] actual=[["B", "victory", "success", (9.812167, -18.88063), 4, "complete"], { &"inertia": [307, (2.701715, 0.0, 3.051601), 0.45], &"corner": [4686, (10.88651, 0.0, 9.213633), 20, ["B.G1", "B.G2"]], &"scan": [4738, (9.100332, 0.0, 5.469075), 9, ["B.G1", "B.G2"], 10.9999999999657] }, { "B.G1": 1, "B.G2": 1 }, [1, 2, 3], [false, false, 0, 0]]
+FAIL selected route finished at ["B", "victory", "success", (9.812167, -18.88063), 4, "complete"] actual=["B", "victory", "success", (9.812167, -18.88063), 4, "complete"]
+P4B readback steps=5901 failures=["真实连续击败、残留 N04 无胜利前置、跨阶段保留主动净化范围", "selected route finished"]

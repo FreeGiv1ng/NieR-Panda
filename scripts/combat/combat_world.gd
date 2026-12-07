@@ -47,6 +47,7 @@ var enemy_clock: Node
 var _player_path: Array
 var _sweeping := false
 var _enemy_pending := false
+var group_through := -INF
 
 
 func set_life(current: int, maximum: int) -> bool:
@@ -277,6 +278,12 @@ func _collect_shots(batch: Array, player_path: Array, new_volley := false) -> vo
 			allies.append(s)
 			_target_contacts(s, begin, end)
 		else:
+			if mission != null and mission.room == "B" and enemy_clock != null and enemy_clock.boss != null:
+				var boss = enemy_clock.boss
+				if boss.block_foreign_shots and s.get("source_key","") != boss.key:
+					var blocked := G.circle_entry(p - _xz(boss.CENTER),d,boss.BODY_RADIUS + T.ENEMY_RADIUS)
+					if blocked >= 0:
+						_schedule("core_block",lerpf(begin,end,blocked),{"id":s.id,"target":boss.key})
 			if mission != null and mission.guard_running() and s.node_damage_allowed:
 				var entry := G.circle_entry(p - Mission.GUARD_CENTER, d, Mission.GUARD_RADIUS + T.ENEMY_RADIUS)
 				if entry >= 0.0:
@@ -402,7 +409,7 @@ func _project_hits(group: Array[Dictionary], hp_after: Dictionary, proposed_y: D
 	var spent := {}
 	_cancel_pairs(group, spent, proposed_y)
 	for e in group:
-		if e.kind == "wall":
+		if e.kind in ["wall","core_block"]:
 			spent[e.id] = true
 	_target_hits(group, spent, hp_after)
 	return spent
@@ -432,7 +439,7 @@ func _defer_terminal_cycles(group: Array[Dictionary], at: float, point: Vector3,
 				if shot.kind != "y":
 					continue
 				var orb := {"id":id,"origin":shot.origin,"born":at,"dir":Vector3(shot.dir).normalized(),
-						"speed":T.ENEMY_SPEED,"expires":at+T.ENEMY_LIFE}
+							"speed":shot.get("speed",T.ENEMY_SPEED),"expires":at+T.ENEMY_LIFE}
 				if pulses.any(func(p): return _pulse_hits(p,orb)):
 					continue
 				for white: Dictionary in shots.values():
@@ -804,6 +811,7 @@ func _settle(open_end: float = INF) -> void:
 		if time + T.TIME_EPS >= open_end:
 			break
 		var group: Array[Dictionary] = []
+		group_through = time + T.TIME_EPS
 		while not _queue.is_empty() and _queue.front().at <= time + T.TIME_EPS:
 			group.append(_queue.pop_front())
 		group = _unique_contacts(group)
@@ -835,6 +843,9 @@ func _settle(open_end: float = INF) -> void:
 			_exit(a.id,at,"cancel")
 			_exit(b.id,at,"cancel")
 		for e: Dictionary in group:
+			if e.kind == "core_block" and shots.has(e.id):
+				_emit("core_block",e.at,{"id":e.id,"target":e.target,"position":_position(shots[e.id],e.at)})
+				_exit(e.id,e.at,"core_block")
 			if e.kind == "wall" and shots.has(e.id):
 				var s: Dictionary = shots[e.id]
 				var at: float = e.at
@@ -952,8 +963,12 @@ func _target_hits(group: Array[Dictionary], spent: Dictionary, hp_after: Diction
 			if protected_recipient and targets.has(a.protector):
 				var core_hp: int = targets[a.protector].hp
 				blocked = (core_hp if a.protection == "boss" else hp_after.get(a.protector, core_hp)) > 0
+			if a.has("hp_floor"):
+				blocked = blocked or a.get("waiting_source",false) or e.at <= float(a.get("shield_through",-INF)) or e.at <= float(a.get("phase_through",-INF))
 			var amount: int = shots[e.id].damage if part == "black" and not blocked else 0
 			var before: int = hp_after.get(e.target, a.hp)
+			if a.has("hp_floor"):
+				amount = mini(amount,before-int(a.hp_floor))
 			hp_after[e.target] = maxi(0, before - amount)
 			spent[e.id] = true
 			hits.append({"contact":e,"part":part,"amount":amount,"blocked":blocked,"hp":hp_after[e.target]})
@@ -1236,6 +1251,14 @@ func _settle_mission(group: Array[Dictionary], at: float) -> void:
 		_emit("mission_terminal", mission.terminal_at, {"status":mission.status,
 				"room":mission.room, "reason":mission.reason, "integrity":mission.integrity})
 	else:
+		if mission.room == "B" and enemy_clock != null and enemy_clock.boss != null and enemy_clock.boss.settle_phase(settled_at):
+			# A threshold replaces this clock, including any future old-phase
+			# request already in the current sweep. Re-read all surviving clocks.
+			_queue = _queue.filter(func(row): return row.kind != "enemy_due")
+			_enemy_pending = false
+			if not group.any(func(row): return row.kind == "enemy_due"):
+				_schedule_enemy_action()
+				_queue.sort_custom(func(a,b): return a.at < b.at)
 		if mission.wave_index > 0 and mission.wave_index < mission.wave_total and mission.wave_cleared(targets):
 			enemy_clock.deployment.begin_next_wave(settled_at, _player_at(settled_at))
 		if not last_supply.is_empty():

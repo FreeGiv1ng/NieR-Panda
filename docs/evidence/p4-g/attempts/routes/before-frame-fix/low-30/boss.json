@@ -1,0 +1,78 @@
+{
+  "actions": {
+    "B01": 21,
+    "B02": 10,
+    "B03": 30,
+    "B04a": 5,
+    "B04b": 5,
+    "B05": 6,
+    "charge": 2,
+    "lock": 2
+  },
+  "milestones": [
+    {
+      "balance": 81.8999999999995,
+      "event": {
+        "hp": 180,
+        "phase": 1,
+        "time": 3.5499999999999923,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 6897
+    },
+    {
+      "balance": 0.9666666666636061,
+      "event": {
+        "hp": 126,
+        "phase": 2,
+        "time": 27.441251801284288,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 8331
+    },
+    {
+      "balance": 1.0333333333053787,
+      "event": {
+        "hp": 54,
+        "phase": 3,
+        "time": 80.7745851346146,
+        "type": "boss_phase"
+      },
+      "player": 5,
+      "tick": 11531
+    },
+    {
+      "event": {
+        "integrity": 6,
+        "reason": "core_defeated",
+        "room": "B",
+        "status": "success",
+        "time": 110.0953028811141,
+        "type": "mission_terminal"
+      },
+      "player": 4,
+      "tick": 13290
+    }
+  ],
+  "passed": true,
+  "phases": [
+    1,
+    2,
+    3
+  ],
+  "recoveries": [],
+  "route": "low",
+  "state": [
+    "B",
+    "victory",
+    "success",
+    [
+      -10.124743461608887,
+      -12.652301788330078
+    ],
+    4,
+    "complete"
+  ]
+}

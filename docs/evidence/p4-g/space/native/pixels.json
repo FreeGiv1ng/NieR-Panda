@@ -1,0 +1,30 @@
+{
+  "120-rear-ring": {
+    "player": {
+      "baseline_pixels": 529,
+      "visible_pixels": 0,
+      "visible_ratio": 0.0,
+      "occluded_ratio": 1.0
+    },
+    "hazard": {
+      "baseline_pixels": 625,
+      "visible_pixels": 294,
+      "visible_ratio": 0.4704,
+      "occluded_ratio": 0.5296000000000001
+    }
+  },
+  "150-rear-ring": {
+    "player": {
+      "baseline_pixels": 523,
+      "visible_pixels": 0,
+      "visible_ratio": 0.0,
+      "occluded_ratio": 1.0
+    },
+    "hazard": {
+      "baseline_pixels": 625,
+      "visible_pixels": 294,
+      "visible_ratio": 0.4704,
+      "occluded_ratio": 0.5296000000000001
+    }
+  }
+}

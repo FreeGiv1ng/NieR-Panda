@@ -1,0 +1,73 @@
+{
+  "runs": [
+    {
+      "mode": "floors",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 47414947,
+      "lines": 27328,
+      "sha256": "a4d2edb19000aa0681208faa52c15582d048f95f7792d4ee19e4d80bcbeab3d8",
+      "checks": 14,
+      "failures": [
+        "真实连续击败、残留 N04 无胜利前置、跨阶段保留主动净化范围",
+        "selected route finished"
+      ],
+      "steps": 5901,
+      "display_frames": 2951,
+      "passed": false
+    },
+    {
+      "mode": "floors",
+      "rate": 144,
+      "exit": 1,
+      "bytes": 47414947,
+      "lines": 27328,
+      "sha256": "a4d2edb19000aa0681208faa52c15582d048f95f7792d4ee19e4d80bcbeab3d8",
+      "checks": 14,
+      "failures": [
+        "真实连续击败、残留 N04 无胜利前置、跨阶段保留主动净化范围",
+        "selected route finished"
+      ],
+      "steps": 5901,
+      "display_frames": 14163,
+      "passed": false
+    },
+    {
+      "mode": "floors-local",
+      "rate": 30,
+      "exit": 1,
+      "bytes": 30710834,
+      "lines": 19682,
+      "sha256": "90cfae27d6d8c4a096ace5b594e92c62db90fcca9e107c175c8fd1747a3d184f",
+      "checks": 13,
+      "failures": [
+        "真实连续击败、残留 N04 无胜利前置、跨阶段保留主动净化范围",
+        "selected route finished"
+      ],
+      "steps": 4258,
+      "display_frames": 2130,
+      "passed": false
+    },
+    {
+      "mode": "floors-local",
+      "rate": 144,
+      "exit": 1,
+      "bytes": 30710834,
+      "lines": 19682,
+      "sha256": "90cfae27d6d8c4a096ace5b594e92c62db90fcca9e107c175c8fd1747a3d184f",
+      "checks": 13,
+      "failures": [
+        "真实连续击败、残留 N04 无胜利前置、跨阶段保留主动净化范围",
+        "selected route finished"
+      ],
+      "steps": 4258,
+      "display_frames": 10220,
+      "passed": false
+    }
+  ],
+  "exact_bytes_equal": {
+    "floors": true,
+    "floors-local": true
+  },
+  "passed": false
+}

@@ -16,6 +16,9 @@ var _progress := -1.0
 var _tenths := -1
 var _wave := Vector2i.ZERO
 var _warning := false
+var _boss_life := Vector2i.ZERO
+var _boss_phase := 0
+var _shielded := false
 
 
 func _process(_delta: float) -> void:
@@ -29,6 +32,19 @@ func _process(_delta: float) -> void:
 		tenths = ceili(maxf(0.0, session.mission.deadline - session.logic_seconds) * 10)
 	var warning := card == "R3" and session.mission.status == "active" and session.grid.infected("R3.S") and session.mission.next_spread - session.logic_seconds <= session.mission.spread_warning
 	var wave := Vector2i(session.mission.wave_index, session.mission.wave_total) if session.mission.status == "active" else Vector2i.ZERO
+	var boss = session.boss if card == "B" else null
+	var life := Vector2i.ZERO
+	var phase := 0
+	var shield := false
+	if boss != null and session.mission.status == "active":
+		life = Vector2i(session.combat.targets["PANDA CORE"].hp,boss.max_hp)
+		phase = boss.phase
+		shield = boss.shielded()
+	if life != _boss_life or phase != _boss_phase or shield != _shielded:
+		_boss_life = life
+		_boss_phase = phase
+		_shielded = shield
+		queue_redraw()
 	if _hp != session.combat.hp or _max_hp != session.combat.max_hp or _energy != session.resources.energy or card != _room or progress != _progress or tenths != _tenths or warning != _warning or wave != _wave:
 		_hp = session.combat.hp
 		_max_hp = session.combat.max_hp
@@ -53,7 +69,20 @@ func _draw() -> void:
 	draw_rect(fill, EMPTY)
 	fill.size.x *= clampf(_energy / T.ENERGY_MAX, 0.0, 1.0)
 	draw_rect(fill, ENERGY)
-	if _room == "R3":
+	if _boss_phase > 0:
+		var meter := Rect2(size.x*0.5-210,50,420,11)
+		var names := ["CORE ACTIVE","ACCESS DENIED","CRITICAL ERROR"]
+		var title := "PANDA CORE  /  " + str(names[_boss_phase-1])
+		if _shielded:
+			title += "  ·  保护中"
+		draw_string_outline(ThemeDB.fallback_font,Vector2(meter.position.x,39),title,
+			HORIZONTAL_ALIGNMENT_CENTER,420,20,5,FRAME)
+		draw_string(ThemeDB.fallback_font,Vector2(meter.position.x,39),title,HORIZONTAL_ALIGNMENT_CENTER,420,20,FULL)
+		draw_rect(meter,FRAME)
+		var remaining := meter.grow(-2)
+		remaining.size.x *= float(_boss_life.x)/_boss_life.y
+		draw_rect(remaining,FULL if _shielded else Color("#cb826d"))
+	elif _room == "R3":
 		var meter := Rect2(size.x * 0.5 - 130.0, 35.0, 260.0, 9.0)
 		draw_rect(meter, FRAME)
 		var fraction := meter.grow(-2)

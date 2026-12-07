@@ -41,6 +41,9 @@ func _physics_process(delta: float) -> void:
 	if flow == null or not session.active():
 		return
 	flow.advance(delta)
+	ui.present_victory()
+	if session.room.sector == "CORE":
+		session.room.sync_boss(session)
 	# The retry action becomes available on the same committed physics step
 	# even when two physics ticks share a rendered frame.
 	if session.mission.status == "failure":

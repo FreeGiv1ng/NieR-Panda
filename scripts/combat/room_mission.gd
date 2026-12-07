@@ -31,6 +31,7 @@ var required := {}
 var wave_index := 0
 var wave_total := 0
 var expected: Array[String] = []
+var boss_final := false
 
 
 func _init(card: String, world_grid: RefCounted, start := 0.0) -> void:
@@ -99,6 +100,8 @@ func optional_state() -> Dictionary:
 
 
 func goals_completed(targets: Dictionary, hp_after: Dictionary = {}) -> bool:
+	if room == "B":
+		return boss_final and targets.has("PANDA CORE") and hp_after.get("PANDA CORE",targets["PANDA CORE"].hp) == 0
 	if wave_total > 0:
 		return wave_index == wave_total and wave_cleared(targets, hp_after)
 	if room not in ["T1", "T2", "R1", "R2", "R3", "R4", "R6"] or not roster_sealed:
@@ -138,10 +141,11 @@ func decide(at: float, group_end: float, player_hp: int, targets: Dictionary) ->
 	else:
 		if not goals_completed(targets):
 			return false
-		reason = "goals_completed"
+		reason = "core_defeated" if boss_final and room == "B" else "goals_completed"
 	status = "failure" if reason in ["player_dead", "node_destroyed"] else "success"
 	terminal_at = at
-	grid.set_terminal(room, status)
+	if room != "B":
+		grid.set_terminal(room, status)
 	return true
 
 

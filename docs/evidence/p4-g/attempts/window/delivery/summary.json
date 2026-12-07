@@ -1,0 +1,154 @@
+{
+  "whole_battle": {
+    "count": 6541,
+    "p50_p95_p99_max_ms": [
+      16.662,
+      17.005,
+      17.335,
+      93.465
+    ],
+    "over_16670": 3167,
+    "over_25000": 7,
+    "max_concurrent_shots": 35,
+    "peaks": {
+      "enemy_shots": 34,
+      "white_shots": 4,
+      "pending": 2,
+      "live_targets": 2,
+      "checks": 8,
+      "nodes": 328,
+      "orphans": 0
+    },
+    "longest": {
+      "tick": "5099",
+      "logic_time": "84.6166666666632",
+      "card": "B",
+      "state": "battle",
+      "phase": "3",
+      "interval_us": "93465",
+      "live_targets": "1",
+      "enemy_shots": "7",
+      "white_shots": "2",
+      "pending": "0",
+      "checks": "2",
+      "combat_us": "302",
+      "nodes": "251.0",
+      "orphans": "0.0",
+      "hp": "5"
+    }
+  },
+  "1": {
+    "count": 1436,
+    "p50_p95_p99_max_ms": [
+      16.658,
+      17.014,
+      17.337,
+      54.935
+    ],
+    "over_16670": 683,
+    "over_25000": 2,
+    "max_concurrent_shots": 34,
+    "peaks": {
+      "enemy_shots": 33,
+      "white_shots": 4,
+      "pending": 0,
+      "live_targets": 1,
+      "checks": 8,
+      "nodes": 302,
+      "orphans": 0
+    },
+    "longest": {
+      "tick": "133",
+      "logic_time": "1.85",
+      "card": "B",
+      "state": "battle",
+      "phase": "1",
+      "interval_us": "54935",
+      "live_targets": "1",
+      "enemy_shots": "0",
+      "white_shots": "1",
+      "pending": "0",
+      "checks": "1",
+      "combat_us": "164",
+      "nodes": "203.0",
+      "orphans": "0.0",
+      "hp": "5"
+    }
+  },
+  "2": {
+    "count": 3200,
+    "p50_p95_p99_max_ms": [
+      16.664,
+      16.982,
+      17.34,
+      47.695
+    ],
+    "over_16670": 1558,
+    "over_25000": 1,
+    "max_concurrent_shots": 21,
+    "peaks": {
+      "enemy_shots": 20,
+      "white_shots": 4,
+      "pending": 2,
+      "live_targets": 2,
+      "checks": 8,
+      "nodes": 287,
+      "orphans": 0
+    },
+    "longest": {
+      "tick": "1569",
+      "logic_time": "25.7833333333332",
+      "card": "B",
+      "state": "battle",
+      "phase": "2",
+      "interval_us": "47695",
+      "live_targets": "1",
+      "enemy_shots": "0",
+      "white_shots": "1",
+      "pending": "1",
+      "checks": "2",
+      "combat_us": "1578",
+      "nodes": "213.0",
+      "orphans": "0.0",
+      "hp": "5"
+    }
+  },
+  "3": {
+    "count": 1905,
+    "p50_p95_p99_max_ms": [
+      16.662,
+      17.048,
+      17.317,
+      93.465
+    ],
+    "over_16670": 926,
+    "over_25000": 4,
+    "max_concurrent_shots": 35,
+    "peaks": {
+      "enemy_shots": 34,
+      "white_shots": 3,
+      "pending": 0,
+      "live_targets": 1,
+      "checks": 7,
+      "nodes": 328,
+      "orphans": 0
+    },
+    "longest": {
+      "tick": "5099",
+      "logic_time": "84.6166666666632",
+      "card": "B",
+      "state": "battle",
+      "phase": "3",
+      "interval_us": "93465",
+      "live_targets": "1",
+      "enemy_shots": "7",
+      "white_shots": "2",
+      "pending": "0",
+      "checks": "2",
+      "combat_us": "302",
+      "nodes": "251.0",
+      "orphans": "0.0",
+      "hp": "5"
+    }
+  }
+}

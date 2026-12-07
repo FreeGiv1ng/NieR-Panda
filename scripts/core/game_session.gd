@@ -11,6 +11,7 @@ const InfectionWorld := preload("res://scripts/world/infection_world.gd")
 const InfectionView := preload("res://scripts/world/infection_view.gd")
 const RoomMission := preload("res://scripts/combat/room_mission.gd")
 const Deployment := preload("res://scripts/enemies/deployment.gd")
+const PandaCore := preload("res://scripts/combat/panda_core.gd")
 
 # The sender plus generation identifies one run. Sequence orders observations
 # at the same instant; it is never a priority for gameplay decisions.
@@ -56,6 +57,7 @@ var grid: InfectionWorld
 var infection_view: InfectionView
 var mission: RoomMission
 var deployment: Deployment
+var boss: PandaCore
 var last_view_usec := 0
 var last_enemy_view_usec := 0
 var _paid_pulse := Vector3.INF
@@ -182,7 +184,7 @@ func _begin(spec: RoomSpec, seed_value: int, world_state: InfectionWorld = null,
 # Walk between adjacent frames without replacing the body, account, projectiles,
 # input or clock. A deployed encounter can only be unloaded after success.
 func enter_frame(spec: RoomSpec, offset: Vector3) -> bool:
-	if not active() or _transitioning or suspended or not _room.has_method("reframe"):
+	if not active() or _transitioning or suspended or boss != null or not _room.has_method("reframe"):
 		return false
 	if combat.failed or mission.status == "failure" or (deployment != null and mission.status != "success"):
 		return false
@@ -207,6 +209,7 @@ func enter_frame(spec: RoomSpec, offset: Vector3) -> bool:
 func _release() -> void:
 	set_physics_process(false)
 	_publish(&"cleanup_started")
+	boss = null
 	if deployment != null:
 		combat.enemy_clock = null
 		deployment.close(_logic_seconds)
@@ -254,16 +257,28 @@ func next_enemy_action() -> float:
 	if deployment == null or combat.failed or mission.status != "active":
 		return INF
 	var due := float(deployment.next_due())
+	if boss != null:
+		due = minf(due,boss.next_fire)
 	for actor in deployment.actors.values():
 		if combat.targets[actor.key].hp > 0:
 			due = minf(due, actor.next_fire)
 	return due
 
 
+func start_boss() -> bool:
+	if card != &"B" or boss != null or not grid.access_ready("B") or not deploy_enemies([]):
+		return false
+	boss = PandaCore.new()
+	boss.start(self)
+	return true
+
+
 # Only guaranteed survivors can contribute new contacts before a group is
 # settled. Actual damage, death and terminal decisions belong to CombatWorld.
 func surviving_emitters(at: float, hp_after: Dictionary) -> Array:
 	var emitters := []
+	if boss != null and boss.next_fire == at and boss.can_emit(hp_after.get(boss.key,combat.targets[boss.key].hp)):
+		emitters.append(boss)
 	for actor in deployment.actors.values():
 		if actor.next_fire == at and hp_after.get(actor.key, combat.targets[actor.key].hp) > 0:
 			emitters.append(actor)
@@ -286,10 +301,14 @@ func dispatch_enemy_action(at: float, point: Vector3, end: float) -> void:
 	for actor in actors:
 		if combat.targets[actor.key].hp > 0 and actor.next_fire <= at:
 			actor.fire(at, point)
+	if boss != null and boss.next_fire <= at:
+		boss.fire(at,point)
 
 
 func _physics_process(delta: float) -> void:
 	if suspended or not active() or combat.failed or mission.status == "failure":
+		return
+	if boss != null and boss.victory_earned():
 		return
 	_transitioning = true
 	_last_step_start = _logic_seconds
@@ -305,10 +324,11 @@ func _physics_process(delta: float) -> void:
 				if combat.targets[actor.key].hp > 0:
 					actor.plan_motion(delta, _player.motion_path.front().from)
 	combat.step(_last_step_start, delta, _player.motion_path)
-	if combat.failed or mission.status == "failure":
+	var won := boss != null and boss.victory_earned()
+	if combat.failed or mission.status == "failure" or won:
 		var ended := combat.failed_at if combat.failed else mission.terminal_at
 		_last_step_duration = clampf(ended - _last_step_start, 0.0, delta)
-		_player.stop_at_defeat(_last_step_duration / delta)
+		_player.stop_at_combat_end(_last_step_duration / delta)
 		resources.close(ended)
 		set_physics_process(false)
 	else:
@@ -316,7 +336,7 @@ func _physics_process(delta: float) -> void:
 	_logic_seconds = _last_step_start + _last_step_duration
 	if combat.failed:
 		_logic_seconds = combat.failed_at
-	elif mission.status == "failure":
+	elif mission.status == "failure" or won:
 		_logic_seconds = mission.terminal_at
 	last_enemy_view_usec = 0
 	if deployment != null:

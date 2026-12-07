@@ -1,0 +1,5 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+FAIL 真实连续击败、残留 N04 无胜利前置、两区持续清净 at ["B", "battle", "failure", (6.886753, -32.58911), 0, "failure"] actual=[["B", "battle", "failure", (6.886753, -32.58911), 0, "failure"], { &"inertia": [300, (2.652565, 0.0, 2.975293), 0.45] }, { "B.G1": 1, "B.G2": 1 }, [1, 2], [false, false, 0, 0]]
+FAIL selected route finished at ["B", "battle", "failure", (6.886753, -32.58911), 0, "failure"] actual=["B", "battle", "failure", (6.886753, -32.58911), 0, "failure"]
+P4B readback steps=4178 failures=["真实连续击败、残留 N04 无胜利前置、两区持续清净", "selected route finished"]

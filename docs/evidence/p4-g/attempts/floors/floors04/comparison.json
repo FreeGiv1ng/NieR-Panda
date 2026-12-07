@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "mode": "floors",
+      "rate": 30,
+      "exit": 0,
+      "bytes": 49998354,
+      "lines": 29291,
+      "sha256": "9aa7d9306b6b6f9f02f5375bdf90ed663ca81f7882c66476b31cdee9d54dab54",
+      "checks": 14,
+      "failures": [],
+      "steps": 6248,
+      "display_frames": 3125,
+      "passed": true
+    }
+  ],
+  "exact_bytes_equal": {},
+  "passed": true
+}
