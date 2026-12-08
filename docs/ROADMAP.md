@@ -11,7 +11,7 @@
 | P2 | 三维视觉原型 | 正式结项。A～F 各批验收及固定提交独立复审通过。F.6 零阻塞项、零必要修订项，最终工程归档基线为 [179aabf07e2377d2dc8e31219a9c37fba470a415](https://github.com/FreeGiv1ng/NieR-Panda/commit/179aabf07e2377d2dc8e31219a9c37fba470a415)。F.3 限 60 时 P95 未达标，用户按 DEC-114 接受 P2 风险。P6-C 按原门槛复验正式负载。[全阶段索引](evidence/p2/ARCHIVE.md) · [F.6 归档](evidence/p2-f/ARCHIVE.md) · [用户验收单](evidence/p2-f/USER_REVIEW.md) |
 | P3 | 核心玩法实现 | 正式验收完成。FG-Final 固定提交独立复审零阻塞、零必要修订。沿用 DEC-118 限定移交。[阶段总表](evidence/p3/README.md) · [复审及验收边界](evidence/p3-final/review.md) |
 | P4 | 敌人、关卡与 Boss | 阶段验收完成。用户已试玩并接受新版 B05、直接检查点操作及完整主线。用户免除 G-R01、G-Final、H 最后三个提交的额外独立复审，此前完成的独立复审继续有效。[H 整线与验收清单](evidence/p4-h/README.md) · [G 归档](evidence/p4-g/ARCHIVE.md) · [F 归档](evidence/p4-f/ARCHIVE.md) · [A 归档](evidence/p4-a/ARCHIVE.md) · [B 归档](evidence/p4-b/ARCHIVE.md) · [C 归档](evidence/p4-c/ARCHIVE.md) · [D 工程](evidence/p4-d/README.md) |
-| P5 | 剧情、UI、音效与视觉特效 | 已启动。Wave 1 实施 A、B、C，正式软件定名 PURGE。用户视觉验收及固定版本独立复审待完成。D～G 待后续授权。[Wave 1 验收](evidence/p5-wave1/README.md) |
+| P5 | 剧情、UI、音效与视觉特效 | P5-A/B/C 用户实际试玩接受并完成两项复审修订。P5-D/E/F 工程已集成并完成本轮验证，用户集中视听验收与固定提交独立复审待完成。三条正式音乐仍缺逐曲许可。P5-G 待授权。[Wave 1 最终验收](evidence/p5-wave1/FINAL.md) · [Wave 2 实施与验收](evidence/p5-wave2/README.md) |
 | P6 | 测试与打磨 | 待开展 |
 | P7 | 打包交付与结课报告 | 待开展 |
 
@@ -222,6 +222,8 @@ G1～G6 是 P4-G 内部任务。阶段交付为可从教学走到真正胜利的
 阶段交付为具正式画面、UI、五幕剧情、声音、音乐状态与最终报告的游戏版本。对照真实事件及用户体验验收，资源许可与试听证据分别登记。
 
 2026-12-08，P5-A/B/C 用户实际试玩接受，固定基线独立复审主体通过。两项复审修订按本轮证据收束，P5-D/E/F 已获连续实施授权。P5-G 等待另行授权。[Wave 1 收束](evidence/p5-wave1/FINAL.md)
+
+P5-D/E/F 已完成正式视效、演出、SA/AMB、三轨音乐逻辑和综合回归。D09 尚缺三首 8-bit 资源的用途许可，正式音乐按区段实测静默。PV-RISK-011 保持开放，P6-C 门槛延续。[综合技术记录与待用户体验项](evidence/p5-wave2/README.md)
 
 ### P6 综合测试与打磨 · 5 批
 

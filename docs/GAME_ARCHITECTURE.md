@@ -14,6 +14,14 @@
 
 正式退出确认记录当前会话代次和窗口上下文。取消以当前 `failure_reason()` 为准，活跃无模态会话解除确认带来的暂停；真实失败保持失败窗。成功替换清理旧会话和焦点，失败重试保持原房间、存档和反馈。[修订前后原生回归](evidence/p5-wave1/FINAL.md)
 
+## P5 Wave 2 表现、音效和音乐
+
+正式入口挂载 `BattleEffects`、`FinalPurge`、`CampaignAudio`、`CampaignMusic`。旧专项继续通过其独立入口运行。战场特效在已注册会话上读取 combat、部署和恢复事件，跨连续房卡释放临时表现，跨代次销毁旧节点并绑定新的战斗与能量事件。传输使用既有抽离和重组视图，门禁使用真实开门回执加音效。普通弹借实际发射批和实际抵消结算触发声音，Boss 三香按实际时序聚合。
+
+`RunRecovery.accept_victory()` 继续负责锁定胜利、停威胁、释放根与生成持久化负载。`FinalPurge` 只接收本代次的 `final_root_released`，报告在纯表现完成后显示。Esc 或关闭窗口请求可完成纯演出并进入相同报告；报告的失败写入只调用 `retry_completion()`。终局显示计数与存档代次分开验证。
+
+`CampaignAudio` 的战斗声按优先级在八个同时发声席位内选用二维或空间播放器，环境音独立。暂停时世界声立即清理。音乐使用单个 `AudioStreamPlayer`，按软件、教学校验、正式战斗和胜利状态路由，不参与游戏时间轴。原作品许可缺口与实际加载结果按轨登记。[实现和回归](evidence/p5-wave2/README.md)
+
 Godot 4.7.2 的 F5 进入正式流程。首次游戏从 T1 (0,0,4) 出发，WASD 移动，鼠标即时瞄准，−Z 为推进方向。P4-D 从 R3 北门连到休整区，经 P-02 实际重建 PROCESS 扇区，R4 清场后开放 H-03 及 R5 接入口。根 `main.tscn` 保留 P3 的 R1 单房入口，历史专项继续使用当时的配置。[正式入口](../scenes/game/campaign.tscn) · [P4-D 工程](evidence/p4-d/README.md) · [P3-A 架构验收](evidence/p3-a/README.md) · [P3-B 实现与复现](evidence/p3-b/README.md)
 
 正式 R3 在准备期携带世界格集合，允许折返，传播截止为无穷。跨过激活线后部署四个稳定身份，锁门并从开战时刻安排首次传播。HUD 读取现有 InfectionWorld 的五区比例；RoomMission 统一判断存活、必要名单与当前比例。F5 在失败物理步开放已有重试界面，使同一次死亡在不同绘制率下均可于同一物理步确认。M→L 机位独立平移与改变镜距，按区域坐标跨帧保留滤波队列。本卡门边满速与连闪的入场延迟已获用户接受。[正式时序与回归](evidence/p4-c/README.md) · [接受范围](DECISIONS.md#dec-122)

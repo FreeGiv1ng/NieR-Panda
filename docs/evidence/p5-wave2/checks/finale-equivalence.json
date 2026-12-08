@@ -1,0 +1,105 @@
+{
+  "natural": {
+    "steps": 15090,
+    "checks": 154,
+    "failures": [],
+    "completed_sha256": "cf66c0e67355ae84c3efa093b3b2eb78896a6f656949e4e7d0c370a7827dcc04",
+    "terminal": [
+      {
+        "actual": {
+          "events": {
+            "final_root_released": 1,
+            "victory_locked": 1
+          },
+          "zones": [
+            "B.ROOT",
+            "R2.A",
+            "R2.B",
+            "R3.E",
+            "B.A",
+            "B.B"
+          ]
+        },
+        "case": "P5-D 真实终局",
+        "check": "真胜利先锁定、真实根净化、再显示报告",
+        "passed": true
+      },
+      {
+        "actual": {
+          "elapsed": 8.366666666666662,
+          "finishes": 1,
+          "network": 1,
+          "skipped": false,
+          "starts": 1
+        },
+        "case": "P5-D 真实终局",
+        "check": "自然／重复跳过都只开一次报告且世界结果相同",
+        "passed": true
+      },
+      {
+        "actual": null,
+        "case": "P5-D 真实终局",
+        "check": "终局重写仅执行一次持久化",
+        "passed": true
+      },
+      {
+        "actual": null,
+        "case": "P5-D 真实终局",
+        "check": "真实胜利进入正式报告",
+        "passed": true
+      }
+    ]
+  },
+  "skip": {
+    "steps": 15090,
+    "checks": 154,
+    "failures": [],
+    "completed_sha256": "cf66c0e67355ae84c3efa093b3b2eb78896a6f656949e4e7d0c370a7827dcc04",
+    "terminal": [
+      {
+        "actual": {
+          "events": {
+            "final_root_released": 1,
+            "victory_locked": 1
+          },
+          "zones": [
+            "B.ROOT",
+            "R2.A",
+            "R2.B",
+            "R3.E",
+            "B.A",
+            "B.B"
+          ]
+        },
+        "case": "P5-D 真实终局",
+        "check": "真胜利先锁定、真实根净化、再显示报告",
+        "passed": true
+      },
+      {
+        "actual": {
+          "elapsed": 0.016666666666666666,
+          "finishes": 1,
+          "network": 0,
+          "skipped": true,
+          "starts": 1
+        },
+        "case": "P5-D 真实终局",
+        "check": "自然／重复跳过都只开一次报告且世界结果相同",
+        "passed": true
+      },
+      {
+        "actual": null,
+        "case": "P5-D 真实终局",
+        "check": "终局重写仅执行一次持久化",
+        "passed": true
+      },
+      {
+        "actual": null,
+        "case": "P5-D 真实终局",
+        "check": "真实胜利进入正式报告",
+        "passed": true
+      }
+    ]
+  },
+  "same_output": true
+}

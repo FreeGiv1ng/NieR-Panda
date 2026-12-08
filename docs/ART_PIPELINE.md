@@ -97,6 +97,8 @@ Get-FileHash -Algorithm SHA256 "$replay/exports/*.glb"
 
 ## P2-D 原生几何特效的复现与交付
 
+正式 P5-D 从会话的真实事件调用同一方格遮罩、分层模型和 MultiMesh 碎片。战场短效果受每会话池和触发间隔约束。死亡、P-01～03 传输和终局有独立表现，离房或清理会话时释放。终局从实际根净化回执绘制感染依赖图，并沿用 PANDA CORE 模型的分层材质接口。正式运行截图和原生采样见 [Wave 2 证据](evidence/p5-wave2/README.md)。
+
 AS-S01 由空间 Shader 和实例遮罩脚本实现。运动模型以局部坐标采样，固定门禁副本可用世界坐标，每个网格实例接收自己的方格消隐进度。复位恢复原材质引用和可见性。AS-S08 提供共用哑光碎片材质。FX-A 每个事件建立一个 MultiMesh，复用同一立方体网格。驱动按事件持续时间计算进度，将实际轨迹段或当前起止点传给碎片实例。确定性种子用于复看同一相位，完成、取消及重置均释放该事件占用的实例。运行资源由工程编写，沿用已获验收的 P2-B 房间、P2-C 模型和弹丸。[共享资源](../assets/effects/p2_d/) · [展示驱动及检查脚本](../scenes/visual_tests/p2_d/)
 
 在 Godot 4.7.2 干净导入工程后，独立运行 `res://scenes/visual_tests/p2_d/inspection.tscn`。重采时使用空的仓外输出目录，在 1920×1080、4× MSAA 的战斗视口依 60 Hz 采样无损 PNG。原速和 ¼× 的模拟步长分别为 1/60 秒和 1/240 秒。用原 PNG 核像素和关键帧，再用已有 FFmpeg、Pillow 生成验收成片。入库材料包含可运行资源、脚本、去除私有路径的测量、选定截图及编码成片。逐帧原图、私有日志和工具本体留在本地。[运行与重采命令](evidence/p2-d/FIRST_LOOK.md) · [最终媒体核对](evidence/p2-d/final/media.json) · [正式归档](evidence/p2-d/ARCHIVE.md)

@@ -1,0 +1,31 @@
+{
+  "config": {
+    "adapter": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "renderer": "forward_plus",
+    "msaa": 2,
+    "resolution": "(1920, 1080)",
+    "dpi": 120
+  },
+  "wave1_boss": {
+    "n": 900,
+    "mean_ms": 1.672,
+    "p95_ms": 2.597,
+    "p99_ms": 3.594,
+    "max_ms": 52.29
+  },
+  "wave2_boss": {
+    "n": 900,
+    "mean_ms": 1.418,
+    "p95_ms": 1.62,
+    "p99_ms": 1.873,
+    "max_ms": 53.517
+  },
+  "wave2_b05": {
+    "n": 294,
+    "mean_ms": 1.848,
+    "p95_ms": 1.727,
+    "p99_ms": 16.678,
+    "max_ms": 54.346
+  },
+  "b05_shot_peak": 33
+}
