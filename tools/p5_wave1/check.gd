@@ -3,6 +3,7 @@ extends SceneTree
 const Practice := preload("res://tools/p5_wave1/practice.gd")
 const Store := preload("res://scripts/recovery/checkpoint_store.gd")
 const Recovery := preload("res://scripts/recovery/run_recovery.gd")
+const AudioDrain := preload("res://tools/p5_wave2/audio_drain.gd")
 
 var _game: Node
 var _passes := 0
@@ -58,6 +59,7 @@ func _run() -> void:
 	_ui_action("确认返回")
 	_check("return cleans session and keeps record", _game.desktop.visible and not _game.session.active() and _game.flow.slot_info() == existing)
 	_invalid_slot(path, existing)
+	await AudioDrain.run(self, _game)
 	_game.free()
 	if DisplayServer.get_name() != "headless":
 		await _native_input()
@@ -126,6 +128,9 @@ func _native_input() -> void:
 	_check("native focus loss clears pointer and return revalidates it", released and player.pointer_valid)
 	other.queue_free()
 	print("DISPLAY ", root.size, " at ", DisplayServer.screen_get_dpi(), " dpi, transform ", transform)
+	_game._open_software()
+	await AudioDrain.run(self, _game)
+	_game.free()
 
 
 func _entry(text: String) -> Button:

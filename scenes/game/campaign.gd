@@ -5,6 +5,10 @@ const CampaignUI := preload("res://scripts/ui/campaign_ui.gd")
 const TransferView := preload("res://scripts/player/transfer_view.gd")
 const Desktop := preload("res://scripts/ui/purge_desktop.gd")
 const Settings := preload("res://scripts/ui/purge_settings.gd")
+const BattleEffects := preload("res://scripts/presentation/battle_effects.gd")
+const FinalPurge := preload("res://scripts/presentation/final_purge.gd")
+const CampaignAudio := preload("res://scripts/presentation/campaign_audio.gd")
+const CampaignMusic := preload("res://scripts/presentation/campaign_music.gd")
 
 const FORMAL_SLOT := "user://campaign/checkpoint"
 @export var slot_directory := FORMAL_SLOT
@@ -14,7 +18,12 @@ var flow: CampaignFlow
 var ui: CampaignUI
 var desktop: Desktop
 var settings: Settings
+var effects: BattleEffects
+var finale: FinalPurge
+var audio: CampaignAudio
+var music: CampaignMusic
 var _transfer: TransferView
+var _quitting := false
 
 
 func _ready() -> void:
@@ -50,6 +59,12 @@ func _ready() -> void:
 	ui.setup(flow)
 	if formal:
 		_mount_desktop()
+		_mount_presentation()
+		_mount_audio()
+		music = CampaignMusic.new()
+		music.name = "CampaignMusic"
+		add_child(music)
+		music.setup(flow, audio)
 		flow.resolved.connect(vitals.recovery_feedback)
 	else:
 		ui.offer_continue()
@@ -69,10 +84,43 @@ func _mount_desktop() -> void:
 	desktop.completion_retry_requested.connect(_retry_report)
 	desktop.report_closed.connect(_open_software)
 	desktop.quit_requested.connect(_quit_software)
+	desktop.exit_confirmed.connect(_exit_campaign)
 	ui.software_requested.connect(_open_software)
 	ui.report_requested.connect(_show_report)
+	ui.window_exit_confirmed.connect(_exit_campaign)
 	get_tree().set_auto_accept_quit(false)
 	_open_software()
+
+
+func _mount_presentation() -> void:
+	effects = BattleEffects.new()
+	add_child(effects)
+	effects.setup(flow)
+	var layer := CanvasLayer.new()
+	layer.layer = 25
+	add_child(layer)
+	finale = FinalPurge.new()
+	layer.add_child(finale)
+	finale.finished.connect(func() -> void:
+		ui.awaiting_finale = false
+		ui.present_victory())
+	session.lifecycle.connect(func(kind, _id, _gen, _seq, _step, _at) -> void:
+		if kind == &"cleanup_started":
+			finale.clear()
+			ui.awaiting_finale = false)
+	flow.resolved.connect(func(kind, generation, _at, detail) -> void:
+		if kind == &"final_root_released" and generation == session.generation and flow.victory_locked:
+			ui.awaiting_finale = true
+			finale.start(session.room, detail))
+
+
+func _mount_audio() -> void:
+	audio = CampaignAudio.new()
+	add_child(audio)
+	audio.setup(flow)
+	desktop.action_feedback.connect(audio.ui_action)
+	ui.action_feedback.connect(audio.ui_action)
+	finale.finished.connect(audio.show_report)
 
 
 func _begin_scan(confirmed: bool, skip_tutorial: bool) -> void:
@@ -121,15 +169,36 @@ func _quit_software() -> void:
 	if flow.victory_locked and not flow.completion_saved:
 		desktop.confirm_leave_report(true)
 	else:
-		get_tree().quit()
+		_exit_campaign()
+
+
+func _exit_campaign() -> void:
+	if _quitting:
+		return
+	_quitting = true
+	flow.leave_campaign()
+	audio.halt()
+	music.halt()
+	# Let the driver consume queued stop commands before tearing down the tree.
+	await get_tree().create_timer(0.05, true, false, true).timeout
+	get_tree().quit()
 
 
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_WM_CLOSE_REQUEST and is_instance_valid(desktop):
-		if desktop.visible:
+		if is_instance_valid(finale) and finale.active:
+			finale.finish()
+		elif desktop.visible:
 			_quit_software()
 		elif session.active():
 			ui.request_window_close()
+
+
+func _input(event: InputEvent) -> void:
+	if is_instance_valid(finale) and finale.active and event is InputEventKey and event.pressed \
+			and not event.echo and event.keycode == KEY_ESCAPE:
+		finale.finish()
+		get_viewport().set_input_as_handled()
 
 
 func _physics_process(delta: float) -> void:

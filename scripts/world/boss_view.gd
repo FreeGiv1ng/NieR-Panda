@@ -10,6 +10,8 @@ var _lanes: Array[MeshInstance3D] = []
 var _charging := false
 var _direction := Vector3.ZERO
 var _starts: Array = []
+var _breakdown: Array[Dictionary] = []
+var _data_core: MeshInstance3D
 
 
 func setup(core: Node3D) -> void:
@@ -46,7 +48,8 @@ func sample(session) -> void:
 		state = 4
 	if model.visual_state != state:
 		model.set_visual_state(state)
-	model.visible = session.mission.status != "success"
+	if _breakdown.is_empty():
+		model.visible = session.mission.status != "success"
 	if linked:
 		_transfer.sample(fposmod(session.logic_seconds,0.8)/0.63,
 			source.point+Vector3.UP*0.43,model.global_position+Vector3.UP*1.5)
@@ -68,6 +71,49 @@ func sample(session) -> void:
 		for i in 3:
 			_lanes[i].mesh = _lane_mesh(_starts[i],_direction,i == 1)
 			_lanes[i].show()
+
+
+func sample_breakdown(progress: float) -> void:
+	if _breakdown.is_empty():
+		model.show()
+		# Extinguish the incense, leaving the established core shell materials
+		# available to the model's existing layer masks.
+		for i in 3:
+			model.set_tip_charge(i, 0.0)
+		var nucleus := SphereMesh.new()
+		nucleus.radius = 0.25
+		nucleus.height = 0.50
+		nucleus.radial_segments = 8
+		nucleus.rings = 4
+		var light := StandardMaterial3D.new()
+		light.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+		light.albedo_color = Color("#ccecd8")
+		light.emission_enabled = true
+		light.emission = Color("#a9d6bb")
+		light.emission_energy_multiplier = 1.6
+		_data_core = MeshInstance3D.new()
+		_data_core.mesh = nucleus
+		_data_core.material_override = light
+		_data_core.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		add_child(_data_core)
+		_data_core.global_position = model.global_position + Vector3.UP * 1.44
+		for i in 2:
+			var cloud := Fragments.new()
+			add_child(cloud)
+			cloud.configure(&"dissolve", 33, Color("#343b3b"), Color("#aebdb6"), 0.15, 2.8 + i, 511 + i)
+			_breakdown.append({"cloud":cloud, "point":model.global_position + Vector3.UP * (0.9 + 1.5 * i)})
+	model.set_layer_dissolve(&"incense", smoothstep(0.04, 0.40, progress))
+	model.set_layer_dissolve(&"claws", smoothstep(0.13, 0.52, progress))
+	model.set_layer_dissolve(&"mask", smoothstep(0.21, 0.65, progress))
+	model.set_layer_dissolve(&"ears", smoothstep(0.31, 0.78, progress))
+	model.set_layer_dissolve(&"core", smoothstep(0.43, 0.95, progress))
+	var core_size := smoothstep(0.42, 0.68, progress) * (1.0 - smoothstep(0.78, 0.99, progress))
+	_data_core.visible = core_size > 0.0
+	_data_core.scale = Vector3.ONE * maxf(core_size, 0.001)
+	for i in _breakdown.size():
+		var entry := _breakdown[i]
+		entry.cloud.sample(smoothstep(0.07 + i * 0.15, 1.0, progress), entry.point, entry.point)
+	model.visible = progress < 1.0
 
 
 func _lane_mesh(origin: Vector3, direction: Vector3, doubled: bool) -> ImmediateMesh:

@@ -1,6 +1,7 @@
 extends "res://tools/p5_wave1/route.gd"
 
 const Practice := preload("res://tools/p5_wave1/practice.gd")
+const AudioDrain := preload("res://tools/p5_wave2/audio_drain.gd")
 
 
 func play() -> bool:
@@ -53,8 +54,11 @@ func play() -> bool:
 	key(KEY_ESCAPE)
 	if not await enter_arena() or not await drive_combat(1) or not press_button("重新执行"):
 		return false
-	return check("同一进程再次真实死亡、重新执行并继续", ui.page.is_empty() and not s.suspended
+	var passed := check("同一进程再次真实死亡、重新执行并继续", ui.page.is_empty() and not s.suspended
 		and flow.failure_reason().is_empty() and s.generation > generation and flow.slot_info() == saved, _state())
+	campaign._open_software()
+	await AudioDrain.run(self, campaign)
+	return passed
 
 
 func _state() -> Dictionary:

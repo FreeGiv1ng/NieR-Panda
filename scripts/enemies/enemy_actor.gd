@@ -118,13 +118,18 @@ func fire(at: float, player_point: Vector3) -> void:
 		return
 	if absf(at - next_fire) > T.TIME_EPS:
 		return
+	var first := Vector3.INF
 	for shot in volley_plan(at, player_point):
 		var id: int = combat.spawn_shot(shot.kind, shot.origin, shot.dir, at, T.ENEMY_SPEED, 1, T.ENEMY_LIFE,
 				true, cfg.get("node_damage_allowed", false), cfg.get("intended_target", "player"))
 		if id > 0:
+			if not first.is_finite():
+				first = shot.origin
 			combat.shots[id].source_key = key
 			combat.shots[id].volley = volley
 			combat.shots[id].slot = shot.slot
+	if first.is_finite():
+		combat.resolved.emit({"type":"enemy_volley", "time":at, "source":key, "position":first})
 	volley += 1
 	next_fire += cfg.period
 	if kind == "N03-R" and next_fire >= _cycle_start + cfg.active_time - 1e-12:

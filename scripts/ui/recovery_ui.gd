@@ -1,5 +1,7 @@
 extends CanvasLayer
 
+signal action_feedback
+
 # One input surface for both the production session and isolated lab. The run
 # controller owns the modal lock, save transactions and generation changes.
 var flow: RefCounted
@@ -125,6 +127,7 @@ func _button(caption: String, action: Callable) -> void:
 	var button := Button.new()
 	button.text = caption
 	button.add_theme_font_size_override("font_size", 22)
+	button.pressed.connect(func() -> void: action_feedback.emit())
 	button.pressed.connect(action)
 	_buttons.add_child(button)
 	if _focus_button == null:

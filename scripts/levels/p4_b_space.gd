@@ -11,6 +11,8 @@ const BossView := preload("res://scripts/world/boss_view.gd")
 const PORTAL_POINT := Vector3(0,0,-3)
 const P03_POINT := Vector3(0,0,-8)
 
+signal gate_opened(id: String, point: Vector3)
+
 # Cell rectangles are sector-local, including the two threshold rows of each link.
 const SCAN_LINKS := [Rect2i(-1,-10,3,4), Rect2i(-1,-27,3,4)]
 const DATA_LINKS := [Rect2i(-1,-13,3,5), Rect2i(-1,-35,3,5),
@@ -275,6 +277,7 @@ func set_gates(closed: Dictionary) -> void:
 				cloud.configure(&"dissolve",6,Color("#edece7"),Color("#ac3831"),0.082,0.84,id.hash()+x)
 				clouds.append(cloud)
 			_opening[id] = {"start":-1.0,"clouds":clouds}
+			gate_opened.emit(id, _gate_views[id].global_position)
 
 
 func _finish_opening(id: String) -> void:
@@ -375,6 +378,11 @@ func sync_boss(session) -> void:
 		add_child(_boss_view)
 		_boss_view.setup(body.get_node("PandaCore"))
 	_boss_view.sample(session)
+
+
+func sample_core_breakdown(progress: float) -> void:
+	if is_instance_valid(_boss_view):
+		_boss_view.sample_breakdown(progress)
 
 
 func _side_focus_target() -> float:

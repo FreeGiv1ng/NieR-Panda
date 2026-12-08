@@ -6,6 +6,8 @@ signal report_requested
 signal completion_retry_requested
 signal report_closed
 signal quit_requested
+signal exit_confirmed
+signal action_feedback
 
 const Style := preload("res://scripts/ui/purge_style.gd")
 const Settings := preload("res://scripts/ui/purge_settings.gd")
@@ -145,7 +147,9 @@ func _build_window() -> void:
 	close.add_theme_color_override("font_hover_color", Color.WHITE)
 	close.add_theme_stylebox_override("normal", Style.panel(Color("#a65536"), Color("#efbf9a"), 1))
 	close.add_theme_stylebox_override("hover", Style.panel(Color("#c26443"), Color("#ffe1b8"), 1))
-	close.pressed.connect(func() -> void: quit_requested.emit())
+	close.pressed.connect(func() -> void:
+		action_feedback.emit()
+		quit_requested.emit())
 	title.add_child(close)
 	var split := HBoxContainer.new()
 	split.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -215,6 +219,7 @@ func _action(caption: String, action: Callable, enabled := true) -> void:
 	button.custom_minimum_size.y = 52
 	button.alignment = HORIZONTAL_ALIGNMENT_LEFT
 	button.disabled = not enabled
+	button.pressed.connect(func() -> void: action_feedback.emit())
 	button.pressed.connect(action)
 	_page.add_child(button)
 	entries[caption] = button
@@ -311,7 +316,7 @@ func confirm_leave_report(quitting: bool) -> void:
 	_begin("leave_report", "完成记录尚未保存", "胜利已成立。离开后重新进入游戏，将恢复至原战前检查点。")
 	_action("返回查杀报告", show_report.bind(false, true))
 	if quitting:
-		_action("确认退出", func() -> void: get_tree().quit())
+		_action("确认退出", func() -> void: exit_confirmed.emit())
 	else:
 		_action("确认返回查杀中心", func() -> void: report_closed.emit())
 

@@ -96,6 +96,7 @@ func drive_combat(die_in: int) -> bool:
 	var before: Dictionary = flow.slot_info()
 	if not await super.drive_combat(die_in):
 		return false
+	await wait_for_report()
 	var world: Dictionary = s.grid.snapshot()
 	var hp: int = s.combat.hp
 	if not check("真实胜利及根净化独立于完成档发布", not flow.completion_saved and flow.slot_info() == before
@@ -108,6 +109,13 @@ func drive_combat(die_in: int) -> bool:
 	return check("终局重写仅执行一次持久化", flow.completion_saved and flow.slot_info().generation == before.generation + 1
 			and terminal_events == {"victory_locked":1,"final_root_released":1,"completion_recorded":1}
 			and world == s.grid.snapshot() and hp == s.combat.hp)
+
+
+func wait_for_report() -> void:
+	for i in 660:
+		if campaign.desktop.screen == "report":
+			break
+		await process_frame
 
 
 func verify_completed(omit_optional: bool) -> bool:

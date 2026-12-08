@@ -2,6 +2,7 @@ extends "res://scripts/ui/recovery_ui.gd"
 
 signal software_requested
 signal report_requested
+signal window_exit_confirmed
 
 const Style := preload("res://scripts/ui/purge_style.gd")
 const Settings := preload("res://scripts/ui/purge_settings.gd")
@@ -15,6 +16,7 @@ const OPENING := [
 const CORRUPTION := "杀毒模块受到异常感染。\n中央控制连接中断。\nCLEANER 转入紧急独立执行模式。\n已定位局部执行状态恢复节点 CP-01。\n\n到中央节点按 E 直接修复并记录。执行失败将恢复至最近成功建立的检查点，未保存的进度会回滚。"
 
 var formal := false
+var awaiting_finale := false
 var settings: Settings
 var _objective := Label.new()
 var _last_hint := ""
@@ -33,6 +35,8 @@ var _settings_panel: SettingsPanel
 var _leave_from := ""
 var _leave_generation := -1
 var _leave_feedback := ""
+var _death_window_generation := -1
+var _death_window: Tween
 
 
 func setup(controller: RefCounted) -> void:
@@ -268,6 +272,10 @@ func present_victory() -> bool:
 		return super.present_victory()
 	if not flow.victory_locked:
 		return false
+	if awaiting_finale:
+		_objective.hide()
+		_hint.text = ""
+		return true
 	if _report_generation != flow.session.generation:
 		_report_generation = flow.session.generation
 		_dismiss()
@@ -283,6 +291,9 @@ func _page(mode: String, title: String, body: String) -> void:
 	super._page(mode, title, body)
 	_objective.hide()
 	if formal:
+		if _death_window != null:
+			_death_window.kill()
+		_shade.color.a = 0.72
 		_panel.modulate = Color.WHITE
 
 
@@ -366,6 +377,11 @@ func _show_failure(reason: String) -> void:
 		_button("重新执行", _retry)
 	_button("设置", _show_settings)
 	_button("返回软件", _confirm_return)
+	if reason == "player_dead" and _death_window_generation != flow.session.generation:
+		_death_window_generation = flow.session.generation
+		_death_window = create_tween().set_parallel()
+		_death_window.tween_property(_shade, "color:a", 0.72, 0.80).from(0.12)
+		_death_window.tween_property(_panel, "modulate:a", 1.0, 0.74).from(0.12)
 
 
 func _confirm_return() -> void:
@@ -387,7 +403,7 @@ func _return_page(quitting: bool) -> void:
 	_page("return_confirm", "RETURN TO PURGE", "返回软件将丢弃当前未保存的进度。已成功记录的检查点保留。")
 	if quitting:
 		_body.text = "退出将丢弃当前未保存的进度。已成功记录的检查点保留。"
-		_button("确认退出", func() -> void: get_tree().quit())
+		_button("确认退出", func() -> void: window_exit_confirmed.emit())
 	else:
 		_button("确认返回", func() -> void: software_requested.emit())
 	_button("取消", _back_to_window)
