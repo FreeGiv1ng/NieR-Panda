@@ -1,0 +1,359 @@
+{
+  "steps": 997,
+  "failures": [],
+  "checks": [
+    {
+      "actual": null,
+      "case": "start",
+      "check": "60 Hz physics",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "start",
+      "check": "复制实际发布的 CP-BOSS 独立试档",
+      "passed": true
+    },
+    {
+      "actual": [
+        "B",
+        "boss_intro",
+        "active",
+        [
+          0.0,
+          -12.100000381469727
+        ],
+        6,
+        ""
+      ],
+      "case": "CORE ACCESS → B",
+      "check": "首战或重试均在实体门关闭后安全激活",
+      "passed": true
+    },
+    {
+      "actual": {
+        "elapsed_steps": 22,
+        "end_step": 135,
+        "repeat": true,
+        "start_step": 113
+      },
+      "case": "CORE ACCESS → B",
+      "check": "控制交还时机符合首次及重试激活时长",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "B",
+          "battle",
+          "active",
+          [
+            0.0,
+            -12.100000381469727
+          ],
+          6,
+          ""
+        ],
+        82.63333333333301
+      ],
+      "case": "CORE ACCESS → B",
+      "check": "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "passed": true
+    },
+    {
+      "actual": {
+        "posted": true
+      },
+      "case": "CORE ACCESS → B",
+      "check": "Windows 向正式原生窗口发送 WM_CLOSE",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dpi": 120,
+        "failure": "player_dead",
+        "feedback": "",
+        "generation": 1,
+        "hp": 0,
+        "max_hp": 6,
+        "page": "return_confirm",
+        "position": [
+          -6.001372337341309,
+          -19.279155731201172
+        ],
+        "room": "B",
+        "suspended": false
+      },
+      "case": "CORE ACCESS → B",
+      "check": "正式退出确认已打开",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dpi": 120,
+        "failure": "player_dead",
+        "feedback": "",
+        "generation": 1,
+        "hp": 0,
+        "max_hp": 6,
+        "page": "failure",
+        "position": [
+          -6.001372337341309,
+          -19.279155731201172
+        ],
+        "room": "B",
+        "suspended": false
+      },
+      "case": "CORE ACCESS → B",
+      "check": "W1-R02 真实死亡取消退出保留失败界面",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "CORE ACCESS → B",
+      "check": "暂移隔离试档记录以触发真实读取失败",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dpi": 120,
+        "failure": "player_dead",
+        "feedback": "操作未完成  ·  当前阶段没有可恢复的检查点",
+        "generation": 1,
+        "hp": 0,
+        "max_hp": 6,
+        "page": "failure",
+        "position": [
+          -6.001372337341309,
+          -19.279155731201172
+        ],
+        "room": "B",
+        "suspended": false
+      },
+      "case": "CORE ACCESS → B",
+      "check": "W1-R03 拒绝恢复保留失败、反馈和当前房间",
+      "passed": true
+    },
+    {
+      "actual": null,
+      "case": "CORE ACCESS → B",
+      "check": "恢复试档二进制且指纹一致",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dpi": 120,
+        "failure": "",
+        "feedback": "",
+        "generation": 2,
+        "hp": 6,
+        "max_hp": 6,
+        "page": "",
+        "position": [
+          0.0,
+          1.5
+        ],
+        "room": "ACCESS",
+        "suspended": false
+      },
+      "case": "CORE ACCESS → B",
+      "check": "有效恢复保留六格、存档并解绑旧会话",
+      "passed": true
+    },
+    {
+      "actual": {
+        "posted": true
+      },
+      "case": "CORE ACCESS → B",
+      "check": "Windows 向正式原生窗口发送 WM_CLOSE",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dpi": 120,
+        "failure": "",
+        "feedback": "",
+        "generation": 2,
+        "hp": 6,
+        "max_hp": 6,
+        "page": "return_confirm",
+        "position": [
+          0.0,
+          1.5
+        ],
+        "room": "ACCESS",
+        "suspended": true
+      },
+      "case": "CORE ACCESS → B",
+      "check": "正式退出确认已打开",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dpi": 120,
+        "failure": "",
+        "feedback": "",
+        "generation": 2,
+        "hp": 6,
+        "max_hp": 6,
+        "page": "",
+        "position": [
+          0.8500000834465027,
+          1.5
+        ],
+        "room": "ACCESS",
+        "suspended": false
+      },
+      "case": "CORE ACCESS → B",
+      "check": "W1-R01 恢复后未经 Esc 直接关闭并取消，正常移动且无旧失败窗口",
+      "passed": true
+    },
+    {
+      "actual": {
+        "posted": true
+      },
+      "case": "CORE ACCESS → B",
+      "check": "Windows 向正式原生窗口发送 WM_CLOSE",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dpi": 120,
+        "failure": "",
+        "feedback": "",
+        "generation": 2,
+        "hp": 6,
+        "max_hp": 6,
+        "page": "return_confirm",
+        "position": [
+          0.8500000834465027,
+          1.5
+        ],
+        "room": "ACCESS",
+        "suspended": true
+      },
+      "case": "CORE ACCESS → B",
+      "check": "正式退出确认已打开",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dpi": 120,
+        "failure": "",
+        "feedback": "",
+        "generation": 2,
+        "hp": 6,
+        "max_hp": 6,
+        "page": "pause",
+        "position": [
+          0.8500000834465027,
+          1.5
+        ],
+        "room": "ACCESS",
+        "suspended": true
+      },
+      "case": "CORE ACCESS → B",
+      "check": "普通 Esc 暂停取消退出后仍暂停",
+      "passed": true
+    },
+    {
+      "actual": [
+        "B",
+        "boss_intro",
+        "active",
+        [
+          0.05082002654671669,
+          -12.038108825683594
+        ],
+        6,
+        ""
+      ],
+      "case": "CORE ACCESS → B",
+      "check": "首战或重试均在实体门关闭后安全激活",
+      "passed": true
+    },
+    {
+      "actual": {
+        "elapsed_steps": 22,
+        "end_step": 642,
+        "repeat": true,
+        "start_step": 620
+      },
+      "case": "CORE ACCESS → B",
+      "check": "控制交还时机符合首次及重试激活时长",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          "B",
+          "battle",
+          "active",
+          [
+            0.05082002654671669,
+            -12.038108825683594
+          ],
+          6,
+          ""
+        ],
+        82.63333333333283
+      ],
+      "case": "CORE ACCESS → B",
+      "check": "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "passed": true
+    },
+    {
+      "actual": {
+        "dpi": 120,
+        "failure": "",
+        "feedback": "",
+        "generation": 3,
+        "hp": 6,
+        "max_hp": 6,
+        "page": "",
+        "position": [
+          0.0,
+          1.5
+        ],
+        "room": "ACCESS",
+        "suspended": false
+      },
+      "case": "CORE ACCESS → B",
+      "check": "同一进程再次真实死亡、重新执行并继续",
+      "passed": true
+    },
+    {
+      "actual": [
+        "ACCESS",
+        "boundary",
+        "active",
+        [
+          0.0,
+          1.5
+        ],
+        6,
+        ""
+      ],
+      "case": "CORE ACCESS → B",
+      "check": "selected route finished",
+      "passed": true
+    },
+    {
+      "actual": [
+        [
+          1,
+          true,
+          true
+        ],
+        [
+          2,
+          true,
+          true
+        ]
+      ],
+      "case": "CORE ACCESS → B",
+      "check": "old room released and resource account closed",
+      "passed": true
+    }
+  ]
+}

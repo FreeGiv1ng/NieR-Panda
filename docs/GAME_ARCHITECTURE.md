@@ -12,6 +12,8 @@
 
 软件层、数字世界窗口和 Vitals 共读同一状态。生命、容量、能量、任务、Boss 与存储结算仍归既有正式系统。UI 回执随帧切换或清理事件失效，战场重建时重新订阅新的 combat 和 resources。终局重写仅调用 `retry_completion()`，原胜利和净化事件不重发。[试玩与验证](evidence/p5-wave1/README.md) · [资源及后续许可证据](evidence/p5-wave1/RESOURCES.md)
 
+正式退出确认记录当前会话代次和窗口上下文。取消以当前 `failure_reason()` 为准，活跃无模态会话解除确认带来的暂停；真实失败保持失败窗。成功替换清理旧会话和焦点，失败重试保持原房间、存档和反馈。[修订前后原生回归](evidence/p5-wave1/FINAL.md)
+
 Godot 4.7.2 的 F5 进入正式流程。首次游戏从 T1 (0,0,4) 出发，WASD 移动，鼠标即时瞄准，−Z 为推进方向。P4-D 从 R3 北门连到休整区，经 P-02 实际重建 PROCESS 扇区，R4 清场后开放 H-03 及 R5 接入口。根 `main.tscn` 保留 P3 的 R1 单房入口，历史专项继续使用当时的配置。[正式入口](../scenes/game/campaign.tscn) · [P4-D 工程](evidence/p4-d/README.md) · [P3-A 架构验收](evidence/p3-a/README.md) · [P3-B 实现与复现](evidence/p3-b/README.md)
 
 正式 R3 在准备期携带世界格集合，允许折返，传播截止为无穷。跨过激活线后部署四个稳定身份，锁门并从开战时刻安排首次传播。HUD 读取现有 InfectionWorld 的五区比例；RoomMission 统一判断存活、必要名单与当前比例。F5 在失败物理步开放已有重试界面，使同一次死亡在不同绘制率下均可于同一物理步确认。M→L 机位独立平移与改变镜距，按区域坐标跨帧保留滤波队列。本卡门边满速与连闪的入场延迟已获用户接受。[正式时序与回归](evidence/p4-c/README.md) · [接受范围](DECISIONS.md#dec-122)

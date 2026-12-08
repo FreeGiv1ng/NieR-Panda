@@ -20,4 +20,12 @@
 | MUSIC-02 · Wretched Weaponry: Medium/Dynamic | 424.739 秒 · `3d89d3aa3d8a004e96aa31f68c0d8fc109535bc799c8dfc9985cb49fa0a34fb6` | 183.647 秒 · `a5e3b51496a6430311314a65ff8bc86ec3dbdf830495fce7b1cf4fb49e0a8e96` |
 | MUSIC-03 · The Sound of the End | 326.565 秒 · `a342e5a334b331bab96bc2572c8afd1596602389ec8dbb7e3b44193fdf390e8d` | 160.241 秒 · `59bc99c157bd6c38ccea748167edff23378f22b6a4a57cd6ffe868cac709785c` |
 
-当前凭据为用户指明本机持有可授权版本，以及 AudioLab 现存的本地用途和不可分发说明。公开仓库与构建包所需的逐曲书面权利仍待核实。按本批盘点方向，P5-F 获准后优先对获准的 8-bit 版本做单轨试听，原声作为候补。D09 继续开放。
+上表保留 Wave 1 只读盘点。2026-12-08 起 DEC-130 确认对应 8-bit 改编成为正式设计，缺曲保持静默，原声停止作为候补。AudioLab 资料将文件限定在当时的本机技术验证，并明确不允许分发录音、派生素材及含曲录屏，也不提供将文件用于 PURGE 的许可凭据。D09 继续开放。
+
+Square Enix Music 官方目录确认三首原作品及作曲者。其公开指南的适用对象为直播、视频与图片，不能作为将录音用于 PURGE、改编或再分发的许可。[官方原声目录](https://www.jp.square-enix.com/music/sem/page/nier/automata/) · [NieR 系列素材指南](https://www.square-enix-games.com/en_GB/documents/nier-automata-and-nier-replicant-ver-1-22474487139-guidelines-for-livestreaming-and-posting-video-images-of-nier-series-titles)
+
+| ID 与区段 | 作品与计划改编 | 来源与权利主体 | 游戏内使用 | GitHub 再分发 | 构建包再分发 | 接入 |
+| --- | --- | --- | --- | --- | --- | --- |
+| MUSIC-01 · 软件、初始化、SCAN、系统恢复 | City Ruins - Rays of Light，冈部启一作曲。上表本机 reference 8-bit 为待核候选。 | Square Enix Music 原声目录可追溯。候选编曲者、母带来源、原作品及改编授权链、署名条款未获证明。 | 缺 | 缺 | 缺 | 静默 |
+| MUSIC-02 · DATA、PROCESS、CORE ACCESS | Wretched Weaponry: Medium/Dynamic，冈部启一作曲。上表本机 reference 8-bit 为待核候选。 | Square Enix Music 原声目录可追溯。候选编曲者、母带来源、原作品及改编授权链、署名条款未获证明。 | 缺 | 缺 | 缺 | 静默 |
+| MUSIC-03 · CORE 三阶段战斗 | The Sound of the End，帆足圭吾作曲。上表本机 reference 8-bit 为待核候选。 | Square Enix Music 原声目录可追溯。候选编曲者、母带来源、原作品及改编授权链、署名条款未获证明。 | 缺 | 缺 | 缺 | 静默 |

@@ -30,8 +30,9 @@ var _launch_lines := 0
 var _report_generation := -1
 var _context_card := &""
 var _settings_panel: SettingsPanel
-var _pause_failure := false
 var _leave_from := ""
+var _leave_generation := -1
+var _leave_feedback := ""
 
 
 func setup(controller: RefCounted) -> void:
@@ -201,6 +202,7 @@ func _on_lifecycle(kind: StringName, _id: int, _gen: int, _sequence: int, _step:
 		&"cleanup_started", &"frame_entered":
 			_notice_until = 0
 			_objective.hide()
+			_clear_leave_context()
 
 
 func _on_combat_event(event: Dictionary) -> void:
@@ -286,6 +288,7 @@ func _page(mode: String, title: String, body: String) -> void:
 
 func _dismiss() -> void:
 	_clear_settings()
+	_clear_leave_context()
 	super._dismiss()
 
 
@@ -298,7 +301,6 @@ func _clear_settings() -> void:
 
 func _pause_page() -> void:
 	if formal:
-		_pause_failure = false
 		_page("pause", "EXECUTION PAUSED", _slot_summary(flow.slot_info()))
 		_button("继续游戏", _close)
 		_button("当前任务", _task)
@@ -352,7 +354,6 @@ func _show_failure(reason: String) -> void:
 	if not formal:
 		super._show_failure(reason)
 		return
-	_pause_failure = true
 	var slot: Dictionary = flow.slot_info()
 	var tutorial: bool = flow.session.card in [&"T1", &"T2"]
 	var recovery_info := "%s 入口 · 恢复生命 5 / 5" % flow.session.card if tutorial else _slot_summary(slot)
@@ -368,20 +369,21 @@ func _show_failure(reason: String) -> void:
 
 
 func _confirm_return() -> void:
-	_leave_from = page
 	_return_page(false)
 
 
 func request_window_close() -> void:
-	if page == "initialization" or page == "story":
+	if not flow.session.active() or page in ["initialization", "story", "return_confirm"]:
 		return
-	if page.is_empty() and not flow.pause():
+	if page.is_empty() and flow.failure_reason().is_empty() and not flow.pause():
 		return
-	_leave_from = page
 	_return_page(true)
 
 
 func _return_page(quitting: bool) -> void:
+	_leave_from = page
+	_leave_generation = flow.session.generation
+	_leave_feedback = _feedback.text if _feedback.visible else ""
 	_page("return_confirm", "RETURN TO PURGE", "返回软件将丢弃当前未保存的进度。已成功记录的检查点保留。")
 	if quitting:
 		_body.text = "退出将丢弃当前未保存的进度。已成功记录的检查点保留。"
@@ -392,12 +394,33 @@ func _return_page(quitting: bool) -> void:
 
 
 func _back_to_window() -> void:
-	if _pause_failure:
-		_show_failure(flow.failure_reason())
-	elif page == "return_confirm" and _leave_from == "run_error":
+	var from_confirmation: bool = page == "return_confirm" and _leave_generation == flow.session.generation
+	var previous := _leave_from if from_confirmation else "pause"
+	var feedback := _leave_feedback if from_confirmation else ""
+	_clear_leave_context()
+	if not flow.session.active():
 		_dismiss()
-	else:
-		_pause_page()
+		return
+	var failure: String = flow.failure_reason()
+	if not failure.is_empty():
+		_show_failure(failure)
+		if previous == "failure" and not feedback.is_empty():
+			_feedback.text = feedback
+			_feedback.show()
+		return
+	match previous:
+		"": _close()
+		"run_error": _dismiss()
+		"task": _task()
+		"settings": _show_settings()
+		"retry_confirm": _retry_confirm()
+		_: _pause_page()
+
+
+func _clear_leave_context() -> void:
+	_leave_from = ""
+	_leave_generation = -1
+	_leave_feedback = ""
 
 
 func open_software() -> void:
@@ -406,7 +429,6 @@ func open_software() -> void:
 	_checkpoint_notice = ""
 	_objective.hide()
 	_notice_until = 0
-	_pause_failure = false
 
 
 func offer_continue() -> void:

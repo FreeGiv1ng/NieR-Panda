@@ -167,6 +167,11 @@ func _close() -> void:
 
 func _dismiss() -> void:
 	page = ""
+	if is_instance_valid(_focus_button):
+		_focus_button.release_focus()
+		_focus_button = null
+	_feedback.text = ""
+	_feedback.hide()
 	_shade.hide()
 
 func _slot_summary(info: Dictionary) -> String:
@@ -263,6 +268,7 @@ func _retry() -> void:
 	if not flow.retry():
 		_error()
 		return
+	_failure_generation = -1
 	_dismiss()
 	last_restore = {"confirm_us":start, "control_us":Time.get_ticks_usec(),
 		"generation":flow.session.generation, "phases":flow.restore_metrics.duplicate(true)}
