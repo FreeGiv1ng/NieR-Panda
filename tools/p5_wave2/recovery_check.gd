@@ -5,6 +5,9 @@ const AudioDrain := preload("res://tools/p5_wave2/audio_drain.gd")
 
 
 func play() -> bool:
+	if not check("仅在独立输出目录内创建新的试档", slot == folder.path_join("slot")
+			and not DirAccess.dir_exists_absolute(slot) and not DirAccess.dir_exists_absolute(slot + ".hold")):
+		return false
 	if not check("复制实际发布的 CP-BOSS 独立试档", Practice.copy_record(slot, "core")):
 		return false
 	campaign._open_software()
@@ -52,13 +55,51 @@ func play() -> bool:
 		return false
 	check("普通 Esc 暂停取消退出后仍暂停", ui.page == "pause" and s.suspended and s.generation == generation, _state())
 	key(KEY_ESCAPE)
-	if not await enter_arena() or not await drive_combat(1) or not press_button("重新执行"):
+	if not await enter_arena() or not await drive_combat(1):
+		return false
+	if not await _missing_directory(saved) or not press_button("重新执行"):
+		campaign._open_software()
+		await AudioDrain.run(self, campaign)
 		return false
 	var passed := check("同一进程再次真实死亡、重新执行并继续", ui.page.is_empty() and not s.suspended
-		and flow.failure_reason().is_empty() and s.generation > generation and flow.slot_info() == saved, _state())
+		and flow.failure_reason().is_empty() and s.generation > generation and s.card == &"ACCESS"
+		and s.combat.hp == saved.snapshot.hp and s.combat.max_hp == 6 and flow.slot_info() == saved, _state())
+	old_pos = pos()
+	for i in 12:
+		await tick(Vector2.RIGHT)
+	check("P5-W2-01 CP-BOSS 恢复后重新移动，原档未改写",
+		pos().x > old_pos.x + 0.5 and ui.page.is_empty() and flow.slot_info() == saved, _state())
 	campaign._open_software()
 	await AudioDrain.run(self, campaign)
 	return passed
+
+
+func _missing_directory(saved: Dictionary) -> bool:
+	var generation: int = s.generation
+	var room: WeakRef = weakref(s.room)
+	var held := slot + ".hold"
+	if not check("P5-W2-01 暂移整个隔离试档目录", DirAccess.rename_absolute(slot, held) == OK):
+		return false
+	var rejected: bool = press_button("重新执行") and ui._feedback.visible and not flow.last_error.is_empty()
+	var feedback: String = ui._feedback.text
+	check("P5-W2-01 空槽拒绝恢复且保留死态", rejected and flow.slot_info().state == "empty"
+		and ui.page == "failure" and s.generation == generation and room.get_ref() == s.room
+		and flow.failure_reason() == "player_dead" and s.combat.hp == 0, _state())
+	var cancelled := await _close_window() and press_button("取消")
+	var buttons := []
+	for button: Button in ui._buttons.get_children():
+		if button.is_visible_in_tree() and not button.disabled:
+			buttons.append(button.text)
+	var state := _state()
+	state.buttons = buttons
+	state.slot_state = flow.slot_info().state
+	var retained := check("P5-W2-01 取消退出仍可重新执行，未创建替代档",
+		cancelled and ui.page == "failure" and ui._feedback.visible and ui._feedback.text == feedback
+		and "重新执行" in buttons and s.generation == generation and room.get_ref() == s.room
+		and flow.failure_reason() == "player_dead" and not DirAccess.dir_exists_absolute(slot), state)
+	# Restore the fixture even when the regression is reproduced.
+	return check("P5-W2-01 恢复原目录，记录与指纹一致",
+		DirAccess.rename_absolute(held, slot) == OK and flow.slot_info() == saved) and retained
 
 
 func _state() -> Dictionary:

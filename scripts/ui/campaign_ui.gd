@@ -36,6 +36,7 @@ var _leave_from := ""
 var _leave_generation := -1
 var _leave_feedback := ""
 var _death_window_generation := -1
+var _retry_generation := -1
 var _death_window: Tween
 
 
@@ -368,12 +369,18 @@ func _show_failure(reason: String) -> void:
 	var slot: Dictionary = flow.slot_info()
 	var tutorial: bool = flow.session.card in [&"T1", &"T2"]
 	var recovery_info := "%s 入口 · 恢复生命 5 / 5" % flow.session.card if tutorial else _slot_summary(slot)
+	# Keep only the right to re-read for this failure. A retry still validates the live slot.
+	if slot.state in ["checkpoint", "invalid"]:
+		_retry_generation = flow.session.generation
+	var temporarily_missing: bool = slot.state == "empty" and _retry_generation == flow.session.generation
+	if temporarily_missing and not tutorial:
+		recovery_info = "暂时无法读取检查点。恢复存档目录后可重新执行。"
 	if not tutorial and slot.state == "checkpoint" and slot.snapshot.checkpoint == "CP-BOSS":
 		recovery_info += "\n将从 CP-BOSS 恢复，PANDA CORE 的三阶段重新执行。"
 	var reason_text := "守护节点已毁坏。" if reason == "node_destroyed" else "CLEANER 的生命已耗尽。"
 	_page("failure", "DEFENSE FAILED" if reason == "node_destroyed" else "EXECUTION FAILED",
 		"%s\n\n%s\n未保存的房间、感染及物品状态将回滚。" % [reason_text, recovery_info])
-	if tutorial or slot.state in ["checkpoint", "invalid"]:
+	if tutorial or slot.state in ["checkpoint", "invalid"] or temporarily_missing:
 		_button("重新执行", _retry)
 	_button("设置", _show_settings)
 	_button("返回软件", _confirm_return)
