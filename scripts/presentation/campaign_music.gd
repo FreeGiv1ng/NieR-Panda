@@ -15,17 +15,20 @@ var starts := 0
 var selections := {}
 var _flow
 var _audio
+var _ui
 var _choices := {}
 var _duck_until := 0.0
 var _time := 0.0
 
 
-func setup(controller, effects_audio, approvals: Dictionary = APPROVED) -> void:
+func setup(controller, effects_audio, approvals: Dictionary = APPROVED, campaign_ui = null) -> void:
 	_flow = controller
 	_audio = effects_audio
+	_ui = campaign_ui
 	_prepare(approvals)
 	bus = &"Music"
 	max_polyphony = 1
+	_flow.resolved.connect(_on_room_change)
 	if _audio != null:
 		_audio.cue_played.connect(_on_cue)
 	_select(SCAN)
@@ -41,15 +44,30 @@ func _process(delta: float) -> void:
 
 func desired_track() -> String:
 	var session = _flow.session
-	if not session.active() or _flow.victory_locked or session.room.sector == "SCAN":
+	if not session.active() or _flow.victory_locked:
 		return SCAN
-	if session.card == &"B" and session.boss != null:
+	if session.card == &"B":
 		return CORE
+	# Skipping the tutorial prepares STORY behind the initialization screen.
+	# Wait for the actual prompt, then keep 02 after acknowledgement and CP-01.
+	if session.room.sector == "SCAN" and not session.grid.story_complete():
+		var takeover: bool = _ui.page == "story" if _ui != null else _flow.phase == "story"
+		return SECTORS if takeover else SCAN
 	return SECTORS
+
+
+func _on_room_change(kind: StringName, generation: int, _at: float, detail: Dictionary) -> void:
+	# Select on the committed crossing, before the intro or another physics tick.
+	if kind == &"frame_entered" and generation == _flow.session.generation and detail.to in ["B", "ACCESS"]:
+		_select(desired_track())
 
 
 func halt() -> void:
 	set_process(false)
+	if _flow != null and _flow.resolved.is_connected(_on_room_change):
+		_flow.resolved.disconnect(_on_room_change)
+	if is_instance_valid(_audio) and _audio.cue_played.is_connected(_on_cue):
+		_audio.cue_played.disconnect(_on_cue)
 	stop()
 	stream = null
 	_choices.clear()

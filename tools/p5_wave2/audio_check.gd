@@ -34,7 +34,7 @@ func _run() -> void:
 	}
 	_test_music = Music.new()
 	_game.add_child(_test_music)
-	_test_music.setup(_game.flow, null, approvals)
+	_test_music.setup(_game.flow, null, approvals, _game.ui)
 	_assert("生产音乐只配置正式许可清单，三轨试音与之隔离", _game.music.starts == 0
 		and not _game.music.playing and _game.music.source == "silent" and Music.APPROVED.is_empty())
 	_assert("软件 MUSIC-01，获准内置优先且只有一个播放器实例", _test_music.track == Music.SCAN
@@ -83,12 +83,18 @@ func _run() -> void:
 		_game.audio.played.get("pulse", 0) == 1 and _game.audio.played.get("cooldown", 0) == 1
 		and _game.audio.families.get("SA-08", 0) == 1)
 	await _input(Vector2.UP, true, true)
+	var at_entry := []
 	for i in 300:
+		if _game.session.card == &"B" and at_entry.is_empty():
+			at_entry = [_game.flow.phase, _game.session.boss == null, _game.music.track,
+				_test_music.track, _test_music.starts]
 		if _game.flow.phase == "battle":
 			break
 		await _input(Vector2.UP, true)
+	_assert("跨入 Boss 房即切第三轨，早于激活、演出和开战",
+		at_entry == ["prepare", true, Music.CORE, Music.CORE, 3], at_entry)
 	await _seconds(0.23)
-	_assert("真实进场切换到第三轨，构建或仓库许可缺项的内置音源被拒",
+	_assert("Boss 开战不重启第三轨，构建或仓库许可缺项的内置音源被拒",
 		_game.session.card == &"B" and _game.flow.phase == "battle" and _test_music.track == Music.CORE
 		and _test_music.source == "external" and _test_music.decisions[0].result == "permission"
 		and _test_music.starts == 3 and not _game.music.playing)
@@ -133,21 +139,52 @@ func _run() -> void:
 	var original: Dictionary = _test_music._verify(Music.SCAN, "external", _fixture(Music.SCAN).merged({"arrangement":"original"},true))
 	_assert("散列不一致和原声条目分别拒绝", invalid.result == "digest" and original.result == "identity"
 		and invalid.stream == null and original.stream == null)
+	await _test_takeover()
+	var starts: int = _test_music.starts
 	_test_music._prepare({})
 	_test_music._select(Music.SECTORS)
 	_assert("两级缺失保持静默，不继续播放上一首且无回退至原声", _test_music.track == Music.SECTORS
-		and _test_music.starts == 5 and _test_music.source == "silent" and _test_music.stream == null and not _test_music.playing)
+		and _test_music.starts == starts and _test_music.source == "silent" and _test_music.stream == null and not _test_music.playing)
+	_test_music.halt()
+	_assert("停止后解除房间监听，播放器与缓存释放", not _test_music.is_processing()
+		and not _game.flow.resolved.is_connected(_test_music._on_room_change)
+		and _test_music.stream == null and _test_music._choices.is_empty())
 	var report := FileAccess.open(output.path_join("audio.json"), FileAccess.WRITE)
 	report.store_line(JSON.stringify({"driver":AudioServer.get_driver_name(), "mix_hz":AudioServer.get_mix_rate(),
 		"checks":_checks, "loop_positions":_positions, "sfx_families":_game.audio.families,
 		"runtime_peak_voices":_game.audio.peak_voices}, "  ", true, true))
 	report.close()
-	_test_music.halt()
 	await AudioDrain.run(self, _game)
 	_game.free()
 	var failures := _checks.filter(func(row): return not row.passed).size()
 	print("P5 NATIVE AUDIO ", _checks.size(), " checks, ", failures, " failures. ", AudioServer.get_driver_name())
 	quit(int(failures > 0))
+
+
+func _test_takeover() -> void:
+	# Only this probe's private practice profile is used. The skip route sets
+	# flow.phase to story while initialization still covers the takeover UI.
+	var starts: int = _test_music.starts
+	var marked: bool = _game.flow._write_marker("tutorial.flag", _game.flow.MARKER)
+	_game._begin_scan(true, true)
+	var early := false
+	var timeout := Time.get_ticks_msec() + 8000
+	while _game.ui.page != "story" and Time.get_ticks_msec() < timeout:
+		if _test_music.starts != starts or _test_music.track != Music.SCAN or _game.music.track != Music.SCAN:
+			early = true
+		await process_frame
+	var takeover: bool = marked and not early and _game.ui.page == "story" and _game.session.card == &"STORY" \
+		and not _game.session.grid.story_complete() and _game.music.track == Music.SECTORS \
+		and not _game.music.playing and _test_music.track == Music.SECTORS and _test_music.starts == starts + 1
+	_assert("跳过教学时初始化仍为第一轨，接管提示首帧已选第二轨", takeover,
+		[_game.ui.page, _game.music.track, _test_music.track, early])
+	if _game.ui.page == "story":
+		_key(KEY_E)
+		await _seconds(0.1)
+		_assert("按 E 接管后第二轨连续播放", _game.session.grid.story_complete()
+			and _test_music.track == Music.SECTORS and _test_music.playing and _test_music.starts == starts + 1)
+	_game._open_software()
+	await _seconds(0.1)
 
 
 func _test_confirmed_exit() -> void:

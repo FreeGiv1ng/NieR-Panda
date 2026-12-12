@@ -352,16 +352,21 @@ func interact() -> bool:
 		session.suspend_controls(false)
 		_event("independent_execution", {"room":"STORY"})
 		return true
+	if not can_transfer():
+		return false
+	phase = "extract"
+	_transfer_age = 0.0
+	session.suspend_controls(true)
+	_event("transfer_departure", {"portal":_outgoing_portal()})
+	return true
+
+
+func can_transfer() -> bool:
+	if not modal.is_empty() or session.card not in [&"STORY", &"REST", &"R6"] or phase not in ["passage", "clear"]:
+		return false
 	var portal := _outgoing_portal()
-	if phase in ["passage", "clear"] and session.grid.access_ready(portal):
-		var p: Vector3 = session.room.get_node("Cleaner").position
-		if p.distance_to(_portal_center(portal)) <= 1.1:
-			phase = "extract"
-			_transfer_age = 0.0
-			session.suspend_controls(true)
-			_event("transfer_departure", {"portal":portal})
-			return true
-	return false
+	var p: Vector3 = session.room.get_node("Cleaner").position
+	return session.grid.access_ready(portal) and p.distance_to(_portal_center(portal)) <= 1.1
 
 
 func _portal_center(portal: String) -> Vector3:

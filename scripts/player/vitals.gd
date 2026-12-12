@@ -187,8 +187,7 @@ func _draw_mission() -> void:
 		_meter_text(title, 44, 420, 23)
 		_meter(meter, _progress, ENERGY)
 	elif _wave.y > 0:
-		var task := "数据节点守护" if _room == "R5" else "容量支线清剿"
-		_meter_text("%s   ·   波次 %d / %d" % [task, _wave.x, _wave.y], 48, 430, 24)
+		_meter_text("波次 %d / %d" % [_wave.x, _wave.y], 48, 430, 24)
 
 
 func _meter(rect: Rect2, ratio: float, color: Color) -> void:

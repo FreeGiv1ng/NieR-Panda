@@ -64,7 +64,7 @@ func _ready() -> void:
 		music = CampaignMusic.new()
 		music.name = "CampaignMusic"
 		add_child(music)
-		music.setup(flow, audio)
+		music.setup(flow, audio, CampaignMusic.APPROVED, ui)
 		flow.resolved.connect(vitals.recovery_feedback)
 	else:
 		ui.offer_continue()

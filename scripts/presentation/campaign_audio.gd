@@ -13,11 +13,11 @@ const CRITICAL := 0
 const CUES := {
 	"shot":["SA-01",2,-17.0,0.068,"world",false],
 	"enemy":["SA-02",2,-17.0,0.12,"world",true],
-	"hit":["SA-03",2,-13.0,0.06,"world",true],
+	"hit":["SA-03",2,-3.0,0.06,"world",true],
 	"block":["SA-03",2,-11.0,0.09,"world",true],
-	"wall":["SA-03",3,-22.0,0.09,"world",true],
+	"wall":["SA-03",3,-6.0,0.09,"world",true],
 	"cancel":["SA-04",2,-12.0,0.075,"world",true],
-	"fragment":["SA-04",2,-16.0,0.10,"world",true],
+	"fragment":["SA-04",2,-2.0,0.10,"world",true],
 	"dash":["SA-05",1,-9.0,0.10,"world",false],
 	"pulse":["SA-06",1,-10.0,0.16,"world",false],
 	"clean":["SA-06",1,-13.0,0.15,"world",false],
@@ -283,7 +283,9 @@ func _combat(event: Dictionary) -> void:
 		"cancel":
 			_play("cancel", (event.position + event.other_position) * 0.5)
 		"target_death":
-			_play("fragment", session.combat.targets[event.target].point)
+			# The core has its own final_root_released cue after victory locks.
+			if event.target != "PANDA CORE":
+				_play("fragment", session.combat.targets[event.target].point)
 		"pulse":
 			_play("pulse")
 		"infection_pulse":

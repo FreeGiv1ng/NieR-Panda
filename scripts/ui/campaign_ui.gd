@@ -8,16 +8,22 @@ const Style := preload("res://scripts/ui/purge_style.gd")
 const Settings := preload("res://scripts/ui/purge_settings.gd")
 const SettingsPanel := preload("res://scripts/ui/purge_settings_panel.gd")
 const Desktop := preload("res://scripts/ui/purge_desktop.gd")
+const Callout := preload("res://scripts/ui/player_callout.gd")
+const Tuning := preload("res://scripts/combat/tuning.gd")
+const FILES := ["R1.A", "R1.B", "R1.C"]
 const OPENING := [
 	"PURGE 常规查杀未能清除异常感染。",
 	"深度查杀执行单元 CLEANER 已载入。",
 	"正在接入外围扫描区域。",
 ]
-const CORRUPTION := "杀毒模块受到异常感染。\n中央控制连接中断。\nCLEANER 转入紧急独立执行模式。\n已定位局部执行状态恢复节点 CP-01。\n\n到中央节点按 E 直接修复并记录。执行失败将恢复至最近成功建立的检查点，未保存的进度会回滚。"
+const TAKEOVER := "中央连接中断，CLEANER 转入独立模式。\n在 CP-01 记录后，执行失败将回到最近的检查点。"
 
 var formal := false
 var awaiting_finale := false
 var settings: Settings
+var guide: Callout
+var _seen := {}
+var _shown_seconds := {}
 var _objective := Label.new()
 var _last_hint := ""
 var _hint_age := 0.0
@@ -25,12 +31,10 @@ var _generation := -1
 var _checkpoint_notice := ""
 var _notice_until := 0
 var _notice_generation := -1
-var _notice_failure := false
-var _notice_priority := 0
+var _notice_failure := &""
 var _launch_age := 0.0
 var _launch_lines := 0
 var _report_generation := -1
-var _context_card := &""
 var _settings_panel: SettingsPanel
 var _leave_from := ""
 var _leave_generation := -1
@@ -59,6 +63,10 @@ func setup(controller: RefCounted) -> void:
 	_hint.offset_bottom = -70.0
 	_hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	if formal:
+		_objective.hide()
+		_hint.hide()
+		guide = Callout.new()
+		add_child(guide)
 		_shade.theme = Style.theme_for(false)
 		_shade.color = Color(0.06, 0.08, 0.07, 0.72)
 		_panel.add_theme_stylebox_override("panel", Style.panel(Color("#242b28"), Color("#9aab9e"), 2))
@@ -67,13 +75,6 @@ func setup(controller: RefCounted) -> void:
 		_body.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		_feedback.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		_title.add_theme_font_size_override("font_size", 39)
-		_objective.add_theme_font_override("font", Style.body())
-		_hint.add_theme_font_override("font", Style.body())
-		_hint.add_theme_font_size_override("font_size", 23)
-		_hint.offset_top = -132.0
-		_hint.offset_bottom = -77.0
-		_hint.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-		_objective.add_theme_font_size_override("font_size", 22)
 		flow.resolved.connect(_on_recovery_event)
 		flow.session.lifecycle.connect(_on_lifecycle)
 
@@ -82,7 +83,7 @@ func _activate_checkpoint(id: String) -> void:
 	var saved: bool = flow.save_checkpoint()
 	if formal:
 		if not saved:
-			_notice(id + "  记录失败 · 可再次按 E 重试", 3.2, true, 3)
+			_notice("记录失败", 3.2, &"checkpoint")
 		return
 	_checkpoint_notice = id + " 已记录" if saved else id + " 记录失败 · 再按 E 重试"
 	_notice_until = Time.get_ticks_msec() + 3000
@@ -119,6 +120,8 @@ func _process(delta: float) -> void:
 
 
 func begin_initialization(skipped: bool) -> void:
+	_seen.clear()
+	_shown_seconds.clear()
 	flow.session.suspend_controls(true)
 	_launch_age = 0
 	_launch_lines = 1
@@ -133,7 +136,6 @@ func begin_initialization(skipped: bool) -> void:
 
 
 func _process_formal(delta: float) -> void:
-	_objective.hide()
 	if page == "initialization":
 		_launch_age += delta
 		if _launch_lines == 1 and _launch_age >= 0.8:
@@ -146,12 +148,11 @@ func _process_formal(delta: float) -> void:
 			_dismiss()
 			if flow.phase != "story":
 				flow.session.suspend_controls(false)
-				_notice("PURIFICATION  /  外围执行环境已建立", 4.5)
 		return
 	if present_victory() or not page.is_empty() or present_failure():
 		return
 	if flow.phase == "story":
-		_page("story", "CORRUPTION", CORRUPTION)
+		_page("story", "CORRUPTION", TAKEOVER)
 		_button("E   接管控制", _acknowledge)
 		var glow := create_tween()
 		glow.tween_property(_panel, "modulate", Color.WHITE, 0.55).from(Color("#dca18d"))
@@ -160,23 +161,69 @@ func _process_formal(delta: float) -> void:
 		_page("run_error", "EXECUTION INTERRUPTED", flow.last_error)
 		_button("返回软件", _confirm_return)
 		return
-	var card: StringName = flow.session.card
-	var message := _current_objective()
-	if message != _last_hint or _generation != flow.session.generation or _context_card != card:
-		_last_hint = message
-		_generation = flow.session.generation
-		_context_card = card
-		_hint_age = 0.0
-	_hint_age += delta
-	_objective.text = message
-	_objective.offset_top = 91.0 if card in [&"R3", &"R5", &"R5-S", &"B"] else 36.0
-	_objective.visible = not message.is_empty() and (_hint_age <= 6.0 or flow.phase not in ["battle", "clear"])
-	var node: String = flow.can_checkpoint()
-	var live_notice: bool = _notice_generation == flow.session.generation and Time.get_ticks_msec() < _notice_until
-	if not live_notice:
-		_notice_priority = 0
-	_hint.text = _checkpoint_notice if live_notice else "E   %s   修复并记录" % node if not node.is_empty() else ""
-	_hint.add_theme_color_override("font_color", Color("#ffd2ab") if live_notice and _notice_failure else Style.LIGHT)
+	var s = flow.session
+	var cleaner := s.room.get_node("Cleaner") as Node3D
+	var camera: Camera3D = s.room.camera
+	if flow.phase == "boss_intro":
+		guide.follow(camera, cleaner, "", "PANDA CORE")
+		return
+	if s.suspended or flow.phase in ["extract", "reconstruct"]:
+		guide.hide()
+		return
+	var notice: bool = _notice_generation == s.generation and Time.get_ticks_msec() < _notice_until
+	var cp: String = flow.can_checkpoint()
+	if notice and not _notice_failure.is_empty():
+		var retry: bool = not cp.is_empty() if _notice_failure == &"checkpoint" else flow.can_transfer()
+		guide.follow(camera, cleaner, "E" if retry else "", _checkpoint_notice + (" · 重试" if retry else ""), true)
+	elif not cp.is_empty():
+		guide.follow(camera, cleaner, "E", "修复并记录")
+	elif flow.can_transfer():
+		guide.follow(camera, cleaner, "E", "传输")
+	elif notice:
+		guide.follow(camera, cleaner, "", _checkpoint_notice)
+	else:
+		_teach(cleaner, camera, delta)
+
+
+func _teach(cleaner: Node3D, camera: Camera3D, delta: float) -> void:
+	var s = flow.session
+	var cue := ""
+	var prompt := ""
+	var key := ""
+	if s.card == &"T1" and flow.phase in ["prepare", "battle"]:
+		if not cleaner.get("move_direction").is_zero_approx():
+			_seen.move = true
+		if not _seen.has("move"):
+			cue = "move"
+			key = "WASD"
+			prompt = "移动"
+		elif not _seen.has("shot"):
+			cue = "shot"
+			key = "左键"
+			prompt = "射击"
+	elif s.card == &"T2" and flow.phase in ["prepare", "battle"] and not _seen.has("dash"):
+		cue = "dash"
+		key = "空格"
+		prompt = "闪避"
+	elif s.card == &"R1" and not _seen.has("purify") and s.grid.progress("R1") == 0.0:
+		if s.resources.energy >= Tuning.PULSE_COST and s.logic_seconds >= s.resources.pulse_ready:
+			var here := Vector2(cleaner.position.x, cleaner.position.z)
+			for id in FILES:
+				if here.distance_to(Vector2(s.grid.zones[id].center)) <= Tuning.PULSE_RADIUS:
+					cue = "purify"
+					key = "右键"
+					prompt = "净化文件"
+					break
+	if cue.is_empty():
+		guide.hide()
+		return
+	# Leaving range, changing rooms or retrying never restarts the five-second budget.
+	_shown_seconds[cue] = _shown_seconds.get(cue, 0.0) + delta
+	if _shown_seconds[cue] >= 5.0:
+		_seen[cue] = true
+		guide.hide()
+		return
+	guide.follow(camera, cleaner, key, prompt)
 
 
 func _acknowledge() -> void:
@@ -185,47 +232,39 @@ func _acknowledge() -> void:
 
 
 func _current_objective() -> String:
+	if flow.session.card == &"R5" and flow.phase == "clear":
+		return "节点守护完成"
 	if flow.session.card == &"T1" and flow.phase in ["prepare", "battle"]:
 		return "歼灭射手  ·  WASD 移动 / 鼠标瞄准 / 左键射击\n射击消耗共享能量，松开左键后加快恢复。"
 	return flow.hint()
 
 
-func _notice(message: String, seconds: float, failed := false, priority := 0) -> void:
-	if priority < _notice_priority and _notice_generation == flow.session.generation and Time.get_ticks_msec() < _notice_until:
-		return
+func _notice(message: String, seconds: float, failure := &"") -> void:
 	_checkpoint_notice = message
 	_notice_until = Time.get_ticks_msec() + roundi(seconds * 1000)
 	_notice_generation = flow.session.generation
-	_notice_failure = failed
-	_notice_priority = priority
+	_notice_failure = failure
 
 
 func _on_lifecycle(kind: StringName, _id: int, _gen: int, _sequence: int, _step: int, _seconds: float) -> void:
 	match kind:
 		&"session_ready":
 			flow.session.combat.resolved.connect(_on_combat_event)
+			flow.session.resources.recorded.connect(_on_action)
 		&"cleanup_started", &"frame_entered":
 			_notice_until = 0
-			_objective.hide()
+			guide.hide()
 			_clear_leave_context()
 
 
+func _on_action(row: Dictionary) -> void:
+	if row.accepted and row.kind in ["shot", "dash"]:
+		_seen[row.kind] = true
+
+
 func _on_combat_event(event: Dictionary) -> void:
-	match event.type:
-		"function_claimed":
-			if event.function_id == "Capacity":
-				_notice("F 已领取 · 生命容量扩展至 %d 格" % event.max_hp, 3.2, false, 2)
-			else:
-				_notice("%s 已使用 · 恢复 %d 格生命" % [event.function_id, event.hp - event.before], 3.0, false, 2)
-		"infection_pulse":
-			var grid = flow.session.grid
-			for zone: String in event.change.changed:
-				if zone == "REST.F" and grid.function_state("Capacity") == "ready":
-					_notice("文件 F 已净化 · 靠近容量节点领取", 3.0, false, 1)
-				elif ".H-0" in zone:
-					var id := zone.get_slice(".", 1)
-					var unlocked: bool = grid.function_state(id) == "ready"
-					_notice(id + (" 已净化并解锁 · 受伤时靠近使用" if unlocked else " 已净化"), 3.0, false, 1)
+	if event.type == "infection_pulse" and flow.session.card == &"R1" and flow.session.grid.progress("R1") > 0.0:
+		_seen.purify = true
 
 
 func _on_recovery_event(kind: StringName, generation: int, _at: float, detail: Dictionary) -> void:
@@ -233,16 +272,9 @@ func _on_recovery_event(kind: StringName, generation: int, _at: float, detail: D
 		return
 	match kind:
 		&"checkpoint_committed":
-			var message := "%s 已记录 · 生命 %d / %d" % [detail.id, detail.hp, detail.max_hp]
-			if detail.id == "CP-01":
-				message = "FINAL PURGE  /  正式查杀已启动\n" + message
-			_notice(message, 4.3, false, 3)
-		&"control_restored":
-			_notice("传输完成 · 已接入 %s" % flow.session.room.sector, 2.5)
+			_notice(("正式查杀 · " if detail.id == "CP-01" else "") + str(detail.id) + " 已记录", 2.1)
 		&"transfer_failed":
-			_notice("%s 传输失败 · 可再次尝试" % detail.portal, 3.2, true, 3)
-		&"core_activation":
-			_notice("检测到根感染核心 · PANDA CORE", 4.2)
+			_notice("传输失败", 3.2, &"transfer")
 
 
 func _input(event: InputEvent) -> void:
@@ -274,15 +306,13 @@ func present_victory() -> bool:
 	if not flow.victory_locked:
 		return false
 	if awaiting_finale:
-		_objective.hide()
-		_hint.text = ""
+		guide.hide()
 		return true
 	if _report_generation != flow.session.generation:
 		_report_generation = flow.session.generation
 		_dismiss()
 		page = "complete"
-		_objective.hide()
-		_hint.text = ""
+		guide.hide()
 		report_requested.emit()
 	return true
 
@@ -292,6 +322,7 @@ func _page(mode: String, title: String, body: String) -> void:
 	super._page(mode, title, body)
 	_objective.hide()
 	if formal:
+		guide.hide()
 		if _death_window != null:
 			_death_window.kill()
 		_shade.color.a = 0.72
@@ -448,6 +479,8 @@ func _clear_leave_context() -> void:
 
 func open_software() -> void:
 	_dismiss()
+	if formal:
+		guide.hide()
 	_hint.text = ""
 	_checkpoint_notice = ""
 	_objective.hide()
