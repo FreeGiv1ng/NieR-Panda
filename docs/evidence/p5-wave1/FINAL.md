@@ -1,5 +1,7 @@
 # P5 Wave 1 最终验收
 
+> 2026-12-13 补记。W1-01、W1-02 已通过 Wave 2 增量独立复审。以下为当时的记录，P5-G 合并验收及风险结案见 [P5 统一归档](../p5/ARCHIVE.md)。
+
 2026-12-08，用户实际试玩并接受 P5-A 软件、P5-B HUD 和会话窗口、P5-C 五幕剧情和正式报告，无新增体验修改。ChatGPT 对固定提交 `2d6b5bb687f05037795059be01aafce3c6d59482` 的独立复审结论为工程主体通过，保留两项必修订。本归档所在的 Wave 1 修订提交为最终工程版。用户同时授权 P5-D/E/F，P5-G、P6、P7 仍依路线另行授权。[固定审查版本](https://github.com/FreeGiv1ng/NieR-Panda/tree/2d6b5bb687f05037795059be01aafce3c6d59482) · [独立复审](https://chatgpt.com/c/6b16e817-d294-83ec-8e26-d2870ac509da?messageId=6b8dd025-cc51-44a7-9c92-3982805cb4d2)
 
 ## W1-01 关闭

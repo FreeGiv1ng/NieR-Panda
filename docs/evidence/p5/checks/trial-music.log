@@ -1,0 +1,26 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 5060 Laptop GPU
+
+PASS Trial menu uses the recorded MUSIC-01 approval or silence [{ "source": "builtin", "result": "unregistered" }, { "source": "external", "result": "accepted" }]
+PASS MUSIC-01 uses the approved exact recording or silence [{ "source": "builtin", "result": "unregistered" }, { "source": "external", "result": "accepted" }]
+PASS MUSIC-02 uses the approved exact recording or silence [{ "source": "builtin", "result": "unregistered" }, { "source": "external", "result": "accepted" }]
+PASS MUSIC-03 uses the approved exact recording or silence [{ "source": "builtin", "result": "unregistered" }, { "source": "external", "result": "accepted" }]
+PASS Separate tutorial profile marker
+PASS INITIALIZATION stays on MUSIC-01 until the actual takeover prompt
+PASS The first takeover prompt frame plays MUSIC-02 before E
+PASS Acknowledgement does not restart MUSIC-02 in the SCAN sector
+PASS Separate CP-01 fixture
+PASS Leaving the tutorial restores MUSIC-01
+PASS CP-01 resumes after takeover without replaying the prompt
+PASS Actual CP-BOSS gives MUSIC-02, one transition 183.646621704102
+PASS Entering B selects MUSIC-03 before the activation and intro [&"B", "prepare", "MUSIC-03"]
+PASS Walking back to ACCESS before activation restores MUSIC-02
+PASS Boss intro and combat keep MUSIC-03 without a restart 160.240905761719
+PASS MUSIC-03 survives pause with playback advancing [0.7256236076355, 0.95201814174652]
+PASS Retrying from CP-BOSS restores MUSIC-02 on the approach
+PASS Returning to PURGE restores MUSIC-01 without changing the player 132.887802124023
+PASS A true switch without the permission record still declines the recording ["MUSIC-01", "MUSIC-02"]
+PASS MUSIC-01 fixture loops through the same singleton player
+PASS Real CP-BOSS restore selects MUSIC-02 in CORE ACCESS
+PASS Pause keeps the current playing instance
+PURGE trial BGM WASAPI: PASS

@@ -1,0 +1,36 @@
+{
+  "steps": 998,
+  "display_frames": 21995,
+  "failures": [
+    "P5-W2-01 取消退出仍可重新执行，未创建替代档",
+    "selected route finished"
+  ],
+  "checks": [
+    {"actual":null,"case":"start","check":"60 Hz physics","passed":true},
+    {"actual":null,"case":"start","check":"仅在独立输出目录内创建新的试档","passed":true},
+    {"actual":null,"case":"start","check":"复制实际发布的 CP-BOSS 独立试档","passed":true},
+    {"actual":["B","boss_intro","active",[0,-12.100000381469727],6,""],"case":"CORE ACCESS → B","check":"首战或重试均在实体门关闭后安全激活","passed":true},
+    {"actual":{"elapsed_steps":22,"end_step":135,"repeat":true,"start_step":113},"case":"CORE ACCESS → B","check":"控制交还时机符合首次及重试激活时长","passed":true},
+    {"actual":[["B","battle","active",[0,-12.100000381469727],6,""],82.63333333333301],"case":"CORE ACCESS → B","check":"第一阶段从满 Boss 生命开始，沿路实付余额未被补满","passed":true},
+    {"actual":{"dpi":96,"failure":"player_dead","feedback":"","generation":1,"hp":0,"max_hp":6,"page":"return_confirm","position":[-6.001372337341309,-19.279155731201172],"room":"B","suspended":false},"case":"CORE ACCESS → B","check":"正式退出确认已打开","passed":true},
+    {"actual":{"dpi":96,"failure":"player_dead","feedback":"","generation":1,"hp":0,"max_hp":6,"page":"failure","position":[-6.001372337341309,-19.279155731201172],"room":"B","suspended":false},"case":"CORE ACCESS → B","check":"W1-R02 真实死亡取消退出保留失败界面","passed":true},
+    {"actual":null,"case":"CORE ACCESS → B","check":"暂移隔离试档记录以触发真实读取失败","passed":true},
+    {"actual":{"dpi":96,"failure":"player_dead","feedback":"操作未完成  ·  当前阶段没有可恢复的检查点","generation":1,"hp":0,"max_hp":6,"page":"failure","position":[-6.001372337341309,-19.279155731201172],"room":"B","suspended":false},"case":"CORE ACCESS → B","check":"W1-R03 拒绝恢复保留失败、反馈和当前房间","passed":true},
+    {"actual":null,"case":"CORE ACCESS → B","check":"恢复试档二进制且指纹一致","passed":true},
+    {"actual":{"dpi":96,"failure":"","feedback":"","generation":2,"hp":6,"max_hp":6,"page":"","position":[0,1.5],"room":"ACCESS","suspended":false},"case":"CORE ACCESS → B","check":"有效恢复保留六格、存档并解绑旧会话","passed":true},
+    {"actual":{"dpi":96,"failure":"","feedback":"","generation":2,"hp":6,"max_hp":6,"page":"return_confirm","position":[0,1.5],"room":"ACCESS","suspended":true},"case":"CORE ACCESS → B","check":"正式退出确认已打开","passed":true},
+    {"actual":{"dpi":96,"failure":"","feedback":"","generation":2,"hp":6,"max_hp":6,"page":"","position":[0.9750000834465027,1.5],"room":"ACCESS","suspended":false},"case":"CORE ACCESS → B","check":"W1-R01 恢复后未经 Esc 直接关闭并取消，正常移动且无旧失败窗口","passed":true},
+    {"actual":{"dpi":96,"failure":"","feedback":"","generation":2,"hp":6,"max_hp":6,"page":"return_confirm","position":[0.9750000834465027,1.5],"room":"ACCESS","suspended":true},"case":"CORE ACCESS → B","check":"正式退出确认已打开","passed":true},
+    {"actual":{"dpi":96,"failure":"","feedback":"","generation":2,"hp":6,"max_hp":6,"page":"pause","position":[0.9750000834465027,1.5],"room":"ACCESS","suspended":true},"case":"CORE ACCESS → B","check":"普通 Esc 暂停取消退出后仍暂停","passed":true},
+    {"actual":["B","boss_intro","active",[0.04619379714131355,-12.115781784057617],6,""],"case":"CORE ACCESS → B","check":"首战或重试均在实体门关闭后安全激活","passed":true},
+    {"actual":{"elapsed_steps":22,"end_step":644,"repeat":true,"start_step":622},"case":"CORE ACCESS → B","check":"控制交还时机符合首次及重试激活时长","passed":true},
+    {"actual":[["B","battle","active",[0.04619379714131355,-12.115781784057617],6,""],82.63333333333283],"case":"CORE ACCESS → B","check":"第一阶段从满 Boss 生命开始，沿路实付余额未被补满","passed":true},
+    {"actual":null,"case":"CORE ACCESS → B","check":"P5-W2-01 暂移整个隔离试档目录","passed":true},
+    {"actual":{"dpi":96,"failure":"player_dead","feedback":"操作未完成  ·  当前阶段没有可恢复的检查点","generation":2,"hp":0,"max_hp":6,"page":"failure","position":[-6.043567180633545,-19.25832748413086],"room":"B","suspended":false},"case":"CORE ACCESS → B","check":"P5-W2-01 空槽拒绝恢复且保留死态","passed":true},
+    {"actual":{"dpi":96,"failure":"player_dead","feedback":"","generation":2,"hp":0,"max_hp":6,"page":"return_confirm","position":[-6.043567180633545,-19.25832748413086],"room":"B","suspended":false},"case":"CORE ACCESS → B","check":"正式退出确认已打开","passed":true},
+    {"actual":{"buttons":["设置","返回软件"],"dpi":96,"failure":"player_dead","feedback":"操作未完成  ·  当前阶段没有可恢复的检查点","generation":2,"hp":0,"max_hp":6,"page":"failure","position":[-6.043567180633545,-19.25832748413086],"room":"B","slot_state":"empty","suspended":false},"case":"CORE ACCESS → B","check":"P5-W2-01 取消退出仍可重新执行，未创建替代档","passed":false},
+    {"actual":null,"case":"CORE ACCESS → B","check":"P5-W2-01 恢复原目录，记录与指纹一致","passed":true},
+    {"actual":[],"case":"CORE ACCESS → B","check":"selected route finished","passed":false},
+    {"actual":[[1,true,true]],"case":"CORE ACCESS → B","check":"old room released and resource account closed","passed":true}
+  ]
+}
