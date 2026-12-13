@@ -5,6 +5,7 @@ from pathlib import Path
 import argparse
 import json
 import os
+import re
 import subprocess
 import wave
 
@@ -13,14 +14,35 @@ def verify(engine, project, out):
     def git(*args):
         return subprocess.check_output(["git", "-C", project, *args]).decode().splitlines()
 
-    files = {}
-    for line in git("ls-tree", "-r", "HEAD", "--", "assets", "data", "scenes/game", "scenes/world", "scenes/player",
-                    "scripts", "main.tscn", "project.godot"):
+    tree = {}
+    for line in git("ls-tree", "-r", "HEAD"):
         identity, name = line.split("\t", 1)
+        tree[name] = identity.split()[2]
+    # Some P2 assets still live beside their original test scenes. Follow
+    # literal paths across directories, keeping the dynamic audio/font roots.
+    roots = ("assets/", "data/", "scenes/game/", "scenes/world/", "scenes/player/", "scripts/")
+    seeds = {name for name in tree if name.startswith(roots)} | {"main.tscn", "project.godot"}
+    pending = list(seeds)
+    files = {}
+    while pending:
+        name = pending.pop()
+        if name in files:
+            continue
+        assert name in tree, name
         data = (project / name).read_bytes()
         assert data and not data.startswith(b"version https://git-lfs.github.com/"), name
-        assert sha1(b"blob %d\0" % len(data) + data).hexdigest() == identity.split()[2], name
+        assert sha1(b"blob %d\0" % len(data) + data).hexdigest() == tree[name], name
         files[name] = sha256(data).hexdigest()
+        for suffix in (".uid", ".import"):
+            if name + suffix in tree:
+                pending.append(name + suffix)
+        if name.endswith((".gd", ".gdshader", ".tscn", ".tres", ".godot")):
+            for path in re.findall(r"""["']res://([^"']+)["']""", data.decode("utf8")):
+                if path.endswith("/"):
+                    assert any(entry.startswith(path) for entry in seeds), path
+                else:
+                    pending.append(path)
+    files = dict(sorted(files.items()))
     assert len(files) == len(set(path.lower() for path in files))
     media = {path: digest for path, digest in files.items()
              if path.endswith((".glb", ".png", ".otf", ".ttf", ".svg", ".wav"))}
@@ -55,7 +77,7 @@ def verify(engine, project, out):
     assert json.loads(check.stdout.splitlines()[-1]) == {"loaded": len(todo), "failed": []}
     report = {"commit": git("rev-parse", "HEAD")[0], "verified_blobs": len(files),
               "loaded": len(todo), "types": dict(Counter(Path(n).suffix for n in todo)),
-              "sha256": files}
+              "referenced_outside_roots": sorted(files.keys() - seeds), "sha256": files}
     (out / "inventory.json").write_text(json.dumps(report, indent=2) + "\n", "utf8")
     print(report["commit"], report["verified_blobs"], report["loaded"], report["types"])
 
