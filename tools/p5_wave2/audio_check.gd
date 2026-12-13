@@ -51,21 +51,33 @@ func _run() -> void:
 	_assert("原生音频位置实际回绕至少两次，保持同一播放实例", wraps >= 2 and _test_music.starts == 1, wraps)
 	_game.desktop.entries["继续游戏"].pressed.emit()
 	await _seconds(0.14)
+	# process_frame precedes the player's _process. Cold room loading can
+	# consume the whole wait before the first update of the new scene.
+	var at_timer := [_test_music.track, _test_music.starts, _test_music.source]
+	await RenderingServer.frame_post_draw
 	_assert("实际继续 CP-BOSS，MUSIC-02 仅从匹配的外部来源起播",
 		_game.session.card == &"ACCESS" and _test_music.track == Music.SECTORS
-		and _test_music.source == "external" and _test_music.decisions[0].result == "identity" and _test_music.starts == 2)
+		and _test_music.source == "external" and _test_music.decisions[0].result == "identity"
+		and _test_music.starts == 2 and _test_music.playing,
+		{"timer":at_timer, "drawn":[_test_music.track, _test_music.starts, _test_music.source]})
 	var before := _test_music.get_playback_position()
+	var start_us := Time.get_ticks_usec()
 	_key(KEY_ESCAPE)
 	await _seconds(0.21)
 	var paused := _test_music.get_playback_position()
+	var pause_us := Time.get_ticks_usec()
+	var continued: bool = _game.session.suspended and _test_music.playing and not _test_music.stream_paused
 	var paused_bed: bool = _game.audio._ambience.stream_paused
 	var quiet_world: bool = not _game.audio._voices.any(func(row): return row.scope == "world" and row.player.playing)
 	_key(KEY_ESCAPE)
 	await _seconds(0.15)
 	var resumed := _test_music.get_playback_position()
+	var end_us := Time.get_ticks_usec()
 	_assert("真正 Esc 暂停与恢复连续播放，暂停世界声清理且环境音续播",
-		not _game.session.suspended and paused > before and resumed > paused and paused_bed and quiet_world
-		and not _game.audio._ambience.stream_paused and _test_music.starts == 2, [before, paused, resumed])
+		continued and not _game.session.suspended and _test_music.playing and paused_bed and quiet_world
+		and _advanced(before, paused, pause_us - start_us) and _advanced(paused, resumed, end_us - pause_us)
+		and not _game.audio._ambience.stream_paused and _test_music.starts == 2,
+		{"positions":[before, paused, resumed], "elapsed_us":[pause_us - start_us, end_us - pause_us]})
 
 	# Capture the formal SFX bus only. The separate music fixture has no route into this recording.
 	var bus := AudioServer.get_bus_index(&"SFX")
@@ -220,6 +232,15 @@ func _input(move := Vector2.ZERO, shoot := false, dash := false, pulse := false)
 	player.set_replay_input(move, pointer, true, shoot, dash, pulse)
 	await physics_frame
 	_peak()
+
+
+func _advanced(before: float, after: float, elapsed_us: int) -> bool:
+	# Unwrap the one-second fixture against real time, allowing for mixer buffers.
+	var period := _test_music.stream.get_length()
+	var seconds := elapsed_us / 1000000.0
+	var wraps := roundi((seconds - (after - before)) / period)
+	var advance := after - before + wraps * period
+	return wraps >= 0 and advance > 0 and absf(advance - seconds) < 0.08
 
 
 func _seconds(seconds: float) -> void:

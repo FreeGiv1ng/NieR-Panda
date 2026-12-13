@@ -94,6 +94,9 @@ func validate_burst() -> bool:
 		var lock: Dictionary = c.lock
 		var first: Dictionary = c.rounds[0]
 		var direction: Vector3 = lock.direction
+		# CombatWorld._spawn normalizes every horizontal heading. A second
+		# normalization can change a float component even on a locked unit ray.
+		var flight := direction.normalized()
 		var delta: Vector3 = first.player-lock.position
 		var cross := absf(delta.dot(direction.rotated(Vector3.UP,PI/2)))
 		if cross>0.8 and first.hp==lock.before_hp:
@@ -102,7 +105,8 @@ func validate_burst() -> bool:
 			var round: Dictionary = c.rounds[i]
 			if not check("正式 B05 锁线后第 %02d 轮保持实际参数"%i,
 					absf(round.at-lock.at-1.2-0.032*i)<1e-8 and round.shots.size()==3
-					and round.shots.all(func(a):return a[2]==30.0 and a[4]==lock.direction)
+					and direction.y==0.0 and direction.is_normalized()
+					and round.shots.all(func(a):return a[2]==30.0 and a[4]==flight)
 					and [round.shots[0][3],round.shots[1][3],round.shots[2][3]]==lock.paths
 					and [round.shots[0][1],round.shots[1][1],round.shots[2][1]]==["y","n","y"],round):
 				return false
