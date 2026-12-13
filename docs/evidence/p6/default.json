@@ -1,0 +1,1279 @@
+{
+  "device": {
+    "ambience": {
+      "AMB-01": 1,
+      "AMB-02": 1,
+      "AMB-03": 2,
+      "AMB-04": 1
+    },
+    "audio": "WASAPI",
+    "client": "(1920, 1080)",
+    "cpu": "Intel(R) Core(TM) i7-14650HX",
+    "dpi": 120,
+    "driver": "vulkan",
+    "effects_peak": 24,
+    "engine": "4.7.2-stable (official)",
+    "frames": 37591,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "hz": 48000.0,
+    "inputs": {
+      "checkpoint_reset": 4,
+      "dash": 1,
+      "graze": 4,
+      "natural": 14799,
+      "pulse": 11,
+      "shot": 425,
+      "supply": 563
+    },
+    "limit": 0,
+    "msaa": 2,
+    "music_frames": {
+      "MUSIC-01": 3224,
+      "MUSIC-02": 18722,
+      "MUSIC-03": 15647
+    },
+    "music_starts": 4,
+    "muted": false,
+    "peak_db": -9.58875179290771,
+    "physics": 60,
+    "polyphony": 1,
+    "ram": 33943121920,
+    "refresh": 143.912002563477,
+    "released": [
+      [
+        1,
+        true,
+        true
+      ],
+      [
+        2,
+        true,
+        true
+      ],
+      [
+        3,
+        true,
+        true
+      ],
+      [
+        4,
+        true,
+        true
+      ]
+    ],
+    "renderer": "forward_plus",
+    "sfx": {
+      "b05": 2,
+      "block": 6,
+      "cancel": 86,
+      "charge": 3,
+      "clean": 9,
+      "commit": 4,
+      "dash": 1,
+      "enemy": 141,
+      "failure": 1,
+      "final": 1,
+      "fragment": 54,
+      "graze": 4,
+      "hit": 276,
+      "hurt": 11,
+      "lock": 2,
+      "low_life": 2,
+      "node": 25,
+      "phase": 5,
+      "pulse": 11,
+      "repair": 2,
+      "report": 1,
+      "shot": 425,
+      "story": 1,
+      "transfer_in": 4,
+      "transfer_out": 3,
+      "ui": 6,
+      "wall": 37,
+      "warning": 13
+    },
+    "slot": "completed",
+    "viewport": "(1920.0, 1080.0)",
+    "voices": 5,
+    "vsync": 1,
+    "won": false
+  },
+  "route": {
+    "steps": 15091,
+    "assertions": 165,
+    "display_frames": 37614,
+    "failures": [],
+    "checklist": [
+      "60 Hz physics",
+      "三轨限本机校验通过",
+      "空槽软件入口与禁用状态",
+      "音量总线、独立写入读回与恢复默认",
+      "首次真实载入 T1 并交还控制",
+      "主动暂停战斗",
+      "first shot can finish T1 before enemy fire",
+      "T2 preparation preserves T1 life",
+      "return to cleared T1",
+      "T2 roster HP paid by three and one real hits",
+      "T2 ended by actual hits",
+      "separate teaching marker and required story",
+      "CORRUPTION 来自实际支持中断",
+      "通信异常后接管",
+      "未记录 CP-01 时 P-01 拒绝传输",
+      "CP-01 发布拒绝后的非模态提示、原状态和重试资格",
+      "CP-01 在合法交互范围",
+      "CP-01 长按回声不发起事务",
+      "CP-01 一次按 E 发布并实际修复",
+      "CP-01 已记录后再次按 E 不重复收益",
+      "CP-01 放行 P-01",
+      "transfer keeps the committed slot identity",
+      "P-01 established R1 and three enemies",
+      "three intact I-05",
+      "enemy deaths alone insufficient",
+      "H-01 cleaned across closed gate without award",
+      "independent A only",
+      "B recursively cleans distant C",
+      "R1 objective complete",
+      "H-01 conditional pickup",
+      "H-01 repeated visit has no extra heal",
+      "R2 preparation permits R1 return window",
+      "R1 revisited without roster reactivation",
+      "R2 I-29 + I-21",
+      "R2 optional cleansing zero",
+      "H-02 conditional pickup",
+      "H-02 repeated visit has no extra heal",
+      "H-02 passage leads to R3",
+      "walk into L preparation before deployment",
+      "return on foot from R3 preparation to peaceful R2",
+      "R3 has four necessary actors, eight HP and first full source cycle",
+      "R3 真实受击降至 1 HP",
+      "R3 正式四敌全灭且净化达标",
+      "进入 REST 安全区",
+      "R3 四区条件与源净化实际交接",
+      "CP-02 在合法交互范围",
+      "CP-02 长按回声不发起事务",
+      "CP-02 一次按 E 发布并实际修复",
+      "CP-02 已记录后再次按 E 不重复收益",
+      "P-02 在重叠处按最近设施抽离，尚未跳过 CP-02",
+      "P-02 真实提交后才登记跳过，旧槽及资源保留",
+      "七名必要敌人部署并封闭名单",
+      "初始血量与唯一保护归属 R4.S-V01",
+      "初始血量与唯一保护归属 R4.S-V02",
+      "初始血量与唯一保护归属 R4.N01",
+      "初始血量与唯一保护归属 R4.WestGun",
+      "初始血量与唯一保护归属 R4.EastGun",
+      "初始血量与唯一保护归属 R4.WestChaser",
+      "初始血量与唯一保护归属 R4.EastChaser",
+      "按战术实际生成子代，源死后无预约",
+      "七名初始及全部实际子代死亡才开门",
+      "终态后无后续生成",
+      "H-03 实际领取",
+      "R5 准备区未启动守护",
+      "R5 从第一波完整六段开战",
+      "全部波次与必要子代清剿后成功 R5",
+      "侧向进入独立准备区",
+      "东侧两波启动，容量尚未领取",
+      "全部波次与必要子代清剿后成功 R5-S",
+      "清场净化后可自主领取",
+      "实际接近发放一次当前与容量各一",
+      "支线清场后原路回访保持状态",
+      "重复靠近无二次扩容",
+      "原路返回已完成守护",
+      "进入 R6 准备区后 CP-03 仍 ready，可返回",
+      "回返守护保持实际绝对终态",
+      "CP-03 在合法交互范围",
+      "CP-03 长按回声不发起事务",
+      "CP-03 一次按 E 发布并实际修复",
+      "CP-03 已记录后再次按 E 不重复收益",
+      "CP-03 保留真实三波守护终态",
+      "R6 准备区可返回",
+      "R6 首次越线后封返",
+      "R6 正式开战封返才登记未记录的 CP-03",
+      "R6 真实弹体或追击接触致死",
+      "重建最近有效档 CP-03",
+      "CP03 重建的守护任务无新敌、节点伤害或供能",
+      "R6 准备区可返回",
+      "R6 首次越线后封返",
+      "已保存 F 权益与第六格随真实死亡恢复",
+      "七敌 R6 实际入场与全程选择",
+      "R6 实际保护关系",
+      "R6 实际子代与全部必要目标清场",
+      "传输抽离锁定输入",
+      "CORE ACCESS 单向重组继承生命能量、冷却与世界",
+      "旧房间、战斗、部署器已释放且旧账户已关闭",
+      "安全入口恢复控制，无反向传输、Boss 检查点或胜利",
+      "CP-BOSS 发布前实体门保持关闭",
+      "CP-BOSS 在合法交互范围",
+      "CP-BOSS 长按回声不发起事务",
+      "CP-BOSS 一次按 E 发布并实际修复",
+      "CP-BOSS 已记录后再次按 E 不重复收益",
+      "真实 CP-BOSS 发布后开门",
+      "保存实际发布的战前二进制供独立进程继续",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "真实胜利及根净化独立于完成档发布",
+      "终局重写仅执行一次持久化",
+      "本次成功战斗按阶段实际执行 B01",
+      "本次成功战斗按阶段实际执行 B02",
+      "本次成功战斗按阶段实际执行 B03",
+      "本次成功战斗按阶段实际执行 B04a",
+      "本次成功战斗按阶段实际执行 B04b",
+      "本次成功战斗按阶段实际执行 charge",
+      "本次成功战斗按阶段实际执行 lock",
+      "本次成功战斗按阶段实际执行 B05",
+      "连续三阶段真实击败、根净化及同槽发布",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式整战完成 33 弹实发且锁线后实际横移躲避",
+      "四区九房、三次单向传输及唯一胜利",
+      "完成档包括未加载房间，全根净化并清理威胁，完成页隔离输入",
+      "保存实际发布的完成档供独立复核",
+      "真实胜利进入正式报告",
+      "返回软件释放房间和资源账号，完成档禁用继续",
+      "由真实完成档重开正式报告",
+      "正式链路、真实输出、资源释放和完成档",
+      "selected route finished",
+      "old room released and resource account closed",
+      "real accepted input dash",
+      "real accepted input pulse",
+      "real accepted input shot",
+      "two homogeneous alternating N03 rings",
+      "T2 N01 actual Y delayed against ring",
+      "real white cone interception and black body damage",
+      "T1.N01 effective hit count",
+      "T2.N03 effective hit count",
+      "T2.N01 effective hit count",
+      "R1.N02 effective hit count",
+      "R1.Left effective hit count",
+      "R1.Right effective hit count",
+      "R2.N04 effective hit count",
+      "R2.Flank effective hit count",
+      "R2.N04-S effective hit count"
+    ],
+    "phases": [
+      [
+        0,
+        "T1/"
+      ],
+      [
+        1,
+        "T1/battle"
+      ],
+      [
+        23,
+        "T1/clear"
+      ],
+      [
+        128,
+        "T2/prepare"
+      ],
+      [
+        157,
+        "T1/clear"
+      ],
+      [
+        250,
+        "T2/prepare"
+      ],
+      [
+        266,
+        "T2/battle"
+      ],
+      [
+        572,
+        "T2/clear"
+      ],
+      [
+        694,
+        "STORY/story"
+      ],
+      [
+        695,
+        "STORY/passage"
+      ],
+      [
+        839,
+        "STORY/extract"
+      ],
+      [
+        864,
+        "R1/extract"
+      ],
+      [
+        865,
+        "R1/reconstruct"
+      ],
+      [
+        892,
+        "R1/prepare"
+      ],
+      [
+        893,
+        "R1/battle"
+      ],
+      [
+        1482,
+        "R1/clear"
+      ],
+      [
+        1576,
+        "LINK-02/passage"
+      ],
+      [
+        1789,
+        "R2/prepare"
+      ],
+      [
+        1816,
+        "LINK-02/passage"
+      ],
+      [
+        1856,
+        "R1/clear"
+      ],
+      [
+        1883,
+        "LINK-02/passage"
+      ],
+      [
+        1923,
+        "R2/prepare"
+      ],
+      [
+        1939,
+        "R2/battle"
+      ],
+      [
+        2060,
+        "R2/clear"
+      ],
+      [
+        2159,
+        "LINK-03/passage"
+      ],
+      [
+        2401,
+        "R3/prepare"
+      ],
+      [
+        2428,
+        "LINK-03/passage"
+      ],
+      [
+        2468,
+        "R2/clear"
+      ],
+      [
+        2491,
+        "LINK-03/passage"
+      ],
+      [
+        2531,
+        "R3/prepare"
+      ],
+      [
+        2547,
+        "R3/battle"
+      ],
+      [
+        3441,
+        "R3/clear"
+      ],
+      [
+        3611,
+        "REST/passage"
+      ],
+      [
+        3689,
+        "REST/extract"
+      ],
+      [
+        3714,
+        "R4/extract"
+      ],
+      [
+        3715,
+        "R4/reconstruct"
+      ],
+      [
+        3742,
+        "R4/prepare"
+      ],
+      [
+        3743,
+        "R4/battle"
+      ],
+      [
+        4113,
+        "R4/clear"
+      ],
+      [
+        4437,
+        "LINK-04/passage"
+      ],
+      [
+        4567,
+        "R5/prepare"
+      ],
+      [
+        4599,
+        "LINK-04/passage"
+      ],
+      [
+        4632,
+        "R5/prepare"
+      ],
+      [
+        4653,
+        "R5/battle"
+      ],
+      [
+        5216,
+        "R5/clear"
+      ],
+      [
+        5420,
+        "R5-S/prepare"
+      ],
+      [
+        5445,
+        "R5/clear"
+      ],
+      [
+        5474,
+        "R5-S/prepare"
+      ],
+      [
+        5494,
+        "R5-S/battle"
+      ],
+      [
+        5922,
+        "R5-S/clear"
+      ],
+      [
+        6135,
+        "R5/clear"
+      ],
+      [
+        6167,
+        "R5-S/clear"
+      ],
+      [
+        6399,
+        "R5/clear"
+      ],
+      [
+        6616,
+        "LINK-05/passage"
+      ],
+      [
+        6653,
+        "R6/prepare"
+      ],
+      [
+        6685,
+        "LINK-05/passage"
+      ],
+      [
+        6717,
+        "R5/clear"
+      ],
+      [
+        6749,
+        "LINK-05/passage"
+      ],
+      [
+        6781,
+        "R6/prepare"
+      ],
+      [
+        6813,
+        "LINK-05/passage"
+      ],
+      [
+        6869,
+        "R6/prepare"
+      ],
+      [
+        6885,
+        "R6/battle"
+      ],
+      [
+        7374,
+        "LINK-05/battle"
+      ],
+      [
+        7374,
+        "LINK-05/passage"
+      ],
+      [
+        7392,
+        "R5/clear"
+      ],
+      [
+        7505,
+        "LINK-05/passage"
+      ],
+      [
+        7537,
+        "R6/prepare"
+      ],
+      [
+        7568,
+        "LINK-05/passage"
+      ],
+      [
+        7625,
+        "R6/prepare"
+      ],
+      [
+        7641,
+        "R6/battle"
+      ],
+      [
+        8157,
+        "R6/clear"
+      ],
+      [
+        8284,
+        "R6/extract"
+      ],
+      [
+        8309,
+        "ACCESS/extract"
+      ],
+      [
+        8310,
+        "ACCESS/reconstruct"
+      ],
+      [
+        8337,
+        "ACCESS/boundary"
+      ],
+      [
+        8533,
+        "B/prepare"
+      ],
+      [
+        8553,
+        "B/boss_intro"
+      ],
+      [
+        8674,
+        "B/battle"
+      ],
+      [
+        15080,
+        "B/victory"
+      ]
+    ],
+    "visited": [
+      "ACCESS",
+      "B",
+      "LINK-02",
+      "LINK-03",
+      "LINK-04",
+      "LINK-05",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R5-S",
+      "R6",
+      "REST",
+      "STORY",
+      "T1",
+      "T2"
+    ],
+    "saves": [
+      "CP-01",
+      "CP-02",
+      "CP-03",
+      "CP-BOSS"
+    ],
+    "skips": [],
+    "transfers": [
+      "P-01",
+      "P-02",
+      "P-03"
+    ],
+    "generation": 5,
+    "capacity": 6,
+    "hp": 5,
+    "energy": 1.49773629385718,
+    "player_at_phases": [
+      [
+        1,
+        6,
+        82.99999999999947
+      ],
+      [
+        2,
+        6,
+        0.9999999999969589
+      ],
+      [
+        3,
+        6,
+        1.0666666666387314
+      ]
+    ],
+    "terminal_at": {
+      "R1": 9.816666666666734,
+      "R2": 19.465337610244926,
+      "R3": 42.46666666666554,
+      "R4": 6.177367332267958,
+      "R5": 24.565442424914217,
+      "R5-S": 36.325153454664104,
+      "R6": 13.032635386715532,
+      "T1": 0.35531249497086226,
+      "T2": 9.502893150292246
+    },
+    "sha256": "f68c582fb681b03f925e7c5c57a7937270186010d2ace93c8eaa8745538d3392"
+  },
+  "sha256_csv": "6a7d93f4d0c1ef70dc6e2326a6222a23d101c250f925685295f62e59fb19b633",
+  "groups": {
+    "all": {
+      "n": 37591,
+      "seconds": 262.711771,
+      "fps": 143.088373,
+      "p50_us": 6854,
+      "p95_us": 9967,
+      "p99_us": 11402,
+      "p100_us": 375216,
+      "gt16670": 33,
+      "gt25000": 14,
+      "peak_shots": 53,
+      "max_orphans": 0
+    },
+    "card/T1": {
+      "n": 861,
+      "seconds": 6.449425,
+      "fps": 133.500273,
+      "p50_us": 6917,
+      "p95_us": 8886,
+      "p99_us": 10613,
+      "p100_us": 375216,
+      "gt16670": 3,
+      "gt25000": 3,
+      "peak_shots": 3,
+      "max_orphans": 0
+    },
+    "battle": {
+      "n": 25947,
+      "seconds": 181.275282,
+      "fps": 143.135896,
+      "p50_us": 6856,
+      "p95_us": 9967,
+      "p99_us": 11367,
+      "p100_us": 375216,
+      "gt16670": 20,
+      "gt25000": 8,
+      "peak_shots": 53,
+      "max_orphans": 0
+    },
+    "card/T2": {
+      "n": 1136,
+      "seconds": 7.901499,
+      "fps": 143.770188,
+      "p50_us": 6974,
+      "p95_us": 8848,
+      "p99_us": 9708,
+      "p100_us": 24988,
+      "gt16670": 1,
+      "gt25000": 0,
+      "peak_shots": 20,
+      "max_orphans": 0
+    },
+    "card/STORY": {
+      "n": 410,
+      "seconds": 2.849125,
+      "fps": 143.90383,
+      "p50_us": 7041,
+      "p95_us": 8666,
+      "p99_us": 9335,
+      "p100_us": 13332,
+      "gt16670": 0,
+      "gt25000": 0,
+      "peak_shots": 0,
+      "max_orphans": 0
+    },
+    "card/R1": {
+      "n": 1747,
+      "seconds": 12.368086,
+      "fps": 141.250635,
+      "p50_us": 7025,
+      "p95_us": 8828,
+      "p99_us": 9364,
+      "p100_us": 218046,
+      "gt16670": 2,
+      "gt25000": 2,
+      "peak_shots": 7,
+      "max_orphans": 0
+    },
+    "card/LINK-02": {
+      "n": 699,
+      "seconds": 4.877332,
+      "fps": 143.316059,
+      "p50_us": 7074,
+      "p95_us": 9058,
+      "p99_us": 10583,
+      "p100_us": 13720,
+      "gt16670": 0,
+      "gt25000": 0,
+      "peak_shots": 0,
+      "max_orphans": 0
+    },
+    "card/R2": {
+      "n": 682,
+      "seconds": 4.773413,
+      "fps": 142.87471,
+      "p50_us": 6909,
+      "p95_us": 10138,
+      "p99_us": 12555,
+      "p100_us": 18486,
+      "gt16670": 4,
+      "gt25000": 0,
+      "peak_shots": 6,
+      "max_orphans": 0
+    },
+    "card/LINK-03": {
+      "n": 771,
+      "seconds": 5.369922,
+      "fps": 143.577504,
+      "p50_us": 6693,
+      "p95_us": 10141,
+      "p99_us": 11313,
+      "p100_us": 14092,
+      "gt16670": 0,
+      "gt25000": 0,
+      "peak_shots": 0,
+      "max_orphans": 0
+    },
+    "card/R3": {
+      "n": 2654,
+      "seconds": 18.446912,
+      "fps": 143.872319,
+      "p50_us": 6735,
+      "p95_us": 10110,
+      "p99_us": 11279,
+      "p100_us": 13075,
+      "gt16670": 0,
+      "gt25000": 0,
+      "peak_shots": 53,
+      "max_orphans": 0
+    },
+    "card/REST": {
+      "n": 248,
+      "seconds": 1.724488,
+      "fps": 143.810801,
+      "p50_us": 6720,
+      "p95_us": 9722,
+      "p99_us": 11784,
+      "p100_us": 16485,
+      "gt16670": 0,
+      "gt25000": 0,
+      "peak_shots": 0,
+      "max_orphans": 0
+    },
+    "card/R4": {
+      "n": 1727,
+      "seconds": 12.041465,
+      "fps": 143.421087,
+      "p50_us": 6850,
+      "p95_us": 9815,
+      "p99_us": 11003,
+      "p100_us": 50039,
+      "gt16670": 3,
+      "gt25000": 1,
+      "peak_shots": 8,
+      "max_orphans": 0
+    },
+    "card/LINK-04": {
+      "n": 392,
+      "seconds": 2.724356,
+      "fps": 143.887216,
+      "p50_us": 6940,
+      "p95_us": 9701,
+      "p99_us": 12024,
+      "p100_us": 13010,
+      "gt16670": 0,
+      "gt25000": 0,
+      "peak_shots": 0,
+      "max_orphans": 0
+    },
+    "card/R5": {
+      "n": 2974,
+      "seconds": 20.712873,
+      "fps": 143.582206,
+      "p50_us": 6846,
+      "p95_us": 10029,
+      "p99_us": 11488,
+      "p100_us": 41069,
+      "gt16670": 3,
+      "gt25000": 2,
+      "peak_shots": 11,
+      "max_orphans": 0
+    },
+    "card/R5-S": {
+      "n": 2199,
+      "seconds": 15.30729,
+      "fps": 143.657042,
+      "p50_us": 6874,
+      "p95_us": 9773,
+      "p99_us": 10833,
+      "p100_us": 15373,
+      "gt16670": 0,
+      "gt25000": 0,
+      "peak_shots": 5,
+      "max_orphans": 0
+    },
+    "card/LINK-05": {
+      "n": 620,
+      "seconds": 4.363312,
+      "fps": 142.093896,
+      "p50_us": 6678,
+      "p95_us": 10665,
+      "p99_us": 13002,
+      "p100_us": 60585,
+      "gt16670": 3,
+      "gt25000": 1,
+      "peak_shots": 0,
+      "max_orphans": 0
+    },
+    "card/R6": {
+      "n": 3081,
+      "seconds": 21.443834,
+      "fps": 143.677665,
+      "p50_us": 6822,
+      "p95_us": 10060,
+      "p99_us": 11266,
+      "p100_us": 16148,
+      "gt16670": 0,
+      "gt25000": 0,
+      "peak_shots": 47,
+      "max_orphans": 0
+    },
+    "card/ACCESS": {
+      "n": 518,
+      "seconds": 3.70575,
+      "fps": 139.78277,
+      "p50_us": 6801,
+      "p95_us": 10584,
+      "p99_us": 12535,
+      "p100_us": 91790,
+      "gt16670": 2,
+      "gt25000": 1,
+      "peak_shots": 0,
+      "max_orphans": 0
+    },
+    "card/B": {
+      "n": 16872,
+      "seconds": 117.652689,
+      "fps": 143.405137,
+      "p50_us": 6845,
+      "p95_us": 10105,
+      "p99_us": 11519,
+      "p100_us": 99576,
+      "gt16670": 12,
+      "gt25000": 4,
+      "peak_shots": 36,
+      "max_orphans": 0
+    },
+    "boss": {
+      "n": 15309,
+      "seconds": 106.772539,
+      "fps": 143.379563,
+      "p50_us": 6855,
+      "p95_us": 10107,
+      "p99_us": 11571,
+      "p100_us": 99576,
+      "gt16670": 11,
+      "gt25000": 3,
+      "peak_shots": 36,
+      "max_orphans": 0
+    },
+    "phase/1": {
+      "n": 3417,
+      "seconds": 23.772061,
+      "fps": 143.740166,
+      "p50_us": 6905,
+      "p95_us": 10121,
+      "p99_us": 11214,
+      "p100_us": 17549,
+      "gt16670": 1,
+      "gt25000": 0,
+      "peak_shots": 35,
+      "max_orphans": 0
+    },
+    "phase/2": {
+      "n": 7662,
+      "seconds": 53.343497,
+      "fps": 143.635128,
+      "p50_us": 6864,
+      "p95_us": 9970,
+      "p99_us": 11629,
+      "p100_us": 26562,
+      "gt16670": 4,
+      "gt25000": 1,
+      "peak_shots": 21,
+      "max_orphans": 0
+    },
+    "phase/3": {
+      "n": 4230,
+      "seconds": 29.656981,
+      "fps": 142.630836,
+      "p50_us": 6787,
+      "p95_us": 10257,
+      "p99_us": 11921,
+      "p100_us": 99576,
+      "gt16670": 6,
+      "gt25000": 2,
+      "peak_shots": 36,
+      "max_orphans": 0
+    },
+    "B05": {
+      "n": 684,
+      "seconds": 4.898053,
+      "fps": 139.647325,
+      "p50_us": 6794,
+      "p95_us": 10374,
+      "p99_us": 14193,
+      "p100_us": 99576,
+      "gt16670": 5,
+      "gt25000": 1,
+      "peak_shots": 33,
+      "max_orphans": 0
+    },
+    "control": {
+      "n": 35380,
+      "seconds": 246.638061,
+      "fps": 143.449068,
+      "p50_us": 6859,
+      "p95_us": 9965,
+      "p99_us": 11388,
+      "p100_us": 99576,
+      "gt16670": 28,
+      "gt25000": 10,
+      "peak_shots": 53,
+      "max_orphans": 0
+    },
+    "idle": {
+      "n": 12306,
+      "seconds": 85.837302,
+      "fps": 143.364245,
+      "p50_us": 6882,
+      "p95_us": 9888,
+      "p99_us": 11394,
+      "p100_us": 60585,
+      "gt16670": 14,
+      "gt25000": 6,
+      "peak_shots": 0,
+      "max_orphans": 0
+    }
+  },
+  "transfers": [
+    {
+      "start": 2345,
+      "origin": "STORY",
+      "elapsed_us": 944651,
+      "destination": "R1",
+      "next": "prepare",
+      "suspended": "0"
+    },
+    {
+      "start": 9147,
+      "origin": "REST",
+      "elapsed_us": 871885,
+      "destination": "R4",
+      "next": "prepare",
+      "suspended": "0"
+    },
+    {
+      "start": 20141,
+      "origin": "R6",
+      "elapsed_us": 876090,
+      "destination": "ACCESS",
+      "next": "boundary",
+      "suspended": "0"
+    }
+  ],
+  "music_frames": 37591,
+  "muted_frames": 0,
+  "stalls": [
+    {
+      "interval": 1,
+      "us": "375216",
+      "card": "T1",
+      "state": "battle",
+      "phase": "0",
+      "b05": "0",
+      "shots": "0",
+      "hp": "5",
+      "energy_x100": "10000",
+      "nodes": "247.0",
+      "orphans": "0.0",
+      "combat_us": "0",
+      "music": "1",
+      "muted": "0",
+      "suspended": "1"
+    },
+    {
+      "interval": 349,
+      "us": "68943",
+      "card": "T1",
+      "state": "battle",
+      "phase": "0",
+      "b05": "0",
+      "shots": "1",
+      "hp": "5",
+      "energy_x100": "9613",
+      "nodes": "257.0",
+      "orphans": "0.0",
+      "combat_us": "166",
+      "music": "1",
+      "muted": "0",
+      "suspended": "0"
+    },
+    {
+      "interval": 394,
+      "us": "43606",
+      "card": "T1",
+      "state": "clear",
+      "phase": "0",
+      "b05": "0",
+      "shots": "0",
+      "hp": "5",
+      "energy_x100": "9093",
+      "nodes": "258.0",
+      "orphans": "0.0",
+      "combat_us": "642",
+      "music": "1",
+      "muted": "0",
+      "suspended": "0"
+    },
+    {
+      "interval": 2408,
+      "us": "218046",
+      "card": "R1",
+      "state": "reconstruct",
+      "phase": "0",
+      "b05": "0",
+      "shots": "0",
+      "hp": "5",
+      "energy_x100": "10000",
+      "nodes": "358.0",
+      "orphans": "0.0",
+      "combat_us": "0",
+      "music": "1",
+      "muted": "0",
+      "suspended": "1"
+    },
+    {
+      "interval": 3149,
+      "us": "47671",
+      "card": "R1",
+      "state": "battle",
+      "phase": "0",
+      "b05": "0",
+      "shots": "0",
+      "hp": "5",
+      "energy_x100": "5757",
+      "nodes": "390.0",
+      "orphans": "0.0",
+      "combat_us": "1433",
+      "music": "1",
+      "muted": "0",
+      "suspended": "0"
+    },
+    {
+      "interval": 9276,
+      "us": "50039",
+      "card": "R4",
+      "state": "battle",
+      "phase": "0",
+      "b05": "0",
+      "shots": "0",
+      "hp": "3",
+      "energy_x100": "10000",
+      "nodes": "324.0",
+      "orphans": "0.0",
+      "combat_us": "20",
+      "music": "1",
+      "muted": "0",
+      "suspended": "0"
+    },
+    {
+      "interval": 11248,
+      "us": "29455",
+      "card": "R5",
+      "state": "prepare",
+      "phase": "0",
+      "b05": "0",
+      "shots": "0",
+      "hp": "4",
+      "energy_x100": "9950",
+      "nodes": "457.0",
+      "orphans": "0.0",
+      "combat_us": "22",
+      "music": "1",
+      "muted": "0",
+      "suspended": "0"
+    },
+    {
+      "interval": 11450,
+      "us": "41069",
+      "card": "R5",
+      "state": "battle",
+      "phase": "0",
+      "b05": "0",
+      "shots": "0",
+      "hp": "4",
+      "energy_x100": "10000",
+      "nodes": "498.0",
+      "orphans": "0.0",
+      "combat_us": "19",
+      "music": "1",
+      "muted": "0",
+      "suspended": "0"
+    },
+    {
+      "interval": 17972,
+      "us": "60585",
+      "card": "LINK-05",
+      "state": "passage",
+      "phase": "0",
+      "b05": "0",
+      "shots": "0",
+      "hp": "6",
+      "energy_x100": "10000",
+      "nodes": "424.0",
+      "orphans": "0.0",
+      "combat_us": "6",
+      "music": "1",
+      "muted": "0",
+      "suspended": "0"
+    },
+    {
+      "interval": 20202,
+      "us": "91790",
+      "card": "ACCESS",
+      "state": "reconstruct",
+      "phase": "0",
+      "b05": "0",
+      "shots": "0",
+      "hp": "5",
+      "energy_x100": "6613",
+      "nodes": "250.0",
+      "orphans": "0.0",
+      "combat_us": "0",
+      "music": "1",
+      "muted": "0",
+      "suspended": "1"
+    },
+    {
+      "interval": 29540,
+      "us": "26562",
+      "card": "B",
+      "state": "battle",
+      "phase": "2",
+      "b05": "0",
+      "shots": "2",
+      "hp": "6",
+      "energy_x100": "27",
+      "nodes": "307.0",
+      "orphans": "0.0",
+      "combat_us": "177",
+      "music": "1",
+      "muted": "0",
+      "suspended": "0"
+    },
+    {
+      "interval": 32137,
+      "us": "47131",
+      "card": "B",
+      "state": "battle",
+      "phase": "3",
+      "b05": "0",
+      "shots": "6",
+      "hp": "6",
+      "energy_x100": "120",
+      "nodes": "318.0",
+      "orphans": "0.0",
+      "combat_us": "614",
+      "music": "1",
+      "muted": "0",
+      "suspended": "0"
+    },
+    {
+      "interval": 32924,
+      "us": "99576",
+      "card": "B",
+      "state": "battle",
+      "phase": "3",
+      "b05": "1",
+      "shots": "9",
+      "hp": "6",
+      "energy_x100": "120",
+      "nodes": "328.0",
+      "orphans": "0.0",
+      "combat_us": "427",
+      "music": "1",
+      "muted": "0",
+      "suspended": "0"
+    },
+    {
+      "interval": 36367,
+      "us": "30466",
+      "card": "B",
+      "state": "victory",
+      "phase": "3",
+      "b05": "0",
+      "shots": "0",
+      "hp": "5",
+      "energy_x100": "150",
+      "nodes": "309.0",
+      "orphans": "0.0",
+      "combat_us": "1335",
+      "music": "1",
+      "muted": "0",
+      "suspended": "1"
+    }
+  ],
+  "charge_onsets": [
+    {
+      "index": 32924,
+      "us": 99576
+    },
+    {
+      "index": 34618,
+      "us": 24521
+    },
+    {
+      "index": 36343,
+      "us": 21910
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "version": "9058a0d6b5e1dbe46eb78d5c4de23d04884875c1",
+  "tracked": 7448,
+  "initial": 0,
+  "cache_present": false,
+  "checks": [
+    {
+      "stage": "import",
+      "code": 0,
+      "diagnostics": 0
+    },
+    {
+      "stage": "main",
+      "code": 0,
+      "diagnostics": 0
+    },
+    {
+      "stage": "empty",
+      "code": 0,
+      "diagnostics": 0
+    },
+    {
+      "stage": "data",
+      "code": 0,
+      "diagnostics": 0
+    },
+    {
+      "stage": "process",
+      "code": 0,
+      "diagnostics": 0
+    },
+    {
+      "stage": "core",
+      "code": 0,
+      "diagnostics": 0
+    },
+    {
+      "stage": "report",
+      "code": 0,
+      "diagnostics": 0
+    }
+  ],
+  "fsck": 0,
+  "final": 0,
+  "manifest_sha256_equal": true,
+  "replay": [
+    {
+      "test": "p3_b/motion",
+      "count": 197,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 3.094
+    },
+    {
+      "test": "p3_c/geometry_test",
+      "count": 105,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 1.062
+    },
+    {
+      "test": "p3_c/combat_test",
+      "count": 124,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 1.0
+    },
+    {
+      "test": "p3_c/check_session_fire",
+      "count": 17,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 1.703
+    },
+    {
+      "test": "p3_d/contacts",
+      "count": 49,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 0.891
+    },
+    {
+      "test": "p3_d/dash_input_edges",
+      "count": 2,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 1.422
+    },
+    {
+      "test": "p3_d/session_test",
+      "count": 69,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 2.172
+    },
+    {
+      "test": "p3_e/grid_checks",
+      "count": 62,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 0.89
+    },
+    {
+      "test": "p3_f/schema_checks",
+      "count": 38,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 0.672
+    },
+    {
+      "test": "p3_f/reward_checks",
+      "count": 29,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 0.797
+    },
+    {
+      "test": "p4_a/actor_checks",
+      "count": 279,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 2.0
+    },
+    {
+      "test": "p4_a/deployment_checks",
+      "count": 106,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 1.734
+    },
+    {
+      "test": "p4_a/r02_boundaries",
+      "count": 314,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 1.907
+    },
+    {
+      "test": "p4_c/network_checks",
+      "count": 94,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 8.11
+    },
+    {
+      "test": "p4_d_balance/combat",
+      "count": 27,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 1.875
+    },
+    {
+      "test": "p4_f_r01/waves",
+      "count": 42,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 3.265
+    },
+    {
+      "test": "p4_f/r6_checks",
+      "count": 53,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 5.031
+    },
+    {
+      "test": "p4_g_r01/boss",
+      "count": 261,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 8.641
+    },
+    {
+      "test": "p5_wave2/recovery_check",
+      "count": 28,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 5.172
+    },
+    {
+      "test": "p5_final/guide_check",
+      "count": 38,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 4.219
+    },
+    {
+      "test": "p5_wave2/route:reinfection",
+      "count": 50,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 7.485
+    },
+    {
+      "test": "p5_wave2/route:omit",
+      "count": 134,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 21.484
+    },
+    {
+      "test": "p5_wave2/route:all-retry",
+      "count": 154,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 24.562
+    },
+    {
+      "test": "p6/retries:low",
+      "count": 133,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 18.016
+    },
+    {
+      "test": "p6/retries:soak",
+      "count": 188,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 94.938
+    },
+    {
+      "test": "p6/economy:omit",
+      "count": 135,
+      "exit": 0,
+      "errors": 0,
+      "matches_checks": true,
+      "seconds": 17.313
+    }
+  ],
+  "tracked_changes_after_replay": 0
+}

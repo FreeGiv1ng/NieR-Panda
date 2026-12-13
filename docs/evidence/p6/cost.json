@@ -1,0 +1,939 @@
+{
+  "steps": 12601,
+  "segments": [
+    {
+      "battle_steps": {
+        "R1": 589,
+        "R2": 121,
+        "R3": 894,
+        "R4": 370,
+        "R5": 1025
+      },
+      "checkpoint": "CP-01",
+      "dispatch_us": 32130,
+      "end_step": 8767,
+      "failed": [
+        "R4",
+        "battle",
+        "failure",
+        [
+          -1.0,
+          6.0
+        ],
+        0,
+        "failure"
+      ],
+      "hp": 5,
+      "no_live_steps": 55,
+      "reason": "player_dead",
+      "resume": [
+        "STORY",
+        "passage",
+        "active",
+        [
+          0.0,
+          -30.5
+        ],
+        5,
+        ""
+      ],
+      "start_step": 3888
+    },
+    {
+      "battle_steps": {
+        "R4": 370,
+        "R5": 563
+      },
+      "checkpoint": "CP-02",
+      "dispatch_us": 68332,
+      "end_step": 10308,
+      "failed": [
+        "R5",
+        "battle",
+        "failure",
+        [
+          -4.22065019607544,
+          -16.1553802490234
+        ],
+        4,
+        "failure"
+      ],
+      "guard": {
+        "begin": 15.1833333333337,
+        "duration": 9.38210909158055,
+        "end_step": 10308,
+        "hp": 4,
+        "integrity": 6,
+        "last_death": 24.5654424249142,
+        "terminal": 24.5654424249142
+      },
+      "hp": 3,
+      "no_live_steps": 163,
+      "reason": "node_destroyed",
+      "resume": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.0,
+          -69.0
+        ],
+        3,
+        ""
+      ],
+      "start_step": 8767
+    },
+    {
+      "battle_steps": {
+        "R4": 370,
+        "R5": 563
+      },
+      "checkpoint": "CP-02",
+      "dispatch_us": 61340,
+      "end_step": 12601,
+      "failed": [
+        "R6",
+        "battle",
+        "failure",
+        [
+          -0.0599722899496555,
+          -36.9996109008789
+        ],
+        0,
+        "failure"
+      ],
+      "guard": {
+        "begin": 15.1833333333337,
+        "duration": 9.38210909158055,
+        "end_step": 12601,
+        "hp": 4,
+        "integrity": 6,
+        "last_death": 24.5654424249142,
+        "terminal": 24.5654424249142
+      },
+      "hp": 3,
+      "no_live_steps": 163,
+      "reason": "player_dead",
+      "resume": [
+        "REST",
+        "passage",
+        "active",
+        [
+          0.0,
+          -69.0
+        ],
+        3,
+        ""
+      ],
+      "start_step": 11060
+    }
+  ],
+  "assertions": 161,
+  "checks": [
+    [
+      "start",
+      "60 Hz physics",
+      true
+    ],
+    [
+      "start",
+      "只用隔离空槽",
+      true
+    ],
+    [
+      "start",
+      "空槽软件入口与禁用状态",
+      true
+    ],
+    [
+      "start",
+      "音量总线、独立写入读回与恢复默认",
+      true
+    ],
+    [
+      "start",
+      "首次真实载入 T1 并交还控制",
+      true
+    ],
+    [
+      "start",
+      "主动暂停战斗",
+      true
+    ],
+    [
+      "teaching",
+      "first shot can finish T1 before enemy fire",
+      true
+    ],
+    [
+      "teaching",
+      "T2 preparation preserves T1 life",
+      true
+    ],
+    [
+      "teaching",
+      "return to cleared T1",
+      true
+    ],
+    [
+      "teaching",
+      "T2 roster HP paid by three and one real hits",
+      true
+    ],
+    [
+      "teaching",
+      "T2 ended by actual hits",
+      true
+    ],
+    [
+      "teaching",
+      "separate teaching marker and required story",
+      true
+    ],
+    [
+      "teaching",
+      "CORRUPTION 来自实际支持中断",
+      true
+    ],
+    [
+      "STORY / CP-01",
+      "通信异常后接管",
+      true
+    ],
+    [
+      "STORY / CP-01",
+      "未记录 CP-01 时 P-01 拒绝传输",
+      true
+    ],
+    [
+      "STORY / CP-01",
+      "CP-01 发布拒绝后的非模态提示、原状态和重试资格",
+      true
+    ],
+    [
+      "STORY / CP-01",
+      "CP-01 在合法交互范围",
+      true
+    ],
+    [
+      "STORY / CP-01",
+      "CP-01 长按回声不发起事务",
+      true
+    ],
+    [
+      "STORY / CP-01",
+      "CP-01 一次按 E 发布并实际修复",
+      true
+    ],
+    [
+      "STORY / CP-01",
+      "CP-01 已记录后再次按 E 不重复收益",
+      true
+    ],
+    [
+      "STORY / CP-01",
+      "CP-01 放行 P-01",
+      true
+    ],
+    [
+      "STORY / CP-01",
+      "transfer keeps the committed slot identity",
+      true
+    ],
+    [
+      "STORY / CP-01",
+      "P-01 established R1 and three enemies",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "three intact I-05",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "enemy deaths alone insufficient",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "H-01 cleaned across closed gate without award",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "independent A only",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "B recursively cleans distant C",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "R1 objective complete",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "H-01 conditional pickup",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "H-01 repeated visit has no extra heal",
+      true
+    ],
+    [
+      "R2 zero",
+      "R2 preparation permits R1 return window",
+      true
+    ],
+    [
+      "R2 zero",
+      "R1 revisited without roster reactivation",
+      true
+    ],
+    [
+      "R2 zero",
+      "R2 I-29 + I-21",
+      true
+    ],
+    [
+      "R2 zero",
+      "R2 optional cleansing zero",
+      true
+    ],
+    [
+      "R2 zero",
+      "H-02 conditional pickup",
+      true
+    ],
+    [
+      "R2 zero",
+      "H-02 repeated visit has no extra heal",
+      true
+    ],
+    [
+      "R2 zero",
+      "H-02 passage leads to R3",
+      true
+    ],
+    [
+      "R2 zero",
+      "walk into L preparation before deployment",
+      true
+    ],
+    [
+      "R2 zero",
+      "return on foot from R3 preparation to peaceful R2",
+      true
+    ],
+    [
+      "R2 zero",
+      "R3 has four necessary actors, eight HP and first full source cycle",
+      true
+    ],
+    [
+      "R3 / REST",
+      "R3 真实受击降至 1 HP",
+      true
+    ],
+    [
+      "R3 / REST",
+      "R3 正式四敌全灭且净化达标",
+      true
+    ],
+    [
+      "R3 / REST",
+      "进入 REST 安全区",
+      true
+    ],
+    [
+      "R3 / REST",
+      "R3 四区条件与源净化实际交接",
+      true
+    ],
+    [
+      "R3 / REST",
+      "CP-02 路过保留待记录和当前存档",
+      true
+    ],
+    [
+      "P-02",
+      "P-02 在重叠处按最近设施抽离，尚未跳过 CP-02",
+      true
+    ],
+    [
+      "P-02",
+      "P-02 真实提交后才登记跳过，旧槽及资源保留",
+      true
+    ],
+    [
+      "P-02",
+      "七名必要敌人部署并封闭名单",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.S-V01",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.S-V02",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.N01",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.WestGun",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.EastGun",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.WestChaser",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.EastChaser",
+      true
+    ],
+    [
+      "R4 real death",
+      "R4 敌弹或子代真实致死",
+      true
+    ],
+    [
+      "R4 real death",
+      "重试实际读回并在同次输入交还控制",
+      true
+    ],
+    [
+      "R4 real death",
+      "恢复实际快照、旧威胁退出",
+      true
+    ],
+    [
+      "R4 real death",
+      "跳过后 CP-01 实际回滚上游与节点",
+      true
+    ],
+    [
+      "R4 real death",
+      "transfer keeps the committed slot identity",
+      true
+    ],
+    [
+      "R4 real death",
+      "P-01 established R1 and three enemies",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "three intact I-05",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "enemy deaths alone insufficient",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "H-01 cleaned across closed gate without award",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "independent A only",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "B recursively cleans distant C",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "R1 objective complete",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "H-01 conditional pickup",
+      true
+    ],
+    [
+      "R1 enemies first",
+      "H-01 repeated visit has no extra heal",
+      true
+    ],
+    [
+      "R2 zero",
+      "R2 preparation permits R1 return window",
+      true
+    ],
+    [
+      "R2 zero",
+      "R1 revisited without roster reactivation",
+      true
+    ],
+    [
+      "R2 zero",
+      "R2 I-29 + I-21",
+      true
+    ],
+    [
+      "R2 zero",
+      "R2 optional cleansing zero",
+      true
+    ],
+    [
+      "R2 zero",
+      "H-02 conditional pickup",
+      true
+    ],
+    [
+      "R2 zero",
+      "H-02 repeated visit has no extra heal",
+      true
+    ],
+    [
+      "R2 zero",
+      "H-02 passage leads to R3",
+      true
+    ],
+    [
+      "R2 zero",
+      "walk into L preparation before deployment",
+      true
+    ],
+    [
+      "R2 zero",
+      "return on foot from R3 preparation to peaceful R2",
+      true
+    ],
+    [
+      "R2 zero",
+      "R3 has four necessary actors, eight HP and first full source cycle",
+      true
+    ],
+    [
+      "R3 / REST",
+      "R3 真实受击降至 1 HP",
+      true
+    ],
+    [
+      "R3 / REST",
+      "R3 正式四敌全灭且净化达标",
+      true
+    ],
+    [
+      "R3 / REST",
+      "进入 REST 安全区",
+      true
+    ],
+    [
+      "R3 / REST",
+      "R3 四区条件与源净化实际交接",
+      true
+    ],
+    [
+      "R3 / REST",
+      "CP-02 在合法交互范围",
+      true
+    ],
+    [
+      "R3 / REST",
+      "CP-02 长按回声不发起事务",
+      true
+    ],
+    [
+      "R3 / REST",
+      "CP-02 一次按 E 发布并实际修复",
+      true
+    ],
+    [
+      "R3 / REST",
+      "CP-02 已记录后再次按 E 不重复收益",
+      true
+    ],
+    [
+      "P-02",
+      "P-02 在重叠处按最近设施抽离，尚未跳过 CP-02",
+      true
+    ],
+    [
+      "P-02",
+      "P-02 真实提交后才登记跳过，旧槽及资源保留",
+      true
+    ],
+    [
+      "P-02",
+      "七名必要敌人部署并封闭名单",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.S-V01",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.S-V02",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.N01",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.WestGun",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.EastGun",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.WestChaser",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.EastChaser",
+      true
+    ],
+    [
+      "P-02",
+      "跳点失败回 CP-01，重过 R1 至 R3 后以 1 HP 修复至 3/5",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "按战术实际生成子代，源死后无预约",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "七名初始及全部实际子代死亡才开门",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "终态后无后续生成",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "H-03 实际领取",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "R5 准备区未启动守护",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "R5 从第一波完整六段开战",
+      true
+    ],
+    [
+      "第一波节点毁坏",
+      "保留节点攻击者至节点实际毁坏",
+      true
+    ],
+    [
+      "第一波节点毁坏",
+      "重试实际读回并在同次输入交还控制",
+      true
+    ],
+    [
+      "第一波节点毁坏",
+      "恢复实际快照、旧威胁退出",
+      true
+    ],
+    [
+      "第一波节点毁坏",
+      "CP-02 恢复后 R1～R3 仍已清、H-03 与 R4 回滚",
+      true
+    ],
+    [
+      "P-02",
+      "P-02 在重叠处按最近设施抽离，尚未跳过 CP-02",
+      true
+    ],
+    [
+      "P-02",
+      "P-02 真实提交后才登记跳过，旧槽及资源保留",
+      true
+    ],
+    [
+      "P-02",
+      "七名必要敌人部署并封闭名单",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.S-V01",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.S-V02",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.N01",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.WestGun",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.EastGun",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.WestChaser",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.EastChaser",
+      true
+    ],
+    [
+      "P-02",
+      "通过 P-02 重新部署、预算及保护完整重建",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "按战术实际生成子代，源死后无预约",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "七名初始及全部实际子代死亡才开门",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "终态后无后续生成",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "H-03 实际领取",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "R5 准备区未启动守护",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "R5 从第一波完整六段开战",
+      true
+    ],
+    [
+      "R5 波次清剿",
+      "全部波次与必要子代清剿后成功 R5",
+      true
+    ],
+    [
+      "R5 波次清剿",
+      "重打守护三波，最后威胁消失即成功",
+      true
+    ],
+    [
+      "LINK-05 / R6",
+      "进入 R6 准备区后 CP-03 仍 ready，可返回",
+      true
+    ],
+    [
+      "LINK-05 / R6",
+      "回返守护保持实际绝对终态",
+      true
+    ],
+    [
+      "LINK-05 / R6",
+      "CP-03 路过保留待记录和当前存档",
+      true
+    ],
+    [
+      "LINK-05 / R6",
+      "R6 准备区可返回",
+      true
+    ],
+    [
+      "LINK-05 / R6",
+      "R6 首次越线后封返",
+      true
+    ],
+    [
+      "LINK-05 / R6",
+      "R6 正式开战封返才登记未记录的 CP-03",
+      true
+    ],
+    [
+      "R6 failure",
+      "R6 真实弹体或追击接触致死",
+      true
+    ],
+    [
+      "R6 failure",
+      "重试实际读回并在同次输入交还控制",
+      true
+    ],
+    [
+      "R6 failure",
+      "重建最近有效档 CP-02",
+      true
+    ],
+    [
+      "R6 failure",
+      "恢复实际快照、旧威胁退出",
+      true
+    ],
+    [
+      "R6 failure",
+      "CP-02 恢复后 R1～R3 仍已清、H-03 与 R4 回滚",
+      true
+    ],
+    [
+      "P-02",
+      "P-02 在重叠处按最近设施抽离，尚未跳过 CP-02",
+      true
+    ],
+    [
+      "P-02",
+      "P-02 真实提交后才登记跳过，旧槽及资源保留",
+      true
+    ],
+    [
+      "P-02",
+      "七名必要敌人部署并封闭名单",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.S-V01",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.S-V02",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.N01",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.WestGun",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.EastGun",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.WestChaser",
+      true
+    ],
+    [
+      "P-02",
+      "初始血量与唯一保护归属 R4.EastChaser",
+      true
+    ],
+    [
+      "P-02",
+      "通过 P-02 重新部署、预算及保护完整重建",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "按战术实际生成子代，源死后无预约",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "七名初始及全部实际子代死亡才开门",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "终态后无后续生成",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "H-03 实际领取",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "R5 准备区未启动守护",
+      true
+    ],
+    [
+      "七敌 R4 suppress",
+      "R5 从第一波完整六段开战",
+      true
+    ],
+    [
+      "R5 波次清剿",
+      "全部波次与必要子代清剿后成功 R5",
+      true
+    ],
+    [
+      "R5 波次清剿",
+      "重打守护三波，最后威胁消失即成功",
+      true
+    ],
+    [
+      "R5 波次清剿",
+      "三次重试分别覆盖上游阵亡、节点毁坏和跳过 CP-03",
+      true
+    ],
+    [
+      "R5 波次清剿",
+      "selected route finished",
+      true
+    ],
+    [
+      "R5 波次清剿",
+      "old room released and resource account closed",
+      true
+    ]
+  ]
+}

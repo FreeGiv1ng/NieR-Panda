@@ -1,0 +1,3641 @@
+{
+  "p5_final-guide_check": {
+    "steps": 1776,
+    "assertions": 38,
+    "display_frames": 10561,
+    "failures": [],
+    "checklist": [
+      "60 Hz physics",
+      "空槽软件入口与禁用状态",
+      "音量总线、独立写入读回与恢复默认",
+      "首次真实载入 T1 并交还控制",
+      "主动暂停战斗",
+      "暂停可查询任务且隐藏随动提示",
+      "first shot can finish T1 before enemy fire",
+      "T2 preparation preserves T1 life",
+      "return to cleared T1",
+      "T2 roster HP paid by three and one real hits",
+      "T2 ended by actual hits",
+      "separate teaching marker and required story",
+      "正常教学显示接管提示时已选第二轨",
+      "CORRUPTION 来自实际支持中断",
+      "通信异常后接管",
+      "未记录 CP-01 时 P-01 拒绝传输",
+      "CP-01 发布拒绝后的非模态提示、原状态和重试资格",
+      "CP-01 在合法交互范围",
+      "CP-01 长按回声不发起事务",
+      "CP-01 一次按 E 发布并实际修复",
+      "CP-01 已记录后再次按 E 不重复收益",
+      "CP-01 放行 P-01",
+      "transfer keeps the committed slot identity",
+      "P-01 established R1 and three enemies",
+      "three intact I-05",
+      "enemy deaths alone insufficient",
+      "H-01 cleaned across closed gate without award",
+      "independent A only",
+      "B recursively cleans distant C",
+      "R1 objective complete",
+      "H-01 conditional pickup",
+      "H-01 repeated visit has no extra heal",
+      "接管、CP-01 和跨区传输后第二轨不重新选择",
+      "首用、检查点与传输提示绑定正确按键",
+      "首次净化随动且仅在可用时显示，暂停和传输中无重复提示",
+      "净化成功后收起，各教学提示限时五秒",
+      "selected route finished",
+      "old room released and resource account closed"
+    ],
+    "phases": [
+      [
+        0,
+        "T1/"
+      ],
+      [
+        1,
+        "T1/battle"
+      ],
+      [
+        26,
+        "T1/clear"
+      ],
+      [
+        149,
+        "T2/prepare"
+      ],
+      [
+        178,
+        "T1/clear"
+      ],
+      [
+        271,
+        "T2/prepare"
+      ],
+      [
+        287,
+        "T2/battle"
+      ],
+      [
+        593,
+        "T2/clear"
+      ],
+      [
+        715,
+        "STORY/story"
+      ],
+      [
+        716,
+        "STORY/passage"
+      ],
+      [
+        860,
+        "STORY/extract"
+      ],
+      [
+        885,
+        "R1/extract"
+      ],
+      [
+        886,
+        "R1/reconstruct"
+      ],
+      [
+        913,
+        "R1/prepare"
+      ],
+      [
+        914,
+        "R1/battle"
+      ],
+      [
+        1503,
+        "R1/clear"
+      ],
+      [
+        1597,
+        "LINK-02/passage"
+      ]
+    ],
+    "observations": [
+      {
+        "actual": null,
+        "case": "teaching",
+        "check": "正常教学显示接管提示时已选第二轨",
+        "passed": true
+      }
+    ]
+  },
+  "p5_wave2-recovery_check": {
+    "steps": 1010,
+    "assertions": 28,
+    "display_frames": 7361,
+    "failures": [],
+    "checklist": [
+      "60 Hz physics",
+      "仅在独立输出目录内创建新的试档",
+      "复制实际发布的 CP-BOSS 独立试档",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "正式退出确认已打开",
+      "W1-R02 真实死亡取消退出保留失败界面",
+      "暂移隔离试档记录以触发真实读取失败",
+      "W1-R03 拒绝恢复保留失败、反馈和当前房间",
+      "恢复试档二进制且指纹一致",
+      "有效恢复保留六格、存档并解绑旧会话",
+      "正式退出确认已打开",
+      "W1-R01 恢复后未经 Esc 直接关闭并取消，正常移动且无旧失败窗口",
+      "正式退出确认已打开",
+      "普通 Esc 暂停取消退出后仍暂停",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "P5-W2-01 暂移整个隔离试档目录",
+      "P5-W2-01 空槽拒绝恢复且保留死态",
+      "正式退出确认已打开",
+      "P5-W2-01 取消退出仍可重新执行，未创建替代档",
+      "P5-W2-01 恢复原目录，记录与指纹一致",
+      "同一进程再次真实死亡、重新执行并继续",
+      "P5-W2-01 CP-BOSS 恢复后重新移动，原档未改写",
+      "selected route finished",
+      "old room released and resource account closed"
+    ],
+    "phases": [
+      [
+        0,
+        "ACCESS/"
+      ],
+      [
+        1,
+        "ACCESS/boundary"
+      ],
+      [
+        93,
+        "B/prepare"
+      ],
+      [
+        113,
+        "B/boss_intro"
+      ],
+      [
+        135,
+        "B/battle"
+      ],
+      [
+        489,
+        "ACCESS/battle"
+      ],
+      [
+        490,
+        "ACCESS/boundary"
+      ],
+      [
+        602,
+        "B/prepare"
+      ],
+      [
+        622,
+        "B/boss_intro"
+      ],
+      [
+        644,
+        "B/battle"
+      ],
+      [
+        998,
+        "ACCESS/battle"
+      ],
+      [
+        999,
+        "ACCESS/boundary"
+      ]
+    ],
+    "observations": [
+      {
+        "actual": {
+          "dpi": 96,
+          "failure": "",
+          "feedback": "",
+          "generation": 2,
+          "hp": 6,
+          "max_hp": 6,
+          "page": "",
+          "position": [
+            0.9750000834465027,
+            1.5
+          ],
+          "room": "ACCESS",
+          "suspended": false
+        },
+        "case": "CORE ACCESS → B",
+        "check": "W1-R01 恢复后未经 Esc 直接关闭并取消，正常移动且无旧失败窗口",
+        "passed": true
+      },
+      {
+        "actual": null,
+        "case": "CORE ACCESS → B",
+        "check": "P5-W2-01 恢复原目录，记录与指纹一致",
+        "passed": true
+      }
+    ]
+  },
+  "p5_wave2-route-all-retry": {
+    "steps": 15090,
+    "assertions": 154,
+    "display_frames": 21465,
+    "failures": [],
+    "checklist": [
+      "60 Hz physics",
+      "空槽软件入口与禁用状态",
+      "音量总线、独立写入读回与恢复默认",
+      "首次真实载入 T1 并交还控制",
+      "主动暂停战斗",
+      "first shot can finish T1 before enemy fire",
+      "T2 preparation preserves T1 life",
+      "return to cleared T1",
+      "T2 roster HP paid by three and one real hits",
+      "T2 ended by actual hits",
+      "separate teaching marker and required story",
+      "CORRUPTION 来自实际支持中断",
+      "通信异常后接管",
+      "未记录 CP-01 时 P-01 拒绝传输",
+      "CP-01 发布拒绝后的非模态提示、原状态和重试资格",
+      "CP-01 在合法交互范围",
+      "CP-01 长按回声不发起事务",
+      "CP-01 一次按 E 发布并实际修复",
+      "CP-01 已记录后再次按 E 不重复收益",
+      "CP-01 放行 P-01",
+      "transfer keeps the committed slot identity",
+      "P-01 established R1 and three enemies",
+      "three intact I-05",
+      "enemy deaths alone insufficient",
+      "H-01 cleaned across closed gate without award",
+      "independent A only",
+      "B recursively cleans distant C",
+      "R1 objective complete",
+      "H-01 conditional pickup",
+      "H-01 repeated visit has no extra heal",
+      "R2 preparation permits R1 return window",
+      "R1 revisited without roster reactivation",
+      "R2 I-29 + I-21",
+      "R2 optional cleansing zero",
+      "H-02 conditional pickup",
+      "H-02 repeated visit has no extra heal",
+      "H-02 passage leads to R3",
+      "walk into L preparation before deployment",
+      "return on foot from R3 preparation to peaceful R2",
+      "R3 has four necessary actors, eight HP and first full source cycle",
+      "R3 真实受击降至 1 HP",
+      "R3 正式四敌全灭且净化达标",
+      "进入 REST 安全区",
+      "R3 四区条件与源净化实际交接",
+      "CP-02 在合法交互范围",
+      "CP-02 长按回声不发起事务",
+      "CP-02 一次按 E 发布并实际修复",
+      "CP-02 已记录后再次按 E 不重复收益",
+      "P-02 在重叠处按最近设施抽离，尚未跳过 CP-02",
+      "P-02 抽离期间重复 E 与 Esc 不重复出发或暂停",
+      "P-02 真实提交后才登记跳过，旧槽及资源保留",
+      "七名必要敌人部署并封闭名单",
+      "初始血量与唯一保护归属 R4.S-V01",
+      "初始血量与唯一保护归属 R4.S-V02",
+      "初始血量与唯一保护归属 R4.N01",
+      "初始血量与唯一保护归属 R4.WestGun",
+      "初始血量与唯一保护归属 R4.EastGun",
+      "初始血量与唯一保护归属 R4.WestChaser",
+      "初始血量与唯一保护归属 R4.EastChaser",
+      "按战术实际生成子代，源死后无预约",
+      "七名初始及全部实际子代死亡才开门",
+      "终态后无后续生成",
+      "H-03 实际领取",
+      "R5 准备区未启动守护",
+      "R5 从第一波完整六段开战",
+      "全部波次与必要子代清剿后成功 R5",
+      "侧向进入独立准备区",
+      "东侧两波启动，容量尚未领取",
+      "全部波次与必要子代清剿后成功 R5-S",
+      "清场净化后可自主领取",
+      "实际接近发放一次当前与容量各一",
+      "支线清场后原路回访保持状态",
+      "重复靠近无二次扩容",
+      "原路返回已完成守护",
+      "进入 R6 准备区后 CP-03 仍 ready，可返回",
+      "回返守护保持实际绝对终态",
+      "CP-03 在合法交互范围",
+      "CP-03 长按回声不发起事务",
+      "CP-03 一次按 E 发布并实际修复",
+      "CP-03 已记录后再次按 E 不重复收益",
+      "CP-03 保留真实三波守护终态",
+      "R6 准备区可返回",
+      "R6 首次越线后封返",
+      "R6 正式开战封返才登记未记录的 CP-03",
+      "R6 真实弹体或追击接触致死",
+      "重建最近有效档 CP-03",
+      "CP03 重建的守护任务无新敌、节点伤害或供能",
+      "R6 准备区可返回",
+      "R6 首次越线后封返",
+      "已保存 F 权益与第六格随真实死亡恢复",
+      "七敌 R6 实际入场与全程选择",
+      "R6 实际保护关系",
+      "R6 实际子代与全部必要目标清场",
+      "传输抽离锁定输入",
+      "CORE ACCESS 单向重组继承生命能量、冷却与世界",
+      "旧房间、战斗、部署器已释放且旧账户已关闭",
+      "安全入口恢复控制，无反向传输、Boss 检查点或胜利",
+      "CP-BOSS 发布前实体门保持关闭",
+      "CP-BOSS 在合法交互范围",
+      "CP-BOSS 长按回声不发起事务",
+      "CP-BOSS 一次按 E 发布并实际修复",
+      "CP-BOSS 已记录后再次按 E 不重复收益",
+      "真实 CP-BOSS 发布后开门",
+      "保存实际发布的战前二进制供独立进程继续",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "真胜利先锁定、真实根净化、再显示报告",
+      "自然／重复跳过都只开一次报告且世界结果相同",
+      "真实胜利及根净化独立于完成档发布",
+      "终局重写仅执行一次持久化",
+      "本次成功战斗按阶段实际执行 B01",
+      "本次成功战斗按阶段实际执行 B02",
+      "本次成功战斗按阶段实际执行 B03",
+      "本次成功战斗按阶段实际执行 B04a",
+      "本次成功战斗按阶段实际执行 B04b",
+      "本次成功战斗按阶段实际执行 charge",
+      "本次成功战斗按阶段实际执行 lock",
+      "本次成功战斗按阶段实际执行 B05",
+      "连续三阶段真实击败、根净化及同槽发布",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式整战完成 33 弹实发且锁线后实际横移躲避",
+      "四区九房、三次单向传输及唯一胜利",
+      "完成档包括未加载房间，全根净化并清理威胁，完成页隔离输入",
+      "保存实际发布的完成档供独立复核",
+      "真实胜利进入正式报告",
+      "返回软件释放房间和资源账号，完成档禁用继续",
+      "由真实完成档重开正式报告",
+      "整线真实事件驱动且表现池释放",
+      "真实整线音效、四区环境音、正式音乐缺轨与范围清理",
+      "B05 蓄力、锁线、实发各一次，11 轮合用持续发射声",
+      "selected route finished",
+      "old room released and resource account closed"
+    ],
+    "phases": [
+      [
+        0,
+        "T1/"
+      ],
+      [
+        1,
+        "T1/battle"
+      ],
+      [
+        23,
+        "T1/clear"
+      ],
+      [
+        128,
+        "T2/prepare"
+      ],
+      [
+        157,
+        "T1/clear"
+      ],
+      [
+        250,
+        "T2/prepare"
+      ],
+      [
+        266,
+        "T2/battle"
+      ],
+      [
+        572,
+        "T2/clear"
+      ],
+      [
+        694,
+        "STORY/story"
+      ],
+      [
+        695,
+        "STORY/passage"
+      ],
+      [
+        839,
+        "STORY/extract"
+      ],
+      [
+        864,
+        "R1/extract"
+      ],
+      [
+        865,
+        "R1/reconstruct"
+      ],
+      [
+        892,
+        "R1/prepare"
+      ],
+      [
+        893,
+        "R1/battle"
+      ],
+      [
+        1482,
+        "R1/clear"
+      ],
+      [
+        1576,
+        "LINK-02/passage"
+      ],
+      [
+        1789,
+        "R2/prepare"
+      ],
+      [
+        1816,
+        "LINK-02/passage"
+      ],
+      [
+        1856,
+        "R1/clear"
+      ],
+      [
+        1883,
+        "LINK-02/passage"
+      ],
+      [
+        1923,
+        "R2/prepare"
+      ],
+      [
+        1939,
+        "R2/battle"
+      ],
+      [
+        2060,
+        "R2/clear"
+      ],
+      [
+        2159,
+        "LINK-03/passage"
+      ],
+      [
+        2401,
+        "R3/prepare"
+      ],
+      [
+        2428,
+        "LINK-03/passage"
+      ],
+      [
+        2468,
+        "R2/clear"
+      ],
+      [
+        2491,
+        "LINK-03/passage"
+      ],
+      [
+        2531,
+        "R3/prepare"
+      ],
+      [
+        2547,
+        "R3/battle"
+      ],
+      [
+        3441,
+        "R3/clear"
+      ],
+      [
+        3611,
+        "REST/passage"
+      ],
+      [
+        3689,
+        "REST/extract"
+      ],
+      [
+        3714,
+        "R4/extract"
+      ],
+      [
+        3715,
+        "R4/reconstruct"
+      ],
+      [
+        3742,
+        "R4/prepare"
+      ],
+      [
+        3743,
+        "R4/battle"
+      ],
+      [
+        4113,
+        "R4/clear"
+      ],
+      [
+        4437,
+        "LINK-04/passage"
+      ],
+      [
+        4567,
+        "R5/prepare"
+      ],
+      [
+        4599,
+        "LINK-04/passage"
+      ],
+      [
+        4632,
+        "R5/prepare"
+      ],
+      [
+        4653,
+        "R5/battle"
+      ],
+      [
+        5216,
+        "R5/clear"
+      ],
+      [
+        5420,
+        "R5-S/prepare"
+      ],
+      [
+        5445,
+        "R5/clear"
+      ],
+      [
+        5474,
+        "R5-S/prepare"
+      ],
+      [
+        5494,
+        "R5-S/battle"
+      ],
+      [
+        5922,
+        "R5-S/clear"
+      ],
+      [
+        6135,
+        "R5/clear"
+      ],
+      [
+        6167,
+        "R5-S/clear"
+      ],
+      [
+        6399,
+        "R5/clear"
+      ],
+      [
+        6616,
+        "LINK-05/passage"
+      ],
+      [
+        6653,
+        "R6/prepare"
+      ],
+      [
+        6685,
+        "LINK-05/passage"
+      ],
+      [
+        6717,
+        "R5/clear"
+      ],
+      [
+        6749,
+        "LINK-05/passage"
+      ],
+      [
+        6781,
+        "R6/prepare"
+      ],
+      [
+        6813,
+        "LINK-05/passage"
+      ],
+      [
+        6869,
+        "R6/prepare"
+      ],
+      [
+        6885,
+        "R6/battle"
+      ],
+      [
+        7374,
+        "LINK-05/battle"
+      ],
+      [
+        7374,
+        "LINK-05/passage"
+      ],
+      [
+        7391,
+        "R5/clear"
+      ],
+      [
+        7504,
+        "LINK-05/passage"
+      ],
+      [
+        7536,
+        "R6/prepare"
+      ],
+      [
+        7567,
+        "LINK-05/passage"
+      ],
+      [
+        7624,
+        "R6/prepare"
+      ],
+      [
+        7640,
+        "R6/battle"
+      ],
+      [
+        8156,
+        "R6/clear"
+      ],
+      [
+        8283,
+        "R6/extract"
+      ],
+      [
+        8308,
+        "ACCESS/extract"
+      ],
+      [
+        8309,
+        "ACCESS/reconstruct"
+      ],
+      [
+        8336,
+        "ACCESS/boundary"
+      ],
+      [
+        8532,
+        "B/prepare"
+      ],
+      [
+        8552,
+        "B/boss_intro"
+      ],
+      [
+        8673,
+        "B/battle"
+      ],
+      [
+        15079,
+        "B/victory"
+      ]
+    ],
+    "visited": [
+      "ACCESS",
+      "B",
+      "LINK-02",
+      "LINK-03",
+      "LINK-04",
+      "LINK-05",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R5-S",
+      "R6",
+      "REST",
+      "STORY",
+      "T1",
+      "T2"
+    ],
+    "saves": [
+      "CP-01",
+      "CP-02",
+      "CP-03",
+      "CP-BOSS"
+    ],
+    "skips": [],
+    "transfers": [
+      "P-01",
+      "P-02",
+      "P-03"
+    ],
+    "generation": 5,
+    "capacity": 6,
+    "hp": 5,
+    "energy": 1.49773629385718,
+    "player_at_phases": [
+      [
+        1,
+        6,
+        82.99999999999947
+      ],
+      [
+        2,
+        6,
+        0.9999999999969589
+      ],
+      [
+        3,
+        6,
+        1.0666666666387314
+      ]
+    ],
+    "terminal_at": {
+      "R1": 9.816666666666734,
+      "R2": 19.465337610244926,
+      "R3": 42.46666666666554,
+      "R4": 6.177367332267958,
+      "R5": 24.565442424914217,
+      "R5-S": 36.325153454664104,
+      "R6": 13.032635386715532,
+      "T1": 0.3719791616375289,
+      "T2": 9.519559816958914
+    },
+    "sha256": "cf66c0e67355ae84c3efa093b3b2eb78896a6f656949e4e7d0c370a7827dcc04",
+    "observations": [
+      {
+        "actual": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.38210909158055,
+          "end": 24.565442424914217,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            4,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 15.183333333333668,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "case": "R5 波次清剿",
+        "check": "全部波次与必要子代清剿后成功 R5",
+        "passed": true
+      },
+      {
+        "actual": {
+          "card": "R5-S",
+          "copy_count": 0,
+          "duration": 7.09182012133115,
+          "end": 36.325153454664104,
+          "initial": 11,
+          "integrity": 6,
+          "life": [
+            4,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "goals_completed",
+          "required": [
+            "R5-S.W1.1",
+            "R5-S.W1.2",
+            "R5-S.W1.3",
+            "R5-S.W1.5",
+            "R5-S.W1.4",
+            "R5-S.W2.1",
+            "R5-S.W2.2",
+            "R5-S.W2.3",
+            "R5-S.W2.4",
+            "R5-S.W2.5",
+            "R5-S.W2.6"
+          ],
+          "start": 29.233333333332954,
+          "waves": [
+            1,
+            2
+          ]
+        },
+        "case": "R5-S 波次清剿",
+        "check": "全部波次与必要子代清剿后成功 R5-S",
+        "passed": true
+      },
+      {
+        "actual": [
+          [
+            "LINK-05",
+            "passage",
+            "active",
+            [
+              0.0,
+              -32.0
+            ],
+            6,
+            ""
+          ],
+          "925d61ad298cad161ed0e95d454eac4f597636ab31253f9c8d8446a78d42deba"
+        ],
+        "case": "R6 failure",
+        "check": "重建最近有效档 CP-03",
+        "passed": true
+      },
+      {
+        "actual": [
+          "R6",
+          "battle",
+          "active",
+          [
+            0.0,
+            -36.560001373291016
+          ],
+          6,
+          ""
+        ],
+        "case": "R6 failure",
+        "check": "已保存 F 权益与第六格随真实死亡恢复",
+        "passed": true
+      },
+      {
+        "actual": [
+          6,
+          [
+            "R6",
+            "battle",
+            "active",
+            [
+              0.0,
+              -36.560001373291016
+            ],
+            6,
+            ""
+          ]
+        ],
+        "case": "R6 failure",
+        "check": "七敌 R6 实际入场与全程选择",
+        "passed": true
+      },
+      {
+        "actual": {
+          "ambience": {
+            "AMB-01": 1,
+            "AMB-02": 1,
+            "AMB-03": 2,
+            "AMB-04": 1
+          },
+          "driver": "Dummy",
+          "families": {
+            "SA-01": 425,
+            "SA-02": 146,
+            "SA-03": 319,
+            "SA-04": 140,
+            "SA-05": 1,
+            "SA-06": 20,
+            "SA-07": 4,
+            "SA-09": 29,
+            "SA-10": 31,
+            "SA-11": 15,
+            "SA-12": 5
+          },
+          "limited": 64,
+          "mix_hz": 44100.0,
+          "music": {
+            "MUSIC-01": 2,
+            "MUSIC-02": 1,
+            "MUSIC-03": 1
+          },
+          "peak": 5,
+          "played": {
+            "b05": 2,
+            "block": 6,
+            "cancel": 86,
+            "charge": 3,
+            "clean": 9,
+            "commit": 4,
+            "dash": 1,
+            "enemy": 141,
+            "failure": 1,
+            "final": 1,
+            "fragment": 54,
+            "graze": 4,
+            "hit": 276,
+            "hurt": 11,
+            "lock": 2,
+            "low_life": 2,
+            "node": 25,
+            "phase": 5,
+            "pulse": 11,
+            "repair": 2,
+            "report": 1,
+            "shot": 425,
+            "story": 1,
+            "transfer_in": 4,
+            "transfer_out": 3,
+            "ui": 5,
+            "wall": 37,
+            "warning": 13
+          },
+          "steals": 1
+        },
+        "case": "P5-D 真实事件呈现覆盖",
+        "check": "真实整线音效、四区环境音、正式音乐缺轨与范围清理",
+        "passed": true
+      }
+    ]
+  },
+  "p5_wave2-route-omit": {
+    "steps": 12856,
+    "assertions": 134,
+    "display_frames": 20705,
+    "failures": [],
+    "checklist": [
+      "60 Hz physics",
+      "空槽软件入口与禁用状态",
+      "音量总线、独立写入读回与恢复默认",
+      "首次真实载入 T1 并交还控制",
+      "主动暂停战斗",
+      "first shot can finish T1 before enemy fire",
+      "T2 preparation preserves T1 life",
+      "return to cleared T1",
+      "T2 roster HP paid by three and one real hits",
+      "T2 ended by actual hits",
+      "separate teaching marker and required story",
+      "CORRUPTION 来自实际支持中断",
+      "通信异常后接管",
+      "未记录 CP-01 时 P-01 拒绝传输",
+      "CP-01 发布拒绝后的非模态提示、原状态和重试资格",
+      "CP-01 在合法交互范围",
+      "CP-01 长按回声不发起事务",
+      "CP-01 一次按 E 发布并实际修复",
+      "CP-01 已记录后再次按 E 不重复收益",
+      "CP-01 放行 P-01",
+      "transfer keeps the committed slot identity",
+      "P-01 established R1 and three enemies",
+      "three intact I-05",
+      "enemy deaths alone insufficient",
+      "H-01 cleaned across closed gate without award",
+      "independent A only",
+      "B recursively cleans distant C",
+      "R1 objective complete",
+      "H-01 conditional pickup",
+      "H-01 repeated visit has no extra heal",
+      "R2 preparation permits R1 return window",
+      "R1 revisited without roster reactivation",
+      "R2 I-29 + I-21",
+      "R2 optional cleansing zero",
+      "H-02 conditional pickup",
+      "H-02 repeated visit has no extra heal",
+      "H-02 passage leads to R3",
+      "walk into L preparation before deployment",
+      "return on foot from R3 preparation to peaceful R2",
+      "R3 has four necessary actors, eight HP and first full source cycle",
+      "R3 真实受击降至 1 HP",
+      "R3 正式四敌全灭且净化达标",
+      "进入 REST 安全区",
+      "R3 四区条件与源净化实际交接",
+      "CP-02 路过保留待记录和当前存档",
+      "P-02 在重叠处按最近设施抽离，尚未跳过 CP-02",
+      "P-02 抽离期间重复 E 与 Esc 不重复出发或暂停",
+      "P-02 真实提交后才登记跳过，旧槽及资源保留",
+      "七名必要敌人部署并封闭名单",
+      "初始血量与唯一保护归属 R4.S-V01",
+      "初始血量与唯一保护归属 R4.S-V02",
+      "初始血量与唯一保护归属 R4.N01",
+      "初始血量与唯一保护归属 R4.WestGun",
+      "初始血量与唯一保护归属 R4.EastGun",
+      "初始血量与唯一保护归属 R4.WestChaser",
+      "初始血量与唯一保护归属 R4.EastChaser",
+      "按战术实际生成子代，源死后无预约",
+      "存活必要子代仍闭锁门",
+      "七名初始及全部实际子代死亡才开门",
+      "终态后无后续生成",
+      "H-03 实际领取",
+      "R5 准备区未启动守护",
+      "R5 从第一波完整六段开战",
+      "全部波次与必要子代清剿后成功 R5",
+      "进入 R6 准备区后 CP-03 仍 ready，可返回",
+      "回返守护保持实际绝对终态",
+      "CP-03 路过保留待记录和当前存档",
+      "R6 准备区可返回",
+      "R6 首次越线后封返",
+      "R6 正式开战封返才登记未记录的 CP-03",
+      "七敌 R6 实际入场与全程选择",
+      "R6 实际保护关系",
+      "R6 实际子代与全部必要目标清场",
+      "传输抽离锁定输入",
+      "CORE ACCESS 单向重组继承生命能量、冷却与世界",
+      "旧房间、战斗、部署器已释放且旧账户已关闭",
+      "安全入口恢复控制，无反向传输、Boss 检查点或胜利",
+      "CP-BOSS 发布前实体门保持关闭",
+      "CP-BOSS 在合法交互范围",
+      "CP-BOSS 长按回声不发起事务",
+      "CP-BOSS 一次按 E 发布并实际修复",
+      "CP-BOSS 已记录后再次按 E 不重复收益",
+      "真实 CP-BOSS 发布后开门",
+      "保存实际发布的战前二进制供独立进程继续",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "真胜利先锁定、真实根净化、再显示报告",
+      "自然／重复跳过都只开一次报告且世界结果相同",
+      "真实胜利及根净化独立于完成档发布",
+      "终局重写仅执行一次持久化",
+      "本次成功战斗按阶段实际执行 B01",
+      "本次成功战斗按阶段实际执行 B02",
+      "本次成功战斗按阶段实际执行 B03",
+      "本次成功战斗按阶段实际执行 B04a",
+      "本次成功战斗按阶段实际执行 B04b",
+      "本次成功战斗按阶段实际执行 charge",
+      "本次成功战斗按阶段实际执行 lock",
+      "本次成功战斗按阶段实际执行 B05",
+      "连续三阶段真实击败、根净化及同槽发布",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式整战完成 33 弹实发且锁线后实际横移躲避",
+      "四区九房、三次单向传输及唯一胜利",
+      "完成档包括未加载房间，全根净化并清理威胁，完成页隔离输入",
+      "保存实际发布的完成档供独立复核",
+      "真实胜利进入正式报告",
+      "返回软件释放房间和资源账号，完成档禁用继续",
+      "由真实完成档重开正式报告",
+      "整线真实事件驱动且表现池释放",
+      "真实整线音效、四区环境音、正式音乐缺轨与范围清理",
+      "B05 蓄力、锁线、实发各一次，11 轮合用持续发射声",
+      "selected route finished",
+      "old room released and resource account closed"
+    ],
+    "phases": [
+      [
+        0,
+        "T1/"
+      ],
+      [
+        1,
+        "T1/battle"
+      ],
+      [
+        23,
+        "T1/clear"
+      ],
+      [
+        128,
+        "T2/prepare"
+      ],
+      [
+        157,
+        "T1/clear"
+      ],
+      [
+        250,
+        "T2/prepare"
+      ],
+      [
+        266,
+        "T2/battle"
+      ],
+      [
+        572,
+        "T2/clear"
+      ],
+      [
+        694,
+        "STORY/story"
+      ],
+      [
+        695,
+        "STORY/passage"
+      ],
+      [
+        839,
+        "STORY/extract"
+      ],
+      [
+        864,
+        "R1/extract"
+      ],
+      [
+        865,
+        "R1/reconstruct"
+      ],
+      [
+        892,
+        "R1/prepare"
+      ],
+      [
+        893,
+        "R1/battle"
+      ],
+      [
+        1482,
+        "R1/clear"
+      ],
+      [
+        1576,
+        "LINK-02/passage"
+      ],
+      [
+        1789,
+        "R2/prepare"
+      ],
+      [
+        1816,
+        "LINK-02/passage"
+      ],
+      [
+        1856,
+        "R1/clear"
+      ],
+      [
+        1883,
+        "LINK-02/passage"
+      ],
+      [
+        1923,
+        "R2/prepare"
+      ],
+      [
+        1939,
+        "R2/battle"
+      ],
+      [
+        2060,
+        "R2/clear"
+      ],
+      [
+        2159,
+        "LINK-03/passage"
+      ],
+      [
+        2401,
+        "R3/prepare"
+      ],
+      [
+        2428,
+        "LINK-03/passage"
+      ],
+      [
+        2468,
+        "R2/clear"
+      ],
+      [
+        2491,
+        "LINK-03/passage"
+      ],
+      [
+        2531,
+        "R3/prepare"
+      ],
+      [
+        2547,
+        "R3/battle"
+      ],
+      [
+        3441,
+        "R3/clear"
+      ],
+      [
+        3611,
+        "REST/passage"
+      ],
+      [
+        3689,
+        "REST/extract"
+      ],
+      [
+        3714,
+        "R4/extract"
+      ],
+      [
+        3715,
+        "R4/reconstruct"
+      ],
+      [
+        3742,
+        "R4/prepare"
+      ],
+      [
+        3743,
+        "R4/battle"
+      ],
+      [
+        4097,
+        "R4/clear"
+      ],
+      [
+        4421,
+        "LINK-04/passage"
+      ],
+      [
+        4551,
+        "R5/prepare"
+      ],
+      [
+        4583,
+        "LINK-04/passage"
+      ],
+      [
+        4616,
+        "R5/prepare"
+      ],
+      [
+        4637,
+        "R5/battle"
+      ],
+      [
+        5200,
+        "R5/clear"
+      ],
+      [
+        5317,
+        "LINK-05/passage"
+      ],
+      [
+        5352,
+        "R6/prepare"
+      ],
+      [
+        5383,
+        "LINK-05/passage"
+      ],
+      [
+        5415,
+        "R5/clear"
+      ],
+      [
+        5448,
+        "LINK-05/passage"
+      ],
+      [
+        5480,
+        "R6/prepare"
+      ],
+      [
+        5511,
+        "LINK-05/passage"
+      ],
+      [
+        5568,
+        "R6/prepare"
+      ],
+      [
+        5584,
+        "R6/battle"
+      ],
+      [
+        5937,
+        "R6/clear"
+      ],
+      [
+        6049,
+        "R6/extract"
+      ],
+      [
+        6074,
+        "ACCESS/extract"
+      ],
+      [
+        6075,
+        "ACCESS/reconstruct"
+      ],
+      [
+        6102,
+        "ACCESS/boundary"
+      ],
+      [
+        6298,
+        "B/prepare"
+      ],
+      [
+        6318,
+        "B/boss_intro"
+      ],
+      [
+        6439,
+        "B/battle"
+      ],
+      [
+        12845,
+        "B/victory"
+      ]
+    ],
+    "visited": [
+      "ACCESS",
+      "B",
+      "LINK-02",
+      "LINK-03",
+      "LINK-04",
+      "LINK-05",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "REST",
+      "STORY",
+      "T1",
+      "T2"
+    ],
+    "saves": [
+      "CP-01",
+      "CP-BOSS"
+    ],
+    "skips": [
+      [
+        "CP-02",
+        "R4",
+        "extract",
+        0.0
+      ],
+      [
+        "CP-03",
+        "R6",
+        "battle",
+        30.699999999999537
+      ]
+    ],
+    "transfers": [
+      "P-01",
+      "P-02",
+      "P-03"
+    ],
+    "generation": 3,
+    "capacity": 5,
+    "hp": 4,
+    "energy": 1.49773629385718,
+    "player_at_phases": [
+      [
+        1,
+        5,
+        82.99999999999947
+      ],
+      [
+        2,
+        5,
+        0.9999999999969589
+      ],
+      [
+        3,
+        5,
+        1.0666666666387314
+      ]
+    ],
+    "terminal_at": {
+      "R1": 9.816666666666734,
+      "R2": 19.465337610244926,
+      "R3": 42.46666666666554,
+      "R4": 5.916046096102474,
+      "R5": 24.298775758247565,
+      "R6": 36.58102836920173,
+      "T1": 0.3719791616375289,
+      "T2": 9.519559816958914
+    },
+    "sha256": "20a926b6b1596124fdc3ee8debd4a6395425be153453eab1e3365cb3e9f77ad4",
+    "observations": [
+      {
+        "actual": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.382109091580578,
+          "end": 24.298775758247565,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            2,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 14.916666666666988,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "case": "R5 波次清剿",
+        "check": "全部波次与必要子代清剿后成功 R5",
+        "passed": true
+      },
+      {
+        "actual": [
+          2,
+          [
+            "R6",
+            "battle",
+            "active",
+            [
+              -0.05997228994965553,
+              -36.559608459472656
+            ],
+            2,
+            ""
+          ]
+        ],
+        "case": "LINK-05 / R6",
+        "check": "七敌 R6 实际入场与全程选择",
+        "passed": true
+      },
+      {
+        "actual": {
+          "ambience": {
+            "AMB-01": 1,
+            "AMB-02": 1,
+            "AMB-03": 1,
+            "AMB-04": 1
+          },
+          "driver": "Dummy",
+          "families": {
+            "SA-01": 402,
+            "SA-02": 121,
+            "SA-03": 300,
+            "SA-04": 123,
+            "SA-05": 1,
+            "SA-06": 16,
+            "SA-07": 5,
+            "SA-09": 19,
+            "SA-10": 20,
+            "SA-11": 14,
+            "SA-12": 4
+          },
+          "limited": 45,
+          "mix_hz": 44100.0,
+          "music": {
+            "MUSIC-01": 2,
+            "MUSIC-02": 1,
+            "MUSIC-03": 1
+          },
+          "peak": 6,
+          "played": {
+            "b05": 2,
+            "block": 7,
+            "cancel": 81,
+            "charge": 3,
+            "clean": 7,
+            "commit": 2,
+            "dash": 1,
+            "enemy": 116,
+            "final": 1,
+            "fragment": 42,
+            "graze": 5,
+            "hit": 256,
+            "hurt": 6,
+            "lock": 2,
+            "low_life": 2,
+            "node": 17,
+            "phase": 5,
+            "pulse": 9,
+            "repair": 1,
+            "report": 1,
+            "shot": 402,
+            "story": 1,
+            "transfer_in": 3,
+            "transfer_out": 3,
+            "ui": 4,
+            "wall": 37,
+            "warning": 9
+          },
+          "steals": 0
+        },
+        "case": "P5-D 真实事件呈现覆盖",
+        "check": "真实整线音效、四区环境音、正式音乐缺轨与范围清理",
+        "passed": true
+      }
+    ]
+  },
+  "p5_wave2-route-reinfection": {
+    "steps": 3305,
+    "assertions": 50,
+    "display_frames": 9670,
+    "failures": [],
+    "checklist": [
+      "60 Hz physics",
+      "空槽软件入口与禁用状态",
+      "音量总线、独立写入读回与恢复默认",
+      "首次真实载入 T1 并交还控制",
+      "主动暂停战斗",
+      "first shot can finish T1 before enemy fire",
+      "T2 preparation preserves T1 life",
+      "return to cleared T1",
+      "T2 roster HP paid by three and one real hits",
+      "T2 ended by actual hits",
+      "separate teaching marker and required story",
+      "CORRUPTION 来自实际支持中断",
+      "通信异常后接管",
+      "未记录 CP-01 时 P-01 拒绝传输",
+      "CP-01 发布拒绝后的非模态提示、原状态和重试资格",
+      "CP-01 在合法交互范围",
+      "CP-01 长按回声不发起事务",
+      "CP-01 一次按 E 发布并实际修复",
+      "CP-01 已记录后再次按 E 不重复收益",
+      "CP-01 放行 P-01",
+      "transfer keeps the committed slot identity",
+      "P-01 established R1 and three enemies",
+      "three intact I-05",
+      "enemy deaths alone insufficient",
+      "H-01 cleaned across closed gate without award",
+      "independent A only",
+      "B recursively cleans distant C",
+      "R1 objective complete",
+      "H-01 conditional pickup",
+      "H-01 repeated visit has no extra heal",
+      "R2 preparation permits R1 return window",
+      "R1 revisited without roster reactivation",
+      "R2 I-29 + I-21",
+      "R2 optional cleansing zero",
+      "H-02 conditional pickup",
+      "H-02 repeated visit has no extra heal",
+      "H-02 passage leads to R3",
+      "walk into L preparation before deployment",
+      "return on foot from R3 preparation to peaceful R2",
+      "R3 has four necessary actors, eight HP and first full source cycle",
+      "both upstream stations actually consumed on this run",
+      "west pulse leaves source live under fire",
+      "actual warning and propagation restore west templates under fire",
+      "R3 actual lethal contact",
+      "R3 retry restores live state",
+      "CP-01 rebuild rolls back R1-R3, both stations and unsaved purification",
+      "真实回染发生且效果在失败恢复后释放",
+      "真实再感染同时播放效果音，R3 战败后停止战斗声",
+      "selected route finished",
+      "old room released and resource account closed"
+    ],
+    "phases": [
+      [
+        0,
+        "T1/"
+      ],
+      [
+        1,
+        "T1/battle"
+      ],
+      [
+        23,
+        "T1/clear"
+      ],
+      [
+        128,
+        "T2/prepare"
+      ],
+      [
+        157,
+        "T1/clear"
+      ],
+      [
+        250,
+        "T2/prepare"
+      ],
+      [
+        266,
+        "T2/battle"
+      ],
+      [
+        572,
+        "T2/clear"
+      ],
+      [
+        694,
+        "STORY/story"
+      ],
+      [
+        695,
+        "STORY/passage"
+      ],
+      [
+        839,
+        "STORY/extract"
+      ],
+      [
+        864,
+        "R1/extract"
+      ],
+      [
+        865,
+        "R1/reconstruct"
+      ],
+      [
+        892,
+        "R1/prepare"
+      ],
+      [
+        893,
+        "R1/battle"
+      ],
+      [
+        1666,
+        "R1/clear"
+      ],
+      [
+        1760,
+        "LINK-02/passage"
+      ],
+      [
+        1973,
+        "R2/prepare"
+      ],
+      [
+        2000,
+        "LINK-02/passage"
+      ],
+      [
+        2040,
+        "R1/clear"
+      ],
+      [
+        2067,
+        "LINK-02/passage"
+      ],
+      [
+        2107,
+        "R2/prepare"
+      ],
+      [
+        2123,
+        "R2/battle"
+      ],
+      [
+        2244,
+        "R2/clear"
+      ],
+      [
+        2343,
+        "LINK-03/passage"
+      ],
+      [
+        2585,
+        "R3/prepare"
+      ],
+      [
+        2612,
+        "LINK-03/passage"
+      ],
+      [
+        2652,
+        "R2/clear"
+      ],
+      [
+        2675,
+        "LINK-03/passage"
+      ],
+      [
+        2715,
+        "R3/prepare"
+      ],
+      [
+        2731,
+        "R3/battle"
+      ],
+      [
+        3305,
+        "STORY/battle"
+      ],
+      [
+        3305,
+        "STORY/passage"
+      ]
+    ],
+    "observations": []
+  },
+  "p6-economy-omit": {
+    "steps": 12939,
+    "assertions": 135,
+    "display_frames": 19049,
+    "failures": [],
+    "checklist": [
+      "60 Hz physics",
+      "空槽软件入口与禁用状态",
+      "音量总线、独立写入读回与恢复默认",
+      "首次真实载入 T1 并交还控制",
+      "主动暂停战斗",
+      "first shot can finish T1 before enemy fire",
+      "T2 preparation preserves T1 life",
+      "return to cleared T1",
+      "T2 roster HP paid by three and one real hits",
+      "T2 ended by actual hits",
+      "separate teaching marker and required story",
+      "CORRUPTION 来自实际支持中断",
+      "通信异常后接管",
+      "未记录 CP-01 时 P-01 拒绝传输",
+      "CP-01 发布拒绝后的非模态提示、原状态和重试资格",
+      "CP-01 在合法交互范围",
+      "CP-01 长按回声不发起事务",
+      "CP-01 一次按 E 发布并实际修复",
+      "CP-01 已记录后再次按 E 不重复收益",
+      "CP-01 放行 P-01",
+      "transfer keeps the committed slot identity",
+      "P-01 established R1 and three enemies",
+      "three intact I-05",
+      "enemy deaths alone insufficient",
+      "H-01 cleaned across closed gate without award",
+      "independent A only",
+      "B recursively cleans distant C",
+      "R1 objective complete",
+      "H-01 conditional pickup",
+      "H-01 repeated visit has no extra heal",
+      "R2 preparation permits R1 return window",
+      "R1 revisited without roster reactivation",
+      "R2 I-29 + I-21",
+      "R2 optional cleansing zero",
+      "H-02 conditional pickup",
+      "H-02 repeated visit has no extra heal",
+      "H-02 passage leads to R3",
+      "walk into L preparation before deployment",
+      "return on foot from R3 preparation to peaceful R2",
+      "R3 has four necessary actors, eight HP and first full source cycle",
+      "R3 真实受击降至 1 HP",
+      "R3 正式四敌全灭且净化达标",
+      "进入 REST 安全区",
+      "R3 四区条件与源净化实际交接",
+      "CP-02 路过保留待记录和当前存档",
+      "P-02 在重叠处按最近设施抽离，尚未跳过 CP-02",
+      "P-02 抽离期间重复 E 与 Esc 不重复出发或暂停",
+      "P-02 真实提交后才登记跳过，旧槽及资源保留",
+      "七名必要敌人部署并封闭名单",
+      "初始血量与唯一保护归属 R4.S-V01",
+      "初始血量与唯一保护归属 R4.S-V02",
+      "初始血量与唯一保护归属 R4.N01",
+      "初始血量与唯一保护归属 R4.WestGun",
+      "初始血量与唯一保护归属 R4.EastGun",
+      "初始血量与唯一保护归属 R4.WestChaser",
+      "初始血量与唯一保护归属 R4.EastChaser",
+      "按战术实际生成子代，源死后无预约",
+      "存活必要子代仍闭锁门",
+      "七名初始及全部实际子代死亡才开门",
+      "终态后无后续生成",
+      "H-03 实际领取",
+      "R5 准备区未启动守护",
+      "R5 从第一波完整六段开战",
+      "全部波次与必要子代清剿后成功 R5",
+      "进入 R6 准备区后 CP-03 仍 ready，可返回",
+      "回返守护保持实际绝对终态",
+      "CP-03 路过保留待记录和当前存档",
+      "R6 准备区可返回",
+      "R6 首次越线后封返",
+      "R6 正式开战封返才登记未记录的 CP-03",
+      "七敌 R6 实际入场与全程选择",
+      "R6 实际保护关系",
+      "R6 实际子代与全部必要目标清场",
+      "传输抽离锁定输入",
+      "CORE ACCESS 单向重组继承生命能量、冷却与世界",
+      "旧房间、战斗、部署器已释放且旧账户已关闭",
+      "安全入口恢复控制，无反向传输、Boss 检查点或胜利",
+      "CP-BOSS 发布前实体门保持关闭",
+      "CP-BOSS 在合法交互范围",
+      "CP-BOSS 长按回声不发起事务",
+      "CP-BOSS 一次按 E 发布并实际修复",
+      "CP-BOSS 已记录后再次按 E 不重复收益",
+      "真实 CP-BOSS 发布后开门",
+      "保存实际发布的战前二进制供独立进程继续",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "真胜利先锁定、真实根净化、再显示报告",
+      "自然／重复跳过都只开一次报告且世界结果相同",
+      "真实胜利及根净化独立于完成档发布",
+      "终局重写仅执行一次持久化",
+      "本次成功战斗按阶段实际执行 B01",
+      "本次成功战斗按阶段实际执行 B02",
+      "本次成功战斗按阶段实际执行 B03",
+      "本次成功战斗按阶段实际执行 B04a",
+      "本次成功战斗按阶段实际执行 B04b",
+      "本次成功战斗按阶段实际执行 charge",
+      "本次成功战斗按阶段实际执行 lock",
+      "本次成功战斗按阶段实际执行 B05",
+      "连续三阶段真实击败、根净化及同槽发布",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式整战完成 33 弹实发且锁线后实际横移躲避",
+      "四区九房、三次单向传输及唯一胜利",
+      "完成档包括未加载房间，全根净化并清理威胁，完成页隔离输入",
+      "保存实际发布的完成档供独立复核",
+      "真实胜利进入正式报告",
+      "返回软件释放房间和资源账号，完成档禁用继续",
+      "由真实完成档重开正式报告",
+      "整线真实事件驱动且表现池释放",
+      "真实整线音效、四区环境音、正式音乐缺轨与范围清理",
+      "B05 蓄力、锁线、实发各一次，11 轮合用持续发射声",
+      "隔离对照，放弃所有擦弹收益仍能完成",
+      "selected route finished",
+      "old room released and resource account closed"
+    ],
+    "phases": [
+      [
+        0,
+        "T1/"
+      ],
+      [
+        1,
+        "T1/battle"
+      ],
+      [
+        23,
+        "T1/clear"
+      ],
+      [
+        128,
+        "T2/prepare"
+      ],
+      [
+        157,
+        "T1/clear"
+      ],
+      [
+        250,
+        "T2/prepare"
+      ],
+      [
+        266,
+        "T2/battle"
+      ],
+      [
+        572,
+        "T2/clear"
+      ],
+      [
+        694,
+        "STORY/story"
+      ],
+      [
+        695,
+        "STORY/passage"
+      ],
+      [
+        839,
+        "STORY/extract"
+      ],
+      [
+        864,
+        "R1/extract"
+      ],
+      [
+        865,
+        "R1/reconstruct"
+      ],
+      [
+        892,
+        "R1/prepare"
+      ],
+      [
+        893,
+        "R1/battle"
+      ],
+      [
+        1482,
+        "R1/clear"
+      ],
+      [
+        1576,
+        "LINK-02/passage"
+      ],
+      [
+        1789,
+        "R2/prepare"
+      ],
+      [
+        1816,
+        "LINK-02/passage"
+      ],
+      [
+        1856,
+        "R1/clear"
+      ],
+      [
+        1883,
+        "LINK-02/passage"
+      ],
+      [
+        1923,
+        "R2/prepare"
+      ],
+      [
+        1939,
+        "R2/battle"
+      ],
+      [
+        2060,
+        "R2/clear"
+      ],
+      [
+        2159,
+        "LINK-03/passage"
+      ],
+      [
+        2401,
+        "R3/prepare"
+      ],
+      [
+        2428,
+        "LINK-03/passage"
+      ],
+      [
+        2468,
+        "R2/clear"
+      ],
+      [
+        2491,
+        "LINK-03/passage"
+      ],
+      [
+        2531,
+        "R3/prepare"
+      ],
+      [
+        2547,
+        "R3/battle"
+      ],
+      [
+        3441,
+        "R3/clear"
+      ],
+      [
+        3611,
+        "REST/passage"
+      ],
+      [
+        3689,
+        "REST/extract"
+      ],
+      [
+        3714,
+        "R4/extract"
+      ],
+      [
+        3715,
+        "R4/reconstruct"
+      ],
+      [
+        3742,
+        "R4/prepare"
+      ],
+      [
+        3743,
+        "R4/battle"
+      ],
+      [
+        4097,
+        "R4/clear"
+      ],
+      [
+        4421,
+        "LINK-04/passage"
+      ],
+      [
+        4551,
+        "R5/prepare"
+      ],
+      [
+        4583,
+        "LINK-04/passage"
+      ],
+      [
+        4616,
+        "R5/prepare"
+      ],
+      [
+        4637,
+        "R5/battle"
+      ],
+      [
+        5200,
+        "R5/clear"
+      ],
+      [
+        5317,
+        "LINK-05/passage"
+      ],
+      [
+        5352,
+        "R6/prepare"
+      ],
+      [
+        5383,
+        "LINK-05/passage"
+      ],
+      [
+        5415,
+        "R5/clear"
+      ],
+      [
+        5448,
+        "LINK-05/passage"
+      ],
+      [
+        5480,
+        "R6/prepare"
+      ],
+      [
+        5511,
+        "LINK-05/passage"
+      ],
+      [
+        5568,
+        "R6/prepare"
+      ],
+      [
+        5584,
+        "R6/battle"
+      ],
+      [
+        5937,
+        "R6/clear"
+      ],
+      [
+        6049,
+        "R6/extract"
+      ],
+      [
+        6074,
+        "ACCESS/extract"
+      ],
+      [
+        6075,
+        "ACCESS/reconstruct"
+      ],
+      [
+        6102,
+        "ACCESS/boundary"
+      ],
+      [
+        6298,
+        "B/prepare"
+      ],
+      [
+        6318,
+        "B/boss_intro"
+      ],
+      [
+        6439,
+        "B/battle"
+      ],
+      [
+        12928,
+        "B/victory"
+      ]
+    ],
+    "visited": [
+      "ACCESS",
+      "B",
+      "LINK-02",
+      "LINK-03",
+      "LINK-04",
+      "LINK-05",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "REST",
+      "STORY",
+      "T1",
+      "T2"
+    ],
+    "saves": [
+      "CP-01",
+      "CP-BOSS"
+    ],
+    "skips": [
+      [
+        "CP-02",
+        "R4",
+        "extract",
+        0.0
+      ],
+      [
+        "CP-03",
+        "R6",
+        "battle",
+        30.699999999999537
+      ]
+    ],
+    "transfers": [
+      "P-01",
+      "P-02",
+      "P-03"
+    ],
+    "generation": 3,
+    "capacity": 5,
+    "hp": 4,
+    "energy": 1.5644029605232177,
+    "player_at_phases": [
+      [
+        1,
+        5,
+        82.99999999999947
+      ],
+      [
+        2,
+        5,
+        0.9999999999969589
+      ],
+      [
+        3,
+        5,
+        1.0666666666387314
+      ]
+    ],
+    "terminal_at": {
+      "R1": 9.816666666666734,
+      "R2": 19.465337610244926,
+      "R3": 42.46666666666554,
+      "R4": 5.916046096102474,
+      "R5": 24.298775758247565,
+      "R6": 36.58102836920173,
+      "T1": 0.3719791616375289,
+      "T2": 9.519559816958914
+    },
+    "sha256": "04ee0cf054df7c8595986adc87fd08d37e56bf827f1d7b0553f96547c9702021",
+    "observations": [
+      {
+        "actual": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.382109091580578,
+          "end": 24.298775758247565,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            2,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 14.916666666666988,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "case": "R5 波次清剿",
+        "check": "全部波次与必要子代清剿后成功 R5",
+        "passed": true
+      },
+      {
+        "actual": [
+          2,
+          [
+            "R6",
+            "battle",
+            "active",
+            [
+              -0.05997228994965553,
+              -36.559608459472656
+            ],
+            2,
+            ""
+          ]
+        ],
+        "case": "LINK-05 / R6",
+        "check": "七敌 R6 实际入场与全程选择",
+        "passed": true
+      },
+      {
+        "actual": {
+          "ambience": {
+            "AMB-01": 1,
+            "AMB-02": 1,
+            "AMB-03": 1,
+            "AMB-04": 1
+          },
+          "driver": "Dummy",
+          "families": {
+            "SA-01": 401,
+            "SA-02": 122,
+            "SA-03": 300,
+            "SA-04": 122,
+            "SA-05": 1,
+            "SA-06": 16,
+            "SA-07": 5,
+            "SA-09": 20,
+            "SA-10": 20,
+            "SA-11": 14,
+            "SA-12": 4
+          },
+          "limited": 45,
+          "mix_hz": 44100.0,
+          "music": {
+            "MUSIC-01": 2,
+            "MUSIC-02": 1,
+            "MUSIC-03": 1
+          },
+          "peak": 6,
+          "played": {
+            "b05": 3,
+            "block": 7,
+            "cancel": 80,
+            "charge": 3,
+            "clean": 7,
+            "commit": 2,
+            "dash": 1,
+            "enemy": 116,
+            "final": 1,
+            "fragment": 42,
+            "graze": 5,
+            "hit": 256,
+            "hurt": 6,
+            "lock": 3,
+            "low_life": 2,
+            "node": 17,
+            "phase": 5,
+            "pulse": 9,
+            "repair": 1,
+            "report": 1,
+            "shot": 401,
+            "story": 1,
+            "transfer_in": 3,
+            "transfer_out": 3,
+            "ui": 4,
+            "wall": 37,
+            "warning": 9
+          },
+          "steals": 0
+        },
+        "case": "P5-D 真实事件呈现覆盖",
+        "check": "真实整线音效、四区环境音、正式音乐缺轨与范围清理",
+        "passed": true
+      },
+      {
+        "actual": {
+          "actions": {
+            "checkpoint_reset": 2,
+            "dash": 1,
+            "graze": 5,
+            "natural": 12650,
+            "pulse": 9,
+            "shot": 401,
+            "supply": 563
+          },
+          "contacts": 5,
+          "forfeited": 25.0
+        },
+        "case": "P5-D 真实事件呈现覆盖",
+        "check": "隔离对照，放弃所有擦弹收益仍能完成",
+        "passed": true
+      }
+    ]
+  },
+  "p6-retries-low": {
+    "steps": 13336,
+    "assertions": 133,
+    "display_frames": 20073,
+    "failures": [],
+    "checklist": [
+      "60 Hz physics",
+      "使用全新隔离试档",
+      "空槽软件入口与禁用状态",
+      "音量总线、独立写入读回与恢复默认",
+      "首次真实载入 T1 并交还控制",
+      "主动暂停战斗",
+      "first shot can finish T1 before enemy fire",
+      "T2 preparation preserves T1 life",
+      "return to cleared T1",
+      "T2 roster HP paid by three and one real hits",
+      "T2 ended by actual hits",
+      "separate teaching marker and required story",
+      "CORRUPTION 来自实际支持中断",
+      "通信异常后接管",
+      "未记录 CP-01 时 P-01 拒绝传输",
+      "CP-01 发布拒绝后的非模态提示、原状态和重试资格",
+      "CP-01 在合法交互范围",
+      "CP-01 长按回声不发起事务",
+      "CP-01 一次按 E 发布并实际修复",
+      "CP-01 已记录后再次按 E 不重复收益",
+      "CP-01 放行 P-01",
+      "transfer keeps the committed slot identity",
+      "P-01 established R1 and three enemies",
+      "three intact I-05",
+      "enemy deaths alone insufficient",
+      "H-01 cleaned across closed gate without award",
+      "independent A only",
+      "B recursively cleans distant C",
+      "R1 objective complete",
+      "H-01 conditional pickup",
+      "H-01 repeated visit has no extra heal",
+      "R2 preparation permits R1 return window",
+      "R1 revisited without roster reactivation",
+      "R2 I-29 + I-21",
+      "R2 optional cleansing zero",
+      "H-02 conditional pickup",
+      "H-02 repeated visit has no extra heal",
+      "H-02 passage leads to R3",
+      "walk into L preparation before deployment",
+      "return on foot from R3 preparation to peaceful R2",
+      "R3 has four necessary actors, eight HP and first full source cycle",
+      "R3 真实受击降至 1 HP",
+      "R3 正式四敌全灭且净化达标",
+      "进入 REST 安全区",
+      "R3 四区条件与源净化实际交接",
+      "CP-02 路过保留待记录和当前存档",
+      "P-02 在重叠处按最近设施抽离，尚未跳过 CP-02",
+      "P-02 真实提交后才登记跳过，旧槽及资源保留",
+      "七名必要敌人部署并封闭名单",
+      "初始血量与唯一保护归属 R4.S-V01",
+      "初始血量与唯一保护归属 R4.S-V02",
+      "初始血量与唯一保护归属 R4.N01",
+      "初始血量与唯一保护归属 R4.WestGun",
+      "初始血量与唯一保护归属 R4.EastGun",
+      "初始血量与唯一保护归属 R4.WestChaser",
+      "初始血量与唯一保护归属 R4.EastChaser",
+      "按战术实际生成子代，源死后无预约",
+      "存活必要子代仍闭锁门",
+      "七名初始及全部实际子代死亡才开门",
+      "终态后无后续生成",
+      "R5 准备区未启动守护",
+      "R5 从第一波完整六段开战",
+      "全部波次与必要子代清剿后成功 R5",
+      "进入 R6 准备区后 CP-03 仍 ready，可返回",
+      "回返守护保持实际绝对终态",
+      "CP-03 在合法交互范围",
+      "CP-03 长按回声不发起事务",
+      "CP-03 一次按 E 发布并实际修复",
+      "CP-03 已记录后再次按 E 不重复收益",
+      "CP-03 保留真实三波守护终态",
+      "R6 准备区可返回",
+      "R6 首次越线后封返",
+      "R6 正式开战封返才登记未记录的 CP-03",
+      "跳 CP-02、不使用 H-03、未领取 F，CP-03 修复至 3/5",
+      "R6 真实弹体或追击接触致死",
+      "重建最近有效档 CP-03",
+      "CP03 重建的守护任务无新敌、节点伤害或供能",
+      "R6 准备区可返回",
+      "R6 首次越线后封返",
+      "R6 实际保护关系",
+      "R6 实际子代与全部必要目标清场",
+      "传输抽离锁定输入",
+      "CORE ACCESS 单向重组继承生命能量、冷却与世界",
+      "旧房间、战斗、部署器已释放且旧账户已关闭",
+      "安全入口恢复控制，无反向传输、Boss 检查点或胜利",
+      "CP-BOSS 发布前实体门保持关闭",
+      "CP-BOSS 在合法交互范围",
+      "CP-BOSS 长按回声不发起事务",
+      "CP-BOSS 一次按 E 发布并实际修复",
+      "CP-BOSS 已记录后再次按 E 不重复收益",
+      "真实 CP-BOSS 发布后开门",
+      "保存实际发布的战前二进制供独立进程继续",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "真实胜利及根净化独立于完成档发布",
+      "终局重写仅执行一次持久化",
+      "本次成功战斗按阶段实际执行 B01",
+      "本次成功战斗按阶段实际执行 B02",
+      "本次成功战斗按阶段实际执行 B03",
+      "本次成功战斗按阶段实际执行 B04a",
+      "本次成功战斗按阶段实际执行 B04b",
+      "本次成功战斗按阶段实际执行 charge",
+      "本次成功战斗按阶段实际执行 lock",
+      "本次成功战斗按阶段实际执行 B05",
+      "连续三阶段真实击败、根净化及同槽发布",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式整战完成 33 弹实发且锁线后实际横移躲避",
+      "三格恢复后七敌防线、战前点满血、三阶段通关",
+      "返回软件清理房间、临时特效和环境声",
+      "selected route finished",
+      "old room released and resource account closed"
+    ],
+    "phases": [
+      [
+        0,
+        "T1/"
+      ],
+      [
+        1,
+        "T1/battle"
+      ],
+      [
+        23,
+        "T1/clear"
+      ],
+      [
+        128,
+        "T2/prepare"
+      ],
+      [
+        157,
+        "T1/clear"
+      ],
+      [
+        250,
+        "T2/prepare"
+      ],
+      [
+        266,
+        "T2/battle"
+      ],
+      [
+        572,
+        "T2/clear"
+      ],
+      [
+        694,
+        "STORY/story"
+      ],
+      [
+        695,
+        "STORY/passage"
+      ],
+      [
+        839,
+        "STORY/extract"
+      ],
+      [
+        864,
+        "R1/extract"
+      ],
+      [
+        865,
+        "R1/reconstruct"
+      ],
+      [
+        892,
+        "R1/prepare"
+      ],
+      [
+        893,
+        "R1/battle"
+      ],
+      [
+        1482,
+        "R1/clear"
+      ],
+      [
+        1576,
+        "LINK-02/passage"
+      ],
+      [
+        1789,
+        "R2/prepare"
+      ],
+      [
+        1816,
+        "LINK-02/passage"
+      ],
+      [
+        1856,
+        "R1/clear"
+      ],
+      [
+        1883,
+        "LINK-02/passage"
+      ],
+      [
+        1923,
+        "R2/prepare"
+      ],
+      [
+        1939,
+        "R2/battle"
+      ],
+      [
+        2060,
+        "R2/clear"
+      ],
+      [
+        2159,
+        "LINK-03/passage"
+      ],
+      [
+        2401,
+        "R3/prepare"
+      ],
+      [
+        2428,
+        "LINK-03/passage"
+      ],
+      [
+        2468,
+        "R2/clear"
+      ],
+      [
+        2491,
+        "LINK-03/passage"
+      ],
+      [
+        2531,
+        "R3/prepare"
+      ],
+      [
+        2547,
+        "R3/battle"
+      ],
+      [
+        3441,
+        "R3/clear"
+      ],
+      [
+        3611,
+        "REST/passage"
+      ],
+      [
+        3689,
+        "REST/extract"
+      ],
+      [
+        3714,
+        "R4/extract"
+      ],
+      [
+        3715,
+        "R4/reconstruct"
+      ],
+      [
+        3742,
+        "R4/prepare"
+      ],
+      [
+        3743,
+        "R4/battle"
+      ],
+      [
+        4097,
+        "R4/clear"
+      ],
+      [
+        4421,
+        "LINK-04/passage"
+      ],
+      [
+        4461,
+        "R5/prepare"
+      ],
+      [
+        4494,
+        "LINK-04/passage"
+      ],
+      [
+        4525,
+        "R5/prepare"
+      ],
+      [
+        4546,
+        "R5/battle"
+      ],
+      [
+        5108,
+        "R5/clear"
+      ],
+      [
+        5224,
+        "LINK-05/passage"
+      ],
+      [
+        5259,
+        "R6/prepare"
+      ],
+      [
+        5291,
+        "LINK-05/passage"
+      ],
+      [
+        5323,
+        "R5/clear"
+      ],
+      [
+        5355,
+        "LINK-05/passage"
+      ],
+      [
+        5387,
+        "R6/prepare"
+      ],
+      [
+        5419,
+        "LINK-05/passage"
+      ],
+      [
+        5475,
+        "R6/prepare"
+      ],
+      [
+        5491,
+        "R6/battle"
+      ],
+      [
+        5800,
+        "LINK-05/battle"
+      ],
+      [
+        5800,
+        "LINK-05/passage"
+      ],
+      [
+        5817,
+        "R5/clear"
+      ],
+      [
+        5930,
+        "LINK-05/passage"
+      ],
+      [
+        5962,
+        "R6/prepare"
+      ],
+      [
+        5993,
+        "LINK-05/passage"
+      ],
+      [
+        6050,
+        "R6/prepare"
+      ],
+      [
+        6066,
+        "R6/battle"
+      ],
+      [
+        6417,
+        "R6/clear"
+      ],
+      [
+        6530,
+        "R6/extract"
+      ],
+      [
+        6555,
+        "ACCESS/extract"
+      ],
+      [
+        6556,
+        "ACCESS/reconstruct"
+      ],
+      [
+        6583,
+        "ACCESS/boundary"
+      ],
+      [
+        6779,
+        "B/prepare"
+      ],
+      [
+        6799,
+        "B/boss_intro"
+      ],
+      [
+        6920,
+        "B/battle"
+      ],
+      [
+        13326,
+        "B/victory"
+      ]
+    ],
+    "observations": [
+      {
+        "actual": {
+          "card": "R5",
+          "copy_count": 0,
+          "duration": 9.360805917327697,
+          "end": 22.760805917327943,
+          "initial": 15,
+          "integrity": 6,
+          "life": [
+            1,
+            5
+          ],
+          "peak_live": 6,
+          "reason": "guard_waves_completed",
+          "required": [
+            "R5.W1.1",
+            "R5.W1.2",
+            "R5.W1.3",
+            "R5.W1.4",
+            "R5.W2.1",
+            "R5.W2.2",
+            "R5.W2.3",
+            "R5.W2.4",
+            "R5.W2.5",
+            "R5.W3.1",
+            "R5.W3.2",
+            "R5.W3.3",
+            "R5.W3.4",
+            "R5.W3.5",
+            "R5.W3.6"
+          ],
+          "start": 13.400000000000245,
+          "waves": [
+            1,
+            2,
+            3
+          ]
+        },
+        "case": "R5 波次清剿",
+        "check": "全部波次与必要子代清剿后成功 R5",
+        "passed": true
+      },
+      {
+        "actual": [
+          [
+            "R6",
+            "battle",
+            "active",
+            [
+              -0.05997228994965553,
+              -36.509002685546875
+            ],
+            3,
+            ""
+          ],
+          {}
+        ],
+        "case": "LINK-05 / R6",
+        "check": "跳 CP-02、不使用 H-03、未领取 F，CP-03 修复至 3/5",
+        "passed": true
+      },
+      {
+        "actual": [
+          [
+            "LINK-05",
+            "passage",
+            "active",
+            [
+              0.0,
+              -32.0
+            ],
+            3,
+            ""
+          ],
+          "b428905c23a7e6b7908fc37335f13725e0476a7e576d2d32b2c4c15d6c5dcd0f"
+        ],
+        "case": "R6 failure",
+        "check": "重建最近有效档 CP-03",
+        "passed": true
+      },
+      {
+        "actual": [
+          [
+            "B",
+            "victory",
+            "success",
+            [
+              -6.702138900756836,
+              -13.080957412719727
+            ],
+            4,
+            "complete"
+          ],
+          4,
+          4,
+          1.49773629385718
+        ],
+        "case": "CORE ACCESS → B",
+        "check": "三格恢复后七敌防线、战前点满血、三阶段通关",
+        "passed": true
+      }
+    ]
+  },
+  "p6-retries-soak": {
+    "steps": 66953,
+    "assertions": 188,
+    "display_frames": 74992,
+    "failures": [],
+    "checklist": [
+      "60 Hz physics",
+      "使用全新隔离试档",
+      "正式六格战前档",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 1 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 2 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 3 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 1 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 2 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 3 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 1 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 2 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 3 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 1 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 2 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 3 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 1 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 2 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 3 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 1 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 2 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 3 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 1 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 2 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 3 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 1 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 2 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "第 3 阶段真实接触致死",
+      "死亡后原 CP-BOSS 重建无遗留实体、感染及权益正确",
+      "重试后无孤儿节点、残留特效或跨代写入",
+      "首战或重试均在实体门关闭后安全激活",
+      "控制交还时机符合首次及重试激活时长",
+      "第一阶段从满 Boss 生命开始，沿路实付余额未被补满",
+      "真实胜利及根净化独立于完成档发布",
+      "终局重写仅执行一次持久化",
+      "本次成功战斗按阶段实际执行 B01",
+      "本次成功战斗按阶段实际执行 B02",
+      "本次成功战斗按阶段实际执行 B03",
+      "本次成功战斗按阶段实际执行 B04a",
+      "本次成功战斗按阶段实际执行 B04b",
+      "本次成功战斗按阶段实际执行 charge",
+      "本次成功战斗按阶段实际执行 lock",
+      "本次成功战斗按阶段实际执行 B05",
+      "连续三阶段真实击败、根净化及同槽发布",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式 B05 锁线后第 00 轮保持实际参数",
+      "正式 B05 锁线后第 01 轮保持实际参数",
+      "正式 B05 锁线后第 02 轮保持实际参数",
+      "正式 B05 锁线后第 03 轮保持实际参数",
+      "正式 B05 锁线后第 04 轮保持实际参数",
+      "正式 B05 锁线后第 05 轮保持实际参数",
+      "正式 B05 锁线后第 06 轮保持实际参数",
+      "正式 B05 锁线后第 07 轮保持实际参数",
+      "正式 B05 锁线后第 08 轮保持实际参数",
+      "正式 B05 锁线后第 09 轮保持实际参数",
+      "正式 B05 锁线后第 10 轮保持实际参数",
+      "正式整战完成 33 弹实发且锁线后实际横移躲避",
+      "连续三阶段反复失败后仍只完成一次",
+      "返回软件清理房间、临时特效和环境声",
+      "selected route finished",
+      "old room released and resource account closed"
+    ],
+    "phases": [
+      [
+        0,
+        "ACCESS/"
+      ],
+      [
+        0,
+        "ACCESS/boundary"
+      ],
+      [
+        93,
+        "B/prepare"
+      ],
+      [
+        113,
+        "B/boss_intro"
+      ],
+      [
+        135,
+        "B/battle"
+      ],
+      [
+        489,
+        "ACCESS/battle"
+      ],
+      [
+        489,
+        "ACCESS/boundary"
+      ],
+      [
+        590,
+        "B/prepare"
+      ],
+      [
+        610,
+        "B/boss_intro"
+      ],
+      [
+        632,
+        "B/battle"
+      ],
+      [
+        2415,
+        "ACCESS/battle"
+      ],
+      [
+        2415,
+        "ACCESS/boundary"
+      ],
+      [
+        2516,
+        "B/prepare"
+      ],
+      [
+        2536,
+        "B/boss_intro"
+      ],
+      [
+        2558,
+        "B/battle"
+      ],
+      [
+        7540,
+        "ACCESS/battle"
+      ],
+      [
+        7540,
+        "ACCESS/boundary"
+      ],
+      [
+        7641,
+        "B/prepare"
+      ],
+      [
+        7661,
+        "B/boss_intro"
+      ],
+      [
+        7683,
+        "B/battle"
+      ],
+      [
+        8037,
+        "ACCESS/battle"
+      ],
+      [
+        8037,
+        "ACCESS/boundary"
+      ],
+      [
+        8138,
+        "B/prepare"
+      ],
+      [
+        8158,
+        "B/boss_intro"
+      ],
+      [
+        8180,
+        "B/battle"
+      ],
+      [
+        9963,
+        "ACCESS/battle"
+      ],
+      [
+        9963,
+        "ACCESS/boundary"
+      ],
+      [
+        10064,
+        "B/prepare"
+      ],
+      [
+        10084,
+        "B/boss_intro"
+      ],
+      [
+        10106,
+        "B/battle"
+      ],
+      [
+        15088,
+        "ACCESS/battle"
+      ],
+      [
+        15088,
+        "ACCESS/boundary"
+      ],
+      [
+        15189,
+        "B/prepare"
+      ],
+      [
+        15209,
+        "B/boss_intro"
+      ],
+      [
+        15231,
+        "B/battle"
+      ],
+      [
+        15585,
+        "ACCESS/battle"
+      ],
+      [
+        15585,
+        "ACCESS/boundary"
+      ],
+      [
+        15686,
+        "B/prepare"
+      ],
+      [
+        15706,
+        "B/boss_intro"
+      ],
+      [
+        15728,
+        "B/battle"
+      ],
+      [
+        17511,
+        "ACCESS/battle"
+      ],
+      [
+        17511,
+        "ACCESS/boundary"
+      ],
+      [
+        17612,
+        "B/prepare"
+      ],
+      [
+        17632,
+        "B/boss_intro"
+      ],
+      [
+        17654,
+        "B/battle"
+      ],
+      [
+        22636,
+        "ACCESS/battle"
+      ],
+      [
+        22636,
+        "ACCESS/boundary"
+      ],
+      [
+        22737,
+        "B/prepare"
+      ],
+      [
+        22757,
+        "B/boss_intro"
+      ],
+      [
+        22779,
+        "B/battle"
+      ],
+      [
+        23133,
+        "ACCESS/battle"
+      ],
+      [
+        23133,
+        "ACCESS/boundary"
+      ],
+      [
+        23234,
+        "B/prepare"
+      ],
+      [
+        23254,
+        "B/boss_intro"
+      ],
+      [
+        23276,
+        "B/battle"
+      ],
+      [
+        25059,
+        "ACCESS/battle"
+      ],
+      [
+        25059,
+        "ACCESS/boundary"
+      ],
+      [
+        25160,
+        "B/prepare"
+      ],
+      [
+        25180,
+        "B/boss_intro"
+      ],
+      [
+        25202,
+        "B/battle"
+      ],
+      [
+        30184,
+        "ACCESS/battle"
+      ],
+      [
+        30184,
+        "ACCESS/boundary"
+      ],
+      [
+        30285,
+        "B/prepare"
+      ],
+      [
+        30305,
+        "B/boss_intro"
+      ],
+      [
+        30327,
+        "B/battle"
+      ],
+      [
+        30681,
+        "ACCESS/battle"
+      ],
+      [
+        30681,
+        "ACCESS/boundary"
+      ],
+      [
+        30782,
+        "B/prepare"
+      ],
+      [
+        30802,
+        "B/boss_intro"
+      ],
+      [
+        30824,
+        "B/battle"
+      ],
+      [
+        32607,
+        "ACCESS/battle"
+      ],
+      [
+        32607,
+        "ACCESS/boundary"
+      ],
+      [
+        32708,
+        "B/prepare"
+      ],
+      [
+        32728,
+        "B/boss_intro"
+      ],
+      [
+        32750,
+        "B/battle"
+      ],
+      [
+        37732,
+        "ACCESS/battle"
+      ],
+      [
+        37732,
+        "ACCESS/boundary"
+      ],
+      [
+        37833,
+        "B/prepare"
+      ],
+      [
+        37853,
+        "B/boss_intro"
+      ],
+      [
+        37875,
+        "B/battle"
+      ],
+      [
+        38229,
+        "ACCESS/battle"
+      ],
+      [
+        38229,
+        "ACCESS/boundary"
+      ],
+      [
+        38330,
+        "B/prepare"
+      ],
+      [
+        38350,
+        "B/boss_intro"
+      ],
+      [
+        38372,
+        "B/battle"
+      ],
+      [
+        40155,
+        "ACCESS/battle"
+      ],
+      [
+        40155,
+        "ACCESS/boundary"
+      ],
+      [
+        40256,
+        "B/prepare"
+      ],
+      [
+        40276,
+        "B/boss_intro"
+      ],
+      [
+        40298,
+        "B/battle"
+      ],
+      [
+        45280,
+        "ACCESS/battle"
+      ],
+      [
+        45280,
+        "ACCESS/boundary"
+      ],
+      [
+        45381,
+        "B/prepare"
+      ],
+      [
+        45401,
+        "B/boss_intro"
+      ],
+      [
+        45423,
+        "B/battle"
+      ],
+      [
+        45777,
+        "ACCESS/battle"
+      ],
+      [
+        45777,
+        "ACCESS/boundary"
+      ],
+      [
+        45878,
+        "B/prepare"
+      ],
+      [
+        45898,
+        "B/boss_intro"
+      ],
+      [
+        45920,
+        "B/battle"
+      ],
+      [
+        47703,
+        "ACCESS/battle"
+      ],
+      [
+        47703,
+        "ACCESS/boundary"
+      ],
+      [
+        47804,
+        "B/prepare"
+      ],
+      [
+        47824,
+        "B/boss_intro"
+      ],
+      [
+        47846,
+        "B/battle"
+      ],
+      [
+        52828,
+        "ACCESS/battle"
+      ],
+      [
+        52828,
+        "ACCESS/boundary"
+      ],
+      [
+        52929,
+        "B/prepare"
+      ],
+      [
+        52949,
+        "B/boss_intro"
+      ],
+      [
+        52971,
+        "B/battle"
+      ],
+      [
+        53325,
+        "ACCESS/battle"
+      ],
+      [
+        53325,
+        "ACCESS/boundary"
+      ],
+      [
+        53426,
+        "B/prepare"
+      ],
+      [
+        53446,
+        "B/boss_intro"
+      ],
+      [
+        53468,
+        "B/battle"
+      ],
+      [
+        55251,
+        "ACCESS/battle"
+      ],
+      [
+        55251,
+        "ACCESS/boundary"
+      ],
+      [
+        55352,
+        "B/prepare"
+      ],
+      [
+        55372,
+        "B/boss_intro"
+      ],
+      [
+        55394,
+        "B/battle"
+      ],
+      [
+        60376,
+        "ACCESS/battle"
+      ],
+      [
+        60376,
+        "ACCESS/boundary"
+      ],
+      [
+        60477,
+        "B/prepare"
+      ],
+      [
+        60497,
+        "B/boss_intro"
+      ],
+      [
+        60519,
+        "B/battle"
+      ],
+      [
+        66943,
+        "B/victory"
+      ]
+    ],
+    "observations": [
+      {
+        "actual": [
+          "B",
+          "victory",
+          "success",
+          [
+            -10.134527206420898,
+            -13.235514640808105
+          ],
+          4,
+          "complete"
+        ],
+        "case": "CORE ACCESS → B",
+        "check": "连续三阶段反复失败后仍只完成一次",
+        "passed": true
+      }
+    ]
+  }
+}

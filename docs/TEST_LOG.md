@@ -1049,3 +1049,19 @@ Godot 4.7.2，独立试档。Windows 原生为 Vulkan Forward+、RTX 5060 Laptop
 | 音乐与反馈 | [原生音频](evidence/p5/checks/audio-windows.json) 18 项通过，含孤立试音两次循环、跳过教学、进入 B 房、真实死亡与重试、许可拒绝及静默。[内置音效](evidence/p5/checks/impact-windows.log) 4 项通过，含峰值、限流、关键预警压低及核心排除。 |
 
 Wave 1 的 W1-01、02 和 Wave 2 工程主体沿用已通过的增量独立复审。用户以既往实玩与本机视听优化确认 P5-G 合并验收。上文有声整线 174 项、音乐 22 项、音效 25 项为历史证据。用户关闭 D08、D09、PV-RISK-011 及其他未结风险。未另验静音辨识、全流程音频实际并发上限、P6-C 性能或公开构建。[阶段总表与复现命令](evidence/p5/ARCHIVE.md)
+
+## 2026-12-13 · P6-A～E 最终候选复验
+
+从 [P5 基线](https://github.com/FreeGiv1ng/NieR-Panda/commit/8850b6912da536b7b5b6e6a07d806f2f837b8ff2) 开始。Godot 4.7.2 Stable、Windows x64、独立用户目录与试档。以下为本次工程检查，历史实玩、各批复审和本次用户裁决分别列于[验收报告](evidence/p6/ARCHIVE.md)。
+
+| 批次 | 方法与结论 |
+| --- | --- |
+| A | [无界面 26 例、2,728 项通过](evidence/p6/checks.json)，另有[有限高度 23 例、226 项](evidence/p6/finite.json)和[原生输入 21 项](evidence/p6/input.json)通过。原生窗口含 1000×800、120 DPI 留边与焦点。 |
+| B | [整线与专项](evidence/p6/routes.json)覆盖五格跳点、六格全存、R6 死亡恢复、低血 CP-03、放弃 25 点擦弹收益，均实际通关。Boss 反复死亡 24 次后通关，重建时节点 248、资源 259、残留特效和孤儿均为零。[静音整线](evidence/p6/muted.json)通过，未新增人工辨识、初见或熟练计时。 |
+| C | D02、1920×1080、Vulkan Forward+、4×MSAA、WASAPI 48 kHz，真实音效、环境与本机登记单轨。[默认复测](evidence/p6/continuous.json)连续 37,611 个间隔，262.950 秒，143.03 FPS，P95 / P99 为 9.739 / 10.831 ms。超过 25 ms 的 14 个间隔均计入。首次复测采样中断，整轮单列。B05 首次蓄力由 99.576 降至 6.839 ms，[三帧散列](evidence/p6/tips.json)相同。[附加限帧](evidence/p6/after-cap60.json) P95 为 17.264 ms，未达标，按 [DEC-136](DECISIONS.md#dec-136) 接受偏差。 |
+| D | [首导、资源及历史恢复](evidence/p6/RESOURCES.md)。运行候选无缓存首导、主场景和五个入口通过，未生成 Git 差异。含跨目录引用在内的 252 个运行文件、134 件引擎资源通过。独立恢复 P4-H 的 148 个文件、84 件资源，133 项通过，两件记录与历史字节一致。公开缺轨静默及[音频 18 项](evidence/p6/audio.json)通过。 |
+| E | [分类、复现与处置](evidence/p6/ARCHIVE.md)及[逐项评价](evidence/p6/MATRIX.md)。[首轮探针失败](evidence/p6/diagnosis.json)经实测定位为二次归一化、场景首次更新与循环回绕，复验通过。没有未处理的 BUG-P0/P1。G2 候选待 ChatGPT 固定提交独立复审。 |
+
+[独立克隆再执行](evidence/p6/verified.json)的 26 例断言与初次回归一致，未重复计数。[上游检查点失败成本](evidence/p6/cost.json)另测 161 项。跳 CP-02 后回 CP-01，重打至 1 HP 存 CP-02。R5 节点毁坏与跳过 CP-03 后 R6 战败均回到 3/5，两次守护均实战 9.382 秒，最后目标死亡后强制等待为零。
+
+历史风险按 DEC-135 维持关闭。未验证其他物理 DPI、断电、长时显存或导出包。实测与历史证据的使用边界、[计时和长帧](evidence/p6/PERFORMANCE.md)、[复现步骤](evidence/p6/REPRODUCE.md)均随本批归档。未启动 P7。

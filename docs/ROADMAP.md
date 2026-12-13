@@ -1,6 +1,6 @@
 # NieR:Panda 开发路线图
 
-**2026-12-13 · P5 已正式结项，P6 待用户另行启动。** [P5-A～G 验收总表](evidence/p5/ARCHIVE.md) · [风险关闭与后续验收](evidence/p5/ARCHIVE.md#handoff)
+**2026-12-13 · P6-A～E 合并验收，候选版本待 ChatGPT 固定提交独立复审。P7 未启动。** [P6 验收报告](evidence/p6/ARCHIVE.md) · [性能裁决](DECISIONS.md#dec-136) · [P5 结项](evidence/p5/ARCHIVE.md)
 
 截至 2026-12-06，P0、P1 均已完成。P1.1～P1.4 对应 v0.1～v0.4，P1.V 对应 v0.5，P1.5 九房与流程基线为 v0.6。P1.6 将美术规范及受影响的玩法修订归档为 v0.7。P1.7 的 UI 与音频设计归档为 v0.8。P1.8 完成 GDD v1.0 正式归档，首版制作范围冻结。P2-A 已通过最终远程独立复核。P2-B 的 M 型环境及 68° 相机已通过固定提交独立复审。P2-C 的 CLEANER、三大普通敌人模型族及 R2 弹丸已获用户艺术验收，固定提交已通过 ChatGPT 最终远程独立复审。P2-D 的 M 房代表性特效已获用户首轮艺术验收，固定提交已于 2026-12-05 UTC 通过独立复审，无必改项。P2-E 全批和 P2-F.6 最终固定提交均已通过独立复审，P2 三维视觉原型正式结项。[P2 阶段索引](evidence/p2/ARCHIVE.md) · [游戏设计](GDD.md) · [关卡](LEVEL_DESIGN.md) · [美术](ART_DIRECTION.md) · [UI 与音频](UI_AUDIO_DESIGN.md)
 
@@ -14,7 +14,7 @@
 | P3 | 核心玩法实现 | 正式验收完成。FG-Final 固定提交独立复审零阻塞、零必要修订。沿用 DEC-118 限定移交。[阶段总表](evidence/p3/README.md) · [复审及验收边界](evidence/p3-final/review.md) |
 | P4 | 敌人、关卡与 Boss | 阶段验收完成。用户已试玩并接受新版 B05、直接检查点操作及完整主线。用户免除 G-R01、G-Final、H 最后三个提交的额外独立复审，此前完成的独立复审继续有效。[H 整线与验收清单](evidence/p4-h/README.md) · [G 归档](evidence/p4-g/ARCHIVE.md) · [F 归档](evidence/p4-f/ARCHIVE.md) · [A 归档](evidence/p4-a/ARCHIVE.md) · [B 归档](evidence/p4-b/ARCHIVE.md) · [C 归档](evidence/p4-c/ARCHIVE.md) · [D 工程](evidence/p4-d/README.md) |
 | P5 | 剧情、UI、音效与视觉特效 | 2026-12-13，A～G 正式结项。两波复审结论已核对，P5-W2-01 已修复。用户以先前实玩及本机优化确认 G 合并验收完成。D09、PV-RISK-011 和其余未结风险按用户裁决关闭。[P5 统一归档](evidence/p5/ARCHIVE.md) |
-| P6 | 测试与打磨 | 未启动，等待用户另行授权。开放风险移交 0 项。[后续验收清单](evidence/p5/ARCHIVE.md#handoff) |
+| P6 | 测试与打磨 | A～E 合并执行。复用既往用户实玩，补齐机制、正式有声性能、干净克隆和历史恢复。附加限帧组保留未达标记录。候选待独立复审。[报告与证据](evidence/p6/ARCHIVE.md) |
 | P7 | 打包交付与结课报告 | 待开展 |
 
 ## P1 策划进度
@@ -240,6 +240,8 @@ G1～G6 是 P4-G 内部任务。阶段交付为可从教学走到真正胜利的
 | P6-E | A～D 的缺陷、风险与复验记录 | 按五级体验评价和 BUG-P0～P3 收束，形成有证据的候选发布版本。严重问题逐项判断，必要机制、性能和资源完整性须过 G2。 |
 
 条件 Should 只在 G3 满足并获用户授权后实施，随后回归受影响的必要机制。记录仍未验证的风险与资源缺口。P7 以通过阶段验收的候选版本为起点。
+
+2026-12-13，用户授权合并执行以上五批。沿用 [P5 移交](evidence/p5/ARCHIVE.md#handoff) 和 P0～P5 历史验收。首次导入产生的冗余文件和 B05 蓄力首帧长间隔已处理。用户以默认运行达标作为本次阶段性能条件，接受单独限 60 的偏差，实测及原门槛均保留。见 [DEC-136](DECISIONS.md#dec-136)、[性能实测](evidence/p6/PERFORMANCE.md) 和[版本恢复](evidence/p6/RESOURCES.md)。未授权条件增强或后续阶段。
 
 ### P7 打包交付与结课报告 · 3 批
 
