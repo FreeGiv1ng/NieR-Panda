@@ -8,6 +8,8 @@ var model: Node3D
 var _transfer := Fragments.new()
 var _lanes: Array[MeshInstance3D] = []
 var _charging := false
+var _tips: Array[StandardMaterial3D] = []
+var _charge_levels: Array[float] = []
 var _direction := Vector3.ZERO
 var _starts: Array = []
 var _breakdown: Array[Dictionary] = []
@@ -16,6 +18,15 @@ var _data_core: MeshInstance3D
 
 func setup(core: Node3D) -> void:
 	model = core
+	# Prepare the emissive variant with the model. A zero multiplier keeps
+	# each tip dark without compiling a new shader on the first B05 cue.
+	for i in 3:
+		model.set_tip_charge(i, 1.0)
+		var tip: MeshInstance3D = model.find_child("Tip%d" % i, true, false)
+		var material: StandardMaterial3D = tip.get_active_material(0)
+		_tips.append(material)
+		_charge_levels.append(material.emission_energy_multiplier)
+		material.emission_energy_multiplier = 0.0
 	add_child(_transfer)
 	_transfer.configure(&"transfer",12,Color("#65696a"),Color("#8ca7b4"),0.17,0.14,193)
 	_transfer.hide()
@@ -32,6 +43,14 @@ func setup(core: Node3D) -> void:
 		lane.hide()
 		add_child(lane)
 		_lanes.append(lane)
+
+
+func _set_charging(enabled: bool) -> void:
+	if enabled == _charging:
+		return
+	_charging = enabled
+	for i in _tips.size():
+		_tips[i].emission_energy_multiplier = _charge_levels[i] if enabled else 0.0
 
 
 func sample(session) -> void:
@@ -55,11 +74,7 @@ func sample(session) -> void:
 			source.point+Vector3.UP*0.43,model.global_position+Vector3.UP*1.5)
 	else:
 		_transfer.hide()
-	var charging: bool = active and boss.scan_charging
-	if charging != _charging:
-		_charging = charging
-		for i in 3:
-			model.set_tip_charge(i,1.0 if charging else 0.0)
+	_set_charging(active and boss.scan_charging)
 	if not active or boss.scan_origins.is_empty():
 		if not _starts.is_empty():
 			_starts.clear()
@@ -78,8 +93,7 @@ func sample_breakdown(progress: float) -> void:
 		model.show()
 		# Extinguish the incense, leaving the established core shell materials
 		# available to the model's existing layer masks.
-		for i in 3:
-			model.set_tip_charge(i, 0.0)
+		_set_charging(false)
 		var nucleus := SphereMesh.new()
 		nucleus.radius = 0.25
 		nucleus.height = 0.50
