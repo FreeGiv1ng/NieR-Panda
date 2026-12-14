@@ -1,6 +1,8 @@
 # P6 工程复核
 
-复核对象见[总表](ARCHIVE.md)。使用 Windows x64、Godot 4.7.2 Stable 控制台程序、Python 3.12 标准库和 Git。令 `$godot` 指向引擎的绝对路径，`$out` 指向工程外的全新绝对目录，以下命令从待核提交的独立克隆根目录执行。测试脚本放在 [tools/p6](../../../tools/p6/)。所有操作只用隔离试档。
+> 本页为历史记录。执行旧版试玩或复测命令需另行检出[清理前的完整工程](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8)。正常游玩请按[正式版说明](../../../README.md)启动。
+
+复核对象见[总表](ARCHIVE.md)。使用 Windows x64、Godot 4.7.2 Stable 控制台程序、Python 3.12 标准库和 Git。令 `$godot` 指向引擎的绝对路径，`$out` 指向工程外的全新绝对目录，以下命令从待核提交的独立克隆根目录执行。测试脚本放在 [tools/p6](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/tools/p6)。所有操作只用隔离试档。
 
 ## 干净工程与机制
 
@@ -46,7 +48,7 @@ python -X utf8 tools/p6/assets.py $godot $old "$out/old-assets"
 & $godot --headless --path $old --fixed-fps 60 --script res://tools/p4_h/route.gd -- $d "$d/slot" main omit
 ```
 
-将生成的两件二进制记录与该版 [omit-30](../p4-h/routes/omit-30/) 同名 gzip 解压字节比较。首次导入会在旧版生成当时未排除的证据导入文件与 UID，不回写历史。对照[实测摘要](history.json)。
+将生成的两件二进制记录与该版 [omit-30](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-h/routes/omit-30) 同名 gzip 解压字节比较。首次导入会在旧版生成当时未排除的证据导入文件与 UID，不回写历史。对照[实测摘要](history.json)。
 
 ## 实窗与测量
 

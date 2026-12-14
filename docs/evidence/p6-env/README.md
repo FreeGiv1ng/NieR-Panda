@@ -1,8 +1,10 @@
 # IDEA-034 · 四区动态环境集中验收
 
+> 本页为历史记录。执行旧版试玩或复测命令需另行检出[清理前的完整工程](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8)。正常游玩请按[正式版说明](../../../README.md)启动。
+
 2026-12-14 · P6 体验打磨 · [设计与状态表](../../ART_DIRECTION.md#idea-034) · [DEC-137](../../DECISIONS.md#dec-137) · [工程版本](https://github.com/FreeGiv1ng/NieR-Panda/commit/744434c3d9b71b33ef4f78e62338a35fc45ef1d3)
 
-**[看 28.57 秒实机演示](four-sectors.mp4) · [启动独立试玩](../../../PURGE-Playtest.cmd)**
+**[看 28.57 秒实机演示](four-sectors.mp4) · [查看历史试玩入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/PURGE-Playtest.cmd)**
 
 视频从空槽实机路线按时间顺序截取 857 帧，30 fps，原速硬切。起始为 SCAN，4.00 秒起看 DATA 净化和 R3 混合弹幕，12.97 秒起看 R5 守护与结束，19.47 秒起看 B05 蓄力、锁定与发射，26.13 秒起看最终恢复。无音轨，未收录本机限定音乐。
 
@@ -48,7 +50,7 @@
 
 ## 三、试玩与迭代
 
-在本地 Windows 工程根目录打开 [PURGE-Playtest.cmd](../../../PURGE-Playtest.cmd)。需要 Godot 4.7.2，首次可能先无界面导入。每次生成独立试档。用原软件入口操作，不覆盖正式存档。
+在本地 Windows 工程根目录打开 [PURGE-Playtest.cmd](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/PURGE-Playtest.cmd)。需要 Godot 4.7.2，首次可能先无界面导入。每次生成独立试档。用原软件入口操作，不覆盖正式存档。
 
 | 选择 | 软件入口 | 起点 |
 | --- | --- | --- |
@@ -58,7 +60,7 @@
 | 4 | 继续游戏 | CP-BOSS，经 ACCESS 进入 CORE 战斗 |
 | 5 | 查看查杀报告 | 完成档，仅复看报告 |
 
-迭代优先用[直载工具](../../../tools/p6_env/preview.gd)。在工程外指定独立的 `$out`、引擎绝对路径 `$godot`。脚本不读正式存档。图形命令末尾可将 `R5` 换成其他房间编号，省略则出七处检查图。
+迭代优先用[直载工具](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/tools/p6_env/preview.gd)。在工程外指定独立的 `$out`、引擎绝对路径 `$godot`。脚本不读正式存档。图形命令末尾可将 `R5` 换成其他房间编号，省略则出七处检查图。
 
 ```powershell
 $env:APPDATA = $out
@@ -73,7 +75,7 @@ $env:LOCALAPPDATA = $out
 - [独立克隆资源清单](assets.json)核对工程提交 `744434c3d9b71b33ef4f78e62338a35fc45ef1d3` 的 267 个文件，Godot 加载 147 项，无失败。首次导入后工作树干净。独立副本再次运行 [bake.gd](../../../tools/p6_env/bake.gd)，11 个压缩网格共 669,825 字节，逐件 SHA-256 相同。原创几何、字形与[顶点动画](../../../assets/sector/relief.gdshader)，无新外部素材、音源或使用许可。场景每房一个专用表面，未添加逐块脚本、实时灯光、碰撞体或额外视口。
 - [回归摘要](regression.json)含 7 处直载 58 项检查、5 个试玩参数启动、P6 原 26 例 2,728 项断言。直载检查覆盖时钟停顿、局部净化、回染、守护、阶段和直接恢复终点。图形直载另含 11 次写图检查。既有用例全通过，按用例逐项比对名称与布尔结果，和 [P6 原逐条清单](../p6/checks.json)一致。包括全存重试、跳点、低血和 24 次战前点恢复。
 - [前后抽样](pairs.json)两轮各 15,091 步、154 项检查、76 个流程事件，106 对采样字段一致。`fields` 为绘制帧、驱动步、逻辑时间、相机变换、FOV、角色位置、HP、弹数和感染版本。两个完成档散列相同。另比对 62 对战斗 PNG 的矩形 [520,1400) × [140,810)。55 对完全一致，7 对教学画面的差异只在 x≤553 或 x≥1366 的边缘。四张主图另取 [560,1360) × [160,900)，仅 SCAN 最下方 4 行有差异。抽样不能代替实际操作和注意力判断。
-- 实机回放使用 [capture.gd](../../../tools/p6_env/capture.gd) 和 `all-retry`。旧工程仅放入采集脚本，未装入新资产或运行代码。新工程额外指定 `movie`。固定 60 Hz、静音、每隔一帧读取录像片段。PNG 无损并列，短片由 FFmpeg 编为 H.264 720p。录像不作性能依据。
+- 实机回放使用 [capture.gd](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/tools/p6_env/capture.gd) 和 `all-retry`。旧工程仅放入采集脚本，未装入新资产或运行代码。新工程额外指定 `movie`。固定 60 Hz、静音、每隔一帧读取录像片段。PNG 无损并列，短片由 FFmpeg 编为 H.264 720p。录像不作性能依据。
 
 ## 五、默认实窗性能
 
@@ -84,7 +86,7 @@ $env:LOCALAPPDATA = $out
 | [改前](before.json) · [原始 CSV](before.csv.gz) | 37,624 | 262.661 | 143.24 | 9.645 | 10.476 | 376.667 | 14 |
 | [改后](after.json) · [原始 CSV](after.csv.gz) | 37,667 | 262.667 | 143.40 | 9.434 | 10.277 | 383.764 | 11 |
 
-**改后达到稳定 60 FPS、P95 ≤16.67 ms、P99 ≤25 ms 的默认运行要求。** 最长间隔为 T1 首次活动绘制。R1、ACCESS 重组各有约 152 ms，Boss 战最大 47.034 ms，B05 段最大 10.574 ms。未剔除长帧。两轮均有窗口焦点事件，绘制序号无缺口。前测使用 P6 原窗口，后测用[后台入口](../../../tools/p6_env/background.gd)在首个采样前将等尺寸窗口移到屏幕外，保留引擎和音频设置。测量对象为 `frame_post_draw` 间隔。位置、系统调度和缓存会影响单轮数字，差值不足以证明提速。附加限 60 组沿用历史未达标记录，本轮未重测。
+**改后达到稳定 60 FPS、P95 ≤16.67 ms、P99 ≤25 ms 的默认运行要求。** 最长间隔为 T1 首次活动绘制。R1、ACCESS 重组各有约 152 ms，Boss 战最大 47.034 ms，B05 段最大 10.574 ms。未剔除长帧。两轮均有窗口焦点事件，绘制序号无缺口。前测使用 P6 原窗口，后测用[后台入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/tools/p6_env/background.gd)在首个采样前将等尺寸窗口移到屏幕外，保留引擎和音频设置。测量对象为 `frame_post_draw` 间隔。位置、系统调度和缓存会影响单轮数字，差值不足以证明提速。附加限 60 组沿用历史未达标记录，本轮未重测。
 
 ### 集成复核命令
 

@@ -1,5 +1,7 @@
 # P5 Wave 1 · PURGE 试玩与验收
 
+> 本页为历史记录。执行旧版试玩或复测命令需另行检出[清理前的完整工程](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8)。正常游玩请按[正式版说明](../../../README.md)启动。
+
 本页保留首轮固定版本的测试记录。用户已接受 P5-A/B/C。[两项复审修订及最终复验](FINAL.md)
 
 在仓库根目录双击 `PURGE-Playtest.cmd`。每次启动生成独立试玩槽和设置文件。可用本机 Godot 4.7.2，也可通过 `GODOT_EXE` 指定引擎。游戏内用 WASD、鼠标左键和右键、空格、E、Esc。
@@ -21,7 +23,7 @@
 
 ## 工程验收范围
 
-本批实现 P5-A 软件、设置、真实存档菜单，P5-B HUD、任务、检查点回执、暂停与失败，P5-C 教学、五幕流程和终局报告。引擎回放与原生输入验证见 [测试日志](../../TEST_LOG.md)。P4 的用户验收补记见 [P4-H](../p4-h/README.md)。用户视觉验收与 ChatGPT 固定提交独立复审待完成。
+本批实现 P5-A 软件、设置、真实存档菜单，P5-B HUD、任务、检查点回执、暂停与失败，P5-C 教学、五幕流程和终局报告。引擎回放与原生输入验证见 [测试日志](../../TEST_LOG.md)。P4 的用户验收补记见 [P4-H](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-h/README.md)。用户视觉验收与 ChatGPT 固定提交独立复审待完成。
 
 | 验证 | 结果与原始记录 |
 | --- | --- |

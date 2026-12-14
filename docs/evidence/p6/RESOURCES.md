@@ -23,7 +23,7 @@
 
 | 文件范围 | 来源、约束与核验 |
 | --- | --- |
-| `assets/models/` 与 `assets/boss/` 的 8 件 GLB，场景包装、材质、特效、投射物、地面和功能节点 | [P2 生产归档](../p2/ARCHIVE.md) 与 [P4-H 冻结清单](../p4-h/inputs.json)。保留获准工程资源，模型源工程不入库。P6 的战斗表现修正仅在 BossView，原模型、贴图、着色器和模型脚本未改。 |
+| `assets/models/` 与 `assets/boss/` 的 8 件 GLB，场景包装、材质、特效、投射物、地面和功能节点 | [P2 生产归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2/ARCHIVE.md) 与 [P4-H 冻结清单](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-h/inputs.json)。保留获准工程资源，模型源工程不入库。P6 的战斗表现修正仅在 BossView，原模型、贴图、着色器和模型脚本未改。 |
 | `assets/ui/purge/` 的桌面 PNG、两件 SVG、Noto Sans SC 和 IBM Plex Mono、两份 OFL | [逐文件出处与字体许可](../p5-wave1/RESOURCES.md)。字体和 PNG 逐件对照登记的 SHA-256。两个 OFL 文件保留，两个原创 SVG 通过版本和实际载入核验。 |
 | `assets/audio/purge/` 的 36 件 WAV | [原创声音登记](../p5-wave2/RESOURCES.md) 与 [逐件 SHA-256](../p5-wave2/checks/sfx.sha256)。集合和逐件散列一致，16 位、单声道、48 kHz，含四区环境声。音频加载测试只使用正式播放器和既有 P2-F 原创测试音。 |
 | MUSIC-01、02、03 | [DEC-130](../../DECISIONS.md#dec-130) 逐曲身份及 [P5 许可边界](../p5/ARCHIVE.md#sound) 沿用。每曲的 8-bit 录音只用于本机已登记课程试听。实窗计时使用正式原创音效和同一个播放器，未启用本机外部音效替换。每曲均须登记游戏用途、非空许可引用、内容散列并成功解码。正式工程内置批准表仍为空，无可用曲目静默。没有原声替补、联网获取或额外曲目。 |

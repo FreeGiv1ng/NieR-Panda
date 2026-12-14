@@ -2,7 +2,7 @@
 
 **2026-12-14 · P0～P7 全部完成。[v1.0.0 Windows x64](https://github.com/FreeGiv1ng/NieR-Panda/releases/tag/v1.0.0) 已正式发布，项目结项。** [四区对照与试玩](evidence/p6-env/README.md) · [P6 原报告](evidence/p6/ARCHIVE.md) · [性能裁决](DECISIONS.md#dec-136) · [P5 结项](evidence/p5/ARCHIVE.md)
 
-截至 2026-12-06，P0、P1 均已完成。P1.1～P1.4 对应 v0.1～v0.4，P1.V 对应 v0.5，P1.5 九房与流程基线为 v0.6。P1.6 将美术规范及受影响的玩法修订归档为 v0.7。P1.7 的 UI 与音频设计归档为 v0.8。P1.8 完成 GDD v1.0 正式归档，首版制作范围冻结。P2-A 已通过最终远程独立复核。P2-B 的 M 型环境及 68° 相机已通过固定提交独立复审。P2-C 的 CLEANER、三大普通敌人模型族及 R2 弹丸已获用户艺术验收，固定提交已通过 ChatGPT 最终远程独立复审。P2-D 的 M 房代表性特效已获用户首轮艺术验收，固定提交已于 2026-12-05 UTC 通过独立复审，无必改项。P2-E 全批和 P2-F.6 最终固定提交均已通过独立复审，P2 三维视觉原型正式结项。[P2 阶段索引](evidence/p2/ARCHIVE.md) · [游戏设计](GDD.md) · [关卡](LEVEL_DESIGN.md) · [美术](ART_DIRECTION.md) · [UI 与音频](UI_AUDIO_DESIGN.md)
+截至 2026-12-06，P0、P1 均已完成。P1.1～P1.4 对应 v0.1～v0.4，P1.V 对应 v0.5，P1.5 九房与流程基线为 v0.6。P1.6 将美术规范及受影响的玩法修订归档为 v0.7。P1.7 的 UI 与音频设计归档为 v0.8。P1.8 完成 GDD v1.0 正式归档，首版制作范围冻结。P2-A 已通过最终远程独立复核。P2-B 的 M 型环境及 68° 相机已通过固定提交独立复审。P2-C 的 CLEANER、三大普通敌人模型族及 R2 弹丸已获用户艺术验收，固定提交已通过 ChatGPT 最终远程独立复审。P2-D 的 M 房代表性特效已获用户首轮艺术验收，固定提交已于 2026-12-05 UTC 通过独立复审，无必改项。P2-E 全批和 P2-F.6 最终固定提交均已通过独立复审，P2 三维视觉原型正式结项。[P2 阶段索引](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2/ARCHIVE.md) · [游戏设计](GDD.md) · [关卡](LEVEL_DESIGN.md) · [美术](ART_DIRECTION.md) · [UI 与音频](UI_AUDIO_DESIGN.md)
 
 ## 项目阶段
 
@@ -10,9 +10,9 @@
 | --- | --- | --- |
 | P0 | 环境搭建与 MCP 验收 | 已完成，见[测试日志](TEST_LOG.md) |
 | P1 | 游戏策划与 GDD | 已完成。GDD v1.0 独立复审通过，首版制作范围正式冻结。 |
-| P2 | 三维视觉原型 | 正式结项。A～F 各批验收及固定提交独立复审通过。F.6 零阻塞项、零必要修订项，最终工程归档基线为 [179aabf07e2377d2dc8e31219a9c37fba470a415](https://github.com/FreeGiv1ng/NieR-Panda/commit/179aabf07e2377d2dc8e31219a9c37fba470a415)。F.3 限 60 时 P95 未达标，用户按 DEC-114 接受 P2 风险。P6-C 按原门槛复验正式负载。[全阶段索引](evidence/p2/ARCHIVE.md) · [F.6 归档](evidence/p2-f/ARCHIVE.md) · [用户验收单](evidence/p2-f/USER_REVIEW.md) |
-| P3 | 核心玩法实现 | 正式验收完成。FG-Final 固定提交独立复审零阻塞、零必要修订。沿用 DEC-118 限定移交。[阶段总表](evidence/p3/README.md) · [复审及验收边界](evidence/p3-final/review.md) |
-| P4 | 敌人、关卡与 Boss | 阶段验收完成。用户已试玩并接受新版 B05、直接检查点操作及完整主线。用户免除 G-R01、G-Final、H 最后三个提交的额外独立复审，此前完成的独立复审继续有效。[H 整线与验收清单](evidence/p4-h/README.md) · [G 归档](evidence/p4-g/ARCHIVE.md) · [F 归档](evidence/p4-f/ARCHIVE.md) · [A 归档](evidence/p4-a/ARCHIVE.md) · [B 归档](evidence/p4-b/ARCHIVE.md) · [C 归档](evidence/p4-c/ARCHIVE.md) · [D 工程](evidence/p4-d/README.md) |
+| P2 | 三维视觉原型 | 正式结项。A～F 各批验收及固定提交独立复审通过。F.6 零阻塞项、零必要修订项，最终工程归档基线为 [179aabf07e2377d2dc8e31219a9c37fba470a415](https://github.com/FreeGiv1ng/NieR-Panda/commit/179aabf07e2377d2dc8e31219a9c37fba470a415)。F.3 限 60 时 P95 未达标，用户按 DEC-114 接受 P2 风险。P6-C 按原门槛复验正式负载。[全阶段索引](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2/ARCHIVE.md) · [F.6 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/ARCHIVE.md) · [用户验收单](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/USER_REVIEW.md) |
+| P3 | 核心玩法实现 | 正式验收完成。FG-Final 固定提交独立复审零阻塞、零必要修订。沿用 DEC-118 限定移交。[阶段总表](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3/README.md) · [复审及验收边界](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-final/review.md) |
+| P4 | 敌人、关卡与 Boss | 阶段验收完成。用户已试玩并接受新版 B05、直接检查点操作及完整主线。用户免除 G-R01、G-Final、H 最后三个提交的额外独立复审，此前完成的独立复审继续有效。[H 整线与验收清单](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-h/README.md) · [G 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-g/ARCHIVE.md) · [F 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f/ARCHIVE.md) · [A 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a/ARCHIVE.md) · [B 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b/ARCHIVE.md) · [C 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-c/ARCHIVE.md) · [D 工程](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-d/README.md) |
 | P5 | 剧情、UI、音效与视觉特效 | 2026-12-13，A～G 正式结项。两波复审结论已核对，P5-W2-01 已修复。用户以先前实玩及本机优化确认 G 合并验收完成。D09、PV-RISK-011 和其余未结风险按用户裁决关闭。[P5 统一归档](evidence/p5/ARCHIVE.md) |
 | P6 | 测试与打磨 | 用户指定 [A～E](evidence/p6/ARCHIVE.md) 已验收工程为基线。附加限帧未达标记录保留。按 [DEC-137](DECISIONS.md#dec-137) 追加的 P6-P 四区动态环境已通过用户实际体验验收和 ChatGPT 远程增量复审。 |
 | P7 | 正式发行与项目归档 | A～C 完成，用户最终发行验收和 ChatGPT 合并独立复审通过。v1.0.0 已发布，附件回读一致。[项目报告](PROJECT_REPORT.md) · [结项记录](evidence/p7/RELEASE.md) |
@@ -127,35 +127,35 @@ GitHub main 的 [P1.5 复审补遗基线](https://github.com/FreeGiv1ng/NieR-Pan
 | P2-E | B～D 的材质、模型与特效 | S/M/L/XL 四房型、Boss 主体、感染地面和代表性功能节点。用四房型、Boss 和大型功能实体检查遮挡、比例及关键状态辨识。 |
 | P2-F | A～E 的可运行试件与设备 | 以 RVT-01～06 汇总材质光照、镜头、弹丸、特效、感染节点与压力证据。复验留边输入。阶段验收前用合法样本验证单轨播放、循环、Esc 连续、加载和异常回退。 |
 
-P2-E.1 的四房与 R1 弹丸基线已通过固定提交独立复审。E.2 的三格 PANDA CORE、增强失稳、B05 与已接受的后方盲区已完成用户艺术验收、ChatGPT 材料复核及固定提交独立复审。E.2 工程基线为 b87d9a6905d10149e7090b3e7ad5e27513a5fe8b。[E.1 归档](evidence/p2-e/ARCHIVE.md) · [E.2 复审记录](evidence/p2-e/boss/ARCHIVE.md)
+P2-E.1 的四房与 R1 弹丸基线已通过固定提交独立复审。E.2 的三格 PANDA CORE、增强失稳、B05 与已接受的后方盲区已完成用户艺术验收、ChatGPT 材料复核及固定提交独立复审。E.2 工程基线为 b87d9a6905d10149e7090b3e7ad5e27513a5fe8b。[E.1 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/ARCHIVE.md) · [E.2 复审记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/ARCHIVE.md)
 
-E.3 用户实际接受三种材质与实体、普通锚点与活动源、净化脉冲与逐格恢复、递归净化与再感染、三格 Boss 与危险地面同场。ChatGPT 完成独立材料初审及固定提交独立复审，接受该提交为正式工程基线，无须 R1。[E.3 固定提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/095f7fc93b6ed8279debe5ba6e27017bca079527) · [E.3 复审记录](evidence/p2-e/infection/ARCHIVE.md)
+E.3 用户实际接受三种材质与实体、普通锚点与活动源、净化脉冲与逐格恢复、递归净化与再感染、三格 Boss 与危险地面同场。ChatGPT 完成独立材料初审及固定提交独立复审，接受该提交为正式工程基线，无须 R1。[E.3 固定提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/095f7fc93b6ed8279debe5ba6e27017bca079527) · [E.3 复审记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/infection/ARCHIVE.md)
 
-E.4 固定提交已通过 ChatGPT 独立复审，六类模型、16 个计划内实例、供能边界与通路几何均可追溯，零阻塞项、零必要修订项，无须 R1。[E.4 归档与固定版本](evidence/p2-e/functions/ARCHIVE.md)
+E.4 固定提交已通过 ChatGPT 独立复审，六类模型、16 个计划内实例、供能边界与通路几何均可追溯，零阻塞项、零必要修订项，无须 R1。[E.4 归档与固定版本](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/ARCHIVE.md)
 
-E.5 九房视觉配置及五处连接／安全空间共用一个查看器。用户实际接受五项，ChatGPT 独立材料初审通过，无须 R1，按 DEC-113 正式归档并快进推送。E.6 从其固定版本汇总五批验收来源、实际运行、资产继承、RVT 覆盖和后续责任。E.5、E.6 固定提交均已通过 ChatGPT 独立复审，零阻塞、零必要修订。接受 `1e2497c73dec7cf669f8b125503c1c05658010b1` 为 P2-E 综合归档基线。P2-F 首轮 F.1～F.5 已本地送验。ChatGPT 独立复核未发现必要美术返工，F.4 自动化与 F.5 基础技术记录通过。F.3 在 R1 送验时因限 60 的 P95 未达标保留技术阻塞。用户随后依据 R1 原始记录接受本阶段风险，专项止于 R1。[DEC-114](DECISIONS.md#dec-114) · [E.5 固定提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/861605169e832e5f0d4b4a63a4f570442d0046d7) · [E.5 正式归档](evidence/p2-e/composition/ARCHIVE.md) · [E.6 综合验收矩阵](evidence/p2-e/PHASE_REVIEW.md)
+E.5 九房视觉配置及五处连接／安全空间共用一个查看器。用户实际接受五项，ChatGPT 独立材料初审通过，无须 R1，按 DEC-113 正式归档并快进推送。E.6 从其固定版本汇总五批验收来源、实际运行、资产继承、RVT 覆盖和后续责任。E.5、E.6 固定提交均已通过 ChatGPT 独立复审，零阻塞、零必要修订。接受 `1e2497c73dec7cf669f8b125503c1c05658010b1` 为 P2-E 综合归档基线。P2-F 首轮 F.1～F.5 已本地送验。ChatGPT 独立复核未发现必要美术返工，F.4 自动化与 F.5 基础技术记录通过。F.3 在 R1 送验时因限 60 的 P95 未达标保留技术阻塞。用户随后依据 R1 原始记录接受本阶段风险，专项止于 R1。[DEC-114](DECISIONS.md#dec-114) · [E.5 固定提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/861605169e832e5f0d4b4a63a4f570442d0046d7) · [E.5 正式归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/ARCHIVE.md) · [E.6 综合验收矩阵](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/PHASE_REVIEW.md)
 
 P2-A 首轮完成三组试件与 Godot 导入。R1 修复依赖并补齐原生调用和重连证据，BTV-01～08 技术自测全部通过。ChatGPT 对两轮复审包的文件与原始证据完成独立复审，八项通过。用户接受两轮成果、综审结论与受控 MCP 剩余风险。P2-A.6 据此归档，固定提交 `01b75ff640bfdf991b8c924ff335ae4730164e45` 已通过 ChatGPT 最终远程独立复核，无需修正。D02 采用当前开发机。[工具链操作说明](ART_PIPELINE.md) · [测试日志](TEST_LOG.md)
 
-P2-B 固定提交 `3d56a14dc0a527591e7ac6183e0a777b2d6505b0` 已通过 ChatGPT 最终远程独立复审。P2-C 在该 68° M 房基准下复验 CLEANER、敌人与 R2 三类弹丸，用户接受当前近墙画面，资产达到 Visual Verified。P2-C 固定远程提交 `c41bb66a6e0f8cd96a4fdd1929f2f7704a72f324` 已通过 ChatGPT 最终独立复审，无阻塞性修正。P2-D 用户一次通过四类动态特效、CLEANER 两项专项和有限并发可读性，已完成 RVT-04 的 M 房代表性试件验收。ChatGPT 已初审 P2-D 首轮报告及画面，P2-D 固定提交 `88aedfc13d9c575946beecfa29f545acfca1da6e` 于 2026-12-05 UTC 通过 ChatGPT 独立复审，无必改项。[P2-D 归档](evidence/p2-d/ARCHIVE.md) · [P2-B 归档](evidence/p2-b/ARCHIVE.md) · [P2-C 归档](evidence/p2-c/ARCHIVE.md)
+P2-B 固定提交 `3d56a14dc0a527591e7ac6183e0a777b2d6505b0` 已通过 ChatGPT 最终远程独立复审。P2-C 在该 68° M 房基准下复验 CLEANER、敌人与 R2 三类弹丸，用户接受当前近墙画面，资产达到 Visual Verified。P2-C 固定远程提交 `c41bb66a6e0f8cd96a4fdd1929f2f7704a72f324` 已通过 ChatGPT 最终独立复审，无阻塞性修正。P2-D 用户一次通过四类动态特效、CLEANER 两项专项和有限并发可读性，已完成 RVT-04 的 M 房代表性试件验收。ChatGPT 已初审 P2-D 首轮报告及画面，P2-D 固定提交 `88aedfc13d9c575946beecfa29f545acfca1da6e` 于 2026-12-05 UTC 通过 ChatGPT 独立复审，无必改项。[P2-D 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/ARCHIVE.md) · [P2-B 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/ARCHIVE.md) · [P2-C 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/ARCHIVE.md)
 
 下表及 P3、P4 各批说明保留当时的移交状态。2026-12-13 的最终状态见 [DEC-135](DECISIONS.md#dec-135)。
 
 | 历史风险 | 当时的验证责任 |
 | --- | --- |
-| PV-RISK-005 | P3-D 已测零擦弹支付、持续/停火回能、高密度逐弹收益及溢出。正式九房的零擦弹通关和长期经济由 P4/P6 验。[资源试件](evidence/p3-d/contacts/) |
-| PV-RISK-007 | 用户已接受四房操作尺度、贴墙、脱离及 CORE 实体绕行。P4-G 从 1.50 格开始接入，复验后方贴体全遮挡处的实际攻击预警、近墙弹幕视认及功能实体重叠。[阶段裁决](evidence/p3-final/review.md) |
-| PV-RISK-008 | P3-C、D 集中实玩通过。P3-D 在 125% DPI 原生窗口验证左键、右键、空格与留边。其他 DPI 待测。[实窗记录](evidence/p3-d/native/) |
-| PV-RISK-009 | 普通 Alt+Tab 及窗外松键已有付费射击事件和 Win32 时标。程序化激活特殊工具窗的结果随试次记录，保留 P3-B 曾保持捕获的风险。[P3-C 实窗](evidence/p3-c/native/) · [P3-B 历次记录](evidence/p3-b/native/README.md) |
-| PV-RISK-010 | P3-C 测实墙、关闭门、双移动体及 1500 格/s 薄墙的连续接触与落点。已测范围见[几何证据](evidence/p3-c/geometry/)，后续弹种、关卡实装及更复杂轨迹扩展时继续复验。 |
+| PV-RISK-005 | P3-D 已测零擦弹支付、持续/停火回能、高密度逐弹收益及溢出。正式九房的零擦弹通关和长期经济由 P4/P6 验。[资源试件](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-d/contacts) |
+| PV-RISK-007 | 用户已接受四房操作尺度、贴墙、脱离及 CORE 实体绕行。P4-G 从 1.50 格开始接入，复验后方贴体全遮挡处的实际攻击预警、近墙弹幕视认及功能实体重叠。[阶段裁决](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-final/review.md) |
+| PV-RISK-008 | P3-C、D 集中实玩通过。P3-D 在 125% DPI 原生窗口验证左键、右键、空格与留边。其他 DPI 待测。[实窗记录](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-d/native) |
+| PV-RISK-009 | 普通 Alt+Tab 及窗外松键已有付费射击事件和 Win32 时标。程序化激活特殊工具窗的结果随试次记录，保留 P3-B 曾保持捕获的风险。[P3-C 实窗](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c/native) · [P3-B 历次记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-b/native/README.md) |
+| PV-RISK-010 | P3-C 测实墙、关闭门、双移动体及 1500 格/s 薄墙的连续接触与落点。已测范围见[几何证据](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c/geometry)，后续弹种、关卡实装及更复杂轨迹扩展时继续复验。 |
 | PV-RISK-011 | 用户接受当前原型限 60 的 P95 偏差和高密试件危险辨识，回收证据限于受测试件。P6-C 按原门槛验证正式负载的帧稳定性、P95/P99、完整流程及长期回收；可感知卡顿按具体场景定位。 |
-| PV-RISK-018 | D03 采用真实初始重叠、同刻白优先。P4 高压阵容的绕侧输出窗口与停发节奏继续跟踪。[候选对照](evidence/p3-c/geometry/) · [有限高度专项](evidence/p3-c-final/) |
-| PV-RISK-012 / 019 | P3-E/F 已接入跨房世界、H/F 及检查点。P4 复验正式连接、回返、R5 三批攻击、F 部署及未领 F 的主线路线。[工程证据](evidence/p3-f/) |
-| PV-RISK-013 | 已有真实事务失败、写者进程终止和恢复证据，F-R01 补强同节点诊断与重试。原始 CP-03 偶发故障根因待查，P6 在实际交付环境验证异常恢复，物理断电待测。[本批证据](evidence/p3-final/README.md) |
+| PV-RISK-018 | D03 采用真实初始重叠、同刻白优先。P4 高压阵容的绕侧输出窗口与停发节奏继续跟踪。[候选对照](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c/geometry) · [有限高度专项](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c-final) |
+| PV-RISK-012 / 019 | P3-E/F 已接入跨房世界、H/F 及检查点。P4 复验正式连接、回返、R5 三批攻击、F 部署及未领 F 的主线路线。[工程证据](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-f) |
+| PV-RISK-013 | 已有真实事务失败、写者进程终止和恢复证据，F-R01 补强同节点诊断与重试。原始 CP-03 偶发故障根因待查，P6 在实际交付环境验证异常恢复，物理断电待测。[本批证据](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-final/README.md) |
 
-P3-G 已用 1.20、1.50 格两档实测 PANDA CORE 本体阻挡、合法后方路径及相机遮挡。用户接受 1.50 格作为 P4-G 实战起点，最终尺寸及正式攻击中的后方危险可读性待验。P4/P6 复验 PV-RISK-005 的真实经济、007/010/018 的混合实体与阵容。三档限 60 的 P95 均超过 16.67 ms，P6-C 按原门槛承担 PV-RISK-011 完整负载与长期回收。其他 DPI、特殊工具窗继续跟踪。[原始画面与路径](evidence/p3-g/core/) · [帧时与复测](evidence/p3-g/perf/)
+P3-G 已用 1.20、1.50 格两档实测 PANDA CORE 本体阻挡、合法后方路径及相机遮挡。用户接受 1.50 格作为 P4-G 实战起点，最终尺寸及正式攻击中的后方危险可读性待验。P4/P6 复验 PV-RISK-005 的真实经济、007/010/018 的混合实体与阵容。三档限 60 的 P95 均超过 16.67 ms，P6-C 按原门槛承担 PV-RISK-011 完整负载与长期回收。其他 DPI、特殊工具窗继续跟踪。[原始画面与路径](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-g/core) · [帧时与复测](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-g/perf)
 
-P3-D 对 PV-RISK-007/010 增测真实 3.6 格闪避、闭门与斜向滑墙、分段相对擦弹和脉冲同刻消弹。PV-RISK-009 的普通失焦、恢复与新按键已跑原生输入，特殊工具窗继续开放。PV-RISK-011 本批只测有限负载与重复释放，P6-C 负责长期及完整战斗。PV-RISK-018 后续还需正式追击/转向阵容。[本批技术矩阵](evidence/p3-d/)
+P3-D 对 PV-RISK-007/010 增测真实 3.6 格闪避、闭门与斜向滑墙、分段相对擦弹和脉冲同刻消弹。PV-RISK-009 的普通失焦、恢复与新按键已跑原生输入，特殊工具窗继续开放。PV-RISK-011 本批只测有限负载与重复释放，P6-C 负责长期及完整战斗。PV-RISK-018 后续还需正式追击/转向阵容。[本批技术矩阵](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-d)
 
 阶段交付为可以打开、观察和操作的视觉原型，具备工具链与视觉压力证据，由用户确认基础画面、角色、敌人与 Boss 方向。独立玩法原型保持冻结。P2 已归档九房视觉组合；正式九房连续游玩、玩法规则及完整资源接入由后续批次验证。
 
@@ -171,32 +171,32 @@ P3-D 对 PV-RISK-007/010 增测真实 3.6 格闪避、闭门与斜向滑墙、�
 | P3-F | E 的任务和节点状态 | 实现 H、F 扩容和检查点事务、单槽持久化及统一重试。独立验 F 满血领取、先领后存、先存后领及失败回滚。 |
 | P3-G | A～F 的正式系统 | 核心战斗综合测试场景，执行机制与边界回归，用户实玩手感。交付可复用系统及后续 UI、敌人和房间所需的真实事件接口。 |
 
-2026-12-06，P3-A 交付 R1 正式入口、四房及相机、会话与逻辑时钟。ChatGPT 对其固定提交的 P3A-01～15 独立复审全部通过，性能结论限于起始基准，零阻塞、零必要修订。用户无需对该批专项实玩。P3-B 获准将 B-I～III 连续实施并统一归档，保留 B 档待用户体验。D03～D05、PV-RISK-010 弹丸连续碰撞及 P6-C 长期负载各按原责任跟踪。[P3-A 复审补记](evidence/p3-a/README.md) · [P3-B 技术交付](evidence/p3-b/README.md)
+2026-12-06，P3-A 交付 R1 正式入口、四房及相机、会话与逻辑时钟。ChatGPT 对其固定提交的 P3A-01～15 独立复审全部通过，性能结论限于起始基准，零阻塞、零必要修订。用户无需对该批专项实玩。P3-B 获准将 B-I～III 连续实施并统一归档，保留 B 档待用户体验。D03～D05、PV-RISK-010 弹丸连续碰撞及 P6-C 长期负载各按原责任跟踪。[P3-A 复审补记](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-a/README.md) · [P3-B 技术交付](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-b/README.md)
 
-同日后续，P3-B 技术复审、用户六项试玩均通过，接受 B 档与该批固定提交。P3-C 在同一会话接入三种实体弹、连续接触、消弹、伤害、保护与真实失败，交付独立五组试玩及 N04-S 候选。D03 待裁决，P3-C 最终验收待办。P3-D 需另获授权。[P3-B 最终补记](evidence/p3-b/README.md) · [P3-C 工程与证据](evidence/p3-c/README.md)
+同日后续，P3-B 技术复审、用户六项试玩均通过，接受 B 档与该批固定提交。P3-C 在同一会话接入三种实体弹、连续接触、消弹、伤害、保护与真实失败，交付独立五组试玩及 N04-S 候选。D03 待裁决，P3-C 最终验收待办。P3-D 需另获授权。[P3-B 最终补记](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-b/README.md) · [P3-C 工程与证据](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c/README.md)
 
 阶段交付为正式核心战斗测试版本、边界检查证据和用户操作反馈。P4 使用已验的系统与事件，P5 接入正式界面。
 
 ### P4 敌人、关卡与 Boss · 8 批
 
-2026-12-06，P3 最终验收完成。八种敌人和统一部署已接入正式会话，通过隔离 F6 阵容验证。ChatGPT 对 P4-A 主体固定提交的独立复审提出 R01 必要修订，并在 R01 固定提交 `c3f1d91c4f5080b364cd35caffe518eeba8dfe8b` 上确认原免伤反例已修复，接受 CP-01 有限诊断。[P3 最终复审](evidence/p3-final/review.md) · [P4-A 主体](evidence/p4-a/README.md) · [R01 归档](evidence/p4-a-final/README.md)
+2026-12-06，P3 最终验收完成。八种敌人和统一部署已接入正式会话，通过隔离 F6 阵容验证。ChatGPT 对 P4-A 主体固定提交的独立复审提出 R01 必要修订，并在 R01 固定提交 `c3f1d91c4f5080b364cd35caffe518eeba8dfe8b` 上确认原免伤反例已修复，接受 CP-01 有限诊断。[P3 最终复审](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-final/review.md) · [P4-A 主体](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a/README.md) · [R01 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-final/README.md)
 
-2026-12-07，P4-A 最终验收完成，归档完成。ChatGPT 对 R02 固定提交的增量独立复审通过，确认 DEC-119 的局部回退落实正确，无新增阻塞性问题。用户在 R02 上实际完成六组集中试玩，全部通过。[P4-A 最终归档](evidence/p4-a/ARCHIVE.md) · [独立复审范围](evidence/p4-a-r02/review.md) · [用户试玩记录](evidence/p4-a-r02/USER_REVIEW.md)
+2026-12-07，P4-A 最终验收完成，归档完成。ChatGPT 对 R02 固定提交的增量独立复审通过，确认 DEC-119 的局部回退落实正确，无新增阻塞性问题。用户在 R02 上实际完成六组集中试玩，全部通过。[P4-A 最终归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a/ARCHIVE.md) · [独立复审范围](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-r02/review.md) · [用户试玩记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-r02/USER_REVIEW.md)
 
-P4-A 归档时，P4-B 待用户明确授权。正式房卡首轮按 DEC-120 试制低血量、多单位的普通敌群，主要增加定点射击与追击箭头。各房实际数量、位置、发射相位、复制预算和难度曲线须结合空间逐房验证，由用户确认。增设敌群时关注实际弹丸峰值、碰撞与同刻循环搜索开销，以及走位空间和弹幕可读性。PV-RISK-011 保持开放，P6-C 执行原严格门槛。D05～D07 留对应阶段裁决。[后续平衡基线](DECISIONS.md#dec-120) · [R02 工程证据与 D02 风险](evidence/p4-a-r02/README.md)
+P4-A 归档时，P4-B 待用户明确授权。正式房卡首轮按 DEC-120 试制低血量、多单位的普通敌群，主要增加定点射击与追击箭头。各房实际数量、位置、发射相位、复制预算和难度曲线须结合空间逐房验证，由用户确认。增设敌群时关注实际弹丸峰值、碰撞与同刻循环搜索开销，以及走位空间和弹幕可读性。PV-RISK-011 保持开放，P6-C 执行原严格门槛。D05～D07 留对应阶段裁决。[后续平衡基线](DECISIONS.md#dec-120) · [R02 工程证据与 D02 风险](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-r02/README.md)
 
-2026-12-07，用户授权 P4-B.1～B.6。工程从 T1 连通 T2、系统异常、CP-01、单向 P-01、R1/H-01、R2/H-02，止于 LINK-03 的 R3 接口。主体交付后，用户完成六项集中试玩，ChatGPT 通过主体固定版本独立复审。用户提出跨房镜头舒适度问题，R01 单独登记镜头取样、实窗录像及体验复验。此后，用户通过 R01 五项专项，ChatGPT 通过修订复审，P4-B 最终验收及归档完成。用户已明确授权在本归档后制作 P4-C 的 R3 与出口边界。[最终归档](evidence/p4-b/ARCHIVE.md) · [本批证据与试玩入口](evidence/p4-b/README.md)
+2026-12-07，用户授权 P4-B.1～B.6。工程从 T1 连通 T2、系统异常、CP-01、单向 P-01、R1/H-01、R2/H-02，止于 LINK-03 的 R3 接口。主体交付后，用户完成六项集中试玩，ChatGPT 通过主体固定版本独立复审。用户提出跨房镜头舒适度问题，R01 单独登记镜头取样、实窗录像及体验复验。此后，用户通过 R01 五项专项，ChatGPT 通过修订复审，P4-B 最终验收及归档完成。用户已明确授权在本归档后制作 P4-C 的 R3 与出口边界。[最终归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b/ARCHIVE.md) · [本批证据与试玩入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b/README.md)
 
 | 主批次 | 输入与依赖 | 职责、交付物与验收 |
 | --- | --- | --- |
 | P4-A | P3 核心系统与 P2 正式资产 | 已最终验收并归档。八种非 Boss 敌人、统一安全生成、弹幕编组与生命周期，含有限复制预算、普通解保和混合属性。 |
 | P4-B | A 的阵容与正式房卡 | 四间战斗房及其教学、通信异常、CP-01、三文件与黑白部位、走廊、H 与门禁已接入正式入口。主体工程自测、六项实玩及主体固定提交独立复审均通过。R01 五项用户体验接受，固定修订技术复审通过。P4-B 最终验收与归档完成。 |
-| P4-C | 接续 P4-B-Final | F5 已接通 R3 与休整区入口前的交付边界。两条治理路线、失败回滚与双率完整轨迹已实测。用户接受四项试玩及本卡 M→L 取舍。固定工程独立复审通过，最终验收与归档完成。[最终归档](evidence/p4-c/ARCHIVE.md) · [工程证据](evidence/p4-c/README.md) |
-| P4-D | C 最终归档、A 的复制与保护 | 正式主线已接通休整区、CP-02、P-02、R4、LINK-04/H-03 与 R5 接入口。原三敌通过用户五项与主体独立复审，七敌按授权完成工程检查后归档，七敌后续已随 E 获用户整体接受与增量复审通过。[最终归档](evidence/p4-d/ARCHIVE.md) [工程证据](evidence/p4-d/README.md) |
-| P4-E | A、节点与部署系统 | 工程已接通 R5 固定 30 秒守护和 LINK-05 边界，五敌与八敌三战术、两种失败恢复及双率轨迹已实跑。七敌 R4 与 R5 已获用户整体接受，合并增量独立复审通过，DEC-124 已结案。[最终归档](evidence/p4-e/ARCHIVE.md) [工程](evidence/p4-e/README.md) · [集中试玩](evidence/p4-e/PLAYTEST.md) |
-| P4-F | A、P3-F 与房卡配置 | 基线已独立复审，用户通过 CP-03、R6 两类入场、七敌战斗与恢复、P-03。R01 的 F 独立支线和 R5 三波守护均已通过实际试玩，无补充意见。固定版增量独立复审通过，最终验收及归档完成。[最终归档](evidence/p4-f/ARCHIVE.md) · [P4-F-R01](evidence/p4-f-r01/README.md) [工程](evidence/p4-f/README.md) · [试玩](evidence/p4-f/PLAYTEST.md) |
-| P4-G | P2 Boss 造型、P3 战斗及 A 的保护和生成 | G1～G5 工程与 G6 自动整战完成。两条容量路线真实击败并写档，I／II／III 均从 CP-BOSS 恢复；主体独立复审通过并接受五项用户体验。三项裁决已登记，R01 新版 B05、直接记录及整战体验移交 H。[需求与实测](evidence/p4-g/COVERAGE.md) · [待裁决](evidence/p4-g/DECISION_REVIEW.md) · [试玩](evidence/p4-g/PLAYTEST.md) |
-| P4-H | A～G 的阵容、房卡和资源 | 已通过四区九房、三座单向传输、实际 H/CP/F、5/6 容量从空槽至完成档、各检查点回滚与真实终局跨进程读回的工程验证。新版实际体验及 P4 最终验收待办。[需求、结果与证据](evidence/p4-h/COVERAGE.md) |
+| P4-C | 接续 P4-B-Final | F5 已接通 R3 与休整区入口前的交付边界。两条治理路线、失败回滚与双率完整轨迹已实测。用户接受四项试玩及本卡 M→L 取舍。固定工程独立复审通过，最终验收与归档完成。[最终归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-c/ARCHIVE.md) · [工程证据](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-c/README.md) |
+| P4-D | C 最终归档、A 的复制与保护 | 正式主线已接通休整区、CP-02、P-02、R4、LINK-04/H-03 与 R5 接入口。原三敌通过用户五项与主体独立复审，七敌按授权完成工程检查后归档，七敌后续已随 E 获用户整体接受与增量复审通过。[最终归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-d/ARCHIVE.md) [工程证据](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-d/README.md) |
+| P4-E | A、节点与部署系统 | 工程已接通 R5 固定 30 秒守护和 LINK-05 边界，五敌与八敌三战术、两种失败恢复及双率轨迹已实跑。七敌 R4 与 R5 已获用户整体接受，合并增量独立复审通过，DEC-124 已结案。[最终归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-e/ARCHIVE.md) [工程](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-e/README.md) · [集中试玩](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-e/PLAYTEST.md) |
+| P4-F | A、P3-F 与房卡配置 | 基线已独立复审，用户通过 CP-03、R6 两类入场、七敌战斗与恢复、P-03。R01 的 F 独立支线和 R5 三波守护均已通过实际试玩，无补充意见。固定版增量独立复审通过，最终验收及归档完成。[最终归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f/ARCHIVE.md) · [P4-F-R01](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f-r01/README.md) [工程](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f/README.md) · [试玩](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f/PLAYTEST.md) |
+| P4-G | P2 Boss 造型、P3 战斗及 A 的保护和生成 | G1～G5 工程与 G6 自动整战完成。两条容量路线真实击败并写档，I／II／III 均从 CP-BOSS 恢复；主体独立复审通过并接受五项用户体验。三项裁决已登记，R01 新版 B05、直接记录及整战体验移交 H。[需求与实测](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-g/COVERAGE.md) · [待裁决](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-g/DECISION_REVIEW.md) · [试玩](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-g/PLAYTEST.md) |
+| P4-H | A～G 的阵容、房卡和资源 | 已通过四区九房、三座单向传输、实际 H/CP/F、5/6 容量从空槽至完成档、各检查点回滚与真实终局跨进程读回的工程验证。新版实际体验及 P4 最终验收待办。[需求、结果与证据](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-h/COVERAGE.md) |
 
 | P4-G 内部任务 | 交付与观察 |
 | --- | --- |
@@ -209,7 +209,7 @@ P4-A 归档时，P4-B 待用户明确授权。正式房卡首轮按 DEC-120 试�
 
 G1～G6 是 P4-G 内部任务。阶段交付为可从教学走到真正胜利的逻辑通关版本。临时功能性 UI 和基础反馈可用于验证，正式视听在 P5 验收。
 
-2026-12-08，P4-G 按用户授权完成归档，用户已接受主体五项体验并完成 D06、D07、阻挡半径裁决。R01 经工程验证交接新版 B05 和直接存档。P4-H 覆盖未领 F／可选存点跳过、六容量、最近有效档回滚、唯一胜利、全局根逻辑净化及同槽完成记录。P5 启动时用户补充完成这三批的综合验收，并免除额外独立复审。[H 阶段验收补记](evidence/p4-h/README.md) · [G 正式归档](evidence/p4-g/ARCHIVE.md)
+2026-12-08，P4-G 按用户授权完成归档，用户已接受主体五项体验并完成 D06、D07、阻挡半径裁决。R01 经工程验证交接新版 B05 和直接存档。P4-H 覆盖未领 F／可选存点跳过、六容量、最近有效档回滚、唯一胜利、全局根逻辑净化及同槽完成记录。P5 启动时用户补充完成这三批的综合验收，并免除额外独立复审。[H 阶段验收补记](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-h/README.md) · [G 正式归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-g/ARCHIVE.md)
 
 ### P5 剧情、UI、音效与视觉特效 · 7 批
 

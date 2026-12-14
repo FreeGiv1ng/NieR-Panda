@@ -1,6 +1,6 @@
 # 可选的本地 MCP 开发环境
 
-用 Godot 4.7.2 Standard 打开 `project.godot`，按 F5 从 [`res://scenes/game/campaign.tscn`](../scenes/game/campaign.tscn) 进入正式流程。根目录的 [`main.tscn`](../main.tscn) 保留给 P3 单房专项。开发时可选用 MCP 让 Codex 访问编辑器或测试游戏，需要时从上游取得对应版本。
+用 Godot 4.7.2 Standard 打开 `project.godot`，按 F5 从 [`res://scenes/game/campaign.tscn`](../scenes/game/campaign.tscn) 进入正式流程。P3 单房专项的 [`main.tscn`](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/main.tscn) 仅在历史版本中保留。开发时可选用 MCP 让 Codex 访问编辑器或测试游戏，需要时从上游取得对应版本。
 
 ## Blender MCP 与 Godot MCP 共存
 

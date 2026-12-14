@@ -72,7 +72,7 @@
 | PROCESS SECTOR | R4 0、R5 −22、R6 −45 | 5、4 |
 | CORE SECTOR | CORE ACCESS 0、B −22 | 4 |
 
-上表仅列纵向主线，坐标分区起算。R3 N03 位于 (7,0)，R5 守护圆柱 (0,4)、首批攻节点的 N01 (0,−6)，相距 10。按 [DEC-125](DECISIONS.md#dec-125)，R5 显示三波守护进度，原固定 30 秒守护只作历史对照。东侧另有长 6、宽 3 的横向走廊，通往 PROCESS 中心坐标 (27,−22) 的 R5-S。两波清场后可净化文件 F 并领取扩展。[支线构图](evidence/p4-f-r01/PARAMETERS.md) · R6 惯性锚点 (−4,3)。B 中 PANDA CORE (0,−2)、玩家起点 (0,10)，保留三个必要核心候选点和两个 N04 点位。
+上表仅列纵向主线，坐标分区起算。R3 N03 位于 (7,0)，R5 守护圆柱 (0,4)、首批攻节点的 N01 (0,−6)，相距 10。按 [DEC-125](DECISIONS.md#dec-125)，R5 显示三波守护进度，原固定 30 秒守护只作历史对照。东侧另有长 6、宽 3 的横向走廊，通往 PROCESS 中心坐标 (27,−22) 的 R5-S。两波清场后可净化文件 F 并领取扩展。[支线构图](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f-r01/PARAMETERS.md) · R6 惯性锚点 (−4,3)。B 中 PANDA CORE (0,−2)、玩家起点 (0,10)，保留三个必要核心候选点和两个 N04 点位。
 
 ### 感染模板与连续脉冲
 
@@ -168,7 +168,7 @@ R2 的三类主体均使用 Unshaded 材质，亮度独立于方向光与场景�
 | 中心高度 | 0.58 | 0.58 | 0.58 |
 | 参考速度（单位/秒） | 16 | 5 | 5 |
 
-P2-C R2 及 P2-D 当时均采用直径 0.40 的敌弹，旧外晕最大径向延伸为 0.036／0.032。DEC-109 以普通黑色球敌主体 1.18 格的 75% 冻结 Y/N 新直径；P3 随新主体扩大 Y 拦截范围，验证 Y/N 对玩家的伤害边界。可见主体提供有效边界的参考，外晕、拖尾与装饰粒子均无碰撞。普通敌弹避免长拖尾，高速特例可有限增强。[R2 实测几何](evidence/p2-c/r2/geometry.json) · [P2-C 验收](evidence/p2-c/ARCHIVE.md)
+P2-C R2 及 P2-D 当时均采用直径 0.40 的敌弹，旧外晕最大径向延伸为 0.036／0.032。DEC-109 以普通黑色球敌主体 1.18 格的 75% 冻结 Y/N 新直径；P3 随新主体扩大 Y 拦截范围，验证 Y/N 对玩家的伤害边界。可见主体提供有效边界的参考，外晕、拖尾与装饰粒子均无碰撞。普通敌弹避免长拖尾，高速特例可有限增强。[R2 实测几何](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/r2/geometry.json) · [P2-C 验收](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/ARCHIVE.md)
 
 ### BL-10～19 敌人功能与保护
 
@@ -246,9 +246,9 @@ L0 普通稳定攻击无需逐轮预警。L1 高风险特殊攻击局部蓄力�
 
 **R5 守护节点。** 浅色数据处理圆柱，顶部数据核心和局部功能模块，可复用敌方圆柱网格。以结构、颜色及状态区别敌人。分段显示完整度，局部受击、低完整度故障、毁坏分别呈现。六段显示共用同一逻辑完整度。按 [DEC-124](DECISIONS.md#dec-124) 和 DEC-125，完整度 6，每次合资格命中扣 1，受伤半径 0.75 格，移动阻挡半径 0.60 格。节点不继承玩家受伤保护，不受基础射击误伤，脉冲不修复。节点毁坏可单独导致任务失败，成败时序按 DEC-056，玩家存活时不播玩家死亡表现。
 
-**连续供能区。** 12×6，X[-6,6]、Z[1,7]，玩家逻辑中心在内或边界即有效。E.4 已验收淡青绿色低透明填充、清晰直边与 CLEANER 身旁的四个局部供能标记。灰蓝惯性感染沿用无向波纹。成败时同步撤销供能区和提示。额外 +65 EN/s 为首轮参考，容量、费用、冷却、自然回能沿用既有策划。[同机位地面对照](evidence/p2-e/functions/ground-comparison.png)
+**连续供能区。** 12×6，X[-6,6]、Z[1,7]，玩家逻辑中心在内或边界即有效。E.4 已验收淡青绿色低透明填充、清晰直边与 CLEANER 身旁的四个局部供能标记。灰蓝惯性感染沿用无向波纹。成败时同步撤销供能区和提示。额外 +65 EN/s 为首轮参考，容量、费用、冷却、自然回能沿用既有策划。[同机位地面对照](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/ground-comparison.png)
 
-**区域传输。** P-01～03 共用开放平台，可复用修复平台底座与支架，以方向标识区分。锁定、可用、传输中、抵达各自可辨。基础离场抽离→区域切换→抵达重组为 Must，规模和节奏区别战斗闪避。高级专属演出为候选。P-01 需完成必要剧情并由 CP-01 有效建档，P-02 于 R3 成功后开放，P-03 于 R6 成功后开放。若未记录 CP-02，在 P-02 传输成功提交后登记跳过。保持三处单向传输，无反向操作入口。门禁开放后接近按 E 主动传输，加载成功且抵达状态建立后恢复控制。[DEC-128](DECISIONS.md#dec-128) · [传输与输入验收](evidence/p4-h/COVERAGE.md)
+**区域传输。** P-01～03 共用开放平台，可复用修复平台底座与支架，以方向标识区分。锁定、可用、传输中、抵达各自可辨。基础离场抽离→区域切换→抵达重组为 Must，规模和节奏区别战斗闪避。高级专属演出为候选。P-01 需完成必要剧情并由 CP-01 有效建档，P-02 于 R3 成功后开放，P-03 于 R6 成功后开放。若未记录 CP-02，在 P-02 传输成功提交后登记跳过。保持三处单向传输，无反向操作入口。门禁开放后接近按 E 主动传输，加载成功且抵达状态建立后恢复控制。[DEC-128](DECISIONS.md#dec-128) · [传输与输入验收](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-h/COVERAGE.md)
 
 ## P1.6.9 渲染与视觉特效（RV-01～58）
 
@@ -292,7 +292,7 @@ L0 普通稳定攻击无需逐轮预警。L1 高风险特殊攻击局部蓄力�
 
 沿用 Forward+，Godot 原生 Shader 负责方格、感染纹样、黑白状态、三类弹丸的自发光及局部外晕、门禁斜纹、轮廓、发光与范围。P2-D 的有限碎片使用 MultiMeshInstance3D，按事件共享立方体 Mesh 与几何粒子材质，以确定性种子和实际轨迹重采任一进度。其他粒子效果仍可选原生 GPU 三维粒子（如 GPUParticles3D）。进一步批处理或对象池按实测瓶颈考虑。装饰碎片不创建大量独立刚体，无自建复杂渲染管线要求。其他渲染器仅在兼容或性能需要时对照。首轮 4× MSAA，对照 2× MSAA，按需对照 TAA、SMAA。检查高速弹残影和细纹模糊。
 
-首轮性能目标为 1920×1080 稳定 60 FPS，每帧约 16.67 ms，P95 ≤16.67 ms、P99 ≤25 ms。高频闪避与净化无反复明显卡顿，连续挑战和重试无持续资源泄漏。单独记录传输加载及恢复控制时间。D02 已选定当前开发机，正式负载下的以上指标待实测。[设备与运行条件](evidence/p2-a/ARCHIVE.md)
+首轮性能目标为 1920×1080 稳定 60 FPS，每帧约 16.67 ms，P95 ≤16.67 ms、P99 ≤25 ms。高频闪避与净化无反复明显卡顿，连续挑战和重试无持续资源泄漏。单独记录传输加载及恢复控制时间。D02 已选定当前开发机，正式负载下的以上指标待实测。[设备与运行条件](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-a/ARCHIVE.md)
 
 | 装饰粒子类别 | 基础级参考 | 标准级参考 |
 | --- | ---: | ---: |
@@ -337,7 +337,7 @@ L0 普通稳定攻击无需逐轮预警。L1 高风险特殊攻击局部蓄力�
 | AS-B01 | R2 白色自发光正方形截面长方体、短白尾与局部外晕 |
 | AS-B02 | Y/N 共享球体，分别使用暖橙、深冷紫发光材质与局部外晕 |
 
-AS-C01～04、N04-S 的独立黑体与白锥分件、AS-B01～02 已在 P2-C 隔离视觉场景达到 **Visual Verified**。正式玩法接入、部位命中与战斗验收留给对应批次。[资产与证据](evidence/p2-c/ARCHIVE.md)
+AS-C01～04、N04-S 的独立黑体与白锥分件、AS-B01～02 已在 P2-C 隔离视觉场景达到 **Visual Verified**。正式玩法接入、部位命中与战斗验收留给对应批次。[资产与证据](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/ARCHIVE.md)
 
 AS-E04、AS-E05 的基础表现为 Must，细化为条件纳入 Should（14）。CLEANER 和 PANDA CORE 可适度分件以满足材质与效果，保持无需复杂骨骼。N04-S 分件须支持黑白真实部位命中。
 
@@ -357,9 +357,9 @@ AS-E04、AS-E05 的基础表现为 Must，细化为条件纳入 Should（14）�
 | AS-F05 | 浅色数据处理圆柱，顶部六段显示完整度 |
 | AS-F06 | 开放式方向传输平台，抵达端使用接收标记 |
 
-E.3 已验收 AS-I01～07 的地面、锚点与区域碎片表现，达到 **Visual Verified**。五种模板共用实际格心与同一组材质。用户接受三格 PANDA CORE 与两种危险地面的 XL 全场构图。[感染视觉归档](evidence/p2-e/infection/ARCHIVE.md)
+E.3 已验收 AS-I01～07 的地面、锚点与区域碎片表现，达到 **Visual Verified**。五种模板共用实际格心与同一组材质。用户接受三格 PANDA CORE 与两种危险地面的 XL 全场构图。[感染视觉归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/infection/ARCHIVE.md)
 
-E.4 的 AS-F01～06 达到 **Visual Verified**。上表六类造型覆盖 16 个计划内实例，其中 14 个为 Must，文件 F 与独立扩展晶体为纳入首版的两个 Should。用户接受三格通路、侧方修复空间、紧凑 CP-03 及现有遮挡。E.5 已结合实际布置检查关键实体，R5 守护、单向传输、连接空间与邻近实体遮挡通过用户艺术验收。P2-F 用户实看已接受远处满血保留标记、紧凑快照状态、混合弹幕中的六段完整度与供能标记。PV-RISK-007 的合法移动和遮挡公平性留待 P3。[功能实体归档](evidence/p2-e/functions/ARCHIVE.md) · [空间组合归档](evidence/p2-e/composition/ARCHIVE.md)
+E.4 的 AS-F01～06 达到 **Visual Verified**。上表六类造型覆盖 16 个计划内实例，其中 14 个为 Must，文件 F 与独立扩展晶体为纳入首版的两个 Should。用户接受三格通路、侧方修复空间、紧凑 CP-03 及现有遮挡。E.5 已结合实际布置检查关键实体，R5 守护、单向传输、连接空间与邻近实体遮挡通过用户艺术验收。P2-F 用户实看已接受远处满血保留标记、紧凑快照状态、混合弹幕中的六段完整度与供能标记。PV-RISK-007 的合法移动和遮挡公平性留待 P3。[功能实体归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/ARCHIVE.md) · [空间组合归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/ARCHIVE.md)
 
 八类基础材质为白色结构、黑色病毒、辅助灰色、正常地板、弹丸、感染、功能标识、几何粒子。以下八类职责可由共享材质或 Shader 实现，不要求八个独立 Shader 文件。
 
@@ -376,7 +376,7 @@ E.4 的 AS-F01～06 达到 **Visual Verified**。上表六类造型覆盖 16 个
 
 | 特效组 | 服务事件 |
 | --- | --- |
-| FX-A | 瓦解、抽离、重组、传输。M 房代表性组合已达 Visual Verified。[正式验收范围](evidence/p2-d/ARCHIVE.md) |
+| FX-A | 瓦解、抽离、重组、传输。M 房代表性组合已达 Visual Verified。[正式验收范围](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/ARCHIVE.md) |
 | FX-B | 有效命中、保护命中、白锥免伤、墙击、消弹 |
 | FX-C | 蓄力、B05 真实路径及生成预告 |
 | FX-D | 受伤、免伤及擦弹。P1.6 原列的能力失败反馈由 P1.7 的音效表达。 |
@@ -440,8 +440,8 @@ P2-A 采用 Blender 5.3.0 与 mcp-for-blender 2.5.0、插件协议 18，使用 R
 | P2-A | BTV-01～08 已通过技术验收、综合独立复审及最终远程归档复核。 |
 | P2-B | 已在 M 型测试房确认地板、墙块、门禁、场外几何、材质、光照、相机与基础 HUD。 |
 | P2-C | 用户已实际验收 CLEANER、三大普通敌人模型族、N04-S 分件及 R2 三类弹丸。固定提交已通过 ChatGPT 最终远程独立复审。 |
-| P2-D | 用户首轮实看通过四类特效及 CLEANER 闪避、专属死亡两项视觉试件。采用 DEC-107，原固定提交于 2026-12-05 UTC 通过独立复审，无必改项。[正式归档](evidence/p2-d/ARCHIVE.md) |
-| P2-E | E.1 四房型与 R1 敌弹尺度、E.2 三格 PANDA CORE 与增强失稳、E.3 感染视觉及 E.4 六类功能实体均通过固定提交独立复审。DEC-113 确认 E.5 的九房构图、特殊病毒与感染网络、R5 守护与供能、Boss 综合战场及连接空间。E.5 用户首轮五项艺术验收与 ChatGPT 独立材料初审通过，无须 R1。E.5、E.6 固定提交已通过独立复审，五批艺术结论归属见[阶段矩阵](evidence/p2-e/PHASE_REVIEW.md)。[四房型归档](evidence/p2-e/ARCHIVE.md) · [Boss 归档](evidence/p2-e/boss/ARCHIVE.md) · [感染视觉归档](evidence/p2-e/infection/ARCHIVE.md) · [功能实体归档](evidence/p2-e/functions/ARCHIVE.md) · [空间组合归档](evidence/p2-e/composition/ARCHIVE.md) |
+| P2-D | 用户首轮实看通过四类特效及 CLEANER 闪避、专属死亡两项视觉试件。采用 DEC-107，原固定提交于 2026-12-05 UTC 通过独立复审，无必改项。[正式归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/ARCHIVE.md) |
+| P2-E | E.1 四房型与 R1 敌弹尺度、E.2 三格 PANDA CORE 与增强失稳、E.3 感染视觉及 E.4 六类功能实体均通过固定提交独立复审。DEC-113 确认 E.5 的九房构图、特殊病毒与感染网络、R5 守护与供能、Boss 综合战场及连接空间。E.5 用户首轮五项艺术验收与 ChatGPT 独立材料初审通过，无须 R1。E.5、E.6 固定提交已通过独立复审，五批艺术结论归属见[阶段矩阵](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/PHASE_REVIEW.md)。[四房型归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/ARCHIVE.md) · [Boss 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/ARCHIVE.md) · [感染视觉归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/infection/ARCHIVE.md) · [功能实体归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/ARCHIVE.md) · [空间组合归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/ARCHIVE.md) |
 | P2-F | RVT-01～06 的综合视觉与压力验证。 |
 
 P2 先做代表性资产，WB、RVT 与阶段批次分别管理。F、CLEANER 专属死亡解体、最终逐级视觉净化均进入首版并独立验收。可评估的六项条件增强为 Boss 额外攻击变化、Boss 专属镜头、CLEANER 外观、环境、感染及综合视听细化。须先确认收益与成本、保障 Must 进度及验收、独立登记验收要求并取得用户授权。有共享技术或资产收益时可同批。S-V03 延期。S-V02、有限复制与 R6 基准组合按 Must 制作。[条件增强门禁与批次](ROADMAP.md)
@@ -450,7 +450,7 @@ P2 先做代表性资产，WB、RVT 与阶段批次分别管理。F、CLEANER �
 
 ## 视觉与工具验证计划
 
-BTV-01～08 已通过本机技术自测与独立复核。P2-B 在单间 M 型测试房覆盖 RVT-01 基础环境、RVT-02 构图与量块遮挡。P2-C 在相同机位复验实体近墙遮挡，并覆盖 RVT-03 的单房弹丸材质、原速辨识与安全间隙。E.1 已用四房型及有限混合试件复验，F.1/F.2 已完成 XL 参考与超额合成场景、Boss 锁线和并发事件的综合实看。g0 完整特效为视觉基线，g1/g2 为诊断档。GRV 和其余 RVT 按对象记录。[P2-B 验收证据](evidence/p2-b/ARCHIVE.md) · [P2-C 验收证据](evidence/p2-c/ARCHIVE.md) · [测试日志](TEST_LOG.md)
+BTV-01～08 已通过本机技术自测与独立复核。P2-B 在单间 M 型测试房覆盖 RVT-01 基础环境、RVT-02 构图与量块遮挡。P2-C 在相同机位复验实体近墙遮挡，并覆盖 RVT-03 的单房弹丸材质、原速辨识与安全间隙。E.1 已用四房型及有限混合试件复验，F.1/F.2 已完成 XL 参考与超额合成场景、Boss 锁线和并发事件的综合实看。g0 完整特效为视觉基线，g1/g2 为诊断档。GRV 和其余 RVT 按对象记录。[P2-B 验收证据](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/ARCHIVE.md) · [P2-C 验收证据](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/ARCHIVE.md) · [测试日志](TEST_LOG.md)
 
 **GRV-01～10。** 保留历史编号范围，以下为可恢复的主题重建，不主张逐项对应原编号。核对房间及墙体尺寸、坐标连接对齐、墙门与碰撞、感染模板和危险边界。实测逐格／整区／递归净化、R1 与 R3 任务路线、R2 安全路线与双锚点、再感染与检查点及最终根恢复。复核九房基线，复验镜头、比例、判定与性能。
 
@@ -459,9 +459,9 @@ BTV-01～08 已通过本机技术自测与独立复核。P2-B 在单间 M 型测
 | RVT-01 | 基础材质、光照、地板、墙体及整体风格 |
 | RVT-02 | 四房型、固定斜俯透视、遮挡及构图（60° 首轮参考，DEC-108 冻结四房 68° 基准） |
 | RVT-03 | 白色长方体、Y/N 色相与主体明暗辨识、改灯与墙影下的固有亮度、原速抗锯齿、近墙遮挡与可见安全间隙；持续复验白弹与亮墙交界、混合弹幕及高密外晕叠加 |
-| RVT-04 | 通过 M 房代表性抽离、瓦解、生成、门禁、重组及定向传输的技术检查与原速艺术验收，包括 CLEANER 两项专项及当前有限并发可读性。[RVT-04 证据](evidence/p2-d/ARCHIVE.md) |
-| RVT-05 | 感染、逐格净化、功能节点及供能。E.3、E.4 的代表试件与 E.5 九房中的感染网络、守护和供能组合已通过艺术验收。用户在 F.2 已接受复杂叠加时的源和目标、六段供能、H 和 CP-03 状态。[E.5 实测范围](evidence/p2-e/composition/ARCHIVE.md) |
-| RVT-06 | 用户已接受 XL 25～40 枚参考档、142～207 枚跨阶段超额合成对照及多事件并发的可读性。限定回收通过，限 60 的 P95 未达标，用户按 DEC-114 接受本阶段风险。正式完整流程负载与长期回收归 P6-C。[F.6 最终矩阵](evidence/p2-f/RVT.md) |
+| RVT-04 | 通过 M 房代表性抽离、瓦解、生成、门禁、重组及定向传输的技术检查与原速艺术验收，包括 CLEANER 两项专项及当前有限并发可读性。[RVT-04 证据](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/ARCHIVE.md) |
+| RVT-05 | 感染、逐格净化、功能节点及供能。E.3、E.4 的代表试件与 E.5 九房中的感染网络、守护和供能组合已通过艺术验收。用户在 F.2 已接受复杂叠加时的源和目标、六段供能、H 和 CP-03 状态。[E.5 实测范围](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/ARCHIVE.md) |
+| RVT-06 | 用户已接受 XL 25～40 枚参考档、142～207 枚跨阶段超额合成对照及多事件并发的可读性。限定回收通过，限 60 的 P95 未达标，用户按 DEC-114 接受本阶段风险。正式完整流程负载与长期回收归 P6-C。[F.6 最终矩阵](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/RVT.md) |
 
 六组可共用可配置的测试场景，不新增正式房。性能实测记录引擎版本、渲染器、图形 API、CPU、GPU、驱动、分辨率、画质配置、初态、帧时间分布、峰值、资源回收。另记加载及恢复控制时刻。
 

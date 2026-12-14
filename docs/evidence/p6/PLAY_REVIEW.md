@@ -1,5 +1,7 @@
 # 九房体验评估与复现记录
 
+> 本页为历史记录。执行旧版试玩或复测命令需另行检出[清理前的完整工程](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8)。正常游玩请按[正式版说明](../../../README.md)启动。
+
 2026-12-13 · [P6 候选 144da623bba1644ea056186379c354ddc480d383](https://github.com/FreeGiv1ng/NieR-Panda/commit/144da623bba1644ea056186379c354ddc480d383) · [关卡设计](../../LEVEL_DESIGN.md) · [创意池](../../IDEA_POOL.md)
 
 **建议保留九房顺序和战斗空间，先修正 R3 的连锁反馈，再让玩家在 R5 看懂两条路的代价。** 若只做一次美术打磨，优先区分四区外围轮廓。当前空旷的战斗平面让玩家能同时读出追击者、弹道和地面。新增掩体会改变绕行、拦截和弹幕空隙，现有证据不足以支持这项取舍。
@@ -26,7 +28,7 @@
 
 ## 2. R5 岔路有取舍，玩家需要知道存了什么
 
-三波守护结束时北门和东门同时开放。北行能先保存守护成果，东行先打两波则有机会把六格上限一起存下。两种选择都有价值。当前[正式任务查询](../../../scripts/ui/campaign_ui.gd)在 R5 清场后只写「节点守护完成」。[旧版岔路截图](../p4-f-r01/window/screens/R5-clear.png)仅供查看空间，画面上的自动指路已按 [DEC-133](../../DECISIONS.md#dec-133) 撤下。
+三波守护结束时北门和东门同时开放。北行能先保存守护成果，东行先打两波则有机会把六格上限一起存下。两种选择都有价值。当前[正式任务查询](../../../scripts/ui/campaign_ui.gd)在 R5 清场后只写「节点守护完成」。[旧版岔路截图](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f-r01/window/screens/R5-clear.png)仅供查看空间，画面上的自动指路已按 [DEC-133](../../DECISIONS.md#dec-133) 撤下。
 
 | 本次实测顺序 | 进入 R6 时 | R6 阵亡重试 |
 | --- | --- | --- |
@@ -47,7 +49,7 @@
 
 ## 本次执行与复核方法
 
-Windows，Godot 4.7.2 Stable。由上述提交导出运行文件及测试工具到独立目录，无界面首次导入。每条路线使用新试档，物理和回放均为 60 Hz。使用 [P6 回归参数](../../../tools/p6/regress.py)驱动 [P5 Wave 2 正式流程](../../../tools/p5_wave2/route.gd)。以下计数为本次执行，含重复检查。
+Windows，Godot 4.7.2 Stable。由上述提交导出运行文件及测试工具到独立目录，无界面首次导入。每条路线使用新试档，物理和回放均为 60 Hz。使用 [P6 回归参数](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/tools/p6/regress.py)驱动 [P5 Wave 2 正式流程](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/tools/p5_wave2/route.gd)。以下计数为本次执行，含重复检查。
 
 | 路线 | 驱动步数 | 观察结果 |
 | --- | ---: | --- |
@@ -57,7 +59,7 @@ Windows，Godot 4.7.2 Stable。由上述提交导出运行文件及测试工具�
 | 先存后领专项 | 7,716 | 90 项通过。读回存档、支线终态及第六格，与上表一致。 |
 | R3 外围清格专项 | 2,926 | 43 项观察断言成立，包含对异常粒子路径存在的断言。该结果证明问题可复现。 |
 
-两条专项使用副本中的临时驱动，未改正式脚本。先存后领沿用 [R5 驱动](../../../tools/p4_f_r01/route.gd)打完三波，先到区域 (0,−32) 按 E，返回 (0,−22) 执行 `branch(true)`，再回原点位按 E，对比磁盘记录，进入 R6 等待真实死亡后重新执行。R3 专项沿用 [R3 驱动](../../../tools/p4_c/route.gd)，清敌后用区域坐标 (−11,−48.5) 调用 `pulse_at`，读取事件及仍可见的跨区粒子。以下为本次无界面输出摘录。
+两条专项使用副本中的临时驱动，未改正式脚本。先存后领沿用 [R5 驱动](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/tools/p4_f_r01/route.gd)打完三波，先到区域 (0,−32) 按 E，返回 (0,−22) 执行 `branch(true)`，再回原点位按 E，对比磁盘记录，进入 R6 等待真实死亡后重新执行。R3 专项沿用 [R3 驱动](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/tools/p4_c/route.gd)，清敌后用区域坐标 (−11,−48.5) 调用 `pulse_at`，读取事件及仍可见的跨区粒子。以下为本次无界面输出摘录。
 
 ```text
 RETRY 5 active locked

@@ -578,19 +578,19 @@ Codex 在正式工程 `main` 核对本地 HEAD、origin/main 和直接查询的 
 
 ## 2026-12-05 · P2-A 首轮工程自测（仅本地）
 
-独立 Blender 进程重开三份 .blend，检查闭合、尺寸与材质，导出 GLB 并留存两张 Cycles 预览。删除回放副本后重生成，第二轮三份 GLB 的 SHA-256 均与首次一致。第二轮导出件在无既有插件和缓存的 Godot 临时工程重新导入并运行。仓外 ZIP 实际解包，9 项文件散列匹配。[导出检查](evidence/p2-a/reopen_export.json) · [再导入（公开归档）](evidence/p2-a/ARCHIVE.md) · [恢复检查](evidence/p2-a/backup.json)
+独立 Blender 进程重开三份 .blend，检查闭合、尺寸与材质，导出 GLB 并留存两张 Cycles 预览。删除回放副本后重生成，第二轮三份 GLB 的 SHA-256 均与首次一致。第二轮导出件在无既有插件和缓存的 Godot 临时工程重新导入并运行。仓外 ZIP 实际解包，9 项文件散列匹配。[导出检查](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-a/reopen_export.json) · [再导入（公开归档）](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-a/ARCHIVE.md) · [恢复检查](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-a/backup.json)
 
-正式工程图形进程两次检查均为 0 项失败。在 1920×1080、4× MSAA、Vulkan Forward+ 下读取运行网格，确认黑白接面四角一致，锥尖为 (0, 0.35, −1.10)。独立再运行前 Blender 进程数为 0。原生 Godot MCP 回归读到主场景并恢复初始关闭状态，主场景、工程配置和冻结原型的最终基线检查通过。[图形运行日志](evidence/p2-a/godot-standalone.log) · [设备与命令（公开归档）](evidence/p2-a/ARCHIVE.md)
+正式工程图形进程两次检查均为 0 项失败。在 1920×1080、4× MSAA、Vulkan Forward+ 下读取运行网格，确认黑白接面四角一致，锥尖为 (0, 0.35, −1.10)。独立再运行前 Blender 进程数为 0。原生 Godot MCP 回归读到主场景并恢复初始关闭状态，主场景、工程配置和冻结原型的最终基线检查通过。[图形运行日志](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-a/godot-standalone.log) · [设备与命令（公开归档）](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-a/ARCHIVE.md)
 
-BTV-04～07 通过，BTV-01 的候选组合未通过审查，BTV-02/03 受阻，BTV-08 的 Python、清理和恢复已实测，MCP 停止重连受阻。Blender MCP 专属调用待测，正式性能、正式构图、窗口输入与体验验收继续留给对应批次。此处记录 Codex 本次执行，用户及 ChatGPT 的批次复审待进行。[八项结果与证据（公开归档）](evidence/p2-a/ARCHIVE.md)
+BTV-04～07 通过，BTV-01 的候选组合未通过审查，BTV-02/03 受阻，BTV-08 的 Python、清理和恢复已实测，MCP 停止重连受阻。Blender MCP 专属调用待测，正式性能、正式构图、窗口输入与体验验收继续留给对应批次。此处记录 Codex 本次执行，用户及 ChatGPT 的批次复审待进行。[八项结果与证据（公开归档）](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-a/ARCHIVE.md)
 
 ## 2026-12-05 · P2-A-R1 依赖、原生连接与恢复专项
 
-固定主体及 32 个 wheel 实件，经完整性与许可核对、PyPI / OSV 当日公告查询后离线安装。原生 MCP 枚举四项准用工具，读回三组试件，合法改色和保存成功，Safe Mode 拒绝无副作用的未使用模块导入。只监听 127.0.0.1；同客户端验证停服释放、重连读回新材质及 Godot 主场景。无插件 Blender 重开修改件，重导出的 11,392 B GLB 与原生导出逐字节一致；关闭服务后 Godot 独立图形对照为 0 项失败。首轮三件回放哈希及稳定图形帧均匹配，工程配置与原型经前后核查。BTV-01～08 技术自测全部通过；正式验收、性能与体验按各自门禁待验。[综合表（公开归档）](evidence/p2-a/ARCHIVE.md) · [原生调用（公开归档）](evidence/p2-a/public/native-summary.json) · [Godot 实测](evidence/p2-a/r1/modified-godot/independent.log)
+固定主体及 32 个 wheel 实件，经完整性与许可核对、PyPI / OSV 当日公告查询后离线安装。原生 MCP 枚举四项准用工具，读回三组试件，合法改色和保存成功，Safe Mode 拒绝无副作用的未使用模块导入。只监听 127.0.0.1；同客户端验证停服释放、重连读回新材质及 Godot 主场景。无插件 Blender 重开修改件，重导出的 11,392 B GLB 与原生导出逐字节一致；关闭服务后 Godot 独立图形对照为 0 项失败。首轮三件回放哈希及稳定图形帧均匹配，工程配置与原型经前后核查。BTV-01～08 技术自测全部通过；正式验收、性能与体验按各自门禁待验。[综合表（公开归档）](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-a/ARCHIVE.md) · [原生调用（公开归档）](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-a/public/native-summary.json) · [Godot 实测](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-a/r1/modified-godot/independent.log)
 
 ## 2026-12-05 · P2-A.6 正式验收与公开归档检查
 
-**验收依据。** Codex 的首轮与 R1 合计 BTV-01～08 自测通过。ChatGPT 已独立读取两份 ZIP，核对 72 项散列、32 项固定依赖与原生调用，以及 GLB 的几何、材质和真实渲染图，八项技术证据通过。用户接受成果及受控使用的剩余风险。该轮复审使用上传材料；最终 GitHub 归档提交仍待复核。P2-A.6 执行以下静态检查，历史图形测试取自首轮和 R1。[逐项结果与原始测量](evidence/p2-a/ARCHIVE.md)
+**验收依据。** Codex 的首轮与 R1 合计 BTV-01～08 自测通过。ChatGPT 已独立读取两份 ZIP，核对 72 项散列、32 项固定依赖与原生调用，以及 GLB 的几何、材质和真实渲染图，八项技术证据通过。用户接受成果及受控使用的剩余风险。该轮复审使用上传材料；最终 GitHub 归档提交仍待复核。P2-A.6 执行以下静态检查，历史图形测试取自首轮和 R1。[逐项结果与原始测量](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-a/ARCHIVE.md)
 
 | 本次检查对象 | 方法和实际结果 |
 | --- | --- |
@@ -605,16 +605,16 @@ D02 设备和渲染设置已确认，正式压力下的 FPS、P95/P99、RVT-01�
 
 ## 2026-12-05 · P2-B 环境、构图与窗口验收
 
-首轮与最终画面均由 D02 上的 Godot 4.7.2、Vulkan Forward+、4× MSAA 实际渲染。几何检查遍历整圈格位并读取实例包围盒。遮挡结果按诊断量块顶面 9×9 个投影采样点统计。[完整记录与复现入口](evidence/p2-b/ARCHIVE.md)
+首轮与最终画面均由 D02 上的 Godot 4.7.2、Vulkan Forward+、4× MSAA 实际渲染。几何检查遍历整圈格位并读取实例包围盒。遮挡结果按诊断量块顶面 9×9 个投影采样点统计。[完整记录与复现入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/ARCHIVE.md)
 
 | 对象与方法 | 首轮、专项及最终观察 |
 | --- | --- |
-| 基础环境与隔离 | 净区 21×17 共 357 格，外围 23×19，74 个固定墙块，6 个门禁完整覆盖两处三格门洞。开门后其余墙位置与可见性正确。首轮 P2-A 三组试件图形回归通过。最终再从基线配置与场景、P2-A 试件及本批资源建立无插件副本，使用新缓存导入，P2-A 检查 0 项失败，P2-B 几何与最终相机实测通过。用户接受基础美术方向。[首轮情况](evidence/p2-b/FIRST_LOOK.md) · [最终干净副本回归](evidence/p2-b/final/clean-regression.json) |
-| M 房透视与遮挡 | 首轮 60° / 垂直 FOV 32° 下，近侧三块各 63/81 点可见，距墙 0.14 格的低薄片为 0/81。同 FOV 的 68° 对照为 72/81 与 18/81。最终 68° / 34.5° 为 72/81 与 27/81，距墙 0.55 格的薄片为 81/81；最前端底座与 HUD 间距约 39.43 px。用户确认最终画面通过。[首轮数值](evidence/p2-b/room-check.json) · [最终数值](evidence/p2-b/final/room-check.json) · [最终遮挡图](evidence/p2-b/final/occlusion.png) |
-| 留边与窗口输入 | 在 120 DPI 下实测 1920×1080、1280×720、1200×900、1680×720。首轮 Win32 窗口采集 22 个样本，黑边移动及点击未改变瞄准或计数；当时未在恢复首击前配对引擎焦点事件，原件保留 incomplete。最终机位另跑 21 个 Win32 样本，四种窗口映射通过。六种画幅另行执行数学与程序化事件检查，最终最大投影往返误差低于 0.0002 内容像素。其他 DPI 待测。[首轮原件](evidence/p2-b/windows-input.json) · [最终窗口](evidence/p2-b/final/windows-input.json) · [数学与程序化检查](evidence/p2-b/final/display-contract.json) |
+| 基础环境与隔离 | 净区 21×17 共 357 格，外围 23×19，74 个固定墙块，6 个门禁完整覆盖两处三格门洞。开门后其余墙位置与可见性正确。首轮 P2-A 三组试件图形回归通过。最终再从基线配置与场景、P2-A 试件及本批资源建立无插件副本，使用新缓存导入，P2-A 检查 0 项失败，P2-B 几何与最终相机实测通过。用户接受基础美术方向。[首轮情况](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/FIRST_LOOK.md) · [最终干净副本回归](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/final/clean-regression.json) |
+| M 房透视与遮挡 | 首轮 60° / 垂直 FOV 32° 下，近侧三块各 63/81 点可见，距墙 0.14 格的低薄片为 0/81。同 FOV 的 68° 对照为 72/81 与 18/81。最终 68° / 34.5° 为 72/81 与 27/81，距墙 0.55 格的薄片为 81/81；最前端底座与 HUD 间距约 39.43 px。用户确认最终画面通过。[首轮数值](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/room-check.json) · [最终数值](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/final/room-check.json) · [最终遮挡图](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/final/occlusion.png) |
+| 留边与窗口输入 | 在 120 DPI 下实测 1920×1080、1280×720、1200×900、1680×720。首轮 Win32 窗口采集 22 个样本，黑边移动及点击未改变瞄准或计数；当时未在恢复首击前配对引擎焦点事件，原件保留 incomplete。最终机位另跑 21 个 Win32 样本，四种窗口映射通过。六种画幅另行执行数学与程序化事件检查，最终最大投影往返误差低于 0.0002 内容像素。其他 DPI 待测。[首轮原件](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/windows-input.json) · [最终窗口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/final/windows-input.json) · [数学与程序化检查](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/final/display-contract.json) |
 | D02 静态场景 | 启用垂直同步，在 1080p 下预热 120 帧、计 240 帧实际间隔。首轮平均 143.92 FPS、6.948 ms，末帧 50 次绘制、30,486 个图元。最终平均 143.89 FPS、6.950 ms，末帧 44 次绘制、30,422 个图元。高密弹幕、P95/P99 及长期资源回收待对应负载实测。 |
 
-**真实窗口焦点专项通过。** 用户在独立测试房手动切出、切回，再移动并点击。引擎记录有 5 段可核的恢复首击，均满足 `focus_out → focus_in → click`，对应失焦段计数稳定、恢复时 HUD 和门禁状态保持；首击各增加一次，落点投影有效，Alt 和 Tab 均已松开。3 段在随后 P 采样前仅有一次点击，采样时左键也已松开。下表为这 3 段的引擎毫秒读数。其余两段分别有额外点击或缺少后续松开样本。其他无恢复点击的切换及末尾未配对的失焦保留在原记录中。[人工事件与检查明细](evidence/p2-b/manual-focus.json) · [复核脚本](../tools/p2_b/check_manual_focus.py)
+**真实窗口焦点专项通过。** 用户在独立测试房手动切出、切回，再移动并点击。引擎记录有 5 段可核的恢复首击，均满足 `focus_out → focus_in → click`，对应失焦段计数稳定、恢复时 HUD 和门禁状态保持；首击各增加一次，落点投影有效，Alt 和 Tab 均已松开。3 段在随后 P 采样前仅有一次点击，采样时左键也已松开。下表为这 3 段的引擎毫秒读数。其余两段分别有额外点击或缺少后续松开样本。其他无恢复点击的切换及末尾未配对的失焦保留在原记录中。[人工事件与检查明细](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-b/manual-focus.json) · [复核脚本](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/tools/p2_b/check_manual_focus.py)
 
 | 失焦 | 获焦 | 恢复首击 | 松开后采样 |
 | ---: | ---: | ---: | ---: |
@@ -626,15 +626,15 @@ D02 设备和渲染设置已确认，正式压力下的 FPS、P95/P99、RVT-01�
 
 ## 2026-12-05 · P2-C-R1 弹丸复拍（仅本地）
 
-本次在 D02 的 1080p、4× MSAA、Vulkan Forward+ 无插件工程实测。三类弹丸在白墙内立面、米黄地板与黑色敌人前三组实拍共九个位置。204 个近墙样位逐项复现首轮几何遮挡；50 帧原速路径中，0.20 格实体间隙每帧均保留 7～8 列接近空场的像素。重新导入、综合展示与近墙场景按键往返均通过。初轮 31 份证据逐件散列核对一致。本次为技术复测，用户对 R1 自发光、体积感和快速辨识的艺术验收待定。[三背景](evidence/p2-c/r1/backgrounds/README.md) · [近墙](evidence/p2-c/r1/wall/README.md) · [原速](evidence/p2-c/r1/motion.json)
+本次在 D02 的 1080p、4× MSAA、Vulkan Forward+ 无插件工程实测。三类弹丸在白墙内立面、米黄地板与黑色敌人前三组实拍共九个位置。204 个近墙样位逐项复现首轮几何遮挡；50 帧原速路径中，0.20 格实体间隙每帧均保留 7～8 列接近空场的像素。重新导入、综合展示与近墙场景按键往返均通过。初轮 31 份证据逐件散列核对一致。本次为技术复测，用户对 R1 自发光、体积感和快速辨识的艺术验收待定。[三背景](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/r1/backgrounds/README.md) · [近墙](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/r1/wall/README.md) · [原速](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/r1/motion.json)
 
 ## 2026-12-05 · P2-C-R2 方向光、墙影与危险轮廓（仅本地）
 
-D02 无插件 1080p Vulkan Forward+、4× MSAA 实拍。方向光转过 180° 或单独关闭西墙投影后，三弹共 582 个主体内部像素的最大 RGB 通道差均为 0/255；同形受光对照验证灯光及墙影确实改变。正向白弹在近墙参考距离仍可见 269/325 个主体像素，Y/N 各 300/350；204 个样位的几何遮挡计数与 R1 一致。三弹完全置于实墙后连同外晕均不可见。原速 50 帧中，0.20 格实体间隙逐帧保留 7～8 列接近空场的像素。首轮及 R1 的 61 份证据逐件核对散列一致，艺术验收待用户判断。[墙影与改灯](evidence/p2-c/r2/lighting/README.md) · [近墙](evidence/p2-c/r2/wall/README.md) · [原速](evidence/p2-c/r2/motion.gif)
+D02 无插件 1080p Vulkan Forward+、4× MSAA 实拍。方向光转过 180° 或单独关闭西墙投影后，三弹共 582 个主体内部像素的最大 RGB 通道差均为 0/255；同形受光对照验证灯光及墙影确实改变。正向白弹在近墙参考距离仍可见 269/325 个主体像素，Y/N 各 300/350；204 个样位的几何遮挡计数与 R1 一致。三弹完全置于实墙后连同外晕均不可见。原速 50 帧中，0.20 格实体间隙逐帧保留 7～8 列接近空场的像素。首轮及 R1 的 61 份证据逐件核对散列一致，艺术验收待用户判断。[墙影与改灯](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/r2/lighting/README.md) · [近墙](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/r2/wall/README.md) · [原速](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/r2/motion.gif)
 
 ## 2026-12-05 · P2-C.6 最终技术回归与用户艺术验收
 
-Codex 从 P2-B 固定提交的正式工程配置、主场景与资源建立新副本，加入本批资源，使用新的用户目录从零导入。在 D02 的 Godot 4.7.2、Vulkan Forward+、1080p、4× MSAA 下，导入、正式主场景、P2-A 试件、P2-B 房间与六布局、P2-C 模型、三弹及综合场景共八次运行全部退出码 0、错误数 0。P2-B 仍为 68°、垂直 FOV 34.5°、74 墙块与 6 门禁，近侧量块及贴墙薄片分别可见 72/81、27/81 个顶面样点。P2-C 展示测得三弹速度 16/5/5 单位/秒。[干净导入与逐项结果](evidence/p2-c/final/regression.json)
+Codex 从 P2-B 固定提交的正式工程配置、主场景与资源建立新副本，加入本批资源，使用新的用户目录从零导入。在 D02 的 Godot 4.7.2、Vulkan Forward+、1080p、4× MSAA 下，导入、正式主场景、P2-A 试件、P2-B 房间与六布局、P2-C 模型、三弹及综合场景共八次运行全部退出码 0、错误数 0。P2-B 仍为 68°、垂直 FOV 34.5°、74 墙块与 6 门禁，近侧量块及贴墙薄片分别可见 72/81、27/81 个顶面样点。P2-C 展示测得三弹速度 16/5/5 单位/秒。[干净导入与逐项结果](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/final/regression.json)
 
 | 复核对象 | 本次核对方法与观察 |
 | --- | --- |
@@ -644,370 +644,370 @@ Codex 从 P2-B 固定提交的正式工程配置、主场景与资源建立新�
 | 原速、间隙及外晕 | 解码原速 GIF，50 帧每帧 20 ms，与源帧量化像素一致。Y/N 实体相隔 0.20 格时，中央三行近空场连续宽度有 31 帧为 8 列、19 帧为 7 列。外晕开关差值达到 8/255 的主体外像素中，指定样位最远为近墙 Y 弹的 2.24 px，以最近主体投影像素中心的欧氏距离计算。 |
 | 近墙与历史原件 | CLEANER 与三弹各 51 个样位，三版共用的 204 个位置逐项重现几何覆盖与遮挡计数。三弹完全置于不透明墙内时，三个 80×80 样区对空场最大通道差均为 0。公开文本脱敏前，首轮 31 件及 R1 30 件与仓外原件散列逐件一致。 |
 
-两份最终 JSON 分别记录图像重算口径与工程回归。近墙 72 帧动画保留原 PNG 像素，综合静态均值不能覆盖高密渲染开销。CLEANER 部分近墙朝向、白弹与亮墙交界、无环 N 弹在真实混合弹幕中的辨识、透明外晕高密叠加以及正式部位命中，均留给后续复验。[原始证据复核](evidence/p2-c/final/evidence-check.json) · [运行回归](evidence/p2-c/final/regression.json) · [风险归属](ROADMAP.md)
+两份最终 JSON 分别记录图像重算口径与工程回归。近墙 72 帧动画保留原 PNG 像素，综合静态均值不能覆盖高密渲染开销。CLEANER 部分近墙朝向、白弹与亮墙交界、无环 N 弹在真实混合弹幕中的辨识、透明外晕高密叠加以及正式部位命中，均留给后续复验。[原始证据复核](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/final/evidence-check.json) · [运行回归](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/final/regression.json) · [风险归属](ROADMAP.md)
 
-用户第三轮实际艺术验收通过，接受模型、R2 弹丸及当前近墙视觉结果。ChatGPT 已阅读本地报告与实际画面。P2-B 固定提交独立复审已通过，P2-C 的最终远程独立复审待执行。[用户结论与复审入口](evidence/p2-c/ARCHIVE.md)
+用户第三轮实际艺术验收通过，接受模型、R2 弹丸及当前近墙视觉结果。ChatGPT 已阅读本地报告与实际画面。P2-B 固定提交独立复审已通过，P2-C 的最终远程独立复审待执行。[用户结论与复审入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-c/ARCHIVE.md)
 
 ## 2026-12-05 · P2-D 首轮技术自测与实际运行留证
 
-本次从固定 P2-C 提交导出正式运行工程，在独立用户目录、空缓存、无插件条件下导入修正后的首轮资源。13 个检查进程的退出码均为 0，日志错误数均为 0，覆盖正式 Main、P2-A 导入、P2-B 房间/显示、P2-C 模型/弹丸/展示及 P2-D 场景/事件/遮罩/按键。另以实际 GPU 检查综合并发和资源回落。独立导入过程中沿用 4.7.2 Stable 和 Vulkan Forward+；原工程同一 P2-D 入口也已图形运行。[回归明细](evidence/p2-d/regression.json)
+本次从固定 P2-C 提交导出正式运行工程，在独立用户目录、空缓存、无插件条件下导入修正后的首轮资源。13 个检查进程的退出码均为 0，日志错误数均为 0，覆盖正式 Main、P2-A 导入、P2-B 房间/显示、P2-C 模型/弹丸/展示及 P2-D 场景/事件/遮罩/按键。另以实际 GPU 检查综合并发和资源回落。独立导入过程中沿用 4.7.2 Stable 和 Vulkan Forward+；原工程同一 P2-D 入口也已图形运行。[回归明细](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/regression.json)
 
-- 六条运动轨迹的 60 个时点对照核心与真实位置。输入同一方向时无阻挡位移 3.60 格，近墙试件实移 1.18 格。死亡点持续留空，四类非死亡输入不触发。近墙遮挡正反对照分别有 0/863 个不同像素。[CLEANER 专项](evidence/p2-d/cleaner-check.json) · [遮挡与按键](evidence/p2-d/display-check.json)
-- 普通敌人失效、门禁即开、N 穿越、取消/延后生成、三路移动端点及失效清理分别验证。综合试件初测有三条第二波传输在播放窗口截止时仍活跃；修正后 50 次自然结束与 50 次运行中重置均回到相同基线。峰值 11 个效果、188 个配置槽位，实际提交最多 172 片。[事件结果](evidence/p2-d/event-check.json) · [性能及回收](evidence/p2-d/TECH_CHECKS.md)
-- 15 段实际帧序列完整编码和解码，合辑 1,715 帧。原速和慢放、六类运动及死亡终态可独立观看。[验收入口](evidence/p2-d/FIRST_LOOK.md)
+- 六条运动轨迹的 60 个时点对照核心与真实位置。输入同一方向时无阻挡位移 3.60 格，近墙试件实移 1.18 格。死亡点持续留空，四类非死亡输入不触发。近墙遮挡正反对照分别有 0/863 个不同像素。[CLEANER 专项](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/cleaner-check.json) · [遮挡与按键](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/display-check.json)
+- 普通敌人失效、门禁即开、N 穿越、取消/延后生成、三路移动端点及失效清理分别验证。综合试件初测有三条第二波传输在播放窗口截止时仍活跃；修正后 50 次自然结束与 50 次运行中重置均回到相同基线。峰值 11 个效果、188 个配置槽位，实际提交最多 172 片。[事件结果](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/event-check.json) · [性能及回收](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/TECH_CHECKS.md)
+- 15 段实际帧序列完整编码和解码，合辑 1,715 帧。原速和慢放、六类运动及死亡终态可独立观看。[验收入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/FIRST_LOOK.md)
 - 本次为 Codex 工程自测。P2-C 用户第三轮艺术验收及固定远程复审属于已完成的历史记录。P2-D 用户艺术验收、正式机制接入、RVT-06 综合负载与固定远程复审分别待办。
 
 ## 2026-12-05 · P2-D.6 用户验收与归档回归
 
-用户实际观看首轮动态展示，全部通过。接受当前有限并发的危险可读性与定向传输的尺寸、颜色、亮度、粒数。ChatGPT 初审已认可本地首轮报告、关键帧与实际画面，固定远程提交的最终独立复审待执行。[验收结论与复审入口](evidence/p2-d/ARCHIVE.md)
+用户实际观看首轮动态展示，全部通过。接受当前有限并发的危险可读性与定向传输的尺寸、颜色、亮度、粒数。ChatGPT 初审已认可本地首轮报告、关键帧与实际画面，固定远程提交的最终独立复审待执行。[验收结论与复审入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/ARCHIVE.md)
 
 | 对象 | 执行方法与结果 |
 | --- | --- |
-| 本次工程回归 | 从固定 P2-C 提交导出正式工程并加入本批两个运行与测试目录。独立用户目录、无插件、空缓存下 11 项回归通过，覆盖导入、正式 Main、P2-A 导入、P2-B 环境与相机、P2-C 模型与弹丸、P2-D 场景、两组事件、遮罩及遮挡与按键。26 个源文件（含 UID）与首轮最终受验副本逐字节相同。新副本另重渲原速闪避 64 帧、死亡 115 帧、综合 139 帧，318 张 PNG 与首轮原帧的 SHA-256 逐件相同。[最终工程核对](evidence/p2-d/final/regression.json) |
-| 首轮遮罩与时序证据 | N04-S 与相机一起平移、旋转后，局部采样覆盖差 0 像素，世界采样差 6,930 像素。遮罩归零恢复原材质。核心地面投影与六条参考轨迹的 60 个采样点一致。闪避实际持续 180 ms，60 Hz 原速画面在触发后 183.3 ms 首次采到恢复的机体。[实例隔离](evidence/p2-d/shared-check.json) · [运动与事件](evidence/p2-d/cleaner-check.json) · [阶段实拍](evidence/p2-d/dash-phases.png) |
-| 首轮并发与性能证据 | 独立峰值 11 个活跃效果、188 片配置容量、172 片提交给渲染器。遮挡及投影另行决定可见像素。综合试件的观察窗口延至 2.30 s 并重采后，百轮结束或中途重置回到 139 个树节点、零孤儿、零 MultiMesh。D02 上每种负载各 300 个活跃帧，引擎回调间隔 P50 / P95 / P99 在单闪避为 1.244 / 1.624 / 1.796 ms，并发为 1.276 / 1.680 / 1.802 ms。视口 GPU 时间戳另列。正式混合战斗、显示器呈现与长流程回收留至 P2-F、P6-C。[原始计数](evidence/p2-d/load-check.json) · [测量口径](evidence/p2-d/TECH_CHECKS.md) |
-| 媒体证据 | 归档采用用户实际观看的 1080p 成片，15 个分段共 1,715 帧。原速与 ¼× 的闪避样本按同一模拟时刻对照，像素检查取编码前 PNG。[最终媒体核对](evidence/p2-d/final/media.json) · [逐段时标](evidence/p2-d/motion/index.json) |
+| 本次工程回归 | 从固定 P2-C 提交导出正式工程并加入本批两个运行与测试目录。独立用户目录、无插件、空缓存下 11 项回归通过，覆盖导入、正式 Main、P2-A 导入、P2-B 环境与相机、P2-C 模型与弹丸、P2-D 场景、两组事件、遮罩及遮挡与按键。26 个源文件（含 UID）与首轮最终受验副本逐字节相同。新副本另重渲原速闪避 64 帧、死亡 115 帧、综合 139 帧，318 张 PNG 与首轮原帧的 SHA-256 逐件相同。[最终工程核对](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/final/regression.json) |
+| 首轮遮罩与时序证据 | N04-S 与相机一起平移、旋转后，局部采样覆盖差 0 像素，世界采样差 6,930 像素。遮罩归零恢复原材质。核心地面投影与六条参考轨迹的 60 个采样点一致。闪避实际持续 180 ms，60 Hz 原速画面在触发后 183.3 ms 首次采到恢复的机体。[实例隔离](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/shared-check.json) · [运动与事件](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/cleaner-check.json) · [阶段实拍](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/dash-phases.png) |
+| 首轮并发与性能证据 | 独立峰值 11 个活跃效果、188 片配置容量、172 片提交给渲染器。遮挡及投影另行决定可见像素。综合试件的观察窗口延至 2.30 s 并重采后，百轮结束或中途重置回到 139 个树节点、零孤儿、零 MultiMesh。D02 上每种负载各 300 个活跃帧，引擎回调间隔 P50 / P95 / P99 在单闪避为 1.244 / 1.624 / 1.796 ms，并发为 1.276 / 1.680 / 1.802 ms。视口 GPU 时间戳另列。正式混合战斗、显示器呈现与长流程回收留至 P2-F、P6-C。[原始计数](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/load-check.json) · [测量口径](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/TECH_CHECKS.md) |
+| 媒体证据 | 归档采用用户实际观看的 1080p 成片，15 个分段共 1,715 帧。原速与 ¼× 的闪避样本按同一模拟时刻对照，像素检查取编码前 PNG。[最终媒体核对](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/final/media.json) · [逐段时标](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/motion/index.json) |
 
 ## 2026-12-05 · P2-E.1 四房型空间、实物遮挡与大房可读性首验
 
 | 口径 | 本次执行与结果 |
 | --- | --- |
-| 自动化技术检查 | 无插件、全新用户目录、空缓存导入，11 项均退出 0、零错误与警告。覆盖 Main、P2-A～D 既有入口／专项及 E.1。S/M/L/XL 净格数依次 195/357/525/725，完整单位白墙依次 54/74/90/106 块，另各 6 个封门格。验证地板、环境光、实际模型原始尺度、视口投影、切房及布点。按键使用 Godot 输入事件。[几何检查](evidence/p2-e/rooms/geometry.json) · [逐项回归](evidence/p2-e/rooms/regression.json) |
-| 实际图形运行 | 正式工程可直接图形启动。Godot 4.7.2、RTX 5060 Laptop、Vulkan Forward+、1920×1080、4× MSAA 下采四张全景及近墙图。闭门 M 空场与 P2-B 原图仅准星区域的 160 个像素有差。四房共 292 条遮挡与色差记录；M 房有 36 条与 P2-C 历史样点在三项计数上逐项相同。[图形样本](evidence/p2-e/rooms/samples.json) · [原图比对](evidence/p2-e/rooms/raster.json) |
-| PV-RISK-007 与可读性 | XL 的 CLEANER 距近墙 0.43 格朝 −Z 可见 377/592 个投影像素，转 180° 为 564/589。独立的 0.55 格无交叠对照朝 −Z 仍为 517/592。L/XL 同步实景原速各采 96 帧，白／Y／N 为 16／5／5 格/秒，双球 1 格表面间隙的中央扫描线分别有 39～40／33～34 个连续近背景像素。[近墙朝向与间距](evidence/p2-e/rooms/cleaner.png) · [大房原速](evidence/p2-e/rooms/motion.png) |
-| 待验 | 用户实看三种新房型取景、XL 原速辨识与近侧遮挡；本批处于首轮送验。P2-E.2 的 PANDA CORE、E.3～E.6 后续对象、P2-F 综合压力及 P3 合法接触边界另验。P2-B/C/D 的历史用户验收不计入本轮。[问题与验收入口](evidence/p2-e/rooms/FIRST_LOOK.md) |
+| 自动化技术检查 | 无插件、全新用户目录、空缓存导入，11 项均退出 0、零错误与警告。覆盖 Main、P2-A～D 既有入口／专项及 E.1。S/M/L/XL 净格数依次 195/357/525/725，完整单位白墙依次 54/74/90/106 块，另各 6 个封门格。验证地板、环境光、实际模型原始尺度、视口投影、切房及布点。按键使用 Godot 输入事件。[几何检查](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/rooms/geometry.json) · [逐项回归](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/rooms/regression.json) |
+| 实际图形运行 | 正式工程可直接图形启动。Godot 4.7.2、RTX 5060 Laptop、Vulkan Forward+、1920×1080、4× MSAA 下采四张全景及近墙图。闭门 M 空场与 P2-B 原图仅准星区域的 160 个像素有差。四房共 292 条遮挡与色差记录；M 房有 36 条与 P2-C 历史样点在三项计数上逐项相同。[图形样本](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/rooms/samples.json) · [原图比对](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/rooms/raster.json) |
+| PV-RISK-007 与可读性 | XL 的 CLEANER 距近墙 0.43 格朝 −Z 可见 377/592 个投影像素，转 180° 为 564/589。独立的 0.55 格无交叠对照朝 −Z 仍为 517/592。L/XL 同步实景原速各采 96 帧，白／Y／N 为 16／5／5 格/秒，双球 1 格表面间隙的中央扫描线分别有 39～40／33～34 个连续近背景像素。[近墙朝向与间距](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/rooms/cleaner.png) · [大房原速](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/rooms/motion.png) |
+| 待验 | 用户实看三种新房型取景、XL 原速辨识与近侧遮挡；本批处于首轮送验。P2-E.2 的 PANDA CORE、E.3～E.6 后续对象、P2-F 综合压力及 P3 合法接触边界另验。P2-B/C/D 的历史用户验收不计入本轮。[问题与验收入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/rooms/FIRST_LOOK.md) |
 
 ## 2026-12-05 · P2-E.1-R1 实测与归档
 
 | 测试对象／口径 | 本次结果 |
 | --- | --- |
-| 资产与实际图形 | 逐顶点量取实例世界包络，黑球 D=1.18，Y/N 由 0.40 调为 0.885 格（2.2125 倍）。主体、外晕、背景和材料分测，N 使用无环纹深冷紫。四房 1080p 综合布置 Y/N 宽 52.41、42.33、35.50、30.57 px。[资产读数](evidence/p2-e/r1/asset-check.json) · [投影与原图](evidence/p2-e/r1/rooms/README.md) |
-| 轨迹与近墙 | 308 个样位包含 16 个 0.4425 格相切对照；历史 0.20 格样位允许实体入墙。L/XL 逐帧匹配 192 个新旧样本，1.40 格中心距及 16/5/5 格每秒恒定。XL 的背景通道由 33～34 减至 16～17 px。[近墙裁片](evidence/p2-e/r1/rooms/wall-controls.png) · [原速](evidence/p2-e/r1/rooms/motion-compare.mp4) |
-| 定向／扇形／环形混合 | 两版各 72 帧，21 枚敌弹加白弹、三类敌人、CLEANER 和 P2-D 传输。0.35 秒处敌弹实体交叠旧 0 对、新 6 对；部分弹心被遮住，其他位置仍能从颜色和明暗判别。有限试件未发现阻塞性渲染问题，高密压力待 P2-F。[静态、动态与测量](evidence/p2-e/ARCHIVE.md) |
-| 工程回归 | 19 项 C/D 及受影响入口检查与两项额外回读通过。另在干净副本完成四房与旧入口等 11 项回归。白弹和普通模型原尺寸、旧环境、机位及首轮原始证据已核对。[C/D 明细](evidence/p2-e/r1/cd-regression.json) · [E.1 明细](evidence/p2-e/r1/rooms/regression.json) · [首轮留档](evidence/p2-e/r1/retained.json) |
+| 资产与实际图形 | 逐顶点量取实例世界包络，黑球 D=1.18，Y/N 由 0.40 调为 0.885 格（2.2125 倍）。主体、外晕、背景和材料分测，N 使用无环纹深冷紫。四房 1080p 综合布置 Y/N 宽 52.41、42.33、35.50、30.57 px。[资产读数](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/r1/asset-check.json) · [投影与原图](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/r1/rooms/README.md) |
+| 轨迹与近墙 | 308 个样位包含 16 个 0.4425 格相切对照；历史 0.20 格样位允许实体入墙。L/XL 逐帧匹配 192 个新旧样本，1.40 格中心距及 16/5/5 格每秒恒定。XL 的背景通道由 33～34 减至 16～17 px。[近墙裁片](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/r1/rooms/wall-controls.png) · [原速](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/r1/rooms/motion-compare.mp4) |
+| 定向／扇形／环形混合 | 两版各 72 帧，21 枚敌弹加白弹、三类敌人、CLEANER 和 P2-D 传输。0.35 秒处敌弹实体交叠旧 0 对、新 6 对；部分弹心被遮住，其他位置仍能从颜色和明暗判别。有限试件未发现阻塞性渲染问题，高密压力待 P2-F。[静态、动态与测量](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/ARCHIVE.md) |
+| 工程回归 | 19 项 C/D 及受影响入口检查与两项额外回读通过。另在干净副本完成四房与旧入口等 11 项回归。白弹和普通模型原尺寸、旧环境、机位及首轮原始证据已核对。[C/D 明细](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/r1/cd-regression.json) · [E.1 明细](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/r1/rooms/regression.json) · [首轮留档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/r1/retained.json) |
 | 艺术与复审 | 用户实看通过的是 E.1 首轮；R1 为用户授权设计及 Codex 修改后验证。ChatGPT 首轮初审限材料及静态图像；固定提交的工程独立复审待执行。 |
 
 ## 2026-12-05 · P2-E.1 固定提交复审补记
 
-ChatGPT 经 GitHub 连接器复审 E.1 固定提交及唯一父版本，核对四份随附材料、归档系列检查，并独立复算两版各 72 帧混合弹幕相交对数。结论通过，无阻塞或强制返工项。复审沿用 Codex 的引擎实测记录，未另跑 Godot、穷尽审读 87 个变更文件或播放、解码 R1 原速媒体。用户实际观看通过的是首轮。[复审范围、基线及遗留风险](evidence/p2-e/ARCHIVE.md)
+ChatGPT 经 GitHub 连接器复审 E.1 固定提交及唯一父版本，核对四份随附材料、归档系列检查，并独立复算两版各 72 帧混合弹幕相交对数。结论通过，无阻塞或强制返工项。复审沿用 Codex 的引擎实测记录，未另跑 Godot、穷尽审读 87 个变更文件或播放、解码 R1 原速媒体。用户实际观看通过的是首轮。[复审范围、基线及遗留风险](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/ARCHIVE.md)
 
 ## 2026-12-05 · P2-E.2 PANDA CORE 首轮技术与画面验证
 
 | 对象 | 本次执行与观察 |
 | --- | --- |
-| 工程 | 独立缓存与用户目录。按原设备／窗口要求复测 Main、A～E.1 及新增入口和专项，共 18 项通过。检查 29 个导入网格、三轴尺寸、五分组遮罩及材质还原，舞台有 69 项断言。B05 三个方向的带宽均为 0.885 格，三轮九弹锁线后不随玩家横移。30 次重放／取消后节点数稳定。[回归](evidence/p2-e/boss/regression.json) · [模型](evidence/p2-e/boss/model.json) · [舞台](evidence/p2-e/boss/stage.json) · [B05](evidence/p2-e/boss/scan.json) |
-| GPU 图形 | 1080p XL 固定机位分件、同深度尺度、保护／传输和裂纹、玩家及三弹遮挡均留样。沿正后方，2.49 格相切与 2.80 格圆外样位均为完全遮挡，3.30 格可见 62/414 px，4.00 格为 420/420。3.6 格对照仍未露出相切位置。B05 204 帧和传输 96 帧两片按 60 fps 编码并逐帧解码核对。[原像素与测量](evidence/p2-e/boss/raster.json) · [成片核验](evidence/p2-e/boss/media.json) |
-| 实际艺术验收 | 用户尚待观看 E.2，ChatGPT 首轮材料初审待执行。待决定熊猫与持香辨识度、阶段／预警可读性及后方局部盲区。保持 E.1 及前批已取得的验收与复审各自独立。[完整验收入口](evidence/p2-e/boss/FIRST_LOOK.md) |
+| 工程 | 独立缓存与用户目录。按原设备／窗口要求复测 Main、A～E.1 及新增入口和专项，共 18 项通过。检查 29 个导入网格、三轴尺寸、五分组遮罩及材质还原，舞台有 69 项断言。B05 三个方向的带宽均为 0.885 格，三轮九弹锁线后不随玩家横移。30 次重放／取消后节点数稳定。[回归](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/regression.json) · [模型](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/model.json) · [舞台](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/stage.json) · [B05](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/scan.json) |
+| GPU 图形 | 1080p XL 固定机位分件、同深度尺度、保护／传输和裂纹、玩家及三弹遮挡均留样。沿正后方，2.49 格相切与 2.80 格圆外样位均为完全遮挡，3.30 格可见 62/414 px，4.00 格为 420/420。3.6 格对照仍未露出相切位置。B05 204 帧和传输 96 帧两片按 60 fps 编码并逐帧解码核对。[原像素与测量](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/raster.json) · [成片核验](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/media.json) |
+| 实际艺术验收 | 用户尚待观看 E.2，ChatGPT 首轮材料初审待执行。待决定熊猫与持香辨识度、阶段／预警可读性及后方局部盲区。保持 E.1 及前批已取得的验收与复审各自独立。[完整验收入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/FIRST_LOOK.md) |
 
 ## 2026-12-05 · P2-E.2-R1 独立工程回归与 GPU 取证
 
 | 对象 | 方法及结果 |
 | --- | --- |
-| 资产与继承 | 两轮真实导入网格逐索引比对。6,301 个世界坐标顶点与首轮乘 0.75 的最大偏差约 5.96×10⁻⁸ 格；底部 Y=0，三轴核径均为 3.00 格。核对 E.1 的 106 个已跟踪运行资产／场景文件和 19 份首轮文图、视频及 JSON。[分件测量](evidence/p2-e/boss/r1/model.json) · [逐顶点继承](evidence/p2-e/boss/r1/vertices.json) · [文件核对](evidence/p2-e/boss/r1/inheritance.json) |
-| 工程检查 | 独立空缓存、独立用户目录、官方基线项目配置，共 18 项按首轮原参数重跑，通过；无非预期错误、警告或泄漏。舞台 headless 74 项，Vulkan 专项 78 项。三方向带宽约 0.885 格，中心间距 1.8 格，三轮九弹、锁线后停追、30 次重播／取消与资源清理均通过。[回归清单](evidence/p2-e/boss/r1/regression.json) · [保护与舞台](evidence/p2-e/boss/r1/stage.json) · [B05](evidence/p2-e/boss/r1/scan.json) |
-| 图形实测 | 正式 1080p XL 下，旧材质缩至 3 格时与 R1 的正常黑体全图逐像素一致。相同 3 格条件下 III 对 I 色差达标像素 93→285，R1 B05 与传输两片 60 fps 共解码 300 帧。正后方 3.30 格可见量 62/414→414/414；新相切 1.99 格处仍为 0/428。PV-RISK-007 按用户决定保留至 P3。[原图及送验入口](evidence/p2-e/boss/r1/REVIEW.md) |
+| 资产与继承 | 两轮真实导入网格逐索引比对。6,301 个世界坐标顶点与首轮乘 0.75 的最大偏差约 5.96×10⁻⁸ 格；底部 Y=0，三轴核径均为 3.00 格。核对 E.1 的 106 个已跟踪运行资产／场景文件和 19 份首轮文图、视频及 JSON。[分件测量](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/r1/model.json) · [逐顶点继承](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/r1/vertices.json) · [文件核对](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/r1/inheritance.json) |
+| 工程检查 | 独立空缓存、独立用户目录、官方基线项目配置，共 18 项按首轮原参数重跑，通过；无非预期错误、警告或泄漏。舞台 headless 74 项，Vulkan 专项 78 项。三方向带宽约 0.885 格，中心间距 1.8 格，三轮九弹、锁线后停追、30 次重播／取消与资源清理均通过。[回归清单](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/r1/regression.json) · [保护与舞台](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/r1/stage.json) · [B05](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/r1/scan.json) |
+| 图形实测 | 正式 1080p XL 下，旧材质缩至 3 格时与 R1 的正常黑体全图逐像素一致。相同 3 格条件下 III 对 I 色差达标像素 93→285，R1 B05 与传输两片 60 fps 共解码 300 帧。正后方 3.30 格可见量 62/414→414/414；新相切 1.99 格处仍为 0/428。PV-RISK-007 按用户决定保留至 P3。[原图及送验入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/r1/REVIEW.md) |
 | 验收边界 | 以上为 Codex 对 R1 的技术与图形实测。首轮的用户实际观看和 ChatGPT 初审意见单独登记，R1 仍待用户实看及 ChatGPT 材料复核。P2-D 原固定提交结论仍待独立补记。 |
 
 ## 2026-12-05 · P2-E.2 最终艺术验收与独立材料复核
 
-用户实看通过 R1 的三格主体、增强后的第三阶段裂纹与局部错位，无其他艺术修改要求。ChatGPT 复核 R1 报告、XL 原图、尺度和失稳对照、五态图、相关 JSON，独立复算 I／III 全幅 RGB 差异达阈值 285 px，并完整解码 60 fps 的 204 帧 B05 影片、检查关键帧。复核认为三格主体与持香轮廓清楚，失稳增强可辨，正常、保护、解保及 B05 正确继承。材料复核无强制返工项。引擎运行依据为上节 Codex 的 R1 实测。E.2 的 GitHub 固定提交独立复审待执行。正后方新相切样位仍为 0/428，用户已接受该视觉风险，P3 结合合法移动和弹幕公平性复验。[E.2 正式归档](evidence/p2-e/boss/ARCHIVE.md)
+用户实看通过 R1 的三格主体、增强后的第三阶段裂纹与局部错位，无其他艺术修改要求。ChatGPT 复核 R1 报告、XL 原图、尺度和失稳对照、五态图、相关 JSON，独立复算 I／III 全幅 RGB 差异达阈值 285 px，并完整解码 60 fps 的 204 帧 B05 影片、检查关键帧。复核认为三格主体与持香轮廓清楚，失稳增强可辨，正常、保护、解保及 B05 正确继承。材料复核无强制返工项。引擎运行依据为上节 Codex 的 R1 实测。E.2 的 GitHub 固定提交独立复审待执行。正后方新相切样位仍为 0/428，用户已接受该视觉风险，P3 结合合法移动和弹幕公平性复验。[E.2 正式归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/ARCHIVE.md)
 
 ## 2026-12-05 · P2-E.3 感染方格及净化状态首轮自测
 
 | 对象 | 方法与结果 |
 | --- | --- |
-| 几何及局部状态 | 读取实际网格并与独立逐行模板比对；五模板 5/13/21/29/37，13 区 225 格。44 项几何、49 项状态通过。清除格边负例、圆周正例、同时覆盖两锚、S→A/B、A→C、S 直接恢复 A/B/C 与停止传播均符合预设。D/E 独立。[几何](evidence/p2-e/infection/geometry.json) · [状态](evidence/p2-e/infection/state.json) |
-| 实际查看器与回归 | 57 项舞台断言通过。干净导入、Main、受影响 A～E.2 及 E.3 的入口与专项共 21/21 通过，输出无非预期警告、错误或退出泄漏。132 个既有运行文件与 E.2 固定提交一致。[舞台](evidence/p2-e/infection/view.json) · [回归](evidence/p2-e/infection/regression.json) · [继承核验](evidence/p2-e/infection/inheritance.json) |
-| 实际图形与待验 | Godot Vulkan Forward+ 在 1080p 实渲。L/XL 对照黑球、CLEANER、白/Y/N 与三种纹样；三段 60 fps 影片共 582 帧完整解码。首轮待用户实际验收及 ChatGPT 材料初审。正式判定、任务结算及 225 格并发性能另验。[原像素与原速媒体](evidence/p2-e/infection/FIRST_LOOK.md) |
+| 几何及局部状态 | 读取实际网格并与独立逐行模板比对；五模板 5/13/21/29/37，13 区 225 格。44 项几何、49 项状态通过。清除格边负例、圆周正例、同时覆盖两锚、S→A/B、A→C、S 直接恢复 A/B/C 与停止传播均符合预设。D/E 独立。[几何](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/infection/geometry.json) · [状态](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/infection/state.json) |
+| 实际查看器与回归 | 57 项舞台断言通过。干净导入、Main、受影响 A～E.2 及 E.3 的入口与专项共 21/21 通过，输出无非预期警告、错误或退出泄漏。132 个既有运行文件与 E.2 固定提交一致。[舞台](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/infection/view.json) · [回归](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/infection/regression.json) · [继承核验](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/infection/inheritance.json) |
+| 实际图形与待验 | Godot Vulkan Forward+ 在 1080p 实渲。L/XL 对照黑球、CLEANER、白/Y/N 与三种纹样；三段 60 fps 影片共 582 帧完整解码。首轮待用户实际验收及 ChatGPT 材料初审。正式判定、任务结算及 225 格并发性能另验。[原像素与原速媒体](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/infection/FIRST_LOOK.md) |
 
 ## 2026-12-06 · E.2 固定提交独立复审
 
-ChatGPT 通过 GitHub 核验 b87d9a6905d10149e7090b3e7ad5e27513a5fe8b、唯一父提交和 79 个变更路径，抽查设计变更、GLB、运行包装、状态和 B05 脚本及 R1 检测证据。3 格模型、诊断半径、弹丸、相机与已接受盲区均符合基线，通过，无强制返工。本次未独立运行 Godot、穷尽审读全部变更文件或重新解码远程媒体。R1 的 204 帧解码与 285 px 差分为此前独立材料复核。[复审归档](evidence/p2-e/boss/ARCHIVE.md)
+ChatGPT 通过 GitHub 核验 b87d9a6905d10149e7090b3e7ad5e27513a5fe8b、唯一父提交和 79 个变更路径，抽查设计变更、GLB、运行包装、状态和 B05 脚本及 R1 检测证据。3 格模型、诊断半径、弹丸、相机与已接受盲区均符合基线，通过，无强制返工。本次未独立运行 Godot、穷尽审读全部变更文件或重新解码远程媒体。R1 的 204 帧解码与 285 px 差分为此前独立材料复核。[复审归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/boss/ARCHIVE.md)
 
 ## 2026-12-06 · E.3 首轮艺术验收与独立材料初审
 
-用户实际接受材质与实体辨识、锚点与活动源、圆形脉冲与逐格恢复、递归与再感染、三格 Boss 同场五项，无追加修订。ChatGPT 解压首轮资料并核对报告、图像和 JSON，独立复算五模板成员、五房 13 区 225 格、格边与格心、R3 依赖及停源后行为。按 1920×1080、60 fps 完整解码整区 108 帧、递归 138 帧、再感染 336 帧并检查事件关键帧，合计 582 帧无解码错误。材料初审通过，无强制返工。工程运行数据仍取自 Codex 首轮自测。ChatGPT 未另行运行 Godot 或核验本地全部源码和运行资产，固定提交独立复审待执行。[资料、检查入口与 P2-F 复验项](evidence/p2-e/infection/ARCHIVE.md)
+用户实际接受材质与实体辨识、锚点与活动源、圆形脉冲与逐格恢复、递归与再感染、三格 Boss 同场五项，无追加修订。ChatGPT 解压首轮资料并核对报告、图像和 JSON，独立复算五模板成员、五房 13 区 225 格、格边与格心、R3 依赖及停源后行为。按 1920×1080、60 fps 完整解码整区 108 帧、递归 138 帧、再感染 336 帧并检查事件关键帧，合计 582 帧无解码错误。材料初审通过，无强制返工。工程运行数据仍取自 Codex 首轮自测。ChatGPT 未另行运行 Godot 或核验本地全部源码和运行资产，固定提交独立复审待执行。[资料、检查入口与 P2-F 复验项](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/infection/ARCHIVE.md)
 
 ## 2026-12-06 · P2-E.4 六类功能实体首轮
 
 | 检查对象 | 方法和实际结果 |
 | --- | --- |
-| 模型与布局 | 115 项网格与状态分件检查、114 项空间和查看器操作检查通过。按实际顶点测量六类模型、紧凑 CP-03 和 CLEANER。左右墙体内侧相距 3 格，修复舱和紧凑检查点的取样包络均在主通道外。核对 16 个计划内实例，F 与晶体有独立位置与状态。[网格](evidence/p2-e/functions/geometry.json) · [空间](evidence/p2-e/functions/layout.json) |
-| 事件与清理 | 109 项舞台断言通过。核对 R1 的 I-05 与 B→C、净化和领取、检查点成功／跳过／失败、三个单向传输开放条件、R5 分段与连续区域边界。24 次取消或重播后节点数和材质正确复位。[状态与释放](evidence/p2-e/functions/state.json) |
-| 继承及回归 | 干净副本核对 152 个既有运行文件及 23 个新增文件。包含 Main、受影响 A～E.3 和本批入口与专项的 25 项回归均通过，输出未见非预期错误、警告或退出泄漏。[继承](evidence/p2-e/functions/inheritance.json) · [回归](evidence/p2-e/functions/regression.json) |
-| GPU 与原速媒体 | 1080p、Forward+、4× MSAA 实渲。44 个静态取样和三组 XL 配对遮挡诊断。六段 60 fps 视频完整解码 1,587 帧并比对 18 个源帧。用户对功能和状态的远距辨识、走廊安装方式及传输节奏待评。[成图与验收入口](evidence/p2-e/functions/FIRST_LOOK.md) · [解码记录](evidence/p2-e/functions/media.json) |
+| 模型与布局 | 115 项网格与状态分件检查、114 项空间和查看器操作检查通过。按实际顶点测量六类模型、紧凑 CP-03 和 CLEANER。左右墙体内侧相距 3 格，修复舱和紧凑检查点的取样包络均在主通道外。核对 16 个计划内实例，F 与晶体有独立位置与状态。[网格](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/geometry.json) · [空间](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/layout.json) |
+| 事件与清理 | 109 项舞台断言通过。核对 R1 的 I-05 与 B→C、净化和领取、检查点成功／跳过／失败、三个单向传输开放条件、R5 分段与连续区域边界。24 次取消或重播后节点数和材质正确复位。[状态与释放](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/state.json) |
+| 继承及回归 | 干净副本核对 152 个既有运行文件及 23 个新增文件。包含 Main、受影响 A～E.3 和本批入口与专项的 25 项回归均通过，输出未见非预期错误、警告或退出泄漏。[继承](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/inheritance.json) · [回归](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/regression.json) |
+| GPU 与原速媒体 | 1080p、Forward+、4× MSAA 实渲。44 个静态取样和三组 XL 配对遮挡诊断。六段 60 fps 视频完整解码 1,587 帧并比对 18 个源帧。用户对功能和状态的远距辨识、走廊安装方式及传输节奏待评。[成图与验收入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/FIRST_LOOK.md) · [解码记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/media.json) |
 
 ## 2026-12-06 · E.3 固定提交独立复审与 E.4 艺术验收
 
 | 来源 | 对象、方法与结论 |
 | --- | --- |
-| ChatGPT · E.3 固定提交独立复审 | GitHub 固定提交、唯一父版本和 56 条变更路径已核对。审读关键源码，复算整数模板、五房 13 区 225 格、边界与依赖。首轮包与固定 Git blob 对应，22 件原始字节一致，4 件 JSON 规范化换行后相同。三段媒体独立完整解码 108、138、336 帧，共 582 帧，无错误。复审通过，无必要修订。此次未重新运行 Godot，44／49／57 项断言与 21 项回归为 Codex 实测。[复审及检测入口](evidence/p2-e/infection/ARCHIVE.md) |
-| 用户 · E.4 实际观看 | 接受六类模型及文件净化、修复平台及检查点、文件 F 与扩展晶体、守护节点与连续供能、单向传输与空间遮挡五项，无追加要求，无须 R1。[验收归档](evidence/p2-e/functions/ARCHIVE.md) |
-| ChatGPT · E.4 独立材料初审 | 实际解压首轮包，核对包哈希、报告、检测记录、模型及状态裁片、全景与遮挡配对图，独立复算部分几何。六段 1080p60 媒体 SHA-256 与记录一致，完整解码共 1,587 帧／26.45 秒并审查关键帧。通过，无阻塞项。115／109／114 项、25/25 回归及 152+23 个运行文件核对属于 Codex 工程实测。ChatGPT 未重跑 Godot、取得全部本地代码和运行文件或执行正式玩法测试。固定提交独立复审另行执行。[分片帧数及记录](evidence/p2-e/functions/ARCHIVE.md) |
+| ChatGPT · E.3 固定提交独立复审 | GitHub 固定提交、唯一父版本和 56 条变更路径已核对。审读关键源码，复算整数模板、五房 13 区 225 格、边界与依赖。首轮包与固定 Git blob 对应，22 件原始字节一致，4 件 JSON 规范化换行后相同。三段媒体独立完整解码 108、138、336 帧，共 582 帧，无错误。复审通过，无必要修订。此次未重新运行 Godot，44／49／57 项断言与 21 项回归为 Codex 实测。[复审及检测入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/infection/ARCHIVE.md) |
+| 用户 · E.4 实际观看 | 接受六类模型及文件净化、修复平台及检查点、文件 F 与扩展晶体、守护节点与连续供能、单向传输与空间遮挡五项，无追加要求，无须 R1。[验收归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/ARCHIVE.md) |
+| ChatGPT · E.4 独立材料初审 | 实际解压首轮包，核对包哈希、报告、检测记录、模型及状态裁片、全景与遮挡配对图，独立复算部分几何。六段 1080p60 媒体 SHA-256 与记录一致，完整解码共 1,587 帧／26.45 秒并审查关键帧。通过，无阻塞项。115／109／114 项、25/25 回归及 152+23 个运行文件核对属于 Codex 工程实测。ChatGPT 未重跑 Godot、取得全部本地代码和运行文件或执行正式玩法测试。固定提交独立复审另行执行。[分片帧数及记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/ARCHIVE.md) |
 
 ## 2026-12-06 · P2-E.5 首轮空间组合实测
 
 | 对象 | 实测结果 |
 | --- | --- |
-| 房卡、功能实体和连接 | 472 项空间断言通过。九房复用 E.1 镜头，五房共 13 区、225 个独立格，核对实际门禁、功能模型和连接几何。修复舱及 CP-03 主通道实测均净宽 3 格，长 5、4 格。[布局](evidence/p2-e/composition/layout.json) |
-| 代表性时刻与操作 | 四房预设事件 71 项、Boss 与诊断 253 项、统一查看器 226 项，均通过。R4 只保护 N01，R6 只保护 S-V01，B05 三轮沿冻结路径发射。验证直接取样、回退、重播、取消及资源清理。[事件](evidence/p2-e/composition/events.json) · [Boss](evidence/p2-e/composition/boss.json) · [查看器](evidence/p2-e/composition/viewer.json) |
-| 实际图形及媒体 | 1920×1080、Forward+、4× MSAA。119 个房间及状态取样，28 对对象显隐、14 对次要碎片开关，另补拍 R3 已净化源与玩家同位的显隐对照。四片 60 fps 共 1,251 帧、20.85 秒，解码后与 12 个实际源帧比对。[原图及判读](evidence/p2-e/composition/FIRST_LOOK.md) · [遮挡](evidence/p2-e/composition/probes.json) · [媒体](evidence/p2-e/composition/media.json) |
-| 继承与回归 | 175 个既有运行文件核对固定提交，31 个 E.5 运行文件与实测副本逐字节匹配。含 Main、P2-A～E.4 及 E.5 的 31 项回归通过，未见非预期错误、警告或退出泄漏。E.5 用户实际观看和 ChatGPT 独立材料初审待执行。[继承](evidence/p2-e/composition/inheritance.json) · [回归](evidence/p2-e/composition/regression.json) |
+| 房卡、功能实体和连接 | 472 项空间断言通过。九房复用 E.1 镜头，五房共 13 区、225 个独立格，核对实际门禁、功能模型和连接几何。修复舱及 CP-03 主通道实测均净宽 3 格，长 5、4 格。[布局](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/layout.json) |
+| 代表性时刻与操作 | 四房预设事件 71 项、Boss 与诊断 253 项、统一查看器 226 项，均通过。R4 只保护 N01，R6 只保护 S-V01，B05 三轮沿冻结路径发射。验证直接取样、回退、重播、取消及资源清理。[事件](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/events.json) · [Boss](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/boss.json) · [查看器](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/viewer.json) |
+| 实际图形及媒体 | 1920×1080、Forward+、4× MSAA。119 个房间及状态取样，28 对对象显隐、14 对次要碎片开关，另补拍 R3 已净化源与玩家同位的显隐对照。四片 60 fps 共 1,251 帧、20.85 秒，解码后与 12 个实际源帧比对。[原图及判读](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/FIRST_LOOK.md) · [遮挡](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/probes.json) · [媒体](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/media.json) |
+| 继承与回归 | 175 个既有运行文件核对固定提交，31 个 E.5 运行文件与实测副本逐字节匹配。含 Main、P2-A～E.4 及 E.5 的 31 项回归通过，未见非预期错误、警告或退出泄漏。E.5 用户实际观看和 ChatGPT 独立材料初审待执行。[继承](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/inheritance.json) · [回归](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/regression.json) |
 
 ## 2026-12-06 · E.4 固定提交独立复审与 E.5 首轮验收
 
 | 来源 | 对象、方法与结论 |
 | --- | --- |
-| ChatGPT · E.4 固定提交独立复审 | 在 GitHub 核对受审提交 ac1256f393e3428952bc35eff481106732f31fa4、唯一父提交、69 个变更路径与当时的 main。独立核对关键源码、六类资产、16 个实例、通路与供能，复算 H／CP-03 退距约 0.420／0.099 格、供能面积 72 平方格。首轮 37 件对 Git blob，33 件原始字节一致，4 件 JSON 仅有换行差异。六段 1080p60 原片完整解码，共 1,587 帧／26.45 秒。通过，无阻塞、无必要修订、无须 R1。此次未重跑 Godot 或穷尽审读全部变更文件。[E.4 固定提交复审](evidence/p2-e/functions/ARCHIVE.md) |
-| 用户 · E.5 艺术验收 | 实际观看并接受九房构图与战斗信息、特殊病毒及感染网络、R5 守护供能、PANDA CORE 战场、连接空间与功能实体。无追加修改，无须 R1。[E.5 验收](evidence/p2-e/composition/ARCHIVE.md) |
-| ChatGPT · E.5 独立材料初审 | 实际解压并核对首轮包 SHA-256 `f1253c014611b34e32fb8cdfdb7f43f562167f5df5a0fb24d5f4160e2439d246`。独立复算九房尺寸与五房感染集合。结合报告、JSON、正式／参考／相交图，核对特殊病毒生成保护、R3 源、R5 守护供能、R6 解保、Boss 三阶段及连接空间。R3/R5/R6/B 四片 SHA-256 与 media.json 一致，完整解码 321／318／243／369 帧，共 1,251 帧／20.85 秒，均为 1080p60，无解码错误，另提取并检查 24 个关键时刻。通过，无阻塞。ChatGPT 未重跑 Godot、取得全部 E.5 本地源码或执行正式玩法／性能压力测试。472／71／253／226 项断言、31 项回归及 175+31 个运行文件一致性为 Codex 首轮实测。E.5 固定提交独立复审待执行。[原始检测与媒体](evidence/p2-e/composition/FIRST_LOOK.md) |
+| ChatGPT · E.4 固定提交独立复审 | 在 GitHub 核对受审提交 ac1256f393e3428952bc35eff481106732f31fa4、唯一父提交、69 个变更路径与当时的 main。独立核对关键源码、六类资产、16 个实例、通路与供能，复算 H／CP-03 退距约 0.420／0.099 格、供能面积 72 平方格。首轮 37 件对 Git blob，33 件原始字节一致，4 件 JSON 仅有换行差异。六段 1080p60 原片完整解码，共 1,587 帧／26.45 秒。通过，无阻塞、无必要修订、无须 R1。此次未重跑 Godot 或穷尽审读全部变更文件。[E.4 固定提交复审](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/functions/ARCHIVE.md) |
+| 用户 · E.5 艺术验收 | 实际观看并接受九房构图与战斗信息、特殊病毒及感染网络、R5 守护供能、PANDA CORE 战场、连接空间与功能实体。无追加修改，无须 R1。[E.5 验收](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/ARCHIVE.md) |
+| ChatGPT · E.5 独立材料初审 | 实际解压并核对首轮包 SHA-256 `f1253c014611b34e32fb8cdfdb7f43f562167f5df5a0fb24d5f4160e2439d246`。独立复算九房尺寸与五房感染集合。结合报告、JSON、正式／参考／相交图，核对特殊病毒生成保护、R3 源、R5 守护供能、R6 解保、Boss 三阶段及连接空间。R3/R5/R6/B 四片 SHA-256 与 media.json 一致，完整解码 321／318／243／369 帧，共 1,251 帧／20.85 秒，均为 1080p60，无解码错误，另提取并检查 24 个关键时刻。通过，无阻塞。ChatGPT 未重跑 Godot、取得全部 E.5 本地源码或执行正式玩法／性能压力测试。472／71／253／226 项断言、31 项回归及 175+31 个运行文件一致性为 Codex 首轮实测。E.5 固定提交独立复审待执行。[原始检测与媒体](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/FIRST_LOOK.md) |
 
 ## 2026-12-06 · E.6 固定工程阶段回归
 
 | Codex 本轮实际执行 | 结果及证据 |
 | --- | --- |
-| 版本、素材与证据复核 | E.1～E.5 五个固定提交的唯一父关系正确，各批原始证据合计 194 个 Git blob，全部保留。核对仓外 4 份生成脚本、9 个可编辑源及 9 个导出，8 个现行 GLB 与 E.5 固定提交字节均相同，四格 Boss 为历史导出。本轮按散列复核源谱系。[历史树](evidence/p2-e/phase/history.json) · [源与导出](evidence/p2-e/phase/asset-lineage.json) |
-| 有效工程配置、启动与清理 | 从正式 E.5 导出运行树，独立缓存和用户目录。38 项通过，29 项实际 Vulkan、9 项 headless。覆盖重新导入、Main、P2-A～D 入口、E.1 四房与有限混合、E.2～E.5 查看器、主要状态／几何／事件、交互和释放。所有进程退出码 0，未见非预期错误、警告或退出泄漏提示。206 个固定运行文件在执行前后散列一致。[逐项参数与结果](evidence/p2-e/phase/regression.json) |
-| 引用与试件一致性 | 引擎加载 119 个可枚举资源，核查 48 条 ResourceLoader 返回的依赖；另从 E.5 查看器静态追到 61 个文件，50 个继承文件与 E.4 原始 Git blob 一致。混合试件 22 枚弹体及 5 项控制／释放断言通过，E.5 的布局、事件、Boss、交互四项专项均重跑。[资源与交互探针](../tools/p2_e/check_phase_controls.gd) · [资源清单](evidence/p2-e/phase/ASSETS.md) |
+| 版本、素材与证据复核 | E.1～E.5 五个固定提交的唯一父关系正确，各批原始证据合计 194 个 Git blob，全部保留。核对仓外 4 份生成脚本、9 个可编辑源及 9 个导出，8 个现行 GLB 与 E.5 固定提交字节均相同，四格 Boss 为历史导出。本轮按散列复核源谱系。[历史树](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/phase/history.json) · [源与导出](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/phase/asset-lineage.json) |
+| 有效工程配置、启动与清理 | 从正式 E.5 导出运行树，独立缓存和用户目录。38 项通过，29 项实际 Vulkan、9 项 headless。覆盖重新导入、Main、P2-A～D 入口、E.1 四房与有限混合、E.2～E.5 查看器、主要状态／几何／事件、交互和释放。所有进程退出码 0，未见非预期错误、警告或退出泄漏提示。206 个固定运行文件在执行前后散列一致。[逐项参数与结果](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/phase/regression.json) |
+| 引用与试件一致性 | 引擎加载 119 个可枚举资源，核查 48 条 ResourceLoader 返回的依赖；另从 E.5 查看器静态追到 61 个文件，50 个继承文件与 E.4 原始 Git blob 一致。混合试件 22 枚弹体及 5 项控制／释放断言通过，E.5 的布局、事件、Boss、交互四项专项均重跑。[资源与交互探针](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/tools/p2_e/check_phase_controls.gd) · [资源清单](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/phase/ASSETS.md) |
 
-各批艺术结论来自实际用户验收。E.6 工程回归引用历史图像，未组织新一轮全量艺术验收；A 部分本次解码 E.5 的四段媒体，B 部分没有重新采集全套 GPU 截图和影片。RVT-06、高密画面与目标机性能留待 P2-F。P2-D 原固定提交独立复审仍待自身来源，E.5 与 E.6 待 ChatGPT 固定提交独立复审。[综合归档与责任](evidence/p2-e/PHASE_REVIEW.md)
+各批艺术结论来自实际用户验收。E.6 工程回归引用历史图像，未组织新一轮全量艺术验收；A 部分本次解码 E.5 的四段媒体，B 部分没有重新采集全套 GPU 截图和影片。RVT-06、高密画面与目标机性能留待 P2-F。P2-D 原固定提交独立复审仍待自身来源，E.5 与 E.6 待 ChatGPT 固定提交独立复审。[综合归档与责任](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/PHASE_REVIEW.md)
 
 ## 2026-12-06 · ChatGPT 对 E.5、E.6 的固定提交独立复审
 
 | 对象 | 独立核验及结果 |
 | --- | --- |
-| E.5 对唯一父 E.4 | 85 路径符合归档范围，七个 B03 时刻与正式报告一致。43 件原件中 38 件字节一致、五件 JSON 仅换行不同。四片重新完整解码 1,251 帧、20.85 秒，均为 1080p60，无解码错误。通过，零阻塞、零必要修订，无须 R1。[逐项结论与限制](evidence/p2-e/composition/ARCHIVE.md) |
-| E.6 对唯一父 E.5 | 13 路径符合范围，194 件历史证据与 206 件运行文件一致，11 个组合目录文件及 25 个直接共享依赖一致。38 项 Codex 回归记录无失败，E.5 四份重跑报告散列一致。通过，零阻塞、零必要修订，接受为阶段基线。[独立核查范围与限制](evidence/p2-e/PHASE_REVIEW.md) |
+| E.5 对唯一父 E.4 | 85 路径符合归档范围，七个 B03 时刻与正式报告一致。43 件原件中 38 件字节一致、五件 JSON 仅换行不同。四片重新完整解码 1,251 帧、20.85 秒，均为 1080p60，无解码错误。通过，零阻塞、零必要修订，无须 R1。[逐项结论与限制](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/composition/ARCHIVE.md) |
+| E.6 对唯一父 E.5 | 13 路径符合范围，194 件历史证据与 206 件运行文件一致，11 个组合目录文件及 25 个直接共享依赖一致。38 项 Codex 回归记录无失败，E.5 四份重跑报告散列一致。通过，零阻塞、零必要修订，接受为阶段基线。[独立核查范围与限制](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-e/PHASE_REVIEW.md) |
 
 本次补记引用用户转交的独立复审结论。Codex 在这次纯文档同步中核对版本、父链、变更路径和远程分支，未另行重跑引擎或重采媒体。P2-D 原固定提交独立复审仍待其自身结论。
 
 ## 2026-12-06 · P2-F 首轮综合自测（仅本地）
 
-从 `b6dd82c5567a3b735a500474c667ea1585a0b0dc` 导出固定运行树并重新导入。历史 E.6 套件本轮复跑 38/38，206 个冻结运行文件前后散列一致。新增 F.1 代表 XL 在场 25～40 枚，跨阶段超额对照 142～207 枚。Boss 锁线/首发在场 B03 残弹分别为参考 6/0、强化 36/22。F.2 三档 28 时刻共 252 项检查、查看器往返 15 项通过。六片共 1,023 帧、17.05 秒，完整解码及 SHA-256 核对通过。[首轮原件与观看入口](evidence/p2-f/FIRST_LOOK.md)
+从 `b6dd82c5567a3b735a500474c667ea1585a0b0dc` 导出固定运行树并重新导入。历史 E.6 套件本轮复跑 38/38，206 个冻结运行文件前后散列一致。新增 F.1 代表 XL 在场 25～40 枚，跨阶段超额对照 142～207 枚。Boss 锁线/首发在场 B03 残弹分别为参考 6/0、强化 36/22。F.2 三档 28 时刻共 252 项检查、查看器往返 15 项通过。六片共 1,023 帧、17.05 秒，完整解码及 SHA-256 核对通过。[首轮原件与观看入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/FIRST_LOOK.md)
 
-F.3 有效统计采用五档 × 两配置 × 三轮、单特效两档及默认 VSync 七组，各至少 60 秒。初测时意外换档导致的 299.177 ms 峰值单独留证；正式段隔离输入并逐帧核对试件身份。保留外部程序退出前后的数据，同参补测空房与单弹。D02 上 25～40 枚弹的参考档不限帧 P95/P99 为 1.493/1.836 ms；限 60、VSync 关为 16.685/16.763 ms，VSync 开为 16.690/16.786 ms。后两种 P95 超标，技术阻塞保留。R6 实时 602.57 秒，147 轮自然结束；单事件、取消、暂停、复位、切换、退出和重复释放共 10 项通过。[环境、实测和异常](evidence/p2-f/PERFORMANCE.md) · [逐帧与资源](evidence/p2-f/performance.json)
+F.3 有效统计采用五档 × 两配置 × 三轮、单特效两档及默认 VSync 七组，各至少 60 秒。初测时意外换档导致的 299.177 ms 峰值单独留证；正式段隔离输入并逐帧核对试件身份。保留外部程序退出前后的数据，同参补测空房与单弹。D02 上 25～40 枚弹的参考档不限帧 P95/P99 为 1.493/1.836 ms；限 60、VSync 关为 16.685/16.763 ms，VSync 开为 16.690/16.786 ms。后两种 P95 超标，技术阻塞保留。R6 实时 602.57 秒，147 轮自然结束；单事件、取消、暂停、复位、切换、退出和重复释放共 10 项通过。[环境、实测和异常](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/PERFORMANCE.md) · [逐帧与资源](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/performance.json)
 
-F.4 在实际 125% DPI 复测六种窗口状态、60 个投影样位、原生窗口焦点与工具发送的鼠标消息，物理鼠标待验。F.5 在 WASAPI 48 kHz 下完成单实例、Esc 连续、循环、合法外部及静默回退等 12 项。工程自测与用户观感分别记录。本次用户艺术实看、ChatGPT 独立材料复核、F.6 最终验收均待办，P2-D 原固定复审仍归原项。[六项 RVT 矩阵](evidence/p2-f/RVT.md)
+F.4 在实际 125% DPI 复测六种窗口状态、60 个投影样位、原生窗口焦点与工具发送的鼠标消息，物理鼠标待验。F.5 在 WASAPI 48 kHz 下完成单实例、Esc 连续、循环、合法外部及静默回退等 12 项。工程自测与用户观感分别记录。本次用户艺术实看、ChatGPT 独立材料复核、F.6 最终验收均待办，P2-D 原固定复审仍归原项。[六项 RVT 矩阵](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/RVT.md)
 
 ## 2026-12-06 · 补记 P2-D 固定提交独立复审
 
-P2-D 固定提交 `88aedfc13d9c575946beecfa29f545acfca1da6e` 于 2026-12-05 UTC 通过 ChatGPT 独立复审，无必改项。本次仅核对 Git 提交身份并补录原评审结果，未重跑引擎。[P2-D 正式归档](evidence/p2-d/ARCHIVE.md)
+P2-D 固定提交 `88aedfc13d9c575946beecfa29f545acfca1da6e` 于 2026-12-05 UTC 通过 ChatGPT 独立复审，无必改项。本次仅核对 Git 提交身份并补录原评审结果，未重跑引擎。[P2-D 正式归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-d/ARCHIVE.md)
 
 ## 2026-12-06 · ChatGPT 对 P2-F 首轮材料的独立复核
 
-ChatGPT 核验首轮 ZIP 的 247 件文件及 SHA-256，独立复算最终选定的 39 个性能试次、875,692 个帧间隔，平均 FPS、最近秩分位数和超阈值帧数均与首轮结果一致。25～40 枚弹的参考档在限 60 时，VSync 关／开分别有 3,145／3,240 个间隔超过 16,670 µs，两组均未满足 P95 门槛。三配置超过 25,000 µs 的帧数均为零。VSync 关的锁 60 参考档子视口 GPU 观测范围为 1.160～1.641 ms，VSync 开的第一轮最大值为 3.341 ms。[独立复算及监测原件](evidence/p2-f/PERFORMANCE.md#首轮独立材料复核)
+ChatGPT 核验首轮 ZIP 的 247 件文件及 SHA-256，独立复算最终选定的 39 个性能试次、875,692 个帧间隔，平均 FPS、最近秩分位数和超阈值帧数均与首轮结果一致。25～40 枚弹的参考档在限 60 时，VSync 关／开分别有 3,145／3,240 个间隔超过 16,670 µs，两组均未满足 P95 门槛。三配置超过 25,000 µs 的帧数均为零。VSync 关的锁 60 参考档子视口 GPU 观测范围为 1.160～1.641 ms，VSync 开的第一轮最大值为 3.341 ms。[独立复算及监测原件](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/PERFORMANCE.md#首轮独立材料复核)
 
-F.1/F.2 材料未发现必要美术返工。F.4 自动化通过，首次最小化断言失败及其退出码 1 另存原件，后续原生窗口焦点试次通过，物理操作待验。F.5 独立再生成的样本与首轮逐字节一致，基础技术记录通过，人工试听待验。以上为用户转交的独立材料结论。[F.4 首次失败](evidence/p2-f/input/minimize-attempt.json) · [F.4 后续试次](evidence/p2-f/input/results.json) · [F.5 样本与生成方法](evidence/p2-f/audio/FIRST_LOOK.md)
+F.1/F.2 材料未发现必要美术返工。F.4 自动化通过，首次最小化断言失败及其退出码 1 另存原件，后续原生窗口焦点试次通过，物理操作待验。F.5 独立再生成的样本与首轮逐字节一致，基础技术记录通过，人工试听待验。以上为用户转交的独立材料结论。[F.4 首次失败](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/input/minimize-attempt.json) · [F.4 后续试次](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/input/results.json) · [F.5 样本与生成方法](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/audio/FIRST_LOOK.md)
 
 ## 2026-12-06 · P2-F-R1 技术复验（仅本地）
 
-D02、1920×1080、Vulkan Forward+、4× MSAA。18 次各采样至少 60 秒，总计 346,120 个间隔、1,080.175198 秒。按原始微秒取最近秩。参考档不限帧、VSync 关的 P95/P99 为 1.572/1.945 ms。限 60、VSync 关为 16.688/16.774 ms，有 3,298 帧超过 16,670 µs。限 60、VSync 开为 16.686/16.768 ms，有 3,139 帧超过 16,670 µs。三组各合并三轮。空房限 60 的 P95 分别为 16.741 ms（关）及 16.755 ms（开）。12 个限 60 试次逐轮 P95 均超过 16,670 µs，全部 18 轮均无间隔超过 25,000 µs。[逐轮与合并结果](evidence/p2-f/r1/RESULTS.md) · [原始证据](evidence/p2-f/r1/raw/)
+D02、1920×1080、Vulkan Forward+、4× MSAA。18 次各采样至少 60 秒，总计 346,120 个间隔、1,080.175198 秒。按原始微秒取最近秩。参考档不限帧、VSync 关的 P95/P99 为 1.572/1.945 ms。限 60、VSync 关为 16.688/16.774 ms，有 3,298 帧超过 16,670 µs。限 60、VSync 开为 16.686/16.768 ms，有 3,139 帧超过 16,670 µs。三组各合并三轮。空房限 60 的 P95 分别为 16.741 ms（关）及 16.755 ms（开）。12 个限 60 试次逐轮 P95 均超过 16,670 µs，全部 18 轮均无间隔超过 25,000 µs。[逐轮与合并结果](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/r1/RESULTS.md) · [原始证据](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/r1/raw)
 
-R1 继续支持优先诊断限帧与调度节奏。采集取得了绘制前后信号间隔及约四秒粒度的窗口线程 CPU 时间。PresentMon 预检退出码为 1，未取得呈现序列，定时器唤醒、线程就绪等待和驱动内部阻塞仍无法单独定量。F.3 技术阻塞保留。[采集边界与专项结论](evidence/p2-f/r1/REPORT.md) · [宿主观测](evidence/p2-f/r1/HOST.md)
+R1 继续支持优先诊断限帧与调度节奏。采集取得了绘制前后信号间隔及约四秒粒度的窗口线程 CPU 时间。PresentMon 预检退出码为 1，未取得呈现序列，定时器唤醒、线程就绪等待和驱动内部阻塞仍无法单独定量。F.3 技术阻塞保留。[采集边界与专项结论](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/r1/REPORT.md) · [宿主观测](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/r1/HOST.md)
 
 ## 2026-12-06 · P2-F 人工验收前的证据核对与入口检查
 
-- **R1 只读复算。** Codex 从本地 18 份原始 CSV 和宿主记录重算 346,120 个间隔。临时目录中的 RESULTS.md、summary.json、HOST.md、host-summary.json 与 R1 原件逐字节一致。参考档限 60、VSync 关／开分别为 60.002392／60.002411 FPS、P95 16.688／16.686 ms；18 个试次均无间隔超过 25 ms。用户确认数据后作出 DEC-114 的 P2 阶段风险接受。本次沿用 ChatGPT 对首轮 39 个试次的独立材料复核。[R1 原始试次](evidence/p2-f/r1/raw/) · [决策与原门槛](DECISIONS.md#dec-114)
-- **证据完整性。** 复读首轮 247 件原包和 R1 的 106 件原包并校验清单。ZIP SHA-256 分别为 `7dbc7f525cc9e09b0237644800d2086cb939ae396bf1b6b57b0e6cbefce8a0ae` 和 `5fea825d05d35b9eead88525de6bdc45968c5741051d91cbd81c6ef90af310b5`。两包中位于 P2-F 证据目录的非 Markdown 文件分别有 193、86 件，均与本地对应原件逐字节一致。首轮切档异常、外部游戏共载与补测、首次最小化失败及其后的焦点试次均可追溯。[性能与异常索引](evidence/p2-f/PERFORMANCE.md) · [首次最小化原件](evidence/p2-f/input/minimize-attempt.json)
-- **实际启动。** 通过仓库根 CMD 在固定基线副本完成导入并到达菜单。再从同一菜单顺序启动四个真实窗口，Godot 4.7.2、RTX 5060 Laptop、Vulkan Forward+ 均成功，返回菜单后正常退出。仅向控制台输入菜单选项，四个窗口在本次检查中各运行 50 帧后自动关闭。F.4 单独启动另测 90 帧，读回 1920×1080、120 DPI、初始有效点击 0。物理操作待验。[人工入口](../P2-F-Review.cmd) · [F.4 启动记录](evidence/p2-f/input/manual-startup.json)
-- **音源与异常分支。** 新试听入口的内置→外部→静默→内置、Esc 路径经 Godot headless／Dummy 定向检查。隔离负例只替换加载器副本的测试身份与预期散列，将项目原创 WAV 头的 RIFF 换成 TEST。合法标志、身份及散列检查通过后，真实解码器拒绝该字节流；外部缺失后静默，起播 0 次。首轮原版无效样本仍记录为散列拒绝，原加载器、WAV、12 项技术结果和两次播放回绕均保留。循环边界、叠声及暂停听感待用户实际试听。[定向结果](evidence/p2-f/audio/review-controls.json) · [首轮音频原件](evidence/p2-f/audio/results.json)
+- **R1 只读复算。** Codex 从本地 18 份原始 CSV 和宿主记录重算 346,120 个间隔。临时目录中的 RESULTS.md、summary.json、HOST.md、host-summary.json 与 R1 原件逐字节一致。参考档限 60、VSync 关／开分别为 60.002392／60.002411 FPS、P95 16.688／16.686 ms；18 个试次均无间隔超过 25 ms。用户确认数据后作出 DEC-114 的 P2 阶段风险接受。本次沿用 ChatGPT 对首轮 39 个试次的独立材料复核。[R1 原始试次](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/r1/raw) · [决策与原门槛](DECISIONS.md#dec-114)
+- **证据完整性。** 复读首轮 247 件原包和 R1 的 106 件原包并校验清单。ZIP SHA-256 分别为 `7dbc7f525cc9e09b0237644800d2086cb939ae396bf1b6b57b0e6cbefce8a0ae` 和 `5fea825d05d35b9eead88525de6bdc45968c5741051d91cbd81c6ef90af310b5`。两包中位于 P2-F 证据目录的非 Markdown 文件分别有 193、86 件，均与本地对应原件逐字节一致。首轮切档异常、外部游戏共载与补测、首次最小化失败及其后的焦点试次均可追溯。[性能与异常索引](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/PERFORMANCE.md) · [首次最小化原件](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/input/minimize-attempt.json)
+- **实际启动。** 通过仓库根 CMD 在固定基线副本完成导入并到达菜单。再从同一菜单顺序启动四个真实窗口，Godot 4.7.2、RTX 5060 Laptop、Vulkan Forward+ 均成功，返回菜单后正常退出。仅向控制台输入菜单选项，四个窗口在本次检查中各运行 50 帧后自动关闭。F.4 单独启动另测 90 帧，读回 1920×1080、120 DPI、初始有效点击 0。物理操作待验。[人工入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/P2-F-Review.cmd) · [F.4 启动记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/input/manual-startup.json)
+- **音源与异常分支。** 新试听入口的内置→外部→静默→内置、Esc 路径经 Godot headless／Dummy 定向检查。隔离负例只替换加载器副本的测试身份与预期散列，将项目原创 WAV 头的 RIFF 换成 TEST。合法标志、身份及散列检查通过后，真实解码器拒绝该字节流；外部缺失后静默，起播 0 次。首轮原版无效样本仍记录为散列拒绝，原加载器、WAV、12 项技术结果和两次播放回绕均保留。循环边界、叠声及暂停听感待用户实际试听。[定向结果](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/audio/review-controls.json) · [首轮音频原件](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/audio/results.json)
 
 ## 2026-12-06 · P2-F 部分视觉人工验收
 
-用户在本次会话确认 V1～V4 全部通过，覆盖 XL 弹幕、PANDA CORE、R6 并发及 R3／R4／R6 功能辨识。V5～V6、M1～M6、A1～A7 待用户反馈。[人工验收单](evidence/p2-f/USER_REVIEW.md)
+用户在本次会话确认 V1～V4 全部通过，覆盖 XL 弹幕、PANDA CORE、R6 并发及 R3／R4／R6 功能辨识。V5～V6、M1～M6、A1～A7 待用户反馈。[人工验收单](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/USER_REVIEW.md)
 
 ## 2026-12-06 · P2-F.6 最终验收与归档核查
 
 | 对象 | 本次执行与结论 |
 | --- | --- |
-| 用户实看、操作与试听 | 用户统一确认原编号 V1～V6、M1～M6、A1～A7 通过。逐项结果据此次反馈登记；时间、输入轨迹与声卡测量无逐项记录。[人工验收单](evidence/p2-f/USER_REVIEW.md) |
-| 已冻结的三个包 | 按 ZIP SHA-256、CRC、成员名、逐成员散列核验首轮 247 件、R1 106 件、准备包 366 件。首轮失败样本、排除理由和首个最小化断言失败原件保留。[归档清单](evidence/p2-f/EVIDENCE_INDEX.md) |
-| R1 原始曲线与报告 | 从 18 份正式 CSV 按微秒最近秩复算 346,120 个间隔、6 个合并组；帧统计与宿主观测的两份 JSON 和两份数表逐字节复现。参考档限 60，VSync 关／开 P95 为 16.688／16.686 ms，所有试次超过 25 ms 的间隔共 0 个。DEC-114 解除 P2 阶段阻塞，原指标保留。[逐轮数表](evidence/p2-f/r1/RESULTS.md) · [正式决策](DECISIONS.md#dec-114) |
-| 受检版本与前序回归 | 从开工固定树核对 206 个运行文件、38 项历史实测的 76 份日志与 15 份专项结果。38/38（29 Vulkan、9 headless）是首轮执行结果。本轮按散列和记录核对，未重新采样 GPU 或启动 R2。[回归明细](evidence/p2-f/regression.json) · [继承核查](evidence/p2-f/inheritance.json) |
-| 实际入口与音源 | 本次复核历史菜单的四个真实窗口日志及自动关闭条件；现行启动器 `-View Review -CheckOnly` 解析固定基线、12 份叠加源与四个入口。原生成器向临时文件重新合成 WAV，与受检资源逐字节相同。隔离解码拒绝、静默和物理试听分别保留原技术记录与用户结论。[窗口日志](evidence/p2-f/windows/) · [解码对照](evidence/p2-f/audio/review-controls.json) |
-| 公开运行器 | 核对 R1 运行器与冻结脚本，差异限于一行默认 Godot 路径表达式。D02 实际解析结果指向同一既有程序，命令行参数解析通过，R1 原包 `--verify` 成功。最终工程记录从 [P2-F 归档](evidence/p2-f/ARCHIVE.md) 与 [P2 全阶段索引](evidence/p2/ARCHIVE.md) 读取。 |
+| 用户实看、操作与试听 | 用户统一确认原编号 V1～V6、M1～M6、A1～A7 通过。逐项结果据此次反馈登记；时间、输入轨迹与声卡测量无逐项记录。[人工验收单](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/USER_REVIEW.md) |
+| 已冻结的三个包 | 按 ZIP SHA-256、CRC、成员名、逐成员散列核验首轮 247 件、R1 106 件、准备包 366 件。首轮失败样本、排除理由和首个最小化断言失败原件保留。[归档清单](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/EVIDENCE_INDEX.md) |
+| R1 原始曲线与报告 | 从 18 份正式 CSV 按微秒最近秩复算 346,120 个间隔、6 个合并组；帧统计与宿主观测的两份 JSON 和两份数表逐字节复现。参考档限 60，VSync 关／开 P95 为 16.688／16.686 ms，所有试次超过 25 ms 的间隔共 0 个。DEC-114 解除 P2 阶段阻塞，原指标保留。[逐轮数表](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/r1/RESULTS.md) · [正式决策](DECISIONS.md#dec-114) |
+| 受检版本与前序回归 | 从开工固定树核对 206 个运行文件、38 项历史实测的 76 份日志与 15 份专项结果。38/38（29 Vulkan、9 headless）是首轮执行结果。本轮按散列和记录核对，未重新采样 GPU 或启动 R2。[回归明细](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/regression.json) · [继承核查](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/inheritance.json) |
+| 实际入口与音源 | 本次复核历史菜单的四个真实窗口日志及自动关闭条件；现行启动器 `-View Review -CheckOnly` 解析固定基线、12 份叠加源与四个入口。原生成器向临时文件重新合成 WAV，与受检资源逐字节相同。隔离解码拒绝、静默和物理试听分别保留原技术记录与用户结论。[窗口日志](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/windows) · [解码对照](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/audio/review-controls.json) |
+| 公开运行器 | 核对 R1 运行器与冻结脚本，差异限于一行默认 Godot 路径表达式。D02 实际解析结果指向同一既有程序，命令行参数解析通过，R1 原包 `--verify` 成功。最终工程记录从 [P2-F 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/ARCHIVE.md) 与 [P2 全阶段索引](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2/ARCHIVE.md) 读取。 |
 
-另以首轮 39 个采用试次的 CSV 复算 875,692 个帧间隔，逐轮核对帧数、时长、平均 FPS、P50/P95/P99 与超限计数。对拟公开的 59 幅 PNG 检查元数据块并实看缩略图，六段 MP4 逐片抽帧、核对单视频流与原散列。完整解码的 1,023 帧来自首轮记录。本轮同时核对了 1,113 件仓外原始画面及采集材料、94 件回归与菜单输出清单。[证据与复算入口](evidence/p2-f/EVIDENCE_INDEX.md)
+另以首轮 39 个采用试次的 CSV 复算 875,692 个帧间隔，逐轮核对帧数、时长、平均 FPS、P50/P95/P99 与超限计数。对拟公开的 59 幅 PNG 检查元数据块并实看缩略图，六段 MP4 逐片抽帧、核对单视频流与原散列。完整解码的 1,023 帧来自首轮记录。本轮同时核对了 1,113 件仓外原始画面及采集材料、94 件回归与菜单输出清单。[证据与复算入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/EVIDENCE_INDEX.md)
 
 ## 2026-12-06 · P2-F.6 最终固定提交独立复审
 
-ChatGPT 复审了 `179aabf07e2377d2dc8e31219a9c37fba470a415`。以下结果据用户转交的独立复审结论登记。[受审提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/179aabf07e2377d2dc8e31219a9c37fba470a415) · [F.6 归档](evidence/p2-f/ARCHIVE.md)
+ChatGPT 复审了 `179aabf07e2377d2dc8e31219a9c37fba470a415`。以下结果据用户转交的独立复审结论登记。[受审提交](https://github.com/FreeGiv1ng/NieR-Panda/commit/179aabf07e2377d2dc8e31219a9c37fba470a415) · [F.6 归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/ARCHIVE.md)
 
 | 对象 | ChatGPT 本次独立核验结果 |
 | --- | --- |
-| 首轮与 R1 性能 | 重新核验首轮 247 件 ZIP，复算 39 个试次、875,692 个间隔。从固定提交直接读取 R1 的 18 份 CSV 和 18 份原始元数据，36 件 SHA-256 与清单一致。18 个试次、6 个合并组、346,120 个间隔复算一致。两轮合计 57 个试次、1,221,812 个间隔。[首轮](evidence/p2-f/PERFORMANCE.md) · [R1 数表](evidence/p2-f/r1/RESULTS.md) |
-| 帧时间诊断 | R1 参考档限 60、VSync 关／开 P95 为 16.688／16.686 ms，全部 18 轮超过 25 ms 的间隔为 0。绘制分段及相邻长短间隔的关系复算一致。第 3 轮参考档限 60、VSync 关闭时，第 1,126 帧间隔为 21,656 µs，下一帧为 11,690 µs。[原始 CSV](evidence/p2-f/r1/raw/r3-load3-cap60-vs0.csv) |
-| 视觉、输入和音频 | 五档逐帧在场数与 F.1/F.2 关键检测一致，六段媒体与固定 blob 一致，重新完整解码 1,023 帧、17.05 秒，无错误。F.4 的 60 个投影样位、首次最小化失败和后续焦点结果均有记录。F.5 的 12 项技术检查及解码失败隔离负例有据可查。19 项实看、实操和试听通过的来源为用户统一反馈。[RVT 矩阵](evidence/p2-f/RVT.md) · [用户记录](evidence/p2-f/USER_REVIEW.md) |
+| 首轮与 R1 性能 | 重新核验首轮 247 件 ZIP，复算 39 个试次、875,692 个间隔。从固定提交直接读取 R1 的 18 份 CSV 和 18 份原始元数据，36 件 SHA-256 与清单一致。18 个试次、6 个合并组、346,120 个间隔复算一致。两轮合计 57 个试次、1,221,812 个间隔。[首轮](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/PERFORMANCE.md) · [R1 数表](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/r1/RESULTS.md) |
+| 帧时间诊断 | R1 参考档限 60、VSync 关／开 P95 为 16.688／16.686 ms，全部 18 轮超过 25 ms 的间隔为 0。绘制分段及相邻长短间隔的关系复算一致。第 3 轮参考档限 60、VSync 关闭时，第 1,126 帧间隔为 21,656 µs，下一帧为 11,690 µs。[原始 CSV](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/r1/raw/r3-load3-cap60-vs0.csv) |
+| 视觉、输入和音频 | 五档逐帧在场数与 F.1/F.2 关键检测一致，六段媒体与固定 blob 一致，重新完整解码 1,023 帧、17.05 秒，无错误。F.4 的 60 个投影样位、首次最小化失败和后续焦点结果均有记录。F.5 的 12 项技术检查及解码失败隔离负例有据可查。19 项实看、实操和试听通过的来源为用户统一反馈。[RVT 矩阵](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/RVT.md) · [用户记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/USER_REVIEW.md) |
 
 ChatGPT 核对了 38 项历史回归记录和 15 份专项报告的散列清单。引擎回归由 Codex 在首轮执行。此次独立复审未重新运行 Godot、Windows 原生输入、WASAPI 或正式游戏，也未取得全部仓外原件、106 件 R1 原包及 366 件人工验收准备原包；两包的完整性核对沿用上节 Codex 的本地记录。
 
-本次文档补记中，Codex 只读核对了唯一父提交 `b6dd82c5567a3b735a500474c667ea1585a0b0dc` 与 379 个变更路径（新增 361、修改 18、删除 0）。父树的 206 个运行文件在受审树中逐项 blob 相同，17 个新增运行文件均位于 P2-F 试件目录。复审结论为通过，零阻塞项、零必要修订项。RVT-06 按 DEC-114 接受 P2 风险，PV-RISK-011 保持开放，P6-C 依原门槛复验。[DEC-114](DECISIONS.md#dec-114) · [P2 阶段结论](evidence/p2/ARCHIVE.md)
+本次文档补记中，Codex 只读核对了唯一父提交 `b6dd82c5567a3b735a500474c667ea1585a0b0dc` 与 379 个变更路径（新增 361、修改 18、删除 0）。父树的 206 个运行文件在受审树中逐项 blob 相同，17 个新增运行文件均位于 P2-F 试件目录。复审结论为通过，零阻塞项、零必要修订项。RVT-06 按 DEC-114 接受 P2 风险，PV-RISK-011 保持开放，P6-C 依原门槛复验。[DEC-114](DECISIONS.md#dec-114) · [P2 阶段结论](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2/ARCHIVE.md)
 
 ## 2026-12-06 · P3-A 干净工程、逻辑、真实窗口与资源基准
 
-Codex 以 P2 补记提交 `d65655f856e89d31576acc381b2b3650bdf86ca9` 加本批公开改动为输入，使用 Godot 4.7.2 Windows x64 官方版。完整索引副本执行 19 个检查进程，7 个 headless、12 个真实 Vulkan，全部退出 0；另行启动无覆盖正式入口、录帧并在 D02 采样。干净导入及运行后 310 个受检源文件的散列保持一致。[测试命令、退出码与日志](evidence/p3-a/checks/checks.json) · [矩阵](evidence/p3-a/README.md)
+Codex 以 P2 补记提交 `d65655f856e89d31576acc381b2b3650bdf86ca9` 加本批公开改动为输入，使用 Godot 4.7.2 Windows x64 官方版。完整索引副本执行 19 个检查进程，7 个 headless、12 个真实 Vulkan，全部退出 0；另行启动无覆盖正式入口、录帧并在 D02 采样。干净导入及运行后 310 个受检源文件的散列保持一致。[测试命令、退出码与日志](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-a/checks/checks.json) · [矩阵](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-a/README.md)
 
-九张房卡共 2,398 条断言通过，涵盖四种净场、实际连接端、四机位和视觉继承。默认窗与 4:3 客户区均读回 1920×1080，960×720 时上下各留 90 像素。双进程模拟 30/144 显示帧率分别得到 7/30 个显示帧，到第 12 物理步的时刻、种子、房卡和事件轨迹一致。每次各 21 条断言通过，12 次重置后退出时节点 1、孤儿 0。首次弱引用测试解析失败和随后步末舍入失败均有原件。[九房](evidence/p3-a/checks/world.json) · [窗口](evidence/p3-a/checks/viewport.json) · [会话试次](evidence/p3-a/attempts/session/)
+九张房卡共 2,398 条断言通过，涵盖四种净场、实际连接端、四机位和视觉继承。默认窗与 4:3 客户区均读回 1920×1080，960×720 时上下各留 90 像素。双进程模拟 30/144 显示帧率分别得到 7/30 个显示帧，到第 12 物理步的时刻、种子、房卡和事件轨迹一致。每次各 21 条断言通过，12 次重置后退出时节点 1、孤儿 0。首次弱引用测试解析失败和随后步末舍入失败均有原件。[九房](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-a/checks/world.json) · [窗口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-a/checks/viewport.json) · [会话试次](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-a/attempts/session)
 
-P2-B～F 受影响的 14 个前序检查或查看器入口在现行工程复跑通过。空载/M/XL 各经过至少 3 秒预热，三组各 2,159 个稳态间隔，P95 分别为 7.385/7.493/7.600 ms，P99 分别为 7.698/7.922/8.105 ms。另行记录首次房间加载、12 次重建的弱引用及资源计数。Win32 灰图和错误尺寸判据对应的原始记录保留，最终原生录帧取得默认 M 房画面。PV-RISK-011 开放。[入口实帧](evidence/p3-a/bench/final/entry-render.png) · [采样方法、原始 CSV 与回收记录](evidence/p3-a/bench/README.md)
+P2-B～F 受影响的 14 个前序检查或查看器入口在现行工程复跑通过。空载/M/XL 各经过至少 3 秒预热，三组各 2,159 个稳态间隔，P95 分别为 7.385/7.493/7.600 ms，P99 分别为 7.698/7.922/8.105 ms。另行记录首次房间加载、12 次重建的弱引用及资源计数。Win32 灰图和错误尺寸判据对应的原始记录保留，最终原生录帧取得默认 M 房画面。PV-RISK-011 开放。[入口实帧](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-a/bench/final/entry-render.png) · [采样方法、原始 CSV 与回收记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-a/bench/README.md)
 
 技术检查由 Codex 执行。本批没有专项用户实玩；ChatGPT 固定提交独立复审待执行。
 
 ## 2026-12-06 · P3-B 移动、瞄准与空间交互
 
-P3-A 独立复审结果随本批补记。复审方复算六份 CSV 的 12,950 个间隔，核对资产、九房、双档各 21 条逻辑断言、51 条事件及最终十二轮回收。复审方未重跑 Windows Godot，也未逐件复算全部 310 份源散列和全部换行差异。零阻塞、零必要修订，无需专项实玩或 R1。[P3-A 固定版本复审](evidence/p3-a/README.md)
+P3-A 独立复审结果随本批补记。复审方复算六份 CSV 的 12,950 个间隔，核对资产、九房、双档各 21 条逻辑断言、51 条事件及最终十二轮回收。复审方未重跑 Windows Godot，也未逐件复算全部 310 份源散列和全部换行差异。零阻塞、零必要修订，无需专项实玩或 R1。[P3-A 固定版本复审](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-a/README.md)
 
-Codex 从 P3-B 公开索引重新导入工程，21 个综合检查进程全部退出 0，另行执行两档运动回放。3,276 条九房及查看器隔离断言、14 个受影响 P2 检查、两档各 23 条会话断言通过；326 个输入文件运行前后散列一致。运动回放每档 2,747 个 60 Hz 物理步、197 条断言，工作树和索引版共四份完整轨迹逐字节相同。对 0.05 格薄墙分别以 20/120 格/s 连续运动，在 0°、25°、−40° 三种偏航均受阻。每轮失败的位置、速度、接触法向及最终结果可追溯。[矩阵与复现](evidence/p3-b/README.md) · [输入和帧间隔复算](evidence/p3-b/verification.json)
+Codex 从 P3-B 公开索引重新导入工程，21 个综合检查进程全部退出 0，另行执行两档运动回放。3,276 条九房及查看器隔离断言、14 个受影响 P2 检查、两档各 23 条会话断言通过；326 个输入文件运行前后散列一致。运动回放每档 2,747 个 60 Hz 物理步、197 条断言，工作树和索引版共四份完整轨迹逐字节相同。对 0.05 格薄墙分别以 20/120 格/s 连续运动，在 0°、25°、−40° 三种偏航均受阻。每轮失败的位置、速度、接触法向及最终结果可追溯。[矩阵与复现](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-b/README.md) · [输入和帧间隔复算](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-b/verification.json)
 
-原生系统合成输入在 125% DPI 下覆盖 5 种窗口状态、26 个有效投影和 3 个黑边样点。普通 Alt+Tab 实测持键清理、外部松键、恢复与重置；特殊工具窗以程序调用激活后仍保留游戏线程焦点与鼠标捕获，列 PV-RISK-009。真实 M 房横移 153 个间隔的 P95/P99 为 8.293/11.949 ms。另以 P3-A 时长复测空载、M、XL，P95 为 10.384/10.064/10.340 ms。12 轮 M/XL 重建后计数为 1 节点、0 孤儿、36 暖态资源。其他 DPI、长期负载、用户操作及本批固定提交独立复审待验。[原生试次](evidence/p3-b/native/README.md) · [三组静态帧时间](evidence/p3-b/bench/run.json)
+原生系统合成输入在 125% DPI 下覆盖 5 种窗口状态、26 个有效投影和 3 个黑边样点。普通 Alt+Tab 实测持键清理、外部松键、恢复与重置；特殊工具窗以程序调用激活后仍保留游戏线程焦点与鼠标捕获，列 PV-RISK-009。真实 M 房横移 153 个间隔的 P95/P99 为 8.293/11.949 ms。另以 P3-A 时长复测空载、M、XL，P95 为 10.384/10.064/10.340 ms。12 轮 M/XL 重建后计数为 1 节点、0 孤儿、36 暖态资源。其他 DPI、长期负载、用户操作及本批固定提交独立复审待验。[原生试次](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-b/native/README.md) · [三组静态帧时间](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-b/bench/run.json)
 
 ## 2026-12-06 · P3-C 战斗时序、部位及实窗交付
 
-P3-B 的用户六项试玩与 ChatGPT 固定提交独立复审均通过。独立复算覆盖四份运动 CSV 的 2,747 步、薄墙六组及帧时间 6,630 个间隔，复审方未重跑 Windows Godot，未逐件复算全部源码及历史失败 CSV。[P3-B 最终补记](evidence/p3-b/README.md)
+P3-B 的用户六项试玩与 ChatGPT 固定提交独立复审均通过。独立复算覆盖四份运动 CSV 的 2,747 步、薄墙六组及帧时间 6,630 个间隔，复审方未重跑 Windows Godot，未逐件复算全部源码及历史失败 CSV。[P3-B 最终补记](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-b/README.md)
 
-P3-C 最终公开索引由 Godot 4.7.2 干净导入，25 个检查进程退出 0，另跑 P3-B 两个运动进程。P3C-01～20 逐项结果、原始失败与修正可查验收矩阵。双率战斗各 528 次结算调用、124 项断言，显示帧数为 264 和 1,267，四份完整轨迹逐字节一致。真实会话 17 项、几何 105 项、九房 3,276 项、P3-B 双档各 197 项通过。跨步同刻消弹取代旧版误扣血，保护届满与持续接触、同刻最高伤害、死亡当步截断均已用红绿对照验证。[矩阵与失败索引](evidence/p3-c/README.md) · [公开索引检查](evidence/p3-c/final/checks.json) · [源与轨迹核对](evidence/p3-c/provenance.json)
+P3-C 最终公开索引由 Godot 4.7.2 干净导入，25 个检查进程退出 0，另跑 P3-B 两个运动进程。P3C-01～20 逐项结果、原始失败与修正可查验收矩阵。双率战斗各 528 次结算调用、124 项断言，显示帧数为 264 和 1,267，四份完整轨迹逐字节一致。真实会话 17 项、几何 105 项、九房 3,276 项、P3-B 双档各 197 项通过。跨步同刻消弹取代旧版误扣血，保护届满与持续接触、同刻最高伤害、死亡当步截断均已用红绿对照验证。[矩阵与失败索引](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c/README.md) · [公开索引检查](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c/final/checks.json) · [源与轨迹核对](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c/provenance.json)
 
-实窗 125% DPI，最终 29 个样本、40 项断言，普通 Alt+Tab 后持有、外部松键、返回、黑边与重置均无残留发射。特殊工具窗本轮未增发，保留历史捕获差异。D02 参考/超额负载平均在场 35.66/79.26 枚，绘制 P95/P99 分别为 8.236/11.348 与 9.632/11.570 ms，结算 P95 为 463/915 µs。十二轮回收均为 1 节点、0 孤儿、76 资源。独立试玩实窗还核对六组 D03 重放及移动目标致死姿态。[原生输入](evidence/p3-c/native/README.md) · [负载及原始样本](evidence/p3-c/bench/README.md)
+实窗 125% DPI，最终 29 个样本、40 项断言，普通 Alt+Tab 后持有、外部松键、返回、黑边与重置均无残留发射。特殊工具窗本轮未增发，保留历史捕获差异。D02 参考/超额负载平均在场 35.66/79.26 枚，绘制 P95/P99 分别为 8.236/11.348 与 9.632/11.570 ms，结算 P95 为 463/915 µs。十二轮回收均为 1 节点、0 孤儿、76 资源。独立试玩实窗还核对六组 D03 重放及移动目标致死姿态。[原生输入](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c/native/README.md) · [负载及原始样本](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c/bench/README.md)
 
-D03 候选技术检查完成。13 条轨迹在四种策略下共 52 次真实结算，接面同刻和体内出生两项仍待用户与 ChatGPT 裁决；用户集中试玩、独立复审与完整关卡长期性能分别待验。[D03 逐帧对照](evidence/p3-c/final/geometry/review.html)
+D03 候选技术检查完成。13 条轨迹在四种策略下共 52 次真实结算，接面同刻和体内出生两项仍待用户与 ChatGPT 裁决；用户集中试玩、独立复审与完整关卡长期性能分别待验。[D03 逐帧对照](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c/final/geometry/review.html)
 
 ## 2026-12-06 · P3-C-Final 有限高度及 D03
 
-白弹局部侧射在旧提交飞过白锥，独立 GLB 三角面裁剪预期 0.091453126 秒接触，修后真实退出为白锥拦截，时间 0.091453114 秒，靶保留 5 HP。23 条路径覆盖三维恰切和外偏、转动及平移、1500 格/s、接合与内部出生，19 条命中另按两实体边界抽验三维见证点。CPU 微测比较静止及近处转动目标，完整帧时间责任留给关卡负载。历史主体试玩五项通过；本固定提交最终独立复审待办。[专项与修前记录](evidence/p3-c-final/geometry/) · [控制、战斗与成本回归](evidence/p3-c-final/regression/)
+白弹局部侧射在旧提交飞过白锥，独立 GLB 三角面裁剪预期 0.091453126 秒接触，修后真实退出为白锥拦截，时间 0.091453114 秒，靶保留 5 HP。23 条路径覆盖三维恰切和外偏、转动及平移、1500 格/s、接合与内部出生，19 条命中另按两实体边界抽验三维见证点。CPU 微测比较静止及近处转动目标，完整帧时间责任留给关卡负载。历史主体试玩五项通过；本固定提交最终独立复审待办。[专项与修前记录](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c-final/geometry) · [控制、战斗与成本回归](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-c-final/regression)
 
 ## 2026-12-06 · P3-D 能量、能力与综合负载
 
-真实会话 30/144 两档各 502 步、69 项断言，完整轨迹相同。闪避 26 组、各档 153 项断言、607 行路径相同；连续部位与能力交易另经 40 组、49 项验证。0.18 秒无障碍闪避实移 3.6 格，半径 4.5 净化的中心距边界 4.9425；擦弹与伤害中心距边界分别为 1.5425 与 0.7425。80 弹同刻的满额名义收益 400 与实际入账、溢出逐笔守恒。C-Final 的 226 项有限高度检查及前序 25 个检查进程通过，P3-B 与 C-Final 历史双率轨迹散列保持一致。[P3D-01～24](evidence/p3-d/README.md) · [修前失败与修后](evidence/p3-d/session/)
+真实会话 30/144 两档各 502 步、69 项断言，完整轨迹相同。闪避 26 组、各档 153 项断言、607 行路径相同；连续部位与能力交易另经 40 组、49 项验证。0.18 秒无障碍闪避实移 3.6 格，半径 4.5 净化的中心距边界 4.9425；擦弹与伤害中心距边界分别为 1.5425 与 0.7425。80 弹同刻的满额名义收益 400 与实际入账、溢出逐笔守恒。C-Final 的 226 项有限高度检查及前序 25 个检查进程通过，P3-B 与 C-Final 历史双率轨迹散列保持一致。[P3D-01～24](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-d/README.md) · [修前失败与修后](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-d/session)
 
-125% DPI 的 Win32 窗口 24 次采样、37 项断言通过。一次 SendInput 批次在 D+空格按下后立即松 D，瞄准朝左，实测向右 3.60 格。普通 Alt+Tab 维持原有动作次数，返回后的新输入才再发动。D02 条件下参考/高密/超额三档 P95/P99 分别为 10.496/11.677、10.654/11.827、10.526/11.764 ms。十二轮释放后均为 1 节点、0 孤儿、77 资源。32/80 弹同轨迹 CPU 对照开启擦弹后平均每步增加约 14.35/45.26 µs。正式关卡长期数据和本批用户实际体验待验。[原生输入](evidence/p3-d/native/) · [三档负载](evidence/p3-d/bench/) · [成对 CPU 样本](evidence/p3-d/contacts/cost/)
+125% DPI 的 Win32 窗口 24 次采样、37 项断言通过。一次 SendInput 批次在 D+空格按下后立即松 D，瞄准朝左，实测向右 3.60 格。普通 Alt+Tab 维持原有动作次数，返回后的新输入才再发动。D02 条件下参考/高密/超额三档 P95/P99 分别为 10.496/11.677、10.654/11.827、10.526/11.764 ms。十二轮释放后均为 1 节点、0 孤儿、77 资源。32/80 弹同轨迹 CPU 对照开启擦弹后平均每步增加约 14.35/45.26 µs。正式关卡长期数据和本批用户实际体验待验。[原生输入](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-d/native) · [三档负载](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-d/bench) · [成对 CPU 样本](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-d/contacts/cost)
 
 ## 2026-12-06 · P3-E 绝对时序、跨房状态与守护
 
-Windows Godot 4.7.2 公开索引干净导入。方格与功能 62 项、时序与恢复 21 项通过。103 个真实会话情景在模拟显示 30/144 两档各执行 13,823 个物理步、278 项断言，完整轨迹解压后逐字节一致。独立积分所得供能时间为 1.191393375 秒，名义 77.440569364，实际 76.448900683。守护最后一击在 29.999 和 30 秒导致节点失败，玩家保持 5 HP；30.001 秒的弹在 30 秒成功时已退出。两种 D04 顺序及 D05 路径留给集中试玩。[候选与原始轨迹](evidence/p3-e/trials/) · [矩阵](evidence/p3-e/)
+Windows Godot 4.7.2 公开索引干净导入。方格与功能 62 项、时序与恢复 21 项通过。103 个真实会话情景在模拟显示 30/144 两档各执行 13,823 个物理步、278 项断言，完整轨迹解压后逐字节一致。独立积分所得供能时间为 1.191393375 秒，名义 77.440569364，实际 76.448900683。守护最后一击在 29.999 和 30 秒导致节点失败，玩家保持 5 HP；30.001 秒的弹在 30 秒成功时已退出。两种 D04 顺序及 D05 路径留给集中试玩。[候选与原始轨迹](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-e/trials) · [矩阵](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-e)
 
-1920×1080 Vulkan Forward+、4×MSAA，R3 实际感染与约 37 枚在场弹的有限负载共采 1,152 个绘制间隔和 479 个物理步，绘制 P95/P99 为 8.691/11.050 ms。十二轮释放后每次均为 2 节点、0 孤儿、74 资源，含测试记录的静态内存首末差 +13,888 字节。前序 25 个检查进程及 P3-D、C-Final 专项通过。正式九房负载与长期回收仍由 P6-C 复验。[实窗原始数据](evidence/p3-e/window/final/) · [回归及首轮异常](evidence/p3-e/regression/)
+1920×1080 Vulkan Forward+、4×MSAA，R3 实际感染与约 37 枚在场弹的有限负载共采 1,152 个绘制间隔和 479 个物理步，绘制 P95/P99 为 8.691/11.050 ms。十二轮释放后每次均为 2 节点、0 孤儿、74 资源，含测试记录的静态内存首末差 +13,888 字节。前序 25 个检查进程及 P3-D、C-Final 专项通过。正式九房负载与长期回收仍由 P6-C 复验。[实窗原始数据](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-e/window/final) · [回归及首轮异常](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-e/regression)
 
 ## 2026-12-06 · P3-F 真实持久化及恢复
 
-在隔离 Windows 档案执行真实 Godot 子进程写入、中断与重读。另以角色连续运动跑跨房路径，核对净化／领取、C1 修复与旧档保护、低血回滚、守护失败、整战重置、终局写入重试和十二轮弱引用释放。记录 Win32 输入后的实际控制恢复与首次绘制。格式与文件系统异常、双率完整轨迹、原始失败和运行范围分别见 [F 验收矩阵](evidence/p3-f/README.md)。本批用户集中试玩及 ChatGPT 对固定版本的复审待执行。
+在隔离 Windows 档案执行真实 Godot 子进程写入、中断与重读。另以角色连续运动跑跨房路径，核对净化／领取、C1 修复与旧档保护、低血回滚、守护失败、整战重置、终局写入重试和十二轮弱引用释放。记录 Win32 输入后的实际控制恢复与首次绘制。格式与文件系统异常、双率完整轨迹、原始失败和运行范围分别见 [F 验收矩阵](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-f/README.md)。本批用户集中试玩及 ChatGPT 对固定版本的复审待执行。
 
 ## 2026-12-06 · P3-G 跨系统、原生窗口与负载
 
-30／144 两档综合链各跑 3,208 个物理步和 55 项断言，完整数字轨迹相同，独立重算 5,039 笔资源台账。CORE 双半径另跑各 1,672 步、36 项断言，紧贴正后方两档均完全遮住玩家。Win32 两个实际进程覆盖全屏、留边、失焦及持键重建，共 75 项断言、45 个状态样点。A～F 的逐进程结果、原始失败及复跑边界见[G 验收矩阵](evidence/p3-g/README.md)。
+30／144 两档综合链各跑 3,208 个物理步和 55 项断言，完整数字轨迹相同，独立重算 5,039 笔资源台账。CORE 双半径另跑各 1,672 步、36 项断言，紧贴正后方两档均完全遮住玩家。Win32 两个实际进程覆盖全屏、留边、失焦及持键重建，共 75 项断言、45 个状态样点。A～F 的逐进程结果、原始失败及复跑边界见[G 验收矩阵](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-g/README.md)。
 
-1920×1080、Vulkan Forward+、4×MSAA 的参考／混合／超额三档限 60 绘制间隔 P95 为 17.305／17.511／17.227 ms，P99 为 17.968／19.604／17.805 ms。混合复跑 P95 为 17.443 ms，含一帧 99.348 ms。十二轮释放后每轮 1 节点、0 孤儿、94 资源。P3G-20 严格帧时未达，长期回收和正式负载待 P6-C。用户试玩及 F/G 独立复审待执行。[原始间隔及查询成本](evidence/p3-g/perf/README.md)
+1920×1080、Vulkan Forward+、4×MSAA 的参考／混合／超额三档限 60 绘制间隔 P95 为 17.305／17.511／17.227 ms，P99 为 17.968／19.604／17.805 ms。混合复跑 P95 为 17.443 ms，含一帧 99.348 ms。十二轮释放后每轮 1 节点、0 孤儿、94 资源。P3G-20 严格帧时未达，长期回收和正式负载待 P6-C。用户试玩及 F/G 独立复审待执行。[原始间隔及查询成本](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-g/perf/README.md)
 
 ## 2026-12-06 · P3-FG-Final 补验与核验来源
 
-ChatGPT 已分别复审 F、G 固定提交，独立核对两处进程终止点的磁盘结果，复算 G 的 5,039 条台账、3,210 段运动、22 枚弹丸、12 张像素裁块及 22,859 个绘制间隔。用户七项实际试玩通过，无补充意见。按 DEC-118 接受 P3 限定移交，保留原始 P95 超标及贴体后方遮挡记录。[逐项核验来源](evidence/p3-final/review.md)
+ChatGPT 已分别复审 F、G 固定提交，独立核对两处进程终止点的磁盘结果，复算 G 的 5,039 条台账、3,210 段运动、22 枚弹丸、12 张像素裁块及 22,859 个绘制间隔。用户七项实际试玩通过，无补充意见。按 DEC-118 接受 P3 限定移交，保留原始 P95 超标及贴体后方遮挡记录。[逐项核验来源](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-final/review.md)
 
-本次 Codex 测试针对 F-R01 的 CP-03 同节点发布失败、旧档保护与再确认，以及检查点能量流水的前后连续性。单槽中断、F 主链和边界、G 综合链、原生窗口与受影响的前序检查分别归档。历史原始失败与本次受控失败各有独立证据，实际试次、结果与局限见[最终技术记录](evidence/p3-final/README.md)。GPU 负载和 CORE 像素结论沿用受审 G 的历史采集；ChatGPT 对本次固定收束提交的独立复审待执行。
+本次 Codex 测试针对 F-R01 的 CP-03 同节点发布失败、旧档保护与再确认，以及检查点能量流水的前后连续性。单槽中断、F 主链和边界、G 综合链、原生窗口与受影响的前序检查分别归档。历史原始失败与本次受控失败各有独立证据，实际试次、结果与局限见[最终技术记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-final/README.md)。GPU 负载和 CORE 像素结论沿用受审 G 的历史采集；ChatGPT 对本次固定收束提交的独立复审待执行。
 
 ## 2026-12-06 · P4-A 八种敌人、生成与生命周期
 
-P3 最终收束固定版的独立复审已通过，复审方按归档证据核验，Windows 实际运行来源为相应批次 Codex 测试。[P3 最终复审补记](evidence/p3-final/review.md)
+P3 最终收束固定版的独立复审已通过，复审方按归档证据核验，Windows 实际运行来源为相应批次 Codex 测试。[P3 最终复审补记](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-final/review.md)
 
-本批在 Windows x64 Godot 4.7.2 的干净副本实测。三个专项依次通过 279、106、101 项断言。六组真实输入回放以 60 Hz 逻辑分别在模拟 30／144 Hz 显示下全部歼灭，每档 3,793 步、40 项断言，完整轨迹各 10,626 行逐字节相同。CP-01 实际还原后重新部署核心可恢复保护。两次无注入的 F-dash 子链在 CP-01 发布失败，诊断、失败轨迹及同一代码独立复跑通过的结果均留存，原因待查。CP-03 六进程 141 个断言及四次受控发布失败通过；P3 的 18 份双率轨迹共 71,492 行与固定基线一致。[专项、历史失败与复跑](evidence/p4-a/checks/README.md) · [前序回归](evidence/p4-a/regression/README.md)
+本批在 Windows x64 Godot 4.7.2 的干净副本实测。三个专项依次通过 279、106、101 项断言。六组真实输入回放以 60 Hz 逻辑分别在模拟 30／144 Hz 显示下全部歼灭，每档 3,793 步、40 项断言，完整轨迹各 10,626 行逐字节相同。CP-01 实际还原后重新部署核心可恢复保护。两次无注入的 F-dash 子链在 CP-01 发布失败，诊断、失败轨迹及同一代码独立复跑通过的结果均留存，原因待查。CP-03 六进程 141 个断言及四次受控发布失败通过；P3 的 18 份双率轨迹共 71,492 行与固定基线一致。[专项、历史失败与复跑](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a/checks/README.md) · [前序回归](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a/regression/README.md)
 
-最终 D02 混战实窗为 1080p Vulkan Forward+、4×MSAA，7 个活敌人／40 枚弹丸峰值。420 步记录 418 个绘制间隔，P95／P99 为 29.776／31.724 ms，最大 34.705 ms，均按原始采样归档。十二轮重建释放零孤儿。D02 帧时未达原门槛，P6-C 保留正式负载及长期回收验收。六组用户试玩及本批固定提交 ChatGPT 独立复审待执行。[逐帧、截图及复现入口](evidence/p4-a/fixture/README.md) · [A01～A15 矩阵](evidence/p4-a/README.md)
+最终 D02 混战实窗为 1080p Vulkan Forward+、4×MSAA，7 个活敌人／40 枚弹丸峰值。420 步记录 418 个绘制间隔，P95／P99 为 29.776／31.724 ms，最大 34.705 ms，均按原始采样归档。十二轮重建释放零孤儿。D02 帧时未达原门槛，P6-C 保留正式负载及长期回收验收。六组用户试玩及本批固定提交 ChatGPT 独立复审待执行。[逐帧、截图及复现入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a/fixture/README.md) · [A01～A15 矩阵](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a/README.md)
 
 ## 2026-12-06 · P4-A-R01 同刻消弹、检查点及回归
 
-原受审固定版已完成主体独立复审。Codex 在原版和修订版上用同一个专项运行 40 个场景，共 196 项断言，原版 156 项通过，修订版全过。原三专项 279、106、101 项全过。A12 一处同刻净化观察前移，三个事件的字段、时间和最终结果均相同。六组 30/144 全轨迹和 18 份既有双率、6 份 CP-03 轨迹逐字节与基线相等。独立重算 G 的 5,041 条流水。[原版复现与各轮记录](evidence/p4-a-final/boundaries/README.md) · [原专项差异](evidence/p4-a-final/checks/comparison.json) · [完整轨迹及启动失败](evidence/p4-a-final/regression/README.md)
+原受审固定版已完成主体独立复审。Codex 在原版和修订版上用同一个专项运行 40 个场景，共 196 项断言，原版 156 项通过，修订版全过。原三专项 279、106、101 项全过。A12 一处同刻净化观察前移，三个事件的字段、时间和最终结果均相同。六组 30/144 全轨迹和 18 份既有双率、6 份 CP-03 轨迹逐字节与基线相等。独立重算 G 的 5,041 条流水。[原版复现与各轮记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-final/boundaries/README.md) · [原专项差异](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-final/checks/comparison.json) · [完整轨迹及启动失败](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-final/regression/README.md)
 
-CP-01 无注入的原批量和独立启动两次双率均成功。受控第 28 步首次发布失败仍为空槽，同一窗口重试成功，新进程读回同一指纹。最终主机亦重跑 CP-03 六进程，141 项断言通过。D02 使用原设备和渲染配置，418 个间隔 P95/P99 为 29.994/30.747 ms，超标继续开放。12 轮回收零孤儿。待验为六组用户试玩、精确同刻循环的策划取舍以及修订固定提交的最终独立复审。[CP-01 诊断](evidence/p4-a-final/cp01/README.md) · [窗口采样](evidence/p4-a-final/window/window.json)
+CP-01 无注入的原批量和独立启动两次双率均成功。受控第 28 步首次发布失败仍为空槽，同一窗口重试成功，新进程读回同一指纹。最终主机亦重跑 CP-03 六进程，141 项断言通过。D02 使用原设备和渲染配置，418 个间隔 P95/P99 为 29.994/30.747 ms，超标继续开放。12 轮回收零孤儿。待验为六组用户试玩、精确同刻循环的策划取舍以及修订固定提交的最终独立复审。[CP-01 诊断](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-final/cp01/README.md) · [窗口采样](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-final/window/window.json)
 
 ## 2026-12-06 · P4-A-R02 局部回退与同刻发射
 
-Windows x64 Godot 4.7.2 在固定 R01 与修订版运行同一最终专项，42 场景，314 项中从 242 项通过变为全部通过，六组 DEC-119 结果已转为明确断言。最小反例中，独立目标修前 8→7，修后保持 8 HP；关联射手均在追击体死亡后真实发射。覆盖多个射手联合、替代和跨轮救活、两白对核心的饱和命中及真实任务终态。原 486 项与 R01 的 196 项均通过，六份结果文件全字节等于 R01。专项开发期间的脚本错误、未完成运行和初态修正保留原始记录。[全部边界实测](evidence/p4-a-r02/boundaries/README.md) · [原专项字节对照](evidence/p4-a-r02/checks/comparison.json)
+Windows x64 Godot 4.7.2 在固定 R01 与修订版运行同一最终专项，42 场景，314 项中从 242 项通过变为全部通过，六组 DEC-119 结果已转为明确断言。最小反例中，独立目标修前 8→7，修后保持 8 HP；关联射手均在追击体死亡后真实发射。覆盖多个射手联合、替代和跨轮救活、两白对核心的饱和命中及真实任务终态。原 486 项与 R01 的 196 项均通过，六份结果文件全字节等于 R01。专项开发期间的脚本错误、未完成运行和初态修正保留原始记录。[全部边界实测](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-r02/boundaries/README.md) · [原专项字节对照](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-r02/checks/comparison.json)
 
-六组 30/144 两档完整轨迹与受审版本相同，P3 的 18 份双率及 CP-03 六进程轨迹亦逐件全等。首次 A～C 套件因隔离副本缺参考报告而中断，补齐历史输入后完整重跑通过。本轮实窗 420 个物理步、418 个间隔，P95/P99 为 17.467/17.970 ms；十二轮回收孤儿数为零。P95 超标，PV-RISK-011 开放。用户六组试玩与 R02 固定提交独立复审均待执行。[回归及执行副本](evidence/p4-a-r02/regression/README.md) · [帧间隔和设备](evidence/p4-a-r02/window/window.json)
+六组 30/144 两档完整轨迹与受审版本相同，P3 的 18 份双率及 CP-03 六进程轨迹亦逐件全等。首次 A～C 套件因隔离副本缺参考报告而中断，补齐历史输入后完整重跑通过。本轮实窗 420 个物理步、418 个间隔，P95/P99 为 17.467/17.970 ms；十二轮回收孤儿数为零。P95 超标，PV-RISK-011 开放。用户六组试玩与 R02 固定提交独立复审均待执行。[回归及执行副本](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-r02/regression/README.md) · [帧间隔和设备](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-r02/window/window.json)
 
 ## 2026-12-07 · P4-A-Final 验收补记
 
-工程实测沿用 R02 在 Windows Godot 4.7.2 的原始记录。486、196、314 项专项断言全部通过，合计 996 项。26 份完整轨迹共 101,060 行，逐字节比较由工程端完成。ChatGPT 的增量独立复审核对轨迹散列清单、原始专项 JSON、相关源码和 Git 对象，确认 56 个冻结资产及 510 项公开输入对象一致。ChatGPT 未亲自运行 Windows Godot，也未重新解压全部 26 份 gzip。复审通过，无新增阻塞性问题。[独立复审记录](evidence/p4-a-r02/review.md) · [工程回归证据](evidence/p4-a-r02/regression/README.md)
+工程实测沿用 R02 在 Windows Godot 4.7.2 的原始记录。486、196、314 项专项断言全部通过，合计 996 项。26 份完整轨迹共 101,060 行，逐字节比较由工程端完成。ChatGPT 的增量独立复审核对轨迹散列清单、原始专项 JSON、相关源码和 Git 对象，确认 56 个冻结资产及 510 项公开输入对象一致。ChatGPT 未亲自运行 Windows Godot，也未重新解压全部 26 份 gzip。复审通过，无新增阻塞性问题。[独立复审记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-r02/review.md) · [工程回归证据](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-r02/regression/README.md)
 
-ChatGPT 独立复算 R02 的 418 个原始帧间隔，P50/P95/P99/最大值为 16.662/17.467/17.970/24.294 ms。201 个间隔超过 16.67 ms，0 个超过 25 ms。P99 达到本轮短测门槛，P95 超标，PV-RISK-011 保持开放。[原始帧间隔](evidence/p4-a-r02/window/frames-us.csv)
+ChatGPT 独立复算 R02 的 418 个原始帧间隔，P50/P95/P99/最大值为 16.662/17.467/17.970/24.294 ms。201 个间隔超过 16.67 ms，0 个超过 25 ms。P99 达到本轮短测门槛，P95 超标，PV-RISK-011 保持开放。[原始帧间隔](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-r02/window/frames-us.csv)
 
-用户在 R02 实际试玩基础火力、旋转弹幕、追击与绕盾、有限复制、核心保护和混合战斗，六项逐项通过，均无单项补充意见。用户对整体难度的血量与编组建议移交正式房卡试制。P4-A 已最终验收并归档，本次归档检查限于文档、链接、提交与文件对象一致性。[用户验收原始反馈](evidence/p4-a-r02/USER_REVIEW.md) · [最终归档](evidence/p4-a/ARCHIVE.md)
+用户在 R02 实际试玩基础火力、旋转弹幕、追击与绕盾、有限复制、核心保护和混合战斗，六项逐项通过，均无单项补充意见。用户对整体难度的血量与编组建议移交正式房卡试制。P4-A 已最终验收并归档，本次归档检查限于文档、链接、提交与文件对象一致性。[用户验收原始反馈](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a-r02/USER_REVIEW.md) · [最终归档](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-a/ARCHIVE.md)
 
 ## 2026-12-07 · P4-B 正式四房工程自测
 
-Windows x64 Godot 4.7.2 Stable 以 60 Hz 逻辑步运行正式场景。连续流程用 WASD 可产生的八个方向、鼠标瞄射和净化、闪避以及窗口按键推进，抵达 H-02 所在 LINK-03。30/144 两档各 2,370 步，主轨迹均为 7,515 行、7,698,144 字节，解压后逐字节相同。每档主路线 46 项、新进程继续 4 项均通过，60 档扩展分支 76 项通过。覆盖首发前速杀、两种任务完成顺序、R2 三种净化路线、教学重试与跳过、正式区失败和主动加载。[输入、状态、完整轨迹及失败历史](evidence/p4-b/ROUTES.md)
+Windows x64 Godot 4.7.2 Stable 以 60 Hz 逻辑步运行正式场景。连续流程用 WASD 可产生的八个方向、鼠标瞄射和净化、闪避以及窗口按键推进，抵达 H-02 所在 LINK-03。30/144 两档各 2,370 步，主轨迹均为 7,515 行、7,698,144 字节，解压后逐字节相同。每档主路线 46 项、新进程继续 4 项均通过，60 档扩展分支 76 项通过。覆盖首发前速杀、两种任务完成顺序、R2 三种净化路线、教学重试与跳过、正式区失败和主动加载。[输入、状态、完整轨迹及失败历史](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b/ROUTES.md)
 
-空间及接触专项 72 项通过，实测两扇区碰撞、门槛闪避、走廊镜头、跨房瞄准、R1 最后一锚与死亡同刻、R2 惯性及伤害、方向盾真实部位和两舱领取边界。独立四进程测试 37 项通过，含教学退出重开、生命继承、CP-01 受控失败后同窗重试、读回和 H-02 提前净化。受控故障与历史非注入发布失败分别登记。[原始接触专项](evidence/p4-b/space/README.md) · [存档、失败与恢复](evidence/p4-b/profile/README.md)
+空间及接触专项 72 项通过，实测两扇区碰撞、门槛闪避、走廊镜头、跨房瞄准、R1 最后一锚与死亡同刻、R2 惯性及伤害、方向盾真实部位和两舱领取边界。独立四进程测试 37 项通过，含教学退出重开、生命继承、CP-01 受控失败后同窗重试、读回和 H-02 提前净化。受控故障与历史非注入发布失败分别登记。[原始接触专项](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b/space/README.md) · [存档、失败与恢复](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b/profile/README.md)
 
-实窗帧时、对象峰值和回收、冻结资产与受影响的 P3/P4-A 回归结果见批次证据。D02 沿用 P95 ≤16.67 ms、P99 ≤25 ms，PV-RISK-011 开放，P6-C 复验正式负载。P4-B 用户实际试玩、首轮阵容体验和 ChatGPT 固定提交独立复审均待执行。[技术交付与验收入口](evidence/p4-b/README.md)
+实窗帧时、对象峰值和回收、冻结资产与受影响的 P3/P4-A 回归结果见批次证据。D02 沿用 P95 ≤16.67 ms、P99 ≤25 ms，PV-RISK-011 开放，P6-C 复验正式负载。P4-B 用户实际试玩、首轮阵容体验和 ChatGPT 固定提交独立复审均待执行。[技术交付与验收入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b/README.md)
 
-补查完整教学与跳过教学两条 CP-01 路线。修前真实读回错误封闭剧情区回 T2 的门，T2 阵亡重试首帧又短暂打开南门。改为从本局 T2 世界终态及重试房重建门禁后，五进程 33 项全过，原四进程 37 项结果保持。独立文件顺序流程另通过 41 项。最终原生四房 P95/P99 为 17.102/18.097 ms，最大 153.867 ms。本批的 26 份历史完整轨迹与 R02 逐字节相同。[修前与修后门禁](evidence/p4-b/gate-restore/README.md) · [实际帧时](evidence/p4-b/window/README.md) · [历史回归](evidence/p4-b/regression/README.md)
+补查完整教学与跳过教学两条 CP-01 路线。修前真实读回错误封闭剧情区回 T2 的门，T2 阵亡重试首帧又短暂打开南门。改为从本局 T2 世界终态及重试房重建门禁后，五进程 33 项全过，原四进程 37 项结果保持。独立文件顺序流程另通过 41 项。最终原生四房 P95/P99 为 17.102/18.097 ms，最大 153.867 ms。本批的 26 份历史完整轨迹与 R02 逐字节相同。[修前与修后门禁](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b/gate-restore/README.md) · [实际帧时](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b/window/README.md) · [历史回归](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b/regression/README.md)
 
 ## 2026-12-07 · P4-B-R01 镜头、控制与连续推进
 
-Windows Godot 4.7.2 Stable 在主体及 R01 的同一组 54 个镜头场景各采 22,769 步。覆盖普通移动、闪避、停步、立即反向、带瞄射过门、回到战斗房中心、两座侧舱横移及 91 次局部换房。R1→R2 正向步行焦点速度峰值由 49.479 降至 15.000 格/秒，闪避路线由 131.711 降至 27.000。极端门边击杀后连续闪避的 T2/R2 在开战 6/13 步后全部敌人中心入屏，26/32 步后回到原固定构图。另在出口带满步速击杀最后一敌后步行触发 R2，原构图在开战步到位。用户六项原试玩均通过，新增镜头体验待确认。[全部场景、输入及开战反例](evidence/p4-b-r01/samples/README.md)
+Windows Godot 4.7.2 Stable 在主体及 R01 的同一组 54 个镜头场景各采 22,769 步。覆盖普通移动、闪避、停步、立即反向、带瞄射过门、回到战斗房中心、两座侧舱横移及 91 次局部换房。R1→R2 正向步行焦点速度峰值由 49.479 降至 15.000 格/秒，闪避路线由 131.711 降至 27.000。极端门边击杀后连续闪避的 T2/R2 在开战 6/13 步后全部敌人中心入屏，26/32 步后回到原固定构图。另在出口带满步速击杀最后一敌后步行触发 R2，原构图在开战步到位。用户六项原试玩均通过，新增镜头体验待确认。[全部场景、输入及开战反例](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b-r01/samples/README.md)
 
-两档完整主线均为 2,370 步、46/46 通过，7,515 行逻辑轨迹逐字节相同。对照 P4-B 保存了指针、相机和瞄向的全部变化，另有真实实发命中、T2 与 R2 准备期回返、两种 CP-01 恢复窗口、两舱实际领取及 P-01 单向回归。[轨迹与逐字段结果](evidence/p4-b-r01/routes/README.md)
+两档完整主线均为 2,370 步、46/46 通过，7,515 行逻辑轨迹逐字节相同。对照 P4-B 保存了指针、相机和瞄向的全部变化，另有真实实发命中、T2 与 R2 准备期回返、两种 CP-01 恢复窗口、两舱实际领取及 P-01 单向回归。[轨迹与逐字段结果](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b-r01/routes/README.md)
 
-1080p、Vulkan Forward+、4×MSAA 四房实窗，R01 热身后 2,243 个绘制间隔，P95/P99/最大为 17.019/18.002/157.413 ms，最长位于 R1 重组。独立实拍进程保存修前及修后视频。实际 Alt+Tab 测得失焦清键、返窗保持射击数、重新按下可以发射。四房实窗回放通过正式输入路径发射并实际击杀；另一次原生消息试次结束时目标仍有 1 HP。返窗首击直达指定目标的组合未完整验证。PV-RISK-011 开放，性能门槛留 P6-C。两次历史 CP-01 和历史偶发 CP-03 非注入发布异常均未归因。[窗口录像、窗口焦点及逐帧记录](evidence/p4-b-r01/window/README.md)
+1080p、Vulkan Forward+、4×MSAA 四房实窗，R01 热身后 2,243 个绘制间隔，P95/P99/最大为 17.019/18.002/157.413 ms，最长位于 R1 重组。独立实拍进程保存修前及修后视频。实际 Alt+Tab 测得失焦清键、返窗保持射击数、重新按下可以发射。四房实窗回放通过正式输入路径发射并实际击杀；另一次原生消息试次结束时目标仍有 1 HP。返窗首击直达指定目标的组合未完整验证。PV-RISK-011 开放，性能门槛留 P6-C。两次历史 CP-01 和历史偶发 CP-03 非注入发布异常均未归因。[窗口录像、窗口焦点及逐帧记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b-r01/window/README.md)
 
 ## 2026-12-07 · P4-B-Final 验收补记
 
-本次归档登记已有工程自测、两次 ChatGPT 独立复审与用户六项主体、五项镜头专项的实际结论。用户均接受，四房 DEC-120 编组通过，P4-B 归档完成。R01 复审核对源码、统计、帧时原始表、Git 对象及轨迹散列。MP4 的对象、大小、帧数与时间表可核对，视频解码以及 gzip 完整解压、逐字节比较由工程端执行。原生返窗首击组合未完整通过，额外发射来源未明，原失败记录保留。此文档提交核对链接、固定 SHA、父链及变更范围。[主体复审](evidence/p4-b/review.md) · [镜头复审及试次限制](evidence/p4-b-r01/review.md) · [用户镜头实测](evidence/p4-b-r01/USER_REVIEW.md)
+本次归档登记已有工程自测、两次 ChatGPT 独立复审与用户六项主体、五项镜头专项的实际结论。用户均接受，四房 DEC-120 编组通过，P4-B 归档完成。R01 复审核对源码、统计、帧时原始表、Git 对象及轨迹散列。MP4 的对象、大小、帧数与时间表可核对，视频解码以及 gzip 完整解压、逐字节比较由工程端执行。原生返窗首击组合未完整通过，额外发射来源未明，原失败记录保留。此文档提交核对链接、固定 SHA、父链及变更范围。[主体复审](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b/review.md) · [镜头复审及试次限制](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b-r01/review.md) · [用户镜头实测](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-b-r01/USER_REVIEW.md)
 
 ## 2026-12-07 · P4-C 正式主线、恢复与实窗
 
-Windows 4.7.2 Stable 的 F5 场景，经真实屏幕瞄射、移动与付费脉冲，从 T1 走到 R3 北侧。源头路线 5 HP 成功，局部路线 3 HP 成功；8 秒回染后 80% 降至 40%，再次净化 A 递归 C 后重新达标。失败与恢复路线实际领取两座 H、死于 R3、返回 CP-01。源头、局部、失败恢复及新进程读回均按 30/144 Hz 显示、60 Hz 物理执行，八份完整逻辑轨迹共 85,396 行，各组逐字节相同。[原始逻辑结果](evidence/p4-c/routes/comparison.json) · [失败和修订](evidence/p4-c/attempts/README.md)
+Windows 4.7.2 Stable 的 F5 场景，经真实屏幕瞄射、移动与付费脉冲，从 T1 走到 R3 北侧。源头路线 5 HP 成功，局部路线 3 HP 成功；8 秒回染后 80% 降至 40%，再次净化 A 递归 C 后重新达标。失败与恢复路线实际领取两座 H、死于 R3、返回 CP-01。源头、局部、失败恢复及新进程读回均按 30/144 Hz 显示、60 Hz 物理执行，八份完整逻辑轨迹共 85,396 行，各组逐字节相同。[原始逻辑结果](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-c/routes/comparison.json) · [失败和修订](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-c/attempts/README.md)
 
-M→L 镜头 52 项中 50 项通过。普通步行构图到位，门边满速中击杀后继续走还需 4 步，极端连闪需 9 步看全中心、34 步停稳。两条原生实窗整线 P95 为 17.012、17.000 ms，P99 为 17.650、17.947 ms，均保留 P95 超标。高负载观察到 66 枚敌弹、34 格重建与失败后对象回收。原有 P3-E/F、P4-A、P4-B 回归、冻结对象及所有已知失败按项归档。P4-C 用户与独立复审待执行。[镜头反例](evidence/p4-c/camera/README.md) · [实窗](evidence/p4-c/window/README.md) · [验收索引](evidence/p4-c/COVERAGE.md)
+M→L 镜头 52 项中 50 项通过。普通步行构图到位，门边满速中击杀后继续走还需 4 步，极端连闪需 9 步看全中心、34 步停稳。两条原生实窗整线 P95 为 17.012、17.000 ms，P99 为 17.650、17.947 ms，均保留 P95 超标。高负载观察到 66 枚敌弹、34 格重建与失败后对象回收。原有 P3-E/F、P4-A、P4-B 回归、冻结对象及所有已知失败按项归档。P4-C 用户与独立复审待执行。[镜头反例](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-c/camera/README.md) · [实窗](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-c/window/README.md) · [验收索引](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-c/COVERAGE.md)
 
 ### 2026-12-07 · P4-C 最终验收补记
 
-用户接受镜头与入战、源头治理、局部治理与四敌平衡、阵亡与 CP-01 恢复。ChatGPT 查验生产源码、94 项网络断言、路线数据、52 项镜头检查、轨迹 Git 对象、公开输入与冻结资产，独立复算帧时。镜头仍记 50/52，旧终点五项原始失败继续留存。本次归档登记既有实测及独立验收。[独立复审范围](evidence/p4-c/review.md) · [用户反馈](evidence/p4-c/USER_REVIEW.md)
+用户接受镜头与入战、源头治理、局部治理与四敌平衡、阵亡与 CP-01 恢复。ChatGPT 查验生产源码、94 项网络断言、路线数据、52 项镜头检查、轨迹 Git 对象、公开输入与冻结资产，独立复算帧时。镜头仍记 50/52，旧终点五项原始失败继续留存。本次归档登记既有实测及独立验收。[独立复审范围](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-c/review.md) · [用户反馈](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-c/USER_REVIEW.md)
 
 ## 2026-12-07 · P4-D 休整区、复制保护与恢复
 
-五对正式路线在 30/144 Hz 显示、60 Hz 物理下实跑，十份完整轨迹共 146,166 行，解压后各对逐字节一致。R3 的真实受伤使玩家以 1 HP 抵达 CP-02，确认后以 3 HP 实走零复制路线；跳过的 1 HP 分支分别实际清场和阵亡。另见满预算出生两子代后清场、领取 H-03、重载、实际阵亡及再次重建。97 项战斗、五进程 138 项事务及 129 项镜头检查通过。两种既有阶段终点失败、首轮试件失配、原字段与完整轨迹按实际留存。[路线](evidence/p4-d/routes/README.md) · [逐项覆盖](evidence/p4-d/COVERAGE.md) · [历史对照](evidence/p4-d/regression/README.md)
+五对正式路线在 30/144 Hz 显示、60 Hz 物理下实跑，十份完整轨迹共 146,166 行，解压后各对逐字节一致。R3 的真实受伤使玩家以 1 HP 抵达 CP-02，确认后以 3 HP 实走零复制路线；跳过的 1 HP 分支分别实际清场和阵亡。另见满预算出生两子代后清场、领取 H-03、重载、实际阵亡及再次重建。97 项战斗、五进程 138 项事务及 129 项镜头检查通过。两种既有阶段终点失败、首轮试件失配、原字段与完整轨迹按实际留存。[路线](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-d/routes/README.md) · [逐项覆盖](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-d/COVERAGE.md) · [历史对照](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-d/regression/README.md)
 
-两次原生计时及两次独立截图覆盖 P-02 重组、受护命中、生成预告、追击、H-03 和失败回滚。整线 P95 分别 17.002 和 17.000 ms，P99 为 17.996 和 18.174 ms，最长 144.287 和 141.965 ms；PV-RISK-011 开放。582 项公开输入及 56 个冻结资产逐件核对。此记录为工程自测。[窗口与资源回收](evidence/p4-d/window/README.md) · [清单](evidence/p4-d/inputs.json)
+两次原生计时及两次独立截图覆盖 P-02 重组、受护命中、生成预告、追击、H-03 和失败回滚。整线 P95 分别 17.002 和 17.000 ms，P99 为 17.996 和 18.174 ms，最长 144.287 和 141.965 ms；PV-RISK-011 开放。582 项公开输入及 56 个冻结资产逐件核对。此记录为工程自测。[窗口与资源回收](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-d/window/README.md) · [清单](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-d/inputs.json)
 
 ## 2026-12-07 · P4-D 分版本验收
 
-用户五项实际接受仅归属三敌固定版。七敌版完成零/一/两复制、低生命、真实失败恢复与两档完整回放。历史 CP-02 受控故障为候选创建 Error 12，最终发布受阻待后续专项。[五项试玩](evidence/p4-d/USER_REVIEW.md) · [独立复审](evidence/p4-d/review.md) · [七敌工程检查](evidence/p4-d-balance/README.md)
+用户五项实际接受仅归属三敌固定版。七敌版完成零/一/两复制、低生命、真实失败恢复与两档完整回放。历史 CP-02 受控故障为候选创建 Error 12，最终发布受阻待后续专项。[五项试玩](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-d/USER_REVIEW.md) · [独立复审](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-d/review.md) · [七敌工程检查](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-d-balance/README.md)
 
 ## 2026-12-07 · P4-E 正式守护
 
-八对 30/144 Hz 正式 F5 全路线均逐字节一致，共 1,358 项路线断言。守护专项两档各 179/179；空间及显示 42/42。玩家 4 HP 时节点因六枚真实守护弹失守，CP-02 回滚后重新完成完整 30 秒；跳过 CP-02 的路线在真实追击伤害下死亡并返回 CP-01。P3-E 四次各 278/278、P3-F 两次各 139/139；历史 996 项及七敌专项 27 项通过。旧 LINK-04 末端检查为 61/63，失败与完整轨迹均保留。窗口帧时、阶段风险和同刻计数保留独立原件。R5 编组、阻挡与同弹归属尚待用户与 ChatGPT 确认。[覆盖索引](evidence/p4-e/COVERAGE.md) · [原始间隔与画面](evidence/p4-e/window/README.md)
+八对 30/144 Hz 正式 F5 全路线均逐字节一致，共 1,358 项路线断言。守护专项两档各 179/179；空间及显示 42/42。玩家 4 HP 时节点因六枚真实守护弹失守，CP-02 回滚后重新完成完整 30 秒；跳过 CP-02 的路线在真实追击伤害下死亡并返回 CP-01。P3-E 四次各 278/278、P3-F 两次各 139/139；历史 996 项及七敌专项 27 项通过。旧 LINK-04 末端检查为 61/63，失败与完整轨迹均保留。窗口帧时、阶段风险和同刻计数保留独立原件。R5 编组、阻挡与同弹归属尚待用户与 ChatGPT 确认。[覆盖索引](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-e/COVERAGE.md) · [原始间隔与画面](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-e/window/README.md)
 
 ## 2026-12-07 · P4-E-Final 验收补记
 
-用户整体试玩满意。ChatGPT 核验固定 Git 对象、27/179 项专项、六条资源汇总、两类恢复、旧末端差异及四份原始帧时。历史引擎执行、截图与完整解压比较保留为原工程证据。本次为文档收束。[独立复审](evidence/p4-e/review.md) · [用户记录](evidence/p4-e/USER_REVIEW.md)
+用户整体试玩满意。ChatGPT 核验固定 Git 对象、27/179 项专项、六条资源汇总、两类恢复、旧末端差异及四份原始帧时。历史引擎执行、截图与完整解压比较保留为原工程证据。本次为文档收束。[独立复审](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-e/review.md) · [用户记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-e/USER_REVIEW.md)
 
 ## 2026-12-07 · P4-F 正式工程
 
-六对完整路线 1,102 项断言，受损节点另两档各 92 项，十对存储进程每档 336 项，R6 专项每档 53 项、空间 33 项、镜头 59 项。CP-02／03 各实测 Windows 最终目录发布拒绝、同窗重试及新进程读回。复跑 P3-F/G、P4-A、R4、R5 守护与资源，旧 F 禁用测试 54/57、旧末端进入试件 59/61，如实保留。两次原生整线 P95 为 17.018/17.022 ms；R6 极端连续闪避入战后最迟 44 步才完全固定。P6-C 与用户体验仍待后续检验。[工程矩阵](evidence/p4-f/COVERAGE.md) · [性能](evidence/p4-f/window/README.md)
+六对完整路线 1,102 项断言，受损节点另两档各 92 项，十对存储进程每档 336 项，R6 专项每档 53 项、空间 33 项、镜头 59 项。CP-02／03 各实测 Windows 最终目录发布拒绝、同窗重试及新进程读回。复跑 P3-F/G、P4-A、R4、R5 守护与资源，旧 F 禁用测试 54/57、旧末端进入试件 59/61，如实保留。两次原生整线 P95 为 17.018/17.022 ms；R6 极端连续闪避入战后最迟 44 步才完全固定。P6-C 与用户体验仍待后续检验。[工程矩阵](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f/COVERAGE.md) · [性能](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f/window/README.md)
 
 ## 2026-12-07 · P4-F-R01 · 工程复验与用户边界
 
-八条正式双率路线 1,456 项通过，454,178 行轨迹八对全等，定稿干净导入再跑十六个进程逐份相同。新波次 42×2、空间 29×2、存档 441×2；已有 R6 镜头 59/59，极端 22/44 步复现。v1 旧二进制与真实 Windows 最后发布拒绝均已验证。原生全程 P95/P99/最长 17.112/17.957/132.318 ms，PV-RISK-011 开放。用户已验收原 CP-03、普通和极端 R6 镜头、七敌战斗、恢复与 P-03；新版 F 和 R5 待实际试玩。[覆盖](evidence/p4-f-r01/COVERAGE.md) · [试玩入口](evidence/p4-f-r01/PLAYTEST.md)
+八条正式双率路线 1,456 项通过，454,178 行轨迹八对全等，定稿干净导入再跑十六个进程逐份相同。新波次 42×2、空间 29×2、存档 441×2；已有 R6 镜头 59/59，极端 22/44 步复现。v1 旧二进制与真实 Windows 最后发布拒绝均已验证。原生全程 P95/P99/最长 17.112/17.957/132.318 ms，PV-RISK-011 开放。用户已验收原 CP-03、普通和极端 R6 镜头、七敌战斗、恢复与 P-03；新版 F 和 R5 待实际试玩。[覆盖](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f-r01/COVERAGE.md) · [试玩入口](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f-r01/PLAYTEST.md)
 
 ## 2026-12-07 · P4-F 最终验收补记
 
-本次登记已有实测、独立复审及用户裁决。用户在 R01 通过 R5 三波守护、F 独立支线，无补充意见。原版六项接受继续有效。ChatGPT 核对关键源码、原始断言、部分路线、故障日志，独立解压八份新旧二进制并复算主要汇总。独立范围未覆盖 Godot 执行、全量大型轨迹复比和 56 项冻结资产逐一核对。全程 P95/P99/最大值 17.112/17.957/132.318 ms 为工程端 R01 历史实测。归档本身检查文档、链接、版本关系及提交范围。[P4-F 最终验收](evidence/p4-f/ARCHIVE.md)
+本次登记已有实测、独立复审及用户裁决。用户在 R01 通过 R5 三波守护、F 独立支线，无补充意见。原版六项接受继续有效。ChatGPT 核对关键源码、原始断言、部分路线、故障日志，独立解压八份新旧二进制并复算主要汇总。独立范围未覆盖 Godot 执行、全量大型轨迹复比和 56 项冻结资产逐一核对。全程 P95/P99/最大值 17.112/17.957/132.318 ms 为工程端 R01 历史实测。归档本身检查文档、链接、版本关系及提交范围。[P4-F 最终验收](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f/ARCHIVE.md)
 
 ## 2026-12-07 · P4-G 工程验证
 
-Windows Godot 4.7.2 Stable，60 Hz 物理、30/144 显示双率。Boss 专项每档 173 项，两条空槽整线和 I／II／III 失败重试共 500 项，两组地面／低能量对照另 54 项。战前与终局存档分别实测旧二进制、拒绝、重试及独立读回，每档 76 项。R01 与 P3/P4 相关原始专项、56 个 P2 Git 对象及新的 44×2 空间专项均经核对。窗口整战 P50/P95/P99/最大值 16.664/16.985/17.274/107.207 ms，PV-RISK-011 保留。D06/D07、阻挡尺寸、难度与操作体验待用户裁决。[需求到原始断言](evidence/p4-g/COVERAGE.md) · [试跑](evidence/p4-g/attempts/README.md) · [原生帧时](evidence/p4-g/window/README.md)
+Windows Godot 4.7.2 Stable，60 Hz 物理、30/144 显示双率。Boss 专项每档 173 项，两条空槽整线和 I／II／III 失败重试共 500 项，两组地面／低能量对照另 54 项。战前与终局存档分别实测旧二进制、拒绝、重试及独立读回，每档 76 项。R01 与 P3/P4 相关原始专项、56 个 P2 Git 对象及新的 44×2 空间专项均经核对。窗口整战 P50/P95/P99/最大值 16.664/16.985/17.274/107.207 ms，PV-RISK-011 保留。D06/D07、阻挡尺寸、难度与操作体验待用户裁决。[需求到原始断言](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-g/COVERAGE.md) · [试跑](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-g/attempts/README.md) · [原生帧时](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-g/window/README.md)
 
 ## 2026-12-08 · P4-G-R01 工程验证
 
-Boss 专项两档各 261 项，成对完整记录各 12,391 行且解压逐字节一致。两条正式全线与三阶段连续重试通过 526 项，未领 F 正式七敌从 3 HP 入场，整战胜利余 4/5，六容量胜利余 5/6。两点可选跳过专项额外通过 348 项。每档战前事务 59 项、可选点故障 285 项、终局事务 21 项均通过。旧确认窗驾驶的实际失败与试跑留档。原生整战 P95/P99/最长为 17.152/17.450/103.879 ms，实弹峰值 36，最终弹丸、预约和孤儿节点为 0。新版实际体验和固定提交独立复审待完成。[覆盖与故障回执](evidence/p4-g-r01/COVERAGE.md) · [原生帧时](evidence/p4-g-r01/window/README.md)
+Boss 专项两档各 261 项，成对完整记录各 12,391 行且解压逐字节一致。两条正式全线与三阶段连续重试通过 526 项，未领 F 正式七敌从 3 HP 入场，整战胜利余 4/5，六容量胜利余 5/6。两点可选跳过专项额外通过 348 项。每档战前事务 59 项、可选点故障 285 项、终局事务 21 项均通过。旧确认窗驾驶的实际失败与试跑留档。原生整战 P95/P99/最长为 17.152/17.450/103.879 ms，实弹峰值 36，最终弹丸、预约和孤儿节点为 0。新版实际体验和固定提交独立复审待完成。[覆盖与故障回执](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-g-r01/COVERAGE.md) · [原生帧时](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-g-r01/window/README.md)
 
 ## 2026-12-08 · P4-G 最终归档复核
 
-本次登记用户已完成的主体五项体验、三项正式裁决、R01 初次试制数据，以及主体固定版本独立复审实查对象。归档依据为已授权的工程结果和已有用户体验。新版 B05、记录交互及整战体验均待用户实际试玩。[归档及独立范围](evidence/p4-g/ARCHIVE.md)
+本次登记用户已完成的主体五项体验、三项正式裁决、R01 初次试制数据，以及主体固定版本独立复审实查对象。归档依据为已授权的工程结果和已有用户体验。新版 B05、记录交互及整战体验均待用户实际试玩。[归档及独立范围](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-g/ARCHIVE.md)
 
 ## 2026-12-08 · P4-H 整线与存档复验
 
-双率完整四组 930 项断言、521,870 行，成对逐字节一致。五容量略过两可选点，真实七敌 R6 初始 2 HP，最终 4/5，完成代数 3。六容量全存点及领取 F 后完成，余 5/6，代数 5，另一路中途真实战败从 CP-03 恢复原权益。实际战前档在独立进程中依次覆盖三个阶段败退、恢复与通关；同槽终局受控发布拒绝、保全、重写及多进程读回每档 37 项。两处可选跳过回滚和真受伤领取修复舱、R3 实际传播也已复跑。[整线](evidence/p4-h/routes/comparison.json) · [事务](evidence/p4-h/transactions/comparison.json) · [全场帧时](evidence/p4-h/window/README.md)
+双率完整四组 930 项断言、521,870 行，成对逐字节一致。五容量略过两可选点，真实七敌 R6 初始 2 HP，最终 4/5，完成代数 3。六容量全存点及领取 F 后完成，余 5/6，代数 5，另一路中途真实战败从 CP-03 恢复原权益。实际战前档在独立进程中依次覆盖三个阶段败退、恢复与通关；同槽终局受控发布拒绝、保全、重写及多进程读回每档 37 项。两处可选跳过回滚和真受伤领取修复舱、R3 实际传播也已复跑。[整线](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-h/routes/comparison.json) · [事务](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-h/transactions/comparison.json) · [全场帧时](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-h/window/README.md)
 
 ## 2026-12-08 · P5 Wave 1 工程验收
 
@@ -1103,3 +1103,9 @@ Windows x64，Godot 4.7.2，独立目录和试档。由 `144da623bba1644ea056186
 - 对照 [P7 发布记录](evidence/p7/RELEASE.md)复算原始 ZIP、校验文件和本机回读副本的 SHA-256，均一致。清理前后正式存档文件、制作备份及私有基线散列未变。本轮未重新下载或导出。
 - 逐条解析当前 Markdown 内部链接，按仓库路径及标题或显式锚点核对。此前缺少直接入链的 13 份专项说明均已接入[索引](evidence/README.md)。对照 [project.godot](../project.godot) 和 [Campaign](../scenes/game/campaign.gd) 核实主场景、设置与存档路径。
 - 本轮只验证维护范围，未启动游戏或编辑器，未重跑历史性能和玩法验收。原始样本及历史结论仍按各批次记录读取。
+
+## 2026-12-15 · 精简后验证
+
+- 比对发行标签与维护版本，导出预设的 143 项输入、主场景、游戏脚本、打包脚本及许可文件均未变化。按清理前 Git 文件树核对迁移后的历史链接，按当前树核对其余仓内链接及锚点。
+- 从暂存区检出隔离副本，使用独立用户目录。首次命令将单个导入参数拆成字符，误启动尚未导入的工程，出现资源缓存缺失。停止该次运行后，直接传入完整的 `--import`，Godot 4.7.2 无窗口导入成功。随后用 `--headless --quit-after 120` 从正式主场景启动，退出码为 0，未见脚本或加载错误。
+- 本次未重新打包，未验证图形窗口、音频、完整流程或性能。发行对象仍以 [P7 发布记录](evidence/p7/RELEASE.md)为准。

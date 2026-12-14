@@ -53,7 +53,7 @@ $godot = 'C:\Godot\Godot_v4.7.2-stable_win64_console.exe'
 python -X utf8 tools/p7/package.py $godot dist/local
 ```
 
-上述命令检出已验收的发行标签。输出目录需尚未创建。脚本执行导入和 Release 导出，核对资源、Windows 版本信息及许可，再输出 ZIP、SHA-256 和逐项清单。测试工具只用于开发，复测方法见 [P7 证据](docs/evidence/p7/README.md)。
+上述命令检出已验收的发行标签。输出目录需尚未创建。脚本执行导入和 Release 导出，核对资源、Windows 版本信息及许可，再输出 ZIP、SHA-256 和逐项清单。历史复测脚本随发行标签保存，复测方法见 [P7 证据](docs/evidence/p7/README.md)。
 
 ## 资源与项目文档
 
@@ -63,4 +63,4 @@ python -X utf8 tools/p7/package.py $godot dist/local
 
 [正式发布与结项记录](docs/evidence/p7/RELEASE.md) · [项目技术报告](docs/PROJECT_REPORT.md) · [设计文档](docs/GDD.md) · [关卡设计](docs/LEVEL_DESIGN.md) · [系统架构](docs/GAME_ARCHITECTURE.md) · [开发路线](docs/ROADMAP.md)
 
-[验收与复审索引](docs/evidence/README.md)按阶段列出历史试玩、用户验收、工程回归和独立复审，可从这里查找原始证据。
+[验收与复审索引](docs/evidence/README.md)按阶段列出历史试玩、用户验收、工程回归和独立复审，P2～P4 的原始证据和旧版测试入口可从[清理前的完整工程](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8)查阅。

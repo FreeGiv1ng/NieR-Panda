@@ -31,4 +31,4 @@
 
 DEC-130 指定三首对应的 8-bit 改编。逐首原作品身份、历史本机候选、权利主体缺口与用途见 [Wave 1 逐曲登记](../p5-wave1/RESOURCES.md#三首音乐的只读本机盘点)。三份参考改编的来源和原作品权益链未证实，游戏内使用、改编、GitHub 与构建包再分发和署名条件均待书面核验。三条逻辑音轨具备完整映射，截至本批实际接入 0 首。正式工程对三条均进入静默。D09 继续开放。[正式裁决](../../DECISIONS.md#dec-130)
 
-WASAPI 的循环与回绕验证复用 P2-F 原创一秒 P2F-SINE-01，通过独立的验证播放器输入三轨状态。测试仅验证播放机制，未把信号登记成正式 BGM，也未录入正式音效样片。[原样及许可](../p2-f/audio/FIRST_LOOK.md) · [本批 WASAPI 验证](checks/audio.json)
+WASAPI 的循环与回绕验证复用 P2-F 原创一秒 P2F-SINE-01，通过独立的验证播放器输入三轨状态。测试仅验证播放机制，未把信号登记成正式 BGM，也未录入正式音效样片。[原样及许可](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/audio/FIRST_LOOK.md) · [本批 WASAPI 验证](checks/audio.json)

@@ -1,5 +1,7 @@
 # P6-A～E 最终验收报告
 
+> 本页为历史记录。执行旧版试玩或复测命令需另行检出[清理前的完整工程](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8)。正常游玩请按[正式版说明](../../../README.md)启动。
+
 2026-12-13 · Windows x64 · Godot 4.7.2 Stable · [阶段路线](../../ROADMAP.md) · [复现步骤](REPRODUCE.md)
 
 > 2026-12-14 补记。用户在 P7 授权中确认 P0～P6 均完成验收。后续 [P6-P](../p6-env/README.md) 的用户体验与 ChatGPT 增量复审均已通过。以下为当时提交复审的历史报告，实测数据及偏差原样保留。
@@ -19,7 +21,7 @@
 | [8850b6912da536b7b5b6e6a07d806f2f837b8ff2](https://github.com/FreeGiv1ng/NieR-Panda/commit/8850b6912da536b7b5b6e6a07d806f2f837b8ff2) | GitHub main 起点，实窗前测和修正对照的独立副本。 |
 | [31f47062e958e4407efa50cdf54c4aa31371e1d6](https://github.com/FreeGiv1ng/NieR-Panda/commit/31f47062e958e4407efa50cdf54c4aa31371e1d6) | 补齐首次导入元数据，排除 docs 的引擎导入。 |
 | [f6a20da0d93b40d4139e794556b28660841f07f6](https://github.com/FreeGiv1ng/NieR-Panda/commit/f6a20da0d93b40d4139e794556b28660841f07f6) | 最终运行内容。唯一运行代码差异为 [BossView](../../../scripts/world/boss_view.gd)。[克隆实测](clone.json) 与 [252 件文件散列](assets.json) 以此提交为准。 |
-| [b8f58bd0eef34d7180e1eb0a827d4488d228cbaf](https://github.com/FreeGiv1ng/NieR-Panda/commit/b8f58bd0eef34d7180e1eb0a827d4488d228cbaf) | [测试入口](../../../tools/p6/)、P4-H 锁线检查、P5 单轨观测。 |
+| [b8f58bd0eef34d7180e1eb0a827d4488d228cbaf](https://github.com/FreeGiv1ng/NieR-Panda/commit/b8f58bd0eef34d7180e1eb0a827d4488d228cbaf) | [测试入口](https://github.com/FreeGiv1ng/NieR-Panda/tree/a25b3206b73eea03e9d03110c133a2f478b443a8/tools/p6)、P4-H 锁线检查、P5 单轨观测。 |
 | [9058a0d6b5e1dbe46eb78d5c4de23d04884875c1](https://github.com/FreeGiv1ng/NieR-Panda/commit/9058a0d6b5e1dbe46eb78d5c4de23d04884875c1) | 补齐资源检查工具对跨目录运行依赖的追踪。[再次独立克隆](verified.json)后，运行文件散列、26 例逐条断言与原记录完全一致。 |
 | [0cfe54b645faafa2efbcd09c126f6e40e5324c3a](https://github.com/FreeGiv1ng/NieR-Panda/commit/0cfe54b645faafa2efbcd09c126f6e40e5324c3a) | 补测 CP-01、CP-02、节点毁坏和重打耗时。其后仅归档证据和文档。 |
 
@@ -56,9 +58,9 @@
 | R5 节点实际毁坏 | CP-02，3/5 | 68.332 ms | 重打 R4 战斗 6.167 秒，完成三波守护 9.382 秒。 |
 | 跳 CP-03，R6 阵亡 | CP-02，3/5 | 61.340 ms | 重打 R4 和三波守护，分别为 6.167、9.382 秒。 |
 
-后两段从恢复到再次完成 R5 均为 1,541 步，约 25.683 秒。每次守护中在场活敌数为零的区间合计 163 步，约 2.717 秒，含必要部署预告。两次最后一次目标死亡时间均精确等于任务成功时间，清场后强制等待为零。保留[历史定时版与三波版对照](../p4-f-r01/COVERAGE.md)。
+后两段从恢复到再次完成 R5 均为 1,541 步，约 25.683 秒。每次守护中在场活敌数为零的区间合计 163 步，约 2.717 秒，含必要部署预告。两次最后一次目标死亡时间均精确等于任务成功时间，清场后强制等待为零。保留[历史定时版与三波版对照](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-f-r01/COVERAGE.md)。
 
-沿用 [P0 环境与 P1 冻结记录](../../TEST_LOG.md)、[P2 操作与美术](../p2-f/USER_REVIEW.md)、[P3 操作验收](../p3-final/review.md)、[P4 新 B05、存点与完整主线](../p4-h/README.md)、[P5 初见反馈、视听与综合验收](../p5/ARCHIVE.md)。本轮未新增同学试玩、人工静音辨识或熟练玩家无死亡计时。自动路线有预设输入、跳过和重试，不能据此判定 15～20 分钟人工目标。没有重开 [DEC-135](../../DECISIONS.md#dec-135) 已关闭的事项。
+沿用 [P0 环境与 P1 冻结记录](../../TEST_LOG.md)、[P2 操作与美术](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p2-f/USER_REVIEW.md)、[P3 操作验收](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p3-final/review.md)、[P4 新 B05、存点与完整主线](https://github.com/FreeGiv1ng/NieR-Panda/blob/a25b3206b73eea03e9d03110c133a2f478b443a8/docs/evidence/p4-h/README.md)、[P5 初见反馈、视听与综合验收](../p5/ARCHIVE.md)。本轮未新增同学试玩、人工静音辨识或熟练玩家无死亡计时。自动路线有预设输入、跳过和重试，不能据此判定 15～20 分钟人工目标。没有重开 [DEC-135](../../DECISIONS.md#dec-135) 已关闭的事项。
 
 ## C / D · 正式负载、资源与可恢复性
 
