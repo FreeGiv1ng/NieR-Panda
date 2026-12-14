@@ -8,6 +8,8 @@ const GridMask := preload("res://assets/effects/p2_d/grid_mask.gd")
 const Fragments := preload("res://assets/effects/p2_d/fragments.gd")
 const CoreBody := preload("res://scripts/world/core_body.gd")
 const BossView := preload("res://scripts/world/boss_view.gd")
+const Relief := preload("res://scripts/world/sector_relief.gd")
+var relief := Relief.new()
 const PORTAL_POINT := Vector3(0,0,-3)
 const P03_POINT := Vector3(0,0,-8)
 
@@ -120,8 +122,9 @@ func _ready() -> void:
 	_build_edges(walkable)
 	_build_doors()
 	_box($Surround, "LowerField", Vector3(0,-4.95,-16), Vector3(145,0.4,145),
-		_matte(Color("#999b92"), 0.94))
-	_build_outer_decks(rooms)
+		_matte(Color.hex(Relief.BASE[sector]), 0.94))
+	$Surround.add_child(relief)
+	relief.setup(rooms)
 	if sector in ["SCAN","PROCESS"]:
 		_portal = Entity.new()
 		if sector == "SCAN":
@@ -161,16 +164,6 @@ func _add_floor(area: Rect2i, walkable: Dictionary) -> void:
 	$Floor.add_child(tile)
 	_box($Surround,"Deck_%d_%d" % [area.position.x,area.position.y],
 		tile.position + Vector3.DOWN * 0.17, Vector3(area.size.x,0.32,area.size.y), _deck)
-
-
-func _build_outer_decks(rooms: Array) -> void:
-	var strata := _matte(Color("#8c8d85"),0.88)
-	for id: String in rooms:
-		var center := Frames.origin(id)
-		var side := 11.0 if sector == "SCAN" else 14.0
-		_box($Surround,id+"Spine",center+Vector3(-side,-3.1,-2),Vector3(2.2,3.1,5.8),strata)
-		_box($Surround,id+"Leaf",center+Vector3(-side-1.9,-3.8,0),Vector3(1.0,1.7,6.2),strata)
-		_box($Surround,id+"Slab",center+Vector3(side+1,-3.4,1),Vector3(3.9,2.4,6.4),strata)
 
 
 func _build_edges(walkable: Dictionary) -> void:
@@ -381,6 +374,7 @@ func sync_boss(session) -> void:
 
 
 func sample_core_breakdown(progress: float) -> void:
+	relief.restore(progress)
 	if is_instance_valid(_boss_view):
 		_boss_view.sample_breakdown(progress)
 

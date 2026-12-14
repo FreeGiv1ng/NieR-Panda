@@ -205,6 +205,7 @@ func _physics_process(delta: float) -> void:
 	if flow == null or not session.active():
 		return
 	flow.advance(delta)
+	session.room.relief.sample(session, session.room.guard_integrity)
 	ui.present_victory()
 	if session.room.sector == "CORE":
 		session.room.sync_boss(session)
