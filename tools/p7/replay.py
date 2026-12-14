@@ -20,7 +20,25 @@ def run(exe, out, *args, profile=None):
                           env=dict(os.environ, APPDATA=profile, LOCALAPPDATA=profile),
                           timeout=500, capture_output=True)
     data = log.read_text("utf8") if log.exists() else ""
-    if proc.returncode or not data or re.search("ERROR:|WARNING:", data):
+    warnings = [s for s in data.splitlines() if s.startswith("WARNING:")]
+    if "--verbose" in args:
+        # Two observed diagnostics in verbose mode. Require actual renderer, audio and resource loads.
+        required = ["Forward+", "WASAPI: mix_rate", "scenes/game/campaign.tscn",
+                    "assets/ui/purge/lake.png", "assets/ui/purge/fonts/NotoSansSC-Regular.otf",
+                    "assets/ui/purge/fonts/IBMPlexMono-Regular.ttf", "assets/audio/purge/amb_04.wav"]
+        for item in required:
+            token = ("Completed load for: 'res://" + item + "'") if "/" in item else item
+            if token not in data:
+                raise RuntimeError("Incomplete launch: " + item)
+        known = ["WARNING: Image format RGB8 not supported by hardware, converting to RGBA8."]
+        loader = "WARNING: GENERAL - Message Id Number: 0 | Message Id Name: Loader Message"
+        if loader + "\n\twindows_read_data_files_in_registry: Registry lookup failed to get layer manifest files." in data:
+            known.append(loader)
+        for message in known:
+            if message in warnings:
+                print(message, flush=True)
+                warnings.remove(message)
+    if proc.returncode or not data or "ERROR:" in data or warnings:
         raise RuntimeError((exe.name, out.name, proc.returncode, data[-1400:], proc.stderr[-400:]))
     print(out.name, "OK", flush=True)
 
@@ -74,14 +92,19 @@ def route(out, name):
     folder.mkdir()
     slot = folder / "slot"
     label = "omit" if name == "five" else "all-retry"
-    if name == "timing":
+    if name in ("timing", "repeat"):
         args = ["--position", "6000,4000", "--rendering-driver", "vulkan",
                 "--rendering-method", "forward_plus", "--resolution", "1920x1080"]
         mode = "formal"
     else:
         args = ["--headless", "--fixed-fps", "60"]
         mode = "readback"
-    run(qa, folder, *args, "--", folder.as_posix(), slot.as_posix(), mode, label, *(["skip-finale"] if name == "five" else []))
+    # Exact same app/driver cache profile, independent settings and slot for the repeat.
+    profile = out / "timing" if name == "repeat" else folder
+    if name == "repeat" and not (profile / "intervals.csv").exists():
+        raise ValueError("Run timing before repeat")
+    run(qa, folder, *args, "--", folder.as_posix(), slot.as_posix(), mode, label,
+        *(["skip-finale"] if name == "five" else []), profile=profile)
     result = json.loads((folder / "results.json").read_bytes())
     print(result["steps"], len(result["checks"]), result["failures"])
     for stage in ("checkpoint", "completed"):
@@ -108,7 +131,7 @@ if __name__ == "__main__":
     parser.add_argument("engine", type=Path)
     parser.add_argument("package", type=Path)
     parser.add_argument("out", type=Path)
-    parser.add_argument("steps", nargs="+", choices=["prepare", "five", "six", "window", "timing"])
+    parser.add_argument("steps", nargs="+", choices=["prepare", "five", "six", "window", "timing", "repeat"])
     options = parser.parse_args()
     for step in options.steps:
         if step == "prepare":

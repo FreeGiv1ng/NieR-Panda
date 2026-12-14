@@ -501,3 +501,11 @@ P5 启动盘点确认 D01 为 PURGE，并补记 P4 用户接受新版 B05、直�
 按 [DEC-137](DECISIONS.md#dec-137) 以用户指定的已验收工程为底本。制作原创扫描盘、文件叠、并行阵列、断环、四区铭牌与配套动画。正式场景替换原场外长块和下层底色。监听既有时钟、感染格、守护任务、阶段与胜利演出。打包为 11 个网格，调整曲线分段、碎块密度、铭牌位置和支线桥下布线。保留战斗规则、地图、镜头和音源许可边界。
 
 首次画面对照后依用户补充要求，改用七处房间直载迭代。最终集成分开录制、回归和计时。沿用原独立试玩入口。[对照、演示与测试](evidence/p6-env/README.md)交用户集中验收，另待固定提交独立复审。P7 未启动。
+
+## 2026-12-14 · P6-P 验收补记与 P7-A～C 候选归档
+
+用户确认 P0～P6 完成。以 [de5643cb4028788979093374baaf5c4e7cab9991](https://github.com/FreeGiv1ng/NieR-Panda/commit/de5643cb4028788979093374baaf5c4e7cab9991) 补记 IDEA-034 用户实际验收与 ChatGPT 增量源码、证据复核通过，无新增阻塞或必改。按 [DEC-138～139](DECISIONS.md#dec-138) 改为个人独立游戏。取消课程及专项展示材料，不设 P8。
+
+- A　沿用 PURGE 徽标，加入版本、Windows x64 Release 预设、显式运行清单、配套声明、ZIP 与隔离测试工具。干净克隆发现 Plex 许可行尾差异，按 Git 的 LF 核对。制包提交 [19bb26b4e4b4cdfeb8a4e3c8437ca1528ae48d2f](https://github.com/FreeGiv1ng/NieR-Panda/commit/19bb26b4e4b4cdfeb8a4e3c8437ca1528ae48d2f)。没有修改玩法和正式美术。未扩大音频许可或增加整体开源许可证。
+- B　编写[玩家与开发说明](../README.md)、[项目技术报告](PROJECT_REPORT.md)及[发布准备单](evidence/p7/RELEASE.md)，同步路线、设计及交付口径。
+- C　[候选证据](evidence/p7/README.md)归档构建、恢复、两条主线和公开负载实测。候选包和 SHA-256 留在本机。用户最终发行验收和 ChatGPT 合并独立复审待办，正式标签、Release 及结项尚未执行。

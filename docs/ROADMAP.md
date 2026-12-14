@@ -1,6 +1,6 @@
 # NieR:Panda 开发路线图
 
-**2026-12-14 · P6 已验收工程上追加 IDEA-034 体验打磨，四区美术待集中验收，P7 未启动。** [四区对照与试玩](evidence/p6-env/README.md) · [P6 原报告](evidence/p6/ARCHIVE.md) · [性能裁决](DECISIONS.md#dec-136) · [P5 结项](evidence/p5/ARCHIVE.md)
+**2026-12-14 · P0～P6 含 P6-P 已验收。P7 是个人独立游戏项目的最终阶段。[v1.0.0 候选](evidence/p7/README.md)待用户一次最终发行验收与 ChatGPT 合并独立复审。** [四区对照与试玩](evidence/p6-env/README.md) · [P6 原报告](evidence/p6/ARCHIVE.md) · [性能裁决](DECISIONS.md#dec-136) · [P5 结项](evidence/p5/ARCHIVE.md)
 
 截至 2026-12-06，P0、P1 均已完成。P1.1～P1.4 对应 v0.1～v0.4，P1.V 对应 v0.5，P1.5 九房与流程基线为 v0.6。P1.6 将美术规范及受影响的玩法修订归档为 v0.7。P1.7 的 UI 与音频设计归档为 v0.8。P1.8 完成 GDD v1.0 正式归档，首版制作范围冻结。P2-A 已通过最终远程独立复核。P2-B 的 M 型环境及 68° 相机已通过固定提交独立复审。P2-C 的 CLEANER、三大普通敌人模型族及 R2 弹丸已获用户艺术验收，固定提交已通过 ChatGPT 最终远程独立复审。P2-D 的 M 房代表性特效已获用户首轮艺术验收，固定提交已于 2026-12-05 UTC 通过独立复审，无必改项。P2-E 全批和 P2-F.6 最终固定提交均已通过独立复审，P2 三维视觉原型正式结项。[P2 阶段索引](evidence/p2/ARCHIVE.md) · [游戏设计](GDD.md) · [关卡](LEVEL_DESIGN.md) · [美术](ART_DIRECTION.md) · [UI 与音频](UI_AUDIO_DESIGN.md)
 
@@ -14,8 +14,8 @@
 | P3 | 核心玩法实现 | 正式验收完成。FG-Final 固定提交独立复审零阻塞、零必要修订。沿用 DEC-118 限定移交。[阶段总表](evidence/p3/README.md) · [复审及验收边界](evidence/p3-final/review.md) |
 | P4 | 敌人、关卡与 Boss | 阶段验收完成。用户已试玩并接受新版 B05、直接检查点操作及完整主线。用户免除 G-R01、G-Final、H 最后三个提交的额外独立复审，此前完成的独立复审继续有效。[H 整线与验收清单](evidence/p4-h/README.md) · [G 归档](evidence/p4-g/ARCHIVE.md) · [F 归档](evidence/p4-f/ARCHIVE.md) · [A 归档](evidence/p4-a/ARCHIVE.md) · [B 归档](evidence/p4-b/ARCHIVE.md) · [C 归档](evidence/p4-c/ARCHIVE.md) · [D 工程](evidence/p4-d/README.md) |
 | P5 | 剧情、UI、音效与视觉特效 | 2026-12-13，A～G 正式结项。两波复审结论已核对，P5-W2-01 已修复。用户以先前实玩及本机优化确认 G 合并验收完成。D09、PV-RISK-011 和其余未结风险按用户裁决关闭。[P5 统一归档](evidence/p5/ARCHIVE.md) |
-| P6 | 测试与打磨 | 用户指定 [A～E](evidence/p6/ARCHIVE.md) 已验收工程为基线。附加限帧未达标记录保留。按 [DEC-137](DECISIONS.md#dec-137) 追加四区动态环境，待用户集中验收与本批固定提交独立复审。 |
-| P7 | 打包交付与结课报告 | 待开展 |
+| P6 | 测试与打磨 | 用户指定 [A～E](evidence/p6/ARCHIVE.md) 已验收工程为基线。附加限帧未达标记录保留。按 [DEC-137](DECISIONS.md#dec-137) 追加的 P6-P 四区动态环境已通过用户实际体验验收和 ChatGPT 远程增量复审。 |
+| P7 | 正式发行与项目归档 | A～C 合并执行，候选已交付。正式标签、Release 和项目结项待双验收。[项目报告](PROJECT_REPORT.md) · [发行材料](evidence/p7/RELEASE.md) |
 
 ## P1 策划进度
 
@@ -243,15 +243,17 @@ G1～G6 是 P4-G 内部任务。阶段交付为可从教学走到真正胜利的
 
 2026-12-13，用户授权合并执行以上五批。沿用 [P5 移交](evidence/p5/ARCHIVE.md#handoff) 和 P0～P5 历史验收。首次导入产生的冗余文件和 B05 蓄力首帧长间隔已处理。用户以默认运行达标作为本次阶段性能条件，接受单独限 60 的偏差，实测及原门槛均保留。见 [DEC-136](DECISIONS.md#dec-136)、[性能实测](evidence/p6/PERFORMANCE.md) 和[版本恢复](evidence/p6/RESOURCES.md)。未授权条件增强或后续阶段。
 
-### P7 打包交付与结课报告 · 3 批
+### P7 正式发行与项目归档 · 合并执行 A～C
+
+2026-12-14，按 [DEC-138](DECISIONS.md#dec-138) 调整最终交付目标。原路线的结课报告、答辩、PPT、视频、实机演示和专项截图不再列入交付，保留历史证据。无 P8。
 
 | 主批次 | 输入与依赖 | 职责、交付物与验收 |
 | --- | --- | --- |
 | P7-A | 已验收的 P6 候选版本 | Windows x64 正式构建，在独立环境依运行说明启动并验证。 |
-| P7-B | 真实运行、试玩及课程要求 | 结课报告、必要截图、演示材料和测试摘要，配套运行及开发说明。按实际课程要求编制。 |
-| P7-C | A/B、最终交付提交及对应资源 | 复核最终构建、干净 Clone/Fork、历史稳定版本恢复及全套材料，完成归档与独立复审。获准的运行资源随工程交付。 |
+| P7-B | 实际游戏、设计与测试证据 | [README](../README.md) 供玩家和仓库访问者使用。[项目报告](PROJECT_REPORT.md) 总结设计、工程、验证及协作经验。 |
+| P7-C | A/B、候选源码与发行包 | 核验两条整线、失败恢复、跨进程、终局、默认性能、包内资源及干净克隆和历史恢复。按 [DEC-139](DECISIONS.md#dec-139) 分开候选归档、用户体验与独立复审。 |
 
-候选提交在 P6-D 验，最终提交在 P7-C 再验。游戏独立运行，不依赖 Blender、ToneFilterVST、Codex、Godot MCP、开发者私有路径或自动联网下载。音乐许可不足时实记缺口并验证静默路径，完整视听验收或最终接受缺口须有对应证据与用户决定。
+P6-D 的恢复链在 P7-C 对候选重验。两项验收通过并核对发布对象后，才创建正式标签、发布及结项。游戏独立运行，不依赖 Blender、ToneFilterVST、Codex、Godot MCP、开发者私有路径或自动联网下载。音乐许可不足时实记缺口并验证静默路径，完整视听验收或最终接受缺口须有对应证据与用户决定。
 
 ### 十二需求域的制作与验收落点
 
