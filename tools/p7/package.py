@@ -127,8 +127,8 @@ def package(engine, out):
         ("Godot-LICENSE.txt", "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"),
         ("Godot-COPYRIGHT.txt", "cb1980c88089573bcacd7221d777c689bb8bbd778799f24c27fca0fe5f774d6d"),
         ("Noto-OFL.txt", "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"),
-        ("Plex-OFL.txt", "3ff4395aeb203050b3d4e775861cf0b93b598e0a6d2b16f0eb41df3350b15695")]:
-        notice = ((fonts if "OFL" in label else HERE) / label).read_bytes()
+        ("Plex-OFL.txt", "d741e57d5f865e294df801f96b7b5161a88b211df65887e4358d271c9fc5fb4f")]:
+        notice = ((fonts if "OFL" in label else HERE) / label).read_bytes().replace(b"\r\n", b"\n")
         require(digest(notice) == expected, label)
         items["notices/" + label] = notice
     archive = out / (NAME + ".zip")
