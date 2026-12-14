@@ -1,5 +1,7 @@
 # NieR:Panda 美术与视觉规范
 
+> **v1.0.0 阅读指引**　下方日期标记原设计基线。最终画面见[四区实机对照](evidence/p6-env/README.md)，视觉与字体来源见[资源登记](evidence/p5-wave1/RESOURCES.md)，实际装包范围见[发行清单](evidence/p7/package.json)。
+
 **对应 [GDD v1.0](GDD.md) · P1.6 美术基线，含 P1.7、P1.8 修订及 P2-B～E.5 艺术验收 · 2026-12-06**
 
 2026-12-14，P6-P 的[四区动态环境](#idea-034)通过实际体验验收及独立复审。P7 沿用原创 [PURGE 徽标](../assets/ui/purge/purge.svg)作为程序图标，场内设计不变。以下各时期的音源说明按原时点保留，个人发行资源范围见 [DEC-139](DECISIONS.md#dec-139)。

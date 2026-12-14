@@ -62,3 +62,5 @@ python -X utf8 tools/p7/package.py $godot dist/local
 发行包随附 [Godot 引擎许可](tools/p7/Godot-LICENSE.txt)、[第三方声明](tools/p7/Godot-COPYRIGHT.txt) 以及 [Noto Sans SC](assets/ui/purge/fonts/Noto-OFL.txt) 和 [IBM Plex Mono](assets/ui/purge/fonts/Plex-OFL.txt) 的 OFL 文本。历史课程试听的音乐及外部音效未获本次公开发行授权，均不随包提供。项目整体未授予开源许可证，各组件保留各自的许可条件。
 
 [正式发布与结项记录](docs/evidence/p7/RELEASE.md) · [项目技术报告](docs/PROJECT_REPORT.md) · [设计文档](docs/GDD.md) · [关卡设计](docs/LEVEL_DESIGN.md) · [系统架构](docs/GAME_ARCHITECTURE.md) · [开发路线](docs/ROADMAP.md)
+
+[验收与复审索引](docs/evidence/README.md)按阶段列出历史试玩、用户验收、工程回归和独立复审，可从这里查找原始证据。

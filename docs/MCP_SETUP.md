@@ -1,6 +1,6 @@
 # 可选的本地 MCP 开发环境
 
-公开工程可直接用 Godot 4.7.2 Standard 打开 `project.godot`，运行入口为 `res://main.tscn`。MCP 用于开发时让 Codex 访问编辑器或测试游戏。需要这些工具的开发者可自行从上游取得对应版本。
+用 Godot 4.7.2 Standard 打开 `project.godot`，按 F5 从 [`res://scenes/game/campaign.tscn`](../scenes/game/campaign.tscn) 进入正式流程。根目录的 [`main.tscn`](../main.tscn) 保留给 P3 单房专项。开发时可选用 MCP 让 Codex 访问编辑器或测试游戏，需要时从上游取得对应版本。
 
 ## Blender MCP 与 Godot MCP 共存
 

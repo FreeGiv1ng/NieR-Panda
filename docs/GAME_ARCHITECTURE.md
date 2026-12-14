@@ -1,5 +1,11 @@
 # 正式场景、会话与玩家控制
 
+## v1.0.0 运行入口
+
+从 [campaign.tscn](../scenes/game/campaign.tscn) 进入 PURGE。[Campaign](../scenes/game/campaign.gd) 读取 `user://purge_settings.cfg` 和 `user://campaign/checkpoint`，开始或继续游戏后才创建战场。源码与发行版可能共用此槽，复测请使用隔离环境。
+
+下文按接入批次保留实现及交接条件。`main.tscn` 是 P3 单房入口。查最终流程见[项目报告](PROJECT_REPORT.md)，查运行资源、排除项和复测步骤见 [P7 记录](evidence/p7/README.md)。[阶段验收索引](evidence/README.md)列出了各项回归和后续裁决。
+
 ## P5 最终集成 · 2026-12-13
 
 - `CampaignUI` 只对正式入口挂载 `PlayerCallout`。按相机投影跟随 CLEANER，首次操作按每种动作独立计时。移动读机体方向，射击和闪避读能量账户的成功回执，净化以 R1 的实际文件进度判断。E 提示与执行共用 `can_checkpoint()`、`can_transfer()`。模态窗、传输、换房和清理时收起。任务详情仍可从暂停主动查询。

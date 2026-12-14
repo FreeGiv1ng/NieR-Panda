@@ -1097,3 +1097,9 @@ Windows x64，Godot 4.7.2，独立目录和试档。由 `144da623bba1644ea056186
 - 启动核对的远程 main、发布标签解引用及验收 SHA 均为 `1fdddf9779f1d64139f3657700a48d6d9ec084e4`。制包输入无差异，原 ZIP 内 7 个文件与候选清单一致。
 - 正式 Release 为公开稳定版。附件共 2 件，状态均为 uploaded。从 GitHub 重新下载，ZIP 为 48,743,747 字节，SHA-256 为 `c42cfc70174e7dc6c40d5400ca2382bee27a309c4bc115b7e3adc0e6a93de45c`。SHA256SUMS.txt 为 100 字节。大小及散列均与原件和 GitHub 回读值一致。[逐件记录](evidence/p7/RELEASE.md)
 - 结论为原验收包发布一致性核验通过。DEC-136 的附加限帧偏差、首次运行长帧、R3 表现及历史未验证边界保持原结论。
+
+## 2026-12-15 · 结项后维护核对
+
+- 对照 [P7 发布记录](evidence/p7/RELEASE.md)复算原始 ZIP、校验文件和本机回读副本的 SHA-256，均一致。清理前后正式存档文件、制作备份及私有基线散列未变。本轮未重新下载或导出。
+- 逐条解析当前 Markdown 内部链接，按仓库路径及标题或显式锚点核对。此前缺少直接入链的 13 份专项说明均已接入[索引](evidence/README.md)。对照 [project.godot](../project.godot) 和 [Campaign](../scenes/game/campaign.gd) 核实主场景、设置与存档路径。
+- 本轮只验证维护范围，未启动游戏或编辑器，未重跑历史性能和玩法验收。原始样本及历史结论仍按各批次记录读取。

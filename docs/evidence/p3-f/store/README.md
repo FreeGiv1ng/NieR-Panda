@@ -1,5 +1,7 @@
 # P3-F 单槽存储
 
+> 本页记录 P3-F 的协议与路径。v1.0.0 的 [Campaign](../../../../scenes/game/campaign.gd) 使用 `user://campaign/checkpoint`。查 Windows 存档位置和覆盖注意事项见[正式版说明](../../../../README.md)。
+
 正式槽位于 `user://checkpoint`。每代的 `checkpoint.bin` 以八字节 ASCII 标识 `NP3F0001` 和 32 字节 SHA-256 开头，后接 Godot 不启用对象反序列化的 Variant 二进制数组 `[generation, snapshot]`。限制总长度 2 MiB。槽指纹为整个文件的 SHA-256。摘要用于发现损坏。逻辑版本 1、配置 `p3-f.1`、精确字段和引用身份由读写共用的 [schema](../../../../scripts/recovery/checkpoint_schema.gd) 验证。运行对象和输入留在会话。二进制编码保留整数、Vector2i、Vector3 和嵌套容器的类型。
 
 快照包含有效点、对应的安全房坐标、HP 与上限、能量、种子、感染区域的锚点与剩余方格、房间终态、已消耗奖励、检查点状态、必要剧情、已结束任务和同槽终局类型。门禁从受验证的世界状态求值。P3 检查点在安全空间建立，战斗按房卡重新部署。教学完成标记单独维护。确认新游戏通过相同事务写入空标记。
