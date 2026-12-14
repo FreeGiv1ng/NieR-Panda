@@ -1,0 +1,21 @@
+NieR:Panda   /   PURGE   ·   v1.0.0   ·   Windows x64
+
+完整解压到本地文件夹，保留 NieR-Panda.exe 与 NieR-Panda.pck 在同一目录。
+双击 NieR-Panda.exe，在 PURGE 查杀中心开始新游戏。无需安装引擎或联网。
+使用支持 Vulkan 的显卡与驱动。默认窗口 1280×720，可在设置中更改。
+
+W A S D 移动，鼠标瞄准，按住左键射击。空格闪避，右键净化脉冲。
+三种动作共用能量。松开射击，给下一次闪避或净化留出余量。
+E 确认接管提示，靠近检查点时按 E 记录。Esc 暂停，可在菜单查看当前任务。
+检查点只能记录一次。想保存第六格生命，请先完成 R5 东侧支线再去北侧记录。
+查杀完成后可在主界面重看报告。
+
+单槽存档和设置位于 %APPDATA%\Godot\app_userdata\NieR-Panda\
+同一 Windows 用户的同名工程可能共用存档。开始新游戏前请留意覆盖提示。
+公开版有音效及四区环境声，背景音乐轨静默。
+
+制作  FreeGiv1ng    https://github.com/FreeGiv1ng/NieR-Panda
+引擎  Godot 4.7.2    见 notices/Godot-LICENSE.txt 及 Godot-COPYRIGHT.txt
+字体  Noto Sans SC Regular    © 2014-2021 Adobe (http://www.adobe.com/).
+      IBM Plex Mono Regular   Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+字体许可见 notices/Noto-OFL.txt 和 Plex-OFL.txt。各组件许可仅适用于相应组件。

@@ -3,6 +3,8 @@ config_version=5
 [application]
 
 config/name="NieR:Panda"
+config/version="1.0.0"
+config/icon="res://assets/ui/purge/purge.svg"
 run/main_scene="res://scenes/game/campaign.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
