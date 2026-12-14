@@ -1,14 +1,14 @@
-# P7 · v1.0.0 Windows x64 发行候选
+# P7 · v1.0.0 Windows x64 正式发行与验收
 
-2026-12-14 · [项目报告](../../PROJECT_REPORT.md) · [发布准备单](RELEASE.md) · [归档决策](../../DECISIONS.md#dec-138)
+2026-12-14 · [项目报告](../../PROJECT_REPORT.md) · [发布与结项记录](RELEASE.md) · [归档决策](../../DECISIONS.md#dec-138)
 
-**Codex 已完成候选工程自测。用户唯一一次最终发行验收、ChatGPT 对固定候选的合并独立复审均待办。** 未创建标签或 Release，项目尚未结项。按本次授权，P7 是最后阶段。
+**P7 已完成，项目正式结项。** 用户最终发行验收及 ChatGPT 合并独立复审均已通过，无新增阻塞项或必要修订项。已发布 [v1.0.0](https://github.com/FreeGiv1ng/NieR-Panda/releases/tag/v1.0.0) 并回读两份附件。以下实测来自候选阶段，正式发布未重新打包或重复游戏测试。
 
 | 对象 | 取证范围 |
 | --- | --- |
 | [启动基线 de5643cb4028788979093374baaf5c4e7cab9991](https://github.com/FreeGiv1ng/NieR-Panda/commit/de5643cb4028788979093374baaf5c4e7cab9991) | 用户确认 P0～P6 已验收。[P6-P](../p6-env/README.md) 已通过实际体验及远程增量源码和证据复核，无新增阻塞或必要修订。 |
-| [制包提交 19bb26b4e4b4cdfeb8a4e3c8437ca1528ae48d2f](https://github.com/FreeGiv1ng/NieR-Panda/commit/19bb26b4e4b4cdfeb8a4e3c8437ca1528ae48d2f) | 新增导出配置、版本、图标引用、许可与打包工具。没有修改已验收的游戏脚本或美术。后续只更新复核工具、证据及说明。最终候选以包含本页的交接 SHA 为准。 |
-| 仅本机发行物 | `dist/v1.0.0/NieR-Panda-v1.0.0-windows-x64.zip`，48,743,747 字节。未上传二进制。散列只标识这一份文件，重导出的场景二进制可能变化。 |
+| [制包提交 19bb26b4e4b4cdfeb8a4e3c8437ca1528ae48d2f](https://github.com/FreeGiv1ng/NieR-Panda/commit/19bb26b4e4b4cdfeb8a4e3c8437ca1528ae48d2f) | 新增导出配置、版本、图标引用、许可与打包工具。没有修改已验收的游戏脚本或美术。后续只更新复核工具、证据及说明。正式标签指向已验收的 [1fdddf9779f1d64139f3657700a48d6d9ec084e4](https://github.com/FreeGiv1ng/NieR-Panda/commit/1fdddf9779f1d64139f3657700a48d6d9ec084e4)。 |
+| [正式发行包](https://github.com/FreeGiv1ng/NieR-Panda/releases/download/v1.0.0/NieR-Panda-v1.0.0-windows-x64.zip) | 原验收 ZIP 共 48,743,747 字节，GitHub 公开附件下载核对一致。散列只标识这一份文件，重导出的场景二进制可能变化。 |
 
 ```text
 c42cfc70174e7dc6c40d5400ca2382bee27a309c4bc115b7e3adc0e6a93de45c  NieR-Panda-v1.0.0-windows-x64.zip
@@ -62,8 +62,8 @@ D02，Windows x64、i7-14650HX、32 GB、RTX 5060 Laptop，120 DPI、143.912 Hz�
 
 - 直接沿用 [P6 机制和体验矩阵](../p6/MATRIX.md)及 [P6-P 回归](../p6-env/regression.json)。26 例 2,728 项和连续 24 次战前恢复是历史结果。本轮未重复全套，收束时按用户要求停止额外游戏测试。
 - R3 局部清格可能误发跨区粒子，原建议 BUG-P2，实际锚点、进度与开门判定不受影响。先存 CP-03 再领 F 会按五格恢复，终局图可能出现内部键 REST.F。见[历史复现](../p6/PLAY_REVIEW.md)。未改动玩法、难度、地图、美术或声音。
-- 未覆盖其他显卡、不同物理 DPI、真实断电、长时显存、人工静音辨识和无死亡人工计时。既有 P0～P6 用户结论按原范围使用。未发现新的未处理 BUG-P0/P1。长帧的体验影响交用户最终判断。
-- **唯一一次最终试玩**建议核对 ZIP 校验值后，直接解压从 PURGE 开始，关注初入战斗、换区与 Boss 第三阶段是否有影响操作的停顿。可先领 F 再存 CP-03，重开继续，通关后再开报告。无需人工重走两套路线。ChatGPT 另复审固定 SHA、制包输入、许可、帧时间和恢复证据。两项通过前保留候选状态。
+- 未覆盖其他显卡、不同物理 DPI、真实断电、长时显存、人工静音辨识和无死亡人工计时。既有 P0～P6 用户结论按原范围使用。未发现新的未处理 BUG-P0/P1。用户在最终验收时已接受长帧等现有性能偏差。
+- 用户确认两项验收结论并授权正式发布。具体试玩步骤与复审原文未随本次授权提供。[候选送验记录](https://github.com/FreeGiv1ng/NieR-Panda/blob/1fdddf9779f1d64139f3657700a48d6d9ec084e4/docs/evidence/p7/README.md)保留原试玩建议。
 
 ## 复核入口
 

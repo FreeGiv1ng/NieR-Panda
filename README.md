@@ -6,7 +6,13 @@ NieR:Panda 是一款中文单人俯视角 3D 弹幕射击游戏。中央支持�
 
 ## 下载与运行
 
-**v1.0.0 Windows x64 发行候选，正式版尚未发布。** 发布后可在 [GitHub Releases](https://github.com/FreeGiv1ng/NieR-Panda/releases) 下载 `NieR-Panda-v1.0.0-windows-x64.zip` 和 `SHA256SUMS.txt`。GitHub 自动提供的 Source code 压缩包供开发者使用。
+**[下载 v1.0.0 Windows x64 免安装版](https://github.com/FreeGiv1ng/NieR-Panda/releases/download/v1.0.0/NieR-Panda-v1.0.0-windows-x64.zip)** · [校验文件](https://github.com/FreeGiv1ng/NieR-Panda/releases/download/v1.0.0/SHA256SUMS.txt) · [发行说明](https://github.com/FreeGiv1ng/NieR-Panda/releases/tag/v1.0.0)
+
+2026-12-14 正式发布。玩家请选择上方 ZIP。GitHub 自动提供的 Source code 压缩包供开发者使用。
+
+```text
+c42cfc70174e7dc6c40d5400ca2382bee27a309c4bc115b7e3adc0e6a93de45c  NieR-Panda-v1.0.0-windows-x64.zip
+```
 
 1. 使用 64 位 Windows、支持 Vulkan 的显卡和驱动，准备键盘和鼠标。实测设备与覆盖边界见[验收记录](docs/evidence/p7/README.md)。
 2. 完整解压，保留同目录的 `NieR-Panda.exe` 与 `NieR-Panda.pck`。双击 EXE 即可离线游玩。程序未做代码签名，可用 PowerShell 的 `Get-FileHash .\NieR-Panda-v1.0.0-windows-x64.zip` 核对下载。
@@ -41,13 +47,13 @@ NieR:Panda 是一款中文单人俯视角 3D 弹幕射击游戏。中央支持�
 用 Git、Python 3.12 以上和 Windows PowerShell 从干净克隆打包。先在 Godot 安装匹配模板，把下方引擎路径换成本机控制台程序的位置。
 
 ```powershell
-git clone https://github.com/FreeGiv1ng/NieR-Panda.git
+git clone --branch v1.0.0 https://github.com/FreeGiv1ng/NieR-Panda.git
 Set-Location NieR-Panda
 $godot = 'C:\Godot\Godot_v4.7.2-stable_win64_console.exe'
 python -X utf8 tools/p7/package.py $godot dist/local
 ```
 
-输出目录需尚未创建。脚本执行导入和 Release 导出，核对资源、Windows 版本信息及许可，再输出 ZIP、SHA-256 和逐项清单。测试工具只用于开发，复测方法见 [P7 证据](docs/evidence/p7/README.md)。
+上述命令检出已验收的发行标签。输出目录需尚未创建。脚本执行导入和 Release 导出，核对资源、Windows 版本信息及许可，再输出 ZIP、SHA-256 和逐项清单。测试工具只用于开发，复测方法见 [P7 证据](docs/evidence/p7/README.md)。
 
 ## 资源与项目文档
 
@@ -55,4 +61,4 @@ python -X utf8 tools/p7/package.py $godot dist/local
 
 发行包随附 [Godot 引擎许可](tools/p7/Godot-LICENSE.txt)、[第三方声明](tools/p7/Godot-COPYRIGHT.txt) 以及 [Noto Sans SC](assets/ui/purge/fonts/Noto-OFL.txt) 和 [IBM Plex Mono](assets/ui/purge/fonts/Plex-OFL.txt) 的 OFL 文本。历史课程试听的音乐及外部音效未获本次公开发行授权，均不随包提供。项目整体未授予开源许可证，各组件保留各自的许可条件。
 
-[项目技术报告](docs/PROJECT_REPORT.md) · [设计文档](docs/GDD.md) · [关卡设计](docs/LEVEL_DESIGN.md) · [系统架构](docs/GAME_ARCHITECTURE.md) · [开发路线](docs/ROADMAP.md)
+[正式发布与结项记录](docs/evidence/p7/RELEASE.md) · [项目技术报告](docs/PROJECT_REPORT.md) · [设计文档](docs/GDD.md) · [关卡设计](docs/LEVEL_DESIGN.md) · [系统架构](docs/GAME_ARCHITECTURE.md) · [开发路线](docs/ROADMAP.md)

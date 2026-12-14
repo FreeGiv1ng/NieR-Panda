@@ -509,3 +509,9 @@ P5 启动盘点确认 D01 为 PURGE，并补记 P4 用户接受新版 B05、直�
 - A　沿用 PURGE 徽标，加入版本、Windows x64 Release 预设、显式运行清单、配套声明、ZIP 与隔离测试工具。干净克隆发现 Plex 许可行尾差异，按 Git 的 LF 核对。制包提交 [19bb26b4e4b4cdfeb8a4e3c8437ca1528ae48d2f](https://github.com/FreeGiv1ng/NieR-Panda/commit/19bb26b4e4b4cdfeb8a4e3c8437ca1528ae48d2f)。没有修改玩法和正式美术。未扩大音频许可或增加整体开源许可证。
 - B　编写[玩家与开发说明](../README.md)、[项目技术报告](PROJECT_REPORT.md)及[发布准备单](evidence/p7/RELEASE.md)，同步路线、设计及交付口径。
 - C　[候选证据](evidence/p7/README.md)归档构建、恢复、两条主线和公开负载实测。候选包和 SHA-256 留在本机。用户最终发行验收和 ChatGPT 合并独立复审待办，正式标签、Release 及结项尚未执行。
+
+## 2026-12-14 · v1.0.0 正式发行与项目结项
+
+按用户最终授权和 [DEC-140](DECISIONS.md#dec-140) 补记两项验收。核对正式 main、候选提交、发布前标签状态、许可清单及原包后，创建并推送指向 `1fdddf9779f1d64139f3657700a48d6d9ec084e4` 的附注标签 `v1.0.0`。通过 GitHub CLI 创建草稿，仅上传原 ZIP 与 SHA256SUMS.txt。核对草稿后正式[发布](https://github.com/FreeGiv1ng/NieR-Panda/releases/tag/v1.0.0)，回读标签、Release 及附件均一致。
+
+[项目报告](PROJECT_REPORT.md)、[README](../README.md)、[路线图](ROADMAP.md)、设计与证据页同步结项状态。[发布记录](evidence/p7/RELEASE.md)保留制包提交、验收提交和附件散列。结项提交仅更新文档，未改运行内容或发布标签。P0～P7 全部完成，不开设后续阶段。
