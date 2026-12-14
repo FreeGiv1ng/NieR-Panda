@@ -1,0 +1,47 @@
+{
+  "commit": "744434c3d9b71b33ef4f78e62338a35fc45ef1d3",
+  "verified_blobs": 267,
+  "loaded": 147,
+  "types": {
+    ".wav": 36,
+    ".gdshader": 12,
+    ".gd": 56,
+    ".glb": 8,
+    ".tscn": 15,
+    ".tres": 4,
+    ".res": 11,
+    ".svg": 2,
+    ".ttf": 1,
+    ".otf": 1,
+    ".png": 1
+  },
+  "sector_sha256": {
+    "assets/sector/access.res": "3d3286d0c70e82a69b6eb3920d0e4eb32c737dcd99d39f4da5f1894ce522815b",
+    "assets/sector/annex.res": "731324f1b3ac9e43c8ea1b683448651f64cae0b6923edc854a6a8c0e60bee19c",
+    "assets/sector/core.res": "8fd9584af3b666804c27b77bb8526db1d0519f7b48a276f16cb87542508952b6",
+    "assets/sector/data.res": "d79708ce2bea1690d00edc189e8583e337fe614ddad071f89b2bb0b66cbca1b0",
+    "assets/sector/defense.res": "927814d646e77e089508691c2ea4625ec5e424a8640f9c86abba7242e2625a42",
+    "assets/sector/guard.res": "06475c3bf9ce1615f2e1f093c620ef8c8e5df969343a9ddb29ff03c82510f570",
+    "assets/sector/network.res": "790bf7ec77ed4f969f2cad43a623a9f56246f9bd44dd1f5e5767b1dc40f57a27",
+    "assets/sector/process.res": "35bc02e35a2d30a6bbfd4be723875b095bed03c4b758b73fda931eb987ed7778",
+    "assets/sector/relief.gdshader": "839edba0b60a3c49419c92403f49a90c6b7d81a39fad5537da254e97d164de6b",
+    "assets/sector/relief.gdshader.uid": "c777f0ca0c897dcb053539c83a5af6316b66ffd63fc370af05f18f3b078d8d39",
+    "assets/sector/rest.res": "dbd3be625c56b79e02250a687f47beb47857d2bc234a37029f41db578090f811",
+    "assets/sector/scan.res": "9f0678ef21fe331220939faa30d8c65005e1ef38fa33b6618cf159b0f941bf0c",
+    "assets/sector/story.res": "945a227ec7039d8c26c37dfe3e0ef9ce8c60383ece1acfaf182266fced262062"
+  },
+  "rebaked_meshes_identical": 11,
+  "triangles": {
+    "scan": 8070,
+    "story": 7110,
+    "data": 2902,
+    "network": 2902,
+    "rest": 2902,
+    "process": 4342,
+    "guard": 2620,
+    "annex": 2620,
+    "defense": 4342,
+    "access": 7756,
+    "core": 9786
+  }
+}

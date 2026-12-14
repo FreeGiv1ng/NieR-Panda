@@ -1,0 +1,227 @@
+{
+  "cases": [
+    {
+      "test": "p3_b/motion",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 1.703,
+      "count": 197
+    },
+    {
+      "test": "p3_c/geometry_test",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 0.594,
+      "count": 105
+    },
+    {
+      "test": "p3_c/combat_test",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 0.5,
+      "count": 124
+    },
+    {
+      "test": "p3_c/check_session_fire",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 0.953,
+      "count": 17
+    },
+    {
+      "test": "p3_d/contacts",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 0.406,
+      "count": 49
+    },
+    {
+      "test": "p3_d/dash_input_edges",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 0.875,
+      "count": 2
+    },
+    {
+      "test": "p3_d/session_test",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 1.25,
+      "count": 69
+    },
+    {
+      "test": "p3_e/grid_checks",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 0.515,
+      "count": 62
+    },
+    {
+      "test": "p3_f/schema_checks",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 0.328,
+      "count": 38
+    },
+    {
+      "test": "p3_f/reward_checks",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 0.391,
+      "count": 29
+    },
+    {
+      "test": "p4_a/actor_checks",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 1.14,
+      "count": 279
+    },
+    {
+      "test": "p4_a/deployment_checks",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 0.891,
+      "count": 106
+    },
+    {
+      "test": "p4_a/r02_boundaries",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 1.062,
+      "count": 314
+    },
+    {
+      "test": "p4_c/network_checks",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 4.016,
+      "count": 94
+    },
+    {
+      "test": "p4_d_balance/combat",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 1.157,
+      "count": 27
+    },
+    {
+      "test": "p4_f_r01/waves",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 1.703,
+      "count": 42
+    },
+    {
+      "test": "p4_f/r6_checks",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 2.437,
+      "count": 53
+    },
+    {
+      "test": "p4_g_r01/boss",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 4.25,
+      "count": 261
+    },
+    {
+      "test": "p5_wave2/recovery_check",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 2.922,
+      "count": 28
+    },
+    {
+      "test": "p5_final/guide_check",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 2.438,
+      "count": 38
+    },
+    {
+      "test": "p5_wave2/route:reinfection",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 3.719,
+      "count": 50
+    },
+    {
+      "test": "p5_wave2/route:omit",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 10.703,
+      "count": 134
+    },
+    {
+      "test": "p5_wave2/route:all-retry",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 12.532,
+      "count": 154
+    },
+    {
+      "test": "p6/retries:low",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 11.484,
+      "count": 133
+    },
+    {
+      "test": "p6/retries:soak",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 53.468,
+      "count": 188
+    },
+    {
+      "test": "p6/economy:omit",
+      "exit": 0,
+      "errors": 0,
+      "seconds": 10.968,
+      "count": 135
+    }
+  ],
+  "direct": {
+    "cards": [
+      "T2",
+      "R1",
+      "R3",
+      "R5",
+      "R5-S",
+      "ACCESS",
+      "B"
+    ],
+    "checks": 58,
+    "failures": []
+  },
+  "practice": [
+    {
+      "errors": 0,
+      "exit": 0,
+      "stage": "empty"
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "stage": "data"
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "stage": "process"
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "stage": "core"
+    },
+    {
+      "errors": 0,
+      "exit": 0,
+      "stage": "report"
+    }
+  ],
+  "matches_all_prior_assertions": true
+}
